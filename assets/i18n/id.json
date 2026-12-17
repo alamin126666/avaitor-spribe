@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "TERBANG MENJAUH!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Auto Taruhan",
+        "auto cashout": "Auto TarikDana",
+        "Auto Play": "Auto Main"
+      },
+      "auto-play": {
+        "Auto play options": "Pilihan auto main",
+        "Number of Rounds:": "Jumlah Putaran:",
+        "Stop if cash decreases by": "Berhenti jika dana berkurang sebesar",
+        "Stop if cash increases by": "Berhenti jika dana bertambah sebesar",
+        "Stop if single win exceeds": "Berhenti jika kemenangan tunggal melebihi",
+        "Reset": "Reset",
+        "Start": "Mulai",
+        "Bet amount": "Jumlah taruhan",
+        "Autoplay total amount:": "Jumlah total Autoplay:",
+        "Start Auto": "Mulai Otomatis"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Semua Taruhan",
+      "Previous": "Sebelumnya",
+      "Round Result": "Hasil Ronde",
+      "Bet": "Taruhan",
+      "Bets": "Taruhan",
+      "Top": "Top",
+      "Total win": "Kemenangan total",
+      "date": "Tanggal",
+      "Player": "Pemain",
+      "fairness": "Keadilan",
+      "Win": "Menang",
+      "Result": "Hasil",
+      "Round max.": "Ronde maks.",
+      "top": {
+        "Date & Time": "Tanggal & Waktu",
+        "X": "X",
+        "Win": "Menang",
+        "Rounds": "Ronde",
+        "Day": "Hari",
+        "Month": "Bulan",
+        "Year": "Tahun"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Aturan",
+      "New messages": "Pesan baru",
+      "Total:": "Total:",
+      "Rain": "Hujan",
+      "Claim": "Klaim",
+      "Claimed": "Telah Diklaim",
+      "Expired": "Kedaluwarsa",
+      "Number of players": "Jumlah pemain",
+      "Amount per player": "Jumlah per pemain",
+      "chat-message": {
+        "Good job! 😮": "Bagus! 😮",
+        "Wow! 😮": "Wah! 😮",
+        "Awesome! 🌟": "Luar biasa! 🌟",
+        "Cool! 😎": "Keren! 😎",
+        "That's huge! 🛩": "Itu sangat besar! 🛩",
+        "Congratulations 👏": "Selamat 👏",
+        "Best in this round with HUGE WIN! 👏": "Terbaik di putaran ini dengan KEMENANGAN BESAR! 👏",
+        " made a rain! 🌧😊": " buat hujan! 🌧😊",
+        "Free bets for everyone! 😊": "Taruhan gratis untuk semua orang! 😊",
+        "chat-message-ban": {
+          "you": " Anda",
+          "have been": " telah",
+          "has been": " telah",
+          "banned-other": " dilarang",
+          "banned-me": " dilarang",
+          "from chat for": "dari chat untuk",
+          "day": " h",
+          "hour": " j",
+          "min": " m",
+          "sec": " d",
+          "reason": ". Alasan: ",
+          "strong language": "Bahasa kasar",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Filter spam...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Cari emoji...",
+            "favorites": "Favorit",
+            "people": "Orang",
+            "nature": "Alam",
+            "objects": "Objek",
+            "places": "Tempat",
+            "symbols": "Simbol"
+          },
+          "chat-input-tool-rain": {
+            "description": "Fitur ini akan memberikan jumlah yang dipilih kepada pengguna acak di chat.",
+            "amount per player": "Jumlah per pemain,",
+            "number of players": "Jumlah pemain"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Mengakui",
+    "animation": "Animasi",
+    "archive": "Arsip",
+    "auto": "Auto",
+    "avatar": "Avatar",
+    "back": "Kembali",
+    "bet": "Taruhan",
+    "cancel": "Batal",
+    "cash_out": "Tarik dana",
+    "cashed_out": "Dana sudah dicairkan",
+    "Challenge Tickets": "Tiket Tantangan",
+    "change": "Ubah",
+    "CHANGE": "UBAH",
+    "claim": "Klaim",
+    "CLAIM": "KLAIM",
+    "close": "Tutup",
+    "Game Room: Room #": "Ruang Permainan: Ruang #{{value}}",
+    "Room #": "Ruang #{{value}}",
+    "multiplier": "Pengali",
+    "continue": "Lanjutkan",
+    "emoji": "Emoji",
+    "End balance": "Saldo akhir",
+    "free_bets": "Taruhan gratis",
+    "game_limits": "Batas permainan",
+    "game_rules": "Aturan permainan",
+    "home": "Beranda",
+    "how_to_play": "Cara bermain",
+    "load_more": "Muat lebih banyak",
+    "music": "Musik",
+    "my_bet_history": "Riwayat taruhan saya",
+    "notification": "Notifikasi",
+    "Other_Settings": "Pengaturan Lain",
+    "provably_fair_settings": "Pengaturan Provably Fair",
+    "rain": "Hujan",
+    "random": "Acak",
+    "reply": "Balas",
+    "round": "Putaran",
+    "round_history": "Riwayat Ronde",
+    "save": "Simpan",
+    "Settings": "Pengaturan",
+    "sound": "Bunyi",
+    "Start_balance": "Saldo awal",
+    "stop": "Berhenti",
+    "thank_you_for_playing": "Terima kasih telah bermain",
+    "This_functionality_is_disabled": "Fungsi ini dinonaktifkan",
+    "total": "Total",
+    "WAITING_FOR_NEXT_ROUND": "TUNGGU PUTARAN BERIKUTNYA",
+    "waiting_for_next_round": "Menunggu putaran selanjutnya",
+    "watch": "Tonton",
+    "what_is_provably_fair": "Apa itu Provably Fair",
+    "win": "Menang",
+    "Connection...": "Koneksi...",
+    "modals": {
+      "free-bets-management": {
+        "title": "MANAJEMEN TARUHAN GRATIS",
+        "play with cash": "Bermain dengan uang tunai",
+        "active free bets": "TARUHAN GRATIS AKTIF",
+        "quantity": "Kuantitas",
+        "granted": "Diberikan:",
+        "min cashout coefficient": "Min. multiplier tarik dana:",
+        "expires": "Kedaluwarsa:",
+        "no active free bets": "Tidak Ada Taruhan Gratis Aktif. Belum ada!",
+        "nothing yet": "Belum ada"
+      },
+      "fairness": {
+        "server seed": "Benih Server:",
+        "server tip": "Dihasilkan di pihak kami",
+        "client seed": "Benih Klien:",
+        "client tip": "Dihasilkan di pihak pemain",
+        "player": "Pemain N{{value}}:",
+        "seed": "Benih:",
+        "not enough": "Tidak cukup pemain",
+        "hash": "Gabungan SHA512 Hash:",
+        "hash tip": "Benih di atas digabungkan dan dikonversikan menjadi SHA512 Hash. Berikut adalah hasil permainan Anda",
+        "hex": "Hex:",
+        "decimal": "Desimal:",
+        "result": "Hasil:",
+        "help": "Untuk petunjuk, periksa"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Permainan ini menggunakan teknologi Provably Fair untuk menentukan hasil pertandingan. Alat ini memberikan Anda kemampuan untuk mengubah benih Anda dan memeriksa keadilan permainan."
+        },
+        "seed-change": {
+          "change seed": "UBAH BENIH",
+          "enter new seed": "Masukkan benih baru:"
+        },
+        "alert": "Anda tidak dapat mengubah benih saat taruhan aktif",
+        "client-part": {
+          "title": "Benih (Anda) klien:",
+          "text": "Hasil putaran ditentukan dari kombinasi benih server dan 3 taruhan pertama dari putaran tersebut.",
+          "random": "Acak di setiap permainan baru",
+          "current": "Saat ini:",
+          "manual": "Masukkan secara manual"
+        },
+        "server seed": "Benih server SHA256:",
+        "bottom": "Anda dapat memeriksa keadilan setiap taruhan dari riwayat taruhan"
+      },
+      "game-avatar": {
+        "title": "UBAH AVATAR"
+      },
+      "Change Room": {
+        "title": "UBAH RUANG",
+        "text": "Perubahan ruang akan memulai ulang permainan ini. Apakah Anda ingin melanjutkan?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator adalah hiburan iGaming generasi baru. Anda dapat menang berkali-kali lipat, dalam hitungan detik! Aviator dibangun di atas sistem Provably Fair, yang saat ini merupakan satu-satunya jaminan nyata atas kejujuran dalam industri perjudian.",
+          "main-text-neutral": "Game ini adalah hiburan iGaming generasi baru. Anda dapat menang berkali-kali lipat, dalam hitungan detik! Game ini dibangun di atas sistem provably fair, yang saat ini merupakan satu-satunya jaminan nyata atas kejujuran dalam industri perjudian.",
+          "link": "Baca selengkapnya tentang sistem provably fair",
+          "steps": {
+            "title": "Aviator semudah bermain seperti <b>1</b>-<b>2</b>-<b>3</b>:",
+            "title-neutral": "Game ini semudah 1-2-3:",
+            "first-step": " sebelum lepas landas",
+            "second-step": " sebagaimana Pesawat Keberuntungan Anda lepas landas dan kemenangan Anda meningkat.",
+            "third-step": "sebelum pesawat ini menghilang dan menangkan X kali lebih banyak!",
+            "text": "Tapi ingat, jika Anda tidak punya waktu untuk Tarik Dana sebelum Lucky Plane terbang menjauh, taruhan Anda akan hilang. Aviator adalah kegembiraan sesungguhnya! Ambil risiko dan menang. Semuanya di tangan Anda!",
+            "text-neutral": "Tapi ingat, jika Anda tidak punya waktu untuk Tarik Dana sebelum Pesawat Keberuntungan terbang menjauh, maka taruhan Anda akan hilang. Game ini adalah kegembiraan sesungguhnya! Ambil risiko dan menang. Semuanya di tangan Anda!"
+          },
+          "details": {
+            "title": "Detail lebih lanjut",
+            "point1": "Multiplier kemenangan dimulai dari 1x dan semakin bertambah saat Pesawat Keberuntungan lepas landas.",
+            "point2": "Kemenangan Anda dihitung di multiplier ketika Anda melakukan Tarik Dana, dikalikan dengan taruhan.",
+            "point3": "Sebelum memulai setiap putaran, generator angka acak provably fair kami akan menghasilkan pengganda saat Lucky Plane akan terbang menjauh. Anda dapat memeriksa kejujuran dari pembuatan ini dengan mengeklik ikon {{icon}} di tab Top.",
+            "multiplierFormula": "Kecepatan kenaikan multiplier bervariasi dan dapat ditentukan dengan formula: multiplier = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "FUNGSI PERMAINAN",
+            "bet-cashout": {
+              "title": "Taruhan & Tarik Dana",
+              "point1": "Pilih jumlah dan tekan tombol \"Taruhan\" untuk membuat taruhan.",
+              "point2": "Anda bisa membuat dua taruhan secara serentak, dengan menambahkan panel taruhan kedua. Untuk menambahkan panel taruhan kedua, tekan ikon plus, yang terletak pada ujung kiri atas dari panel taruhan pertama.",
+              "point3": "Tekan tombol \"Tarik Dana\" untuk menarik dana kemenangan Anda. Kemenangan Anda adalah taruhan Anda dikalikan dengan multiplier Tarik Dana.",
+              "point4": "Taruhan Anda kalah, jika Anda tidak menarik dana sebelum pesawat ini terbang menjauh.",
+              "point4-example-1": "Contohnya:",
+              "point4-example-2": "Jika pesawat jatuh pada multiplier 1,25x, berarti multiplier telah mencapai 1,24x dan kemudian jatuh.",
+              "point4-example-3": "1,25x dianggap sebagai multiplier kejatuhan. Jika Anda mengatur cashout otomatis pada 1,25x, taruhan Anda akan kalah karena pesawat jatuh tepat sebelum mencapai titik cashout otomatis.",
+              "point4-example-4": "Selalu pastikan untuk melakukan cashout sebelum multiplier kejatuhan demi mengamankan kemenangan Anda!",
+              "point5": "Kamu dapat membatalkan taruhan dengan menekan tombol \"Batalkan\" jika babak belum dimulai.",
+              "point6": "Sesuaikan besar taruhan menggunakan tombol \"+\" dan \"-\" untuk mengganti jumlah taruhan. Selain itu, kamu bisa memilih besar taruhan menggunakan nilai yang sudah diatur sebelumnya atau memasukkan nilai secara manual."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Auto Main & Auto Tarik Dana",
+              "point1": "Auto Main diaktifkan dari tab \"Auto\" pada Panel Taruhan, dengan menekan tombol \"Auto Main\".",
+              "point2": "Pada Panel Auto Main, pilihan \"Berhenti jika dana berkurang sebesar\" menghentikan Auto Main, jika saldo berkurang sebesar jumlah yang ditentukan.",
+              "point3": "Pada Panel Auto Main, pilihan \"Berhenti jika dana bertambah sebesar\" menghentikan Auto Main, jika saldo bertambah sebesar jumlah yang ditentukan.",
+              "point4": "Pada Panel Auto Main, pilihan \"Berhenti jika kemenangan tunggal melebihi\" menghentikan Auto Main, jika kemenangan tunggal melebihi jumlah yang ditentukan.",
+              "point5": "Auto Tarik Dana tersedia dari tab \"Auto\" pada panel Taruhan. Setelah aktivasi, taruhan Anda akan secara otomatis dicairkan ketika mencapai multiplier yang dimasukkan.",
+              "point6": "Auto Main diaktifkan dari tab \"Auto\" pada Panel Taruhan, dengan mengisi checkbox \"Auto Taruhan\". Setelah aktivasi, taruhan akan ditempatkan secara otomatis, tetapi untuk Tarik Dana, Anda harus menekan tombol \"Tarik Dana\" di setiap putaran. Jika Anda ingin taruhan dicairkan secara otomatis, maka gunakan pilihan \"Auto Tarik Dana\"",
+              "point5-detailed": "Auto Cash Out tersedia dari tab 'Auto' pada panel Taruhan. Setelah diaktivasi, taruhan Anda akan otomatis dicairkan ketika mencapai pengganda yang dimasukkan. Jika pesawat lepas landas tepat ketika pengganda cocok dengan yang Anda pilih untuk pembayaran otomatis, putaran tersebut dihitung sebagai kekalahan. Misalnya, jika pengganda pembayaran otomatis ditetapkan sebesar 1,5x dan pesawat lepas landas dengan pengganda 1,5x yang sama, putaran tersebut kalah.",
+              "point7": "Sebelum memulai Auto Main, pilih besar taruhan yang ingin kamu mainkan. Cara melakukan ini dijelaskan pada bagian Taruhan & tarik dana.",
+              "point8": "Saat mengonfigurasi Auto Main, pilih jumlah babak dari pilihan-pilihan yang diberikan, beserta satu atau lebih syarat untuk berhenti seperti \"Berhenti jika saldo berkurang sebesar\", \"Berhenti jika saldo meningkat sebesar\", \"Berhenti jika kemenangan tunggal melebihi\".",
+              "point9": "Kamu bisa menghentikan Auto Main dengan menekan tombol Berhenti.",
+              "point10": "Saat mengonfigurasi Auto Play, pilih jumlah ronde dari opsi yang tersedia, setelah itu Auto Play akan berhenti secara otomatis.",
+              "point11": "Anda juga dapat mengubah jumlah taruhan, yang akan dipasang secara otomatis untuk jumlah ronde yang dipilih. "
+            },
+            "live-bets-statistics": {
+              "title": "Taruhan Live & Statistik",
+              "point1": "Pada sisi kiri antarmuka permainan (atau di bawah Panel Taruhan pada ponsel), terdapat panel Taruhan Live. Di sini Anda dapat melihat semua taruhan yang dibuat pada putaran saat ini.",
+              "point2": "Bagikan hasil putaran dengan mengeklik {{icon}} dan menempelkan ke dalam chat.",
+              "point3": "Pada panel \"Teratas\", terdapat statistik permainan. Anda dapat melihat kemenangan dari jumlah, atau multiplier Tarik Dana, dan melihat multiplier putaran terbesar."
+            },
+            "in-game-chat": {
+              "title": "Chat Dalam Permainan",
+              "point1": "Pada sisi kanan antarmuka permainan (atau setelah menekan ikon Chat, pada ujung kanan atas antarmuka ponsel), terdapat Panel Chat. Pada Chat, Anda dapat berkomunikasi dengan pemain lain. Juga, informasi tentang kemenangan besar diposting di Chat secara otomatis."
+            },
+            "free-bets": {
+              "point1": "Anda dapat memeriksa status Taruhan Gratis, dari Menu Permainan > Taruhan Gratis. Taruhan Gratis diberikan oleh operator, atau dengan Fitur Hujan."
+            },
+            "rain-feature": {
+              "title": "Fitur Hujan",
+              "point1": "Operator dapat memasukkan Taruhan Gratis ke chat melalui fitur Hujan. Untuk mengklaim Taruhan Gratis ini, tekanlah tombol “Klaim” ketika taruhan tersebut muncul pada chat.",
+              "point2": "Pemain dapat memasukkan Taruhan Gratis untuk para pemain lain dengan panel \"Hujan\". Untuk membagikan Taruhan Gratis, tekanlah tombol \"Hujan\" pada bagian bawah chat. Para pemain lain dapat mengambilnya dengan menekan tombol “Klaim”."
+            },
+            "randomization": {
+              "title": "Randomisasi",
+              "point1": "Pengali untuk setiap putaran dihasilkan oleh algoritma \"Provably Fair\" dan benar-benar transparan, serta 100% adil. ",
+              "point2": "Anda dapat memeriksa dan mengubah pengaturan Provably Fair dari menu Game > pengaturan Provably Fair.",
+              "point3": "Anda dapat memeriksa keadilan setiap putaran dengan menekan ikon {{icon}}, yang berada di sebelah hasil di tab “Taruhan Saya” atau di dalam tab “Atas”."
+            },
+            "minimum_bet_value": {
+              "title": "Nilai taruhan minimum",
+              "point1": "Nilai taruhan minimum untuk permainan ini adalah {{minBankValue}} {{currency}} (taruhan minimal dikalikan dengan 1,01)."
+            },
+            "return-to-player": {
+              "title": "Return to Player",
+              "point1": "Tingkat pengembalian teoretis keseluruhan kepada pemain adalah {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Menu Permainan",
+              "point1": "Akses menu permainan dengan menekan tombol menu pada pojok kanan atas layar.",
+              "point2": "Tekan tombol \"Suara\" untuk menyalakan atau mematikan suara permainan.",
+              "point3": "Tekan tombol \"Musik\" untuk menyalakan atau mematikan musik latar permainan.",
+              "point4": "Tekan tombol \"Animasi\" untuk menyalakan atau mematikan animasi pesawat.",
+              "point5": "Tekan tombol \"Batas\" untuk melihat batas minimum dan maksimum taruhan dan juga batas kemenangan maksimum.",
+              "point6": "Tekan tombol \"Riwayat Taruhan Saya\" untuk melihat riwayat taruhanmu",
+              "point7": "Buka \"Aturan Permainan\" untuk membaca peraturan mendetail mengenai permainan"
+            },
+            "multi-rooms": {
+              "title": "Multiruang",
+              "point1": "Pada awal setiap sesi permainan, para pemain ditempatkan secara acak pada salah satu ruang yang tersedia dan tetap berada pada ruang tersebut hingga sesi berakhir. Pemain dapat mengubah ruang permainan dengan memilih salah satu opsi yang tersedia dalam bagian “Ruang Permainan” pada menu permainan.",
+              "point2": "Setiap ruang menghasilkan hasil putaran secara independen, menggunakan pengaturan Seed Server dan Pemain yang unik untuk menjamin hasil Provably Fair."
+            },
+            "other": {
+              "title": "Lainnya",
+              "point1": "Jika koneksi internet terganggu ketika taruhan aktif, permainan akan mencairkan dana secara otomatis dengan multiplier saat itu, dan jumlah kemenangan akan ditambahkan ke saldo Anda.",
+              "point1Version2": "Jika koneksi internet terganggu sementara taruhan aktif, taruhan akan hilang, kecuali pencairan dana atau jumlah kemenangan maksimum telah tercapai.",
+              "point2": "Pada saat malfungsi perangkat keras/lunak permainan, semua taruhan permainan yang terpengaruh dan payout akan dianggap batal dan semua taruhan yang terpengaruh akan dikembalikan.",
+              "unfinished game": "Dana permainan yang tidak selesai akan secara otomatis dicairkan.",
+              "max_win": "Permainan akan secara otomatis mencairkan dana jika kemenangan Anda mencapai {{maxWin}} {{currency}} atau lebih.",
+              "inactivityTime": "Jika pemain tetap tidak aktif selama lebih dari {{min}} menit, sistem akan secara otomatis menghentikan sesi pemain yang tidak aktif tersebut."
+            },
+            "version": "Versi"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100% PERMAINAN ADIL",
+        "top text": "\"Aviator\" berdasarkan teknologi kriptografis yang disebut \"Provably Fair\". Teknologi ini menjamin 100% keadilan hasil game. Dengan teknologi ini, tidak mungkin pihak ketiga menginterferensi proses game.",
+        "top text-neutral": "Game ini didasarkan pada teknologi kriptografis yang disebut \"Provably Fair\". Teknologi ini menjamin 100% keadilan hasil game. Dengan teknologi ini, tidak mungkin pihak ketiga mana pun mengintervensi proses game.",
+        "How does it work": "Cara kerja",
+        "Simple": "Penjelasan singkat:",
+        "text1": "Hasil dari setiap putaran (multiplier \"Terbang menjauh\" permainan) tidak dihasilkan pada server kami. Hasil ini dibuat dengan bantuan pemain di putaran itu dan sepenuhnya transparan. Dengan cara ini, tidak mungkin seseorang memanipulasi hasil permainan. Juga, siapa pun dapat memeriksa dan mengonfirmasi keadilan permainan",
+        "more": "Informasi selengkapnya:",
+        "text2-1": "Hasil putaran dihasilkan dari empat peserta mandiri dari putaran itu: operator permainan dan 3 petaruh pertama di putaran itu. Operator menghasilkan benih server (16 simbol acak). Versi hash dari benih server ini tersedia secara publik sebelum putaran dimulai",
+        "text2-2": "(Di menu pengguna, periksa \"Pengaturan Provably Fair\" lalu \"Benih server SHA256 berikutnya\")",
+        "text2-3": "Benih klien dihasilkan pada sisi setiap pemain ketika putaran dimulai 3 petaruh pertama berpartisipasi dalam menghasilkan hasil putaran.",
+        "text2-4": "Ketika putaran dimulai, permainan akan menggabungkan benih server dengan tiga benih klien. Dari simbol yang tergabung dihasilkan SHA512 hash, dan dari hash ini merupakan hasil permainan.",
+        "video title": "Cara memeriksa",
+        "stats-1": "Anda dapat memeriksa keadilan dari setiap putaran pada riwayat permainan, dengan mengeklik ikon hijau.",
+        "stats-2": "Pada jendela yang terbuka, Anda akan melihat benih server, 3 pasang benih pemain, hash kombinasi, dan hasil putaran.",
+        "settings-1": "Versi hash dari benih server putaran berikutnya tersedia secara publik pada jendela pengaturan (Di menu pengguna, periksa \"Pengaturan Provably Fair\" lalu \"Benih server SHA256 berikutnya\").",
+        "settings-2": "Anda juga dapat mengubah benih klien Anda di sini.",
+        "settings-3": "Jika Anda ingin berpatisipasi dalam menghasilkan hasil putaran, pastikan Anda berada di antara 3 pemain pertama yang membuat taruhan pada putaran itu."
+      },
+      "quick-help": {
+        "step1": "Buat satu taruhan, atau bahkan dua taruhan pada waktu bersamaan dan tunggu putaran dimulai.",
+        "step2": "Perhatikan pesawat keberuntungan. Kemenangan Anda adalah taruhan yang dikalikan dengan koefisien pesawat keberuntungan.",
+        "step3": "Tarik Dana sebelum pesawat terbang menjauh dan uang menjadi milik Anda!",
+        "details": "aturan detail"
+      },
+      "game-limits": {
+        "min-bet": "Taruhan minimum",
+        "max-bet": "Taruhan maksimum",
+        "max-win-one-bet": "Kemenangan maksimum untuk satu taruhan",
+        "Maximum Multiplier, X:": "Pengganda Maksimum, X:"
+      },
+      "other_settings": {
+        "title": "PENGATURAN LAIN",
+        "Hide_My_Activity": "Sembunyikan Aktivitas Saya",
+        "Hide_Live_Bets_and_Statistics": "Sembunyikan Taruhan Live dan Statistik"
+      },
+      "notification": {
+        "account_history": "Riwayat akun",
+        "alderney_message": "Permainan ini telah diuji oleh laboratorium bersertifikasi, dilisensi oleh UKGC, MGA, dan otoritas lain.\nPermainan ini tidak diregulasi atau dimonitor oleh Alderney Gambling Control Commission, dan AGCC tidak diwajibkan untuk menindak komplain apa pun."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Mencoba menghubungkan...",
+        "slow connection": "Koneksi lambat"
+      },
+      "disconnect-message": {
+        "text": "Koneksi Anda terputus. Periksa koneksi dan refresh browser Anda, atau kembali ke halaman landing",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Untuk wilayah Anda, permainan hanya dapat dimainkan dengan mata uang {{allowedCurrencies}}",
+        "Sorry, the game is not available in your region": "Maaf, permainan tidak tersedia di wilayah Anda",
+        "Session ended. The game was opened in another browser window.": "Sesi berakhir. Game dibuka di jendela browser lain."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Tindakan ditolak melalui aktivitas mencurigakan",
+          "New seed not saved!": "Benih baru tidak tersimpan!",
+          "New seed saved!": "Benih baru tersimpan!",
+          "This bet has already been added": "Taruhan ini berhasil diletakkan",
+          "Not enough balance": "Saldo tidak cukup",
+          "Bad request": "Permintaan buruk",
+          "Bet exists": "Ada taruhan",
+          "Free bet is not ready to cash out": "Taruhan gratis belum siap untuk dicairkan",
+          "Bet is already cashed out": "Taruhan sudah dicairkan",
+          "Free bet is not found": "Taruhan gratis tidak ditemukan",
+          "No free bets left": "Tidak ada taruhan gratis lagi",
+          "Stage time out": "Waktu tahap habis",
+          "Something went wrong": "Ada kesalahan",
+          "You have cashed out!": "Dana telah ditarik!",
+          "Bet {{betId}} has been cashed out!": "Taruhan {{betId}} sudah dicairkan!",
+          "Low balance": "Saldo Rendah",
+          "chat-low-balance": "Untuk menggunakan chat, saldo Anda tidak boleh 0",
+          "Free bet has expired": "Taruhan gratis telah kedaluwarsa",
+          "No free bets remaining": "Tidak ada taruhan gratis yang tersisa",
+          "Rain can't be claimed": "Hujan tidak dapat diklaim",
+          "Rain place not found": "Tempat hujan tidak ditemukan",
+          "Anti spam delay time has not expired": "Waktu penundaan anti spam belum kedaluwarsa",
+          "copied": "Disalin!",
+          "copied-for-chat": "Disalin untuk chat!",
+          "rain-has-been-dropped": "🌧Hujan telah turun. Cepat dapatkan bagian Anda! →",
+          "Please, set number of rounds": "Silakan atur jumlah putaran",
+          "Can't set 0.00 as stop point": "Tidak dapat mengatur 0,00 sebagai titik berhenti",
+          "Please, specify decrease or exceed stop point": "Silakan spesifikasi pengurangan atau melebihi titik berhenti",
+          "Loss limit has been reached": "Batas kerugian telah tercapai",
+          "Daily loss limit has been reached": "Batas kerugian harian telah tercapai",
+          "Weekly loss limit has been reached": "Batas kerugian mingguan telah tercapai",
+          "Monthly loss limit has been reached": "Batas kerugian bulanan telah tercapai",
+          "Yearly loss limit has been reached": "Batas kerugian tahunan telah tercapai",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Taruhan minimal dalam {{duration}} mnt. terakhir seharusnya {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Saldo tidak cukup. Saldo min. {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Taruhan gratismu dibatalkan oleh administrator.",
+          "Your freebet was claimed by the administrator": "Taruhan gratismu telah diklaim oleh administrator.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Anda sudah lama tidak aktif. Pasang taruhan untuk menghindari pemutusan hubungan.",
+          "You can claim up to {amount} freebets within the promo": "Anda dapat mengklaim hingga {{amount}} taruhan gratis dalam promo",
+          "You can claim up to {amount} freebets within {duration} days": "Anda dapat mengklaim hingga {{amount}} taruhan gratis dalam {{duration}} hari",
+          "You can claim up to {amount} freebets within {duration} hours": "Anda dapat mengklaim hingga {{amount}} taruhan gratis dalam {{duration}} jam",
+          "You can claim up to {amount} freebets within {duration} minutes": "Anda dapat mengklaim hingga {{amount}} taruhan gratis dalam {{duration}} menit",
+          "You already have a ticket for this challenge": "Anda sudah memiliki tiket untuk tantangan ini",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Kesempatan terakhir untuk memasang taruhan. Sesi Anda akan dihentikan karena tidak aktif.",
+          "You've got a Free Bet!": "Anda Mendapat Taruhan Gratis!",
+          "You have reached the Maximum Win amount!": "Anda mencapai jumlah Kemenangan Maksimum!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Untuk mengklaim taruhan gratis, pertaruhan Anda selama {{duration}} menit terakhir harus berjumlah minimal {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Untuk mengklaim taruhan gratis, saldo Anda harus berjumlah minimal {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Pesan diblokir karena konten terlarang atau deteksi spam.",
+          "The selected room is unavailable. You have been connected to another room.": "Ruang yang dipilih tidak tersedia. Anda telah terhubung ke ruang lain.",
+          "Too many requests": "Terlalu banyak permintaan",
+          "Round details are not available for this round": "Detail ronde tidak tersedia untuk ronde ini"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Taruhan gratis tersedia:",
+        "All free bets spent!": "Taruhan gratis sudah habis!",
+        "Minimum cashout multiplier:": "Min. tarik dana:",
+        "Manage": "Atur"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Jan",
+        "Feb": "Feb",
+        "Mar": "Mar",
+        "Apr": "Apr",
+        "May": "Mei",
+        "Jun": "Jun",
+        "Jul": "Jul",
+        "Aug": "Agt",
+        "Sep": "Sep",
+        "Oct": "Okt",
+        "Nov": "Nov",
+        "Dec": "Des"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Taruhan {{betId}}",
+    "Cash Out": "Cash Out"
+  },
+  "challenges": {
+    "Active": "Aktif",
+    "Archive": "Arsip",
+    "Guaranteed": "Dijamin",
+    "How to play": "Cara bermain?",
+    "Tasks": "Tugas",
+    "Tickets": "Tiket",
+    "Start:": "Mulai:",
+    "End:": "Selesai:",
+    "Players": "Pemain",
+    "Scored": "Skor",
+    "By joining the event, you are agreeing to the:": "Dengan bergabung dalam event ini, Anda menyetujui:",
+    "Leaderboard": "Papan Peringkat",
+    "No players yet :(": "Belum ada pemain :(",
+    "You can be one of the first!": "Anda bisa jadi salah satu yang pertama!",
+    "Total Players": "Total Pemain",
+    "Total Prizes": "Total Hadiah",
+    "Detailed rules": "Aturan detail",
+    "Other Information": "Informasi Lainnya",
+    "Min. Bet:": "Taruhan Min:",
+    "Prizes": "Hadiah",
+    "Left": "Tersisa",
+    "Points scored": "Poin yang Dikumpulkan",
+    "About Points": "Tentang Poin",
+    "Points Mult.": "Pengali Poin",
+    "Yes": "Ya",
+    "Position": "Posisi",
+    "Place": "Peringkat",
+    "Prize pool": "Total hadiah",
+    "Show all": "Tampilkan semua",
+    "No Active Tickets. Yet!": "Belum Ada Tiket Aktif!",
+    "No Archive Tickets. Yet!": "Belum Ada Tiket Arsip!",
+    "Joining the Challenge requires Ticket": "Untuk bergabung dengan Tantangan diperlukan Tiket",
+    "CASH PRIZE": "HADIAH UANG TUNAI",
+    "Cash Prize": "Hadiah Uang Tunai",
+    "Tournament": "Turnamen",
+    "Mission": "Misi",
+    "action": {
+      "Back to top": "Kembali ke atas",
+      "Take my Prize": "Ambil Hadiah Saya",
+      "Join": "Gabung"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Anda berhasil bergabung dengan Mission. Tunggu untuk memulai.",
+        "You've already claimed your prize! See you at the next challenge": "Anda telah mengklaim hadiah Anda! Mari berjumpa lagi pada tantangan berikutnya 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Aduh! Mission dijeda. Ini akan segera dilanjutkan 😕",
+        "xMission is over! See you at the next challenge": "Mission selesai! Mari berjumpa lagi pada tantangan berikutnya 😊",
+        "xMission is over! Try harder next time!": "Mission selesai! 😕\nBerusahalah lebih keras lain kali!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Taruhan Anda di bawah minimum {{amount}} {{currency}} untuk Mission! Progres dijeda."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Anda berhasil bergabung dengan Tournament. Tunggu untuk memulai.",
+        "You've already claimed your prize! See you at the next challenge": "Anda telah mengklaim hadiah Anda! Mari berjumpa lagi pada tantangan berikutnya 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Aduh! Tournament dijeda. Ini akan segera dilanjutkan 😕",
+        "xTournament is over! See you at the next challenge": "Tournament selesai! Mari berjumpa lagi pada tantangan berikutnya 😊",
+        "xTournament is over! Try harder next time!": "Tournament selesai! 😕\nBerusahalah lebih keras lain kali!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Taruhan Anda di bawah minimum {{amount}} {{currency}} untuk Tournament! Progres dijeda."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Cara bermain?",
+        "Welcome": "Selamat datang di Misi! Bersiaplah untuk menjalani tantangan seru dan mendapatkan hadiah menakjubkan.",
+        "Here’s how it works:": "Begini cara kerjanya:",
+        "joinTheChallenge": {
+          "title": "Gabung ke Misi",
+          "text": "Saat Misi diumumkan, cukup klik tombol “Gabung” untuk mengonfirmasi partisipasi Anda. Pastikan Anda tidak ketinggalan!"
+        },
+        "taskProgress": {
+          "title": "Progres Tugas",
+          "text": "Setelah Misi dimulai, Anda akan melihat bar progres yang melacak penyelesaian tugas Anda. Mainkan game dan jalankan tugas spesifik yang ditetapkan untuk Misi."
+        },
+        "fightForYourPrize": {
+          "title": "Berjuang untuk Hadiah Anda",
+          "text": "Cepat! Waktu terbatas, jadi Anda harus menyelesaikan Misi tepat waktu untuk mendapatkan hadiah.",
+          "textPrizeFundLimited": "Bergegaslah! Dana hadiah untuk Misi terbatas, sehingga semakin cepat Anda menyelesaikan semua tugas, semakin besarlah peluang Anda untuk mengklaim hadiah."
+        },
+        "challengeCompletion": {
+          "title": "Penyelesaian misi",
+          "text": "Setelah Anda berhasil menyelesaikan semua tugas untuk Misi, Anda akan memenuhi syarat untuk menerima hadiah. Seru, bukan?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Gabung ke Misi, mainkan yang terbaik, dan jadilah salah satu pemenang. Semoga berhasil dalam Misi Anda!",
+        "Detailed rules": "Aturan detail"
+      },
+      "xTournament": {
+        "title": "Cara bermain?",
+        "Welcome": "Selamat datang di Turnamen! Bersiaplah untuk menjalani tantangan seru dan mendapatkan hadiah menakjubkan.",
+        "Here’s how it works:": "Begini cara kerjanya:",
+        "joinTheChallenge": {
+          "title": "Gabung ke Turnamen",
+          "text": "Saat Turnamen diumumkan, cukup klik tombol \"Gabung\" untuk mengonfirmasi partisipasi Anda. Pastikan Anda tidak ketinggalan!"
+        },
+        "taskProgress": {
+          "title": "Progres Tugas",
+          "text": "Setelah Turnamen dimulai, Anda akan melihat bar skor yang melacak poin Anda. Mainkan game dan jalankan tugas spesifik yang ditetapkan untuk Turnamen."
+        },
+        "fightForYourPrize": {
+          "title": "Berjuang untuk Hadiah Anda",
+          "text": "Cepat! Dana hadiah untuk Turnamen dibagi berdasarkan peringkat akhir, jadi semakin banyak poin yang Anda dapatkan, semakin besar peluang Anda untuk memenangkan hadiah."
+        },
+        "challengeCompletion": {
+          "title": "Penyelesaian turnamen",
+          "text": "Setelah Turnamen berakhir dan peringkat akhir ditentukan, Anda mungkin memenuhi syarat untuk menerima hadiah. Seru, bukan?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Gabung ke Turnamen, mainkan yang terbaik, dan jadilah salah satu pemenang. Semoga berhasil dalam Turnamen Anda!",
+        "Detailed rules": "Aturan detail"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Aturan Misi",
+        "stepInto": "Masuki dunia Spribe Missions, tempat tantangan dan tugas seru menanti Anda. Selesaikan tepat waktu untuk mendapatkan hadiah. Ini adalah balapan pribadi Anda melawan waktu dengan hadiah menarik yang bisa didapatkan. Gabung sekarang, selesaikan misi Anda, dan klaim hadiah Anda!",
+        "rules": {
+          "title": "Aturan",
+          "point1": "Untuk berpartisipasi dalam Misi, klik tombol \"Gabung\" dan tunggu sampai misi dimulai.",
+          "point2": "Untuk menyelesaikan misi, penuhi semua tugas tepat waktu.",
+          "point3": "Ikuti tugas-tugas Misi, pastikan semua aksi dan taruhan mematuhi aturan misi dan periode aktifnya.",
+          "point4": "Hanya taruhan yang dibuat dengan mata uang yang dipilih yang akan dihitung untuk Misi.",
+          "point5": "Jika suatu aksi memenuhi persyaratan beberapa tugas, aksi tersebut berkontribusi pada keberhasilan semua tugas tersebut.",
+          "point6": "Anda dapat menggunakan Taruhan Gratis selain taruhan biasa saat berpartisipasi dalam misi.",
+          "point7": "Jika operator membatalkan misi sebelum selesai, misi dianggap selesai pada saat pembatalan, dan hadiah akan diberikan kepada semua pemain yang telah memenuhi ketentuan misi.",
+          "point8": "Misi dapat dijeda karena masalah teknis atau keadaan tak terduga lainnya.",
+          "point9": "Saat dijeda, progres akan ditahan, dan aksi tidak akan dihitung untuk penyelesaian.",
+          "point10": "Operator berhak membatalkan Misi karena masalah teknis atau keadaan tak terduga lainnya.",
+          "point11": "Operator dapat memilih untuk mendistribusikan sebagian atau seluruh hadiah secara manual, atas kebijaksanaan operator dan sesuai dengan syarat dan ketentuan platform.",
+          "betTypes": {
+            "noneAllowed": "Anda tidak dapat menggunakan Uang Bonus atau Taruhan Gratis selain taruhan biasa saat berpartisipasi dalam misi.",
+            "bonusMoneyAllowed": "Anda dapat menggunakan Uang Bonus selain taruhan biasa saat berpartisipasi dalam misi.",
+            "bonusMoneyNotAllowed": "Uang Bonus tidak dapat digunakan selain taruhan biasa saat berpartisipasi dalam misi.",
+            "freeBetsNotAllowed": "Taruhan Gratis tidak dapat digunakan selain taruhan biasa saat berpartisipasi dalam misi.",
+            "allAllowed": "Anda dapat menggunakan Uang Bonus dan Taruhan Gratis selain taruhan biasa saat berpartisipasi dalam misi."
+          }
+        },
+        "tasks": {
+          "title": "Tugas",
+          "beforeYouBegin": "Sebelum memulai, tinjau persyaratan Misi:",
+          "WIN_MONEY_IN_TOTAL": "Untuk menyelesaikan tugas ini, pemain harus mencapai total pembayaran kemenangan sebesar {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Untuk menyelesaikan tugas ini, Anda harus mendapatkan satu kemenangan dengan pengali minimal {{targetMinMultiplier}}x dalam satu ronde.",
+          "BET_IN_TOTAL": "Untuk menyelesaikan tugas ini, pemain harus mencapai total jumlah taruhan sebesar {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Untuk menyelesaikan tugas ini, pemain harus mencapai total gabungan {{goal}}x dari semua pengali kemenangan mereka.",
+          "NET_PROFIT_IN_TOTAL": "Untuk menyelesaikan tugas ini, pemain harus mencapai total laba bersih sebesar {{goal}} {{currency}} (total kemenangan dikurangi total jumlah taruhan).",
+          "PLACE_BETS": "Untuk menyelesaikan tugas ini, pemain harus memasang total {{goal}} taruhan individual.",
+          "The bet should be at least minBet currency.": "Taruhan harus minimal {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Hadiah",
+          "point1": "Untuk mengklaim hadiah, selesaikan Misi sebelum berakhir.",
+          "point2": "Setelah berhasil menyelesaikan semua tugas Misi dalam jangka waktu yang ditentukan, Anda dapat mengklaim hadiah dengan mengklik tombol \"Ambil hadiah saya\".",
+          "point2-1": "Progres tantangan hanya diperbarui saat tantangan aktif. Begitu prize pool habis atau waktu berakhir, progres berhenti diperbarui.",
+          "point3": "Jika Anda memenangkan hadiah tetapi tidak mengklaimnya, hadiah akan ditambahkan ke akun Anda secara otomatis setelah Misi berakhir.",
+          "point3-1": "Waktu penerimaan Hadiah Spesial dapat berbeda tergantung operator. Silakan hubungi penyedia kasino Anda untuk informasi lebih lanjut.",
+          "point4": "Jika operator membatalkan Misi sebelum selesai, Misi akan dianggap selesai pada saat pembatalan, dan hadiah akan diberikan kepada semua pemain yang telah memenuhi ketentuan Misi."
+        },
+        "pleaseNote": "Harap perhatikan ukuran taruhan minimum yang diperlukan untuk berpartisipasi dalam Misi. Pastikan taruhan Anda memenuhi atau melebihi ambang batas yang ditentukan agar memenuhi syarat."
+      },
+      "xTournament": {
+        "title": "Aturan Turnamen",
+        "stepInto": "Masuki dunia Spribe Tournaments, tempat Anda menghadapi tantangan dan tugas yang seru. Kumpulkan poin sebanyak mungkin dan kuasai papan peringkat. Ini adalah balapan melawan waktu dan pemain lain dengan hadiah menarik yang bisa didapatkan. Gabung sekarang dan tunjukkan kemampuan Anda!",
+        "rules": {
+          "title": "Aturan",
+          "point1": "Untuk berpartisipasi dalam Turnamen, klik tombol \"Gabung\" dan tunggu sampai tantangan dimulai.",
+          "point2": "Untuk memenangkan Turnamen, kumpulkan poin dengan menyelesaikan tugas dan naik di papan peringkat untuk mendapatkan hadiah terbaik.",
+          "point3": "Hanya taruhan yang dibuat dengan mata uang yang dipilih yang akan dihitung untuk Turnamen.",
+          "point4": "Anda dapat menggunakan Taruhan Gratis selain taruhan biasa saat berpartisipasi dalam Turnamen.",
+          "point5": "Turnamen dapat dijeda karena masalah teknis atau keadaan tak terduga lainnya.",
+          "point6": "Saat dijeda, progres akan ditahan, dan aksi tidak akan dihitung untuk penyelesaian.",
+          "point7": "Operator berhak membatalkan Turnamen karena masalah teknis atau keadaan tak terduga lainnya.",
+          "point8": "Operator dapat memilih untuk mendistribusikan sebagian atau seluruh hadiah secara manual, atas kebijaksanaan operator dan sesuai dengan syarat dan ketentuan platform.",
+          "betTypes": {
+            "noneAllowed": "Anda tidak dapat menggunakan Uang Bonus atau Taruhan Gratis selain taruhan biasa saat berpartisipasi dalam Turnamen.",
+            "bonusMoneyAllowed": "Anda dapat menggunakan Uang Bonus selain taruhan biasa saat berpartisipasi dalam Turnamen.",
+            "bonusMoneyNotAllowed": "Uang Bonus tidak dapat digunakan selain taruhan biasa saat berpartisipasi dalam Turnamen.",
+            "freeBetsNotAllowed": "Taruhan Gratis tidak dapat digunakan selain taruhan biasa saat berpartisipasi dalam Turnamen.",
+            "allAllowed": "Anda dapat menggunakan Uang Bonus dan Taruhan Gratis selain taruhan biasa saat berpartisipasi dalam Turnamen."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Pengali Poin",
+          "description": "Semakin besar taruhan Anda, semakin besar juga boost Anda! Taruhan yang lebih tinggi membuka pengali poin yang lebih tinggi. Periksa rentang taruhan di bawah untuk melihat pengali Anda saat ini.",
+          "From": "Dari",
+          "To": "Sampai",
+          "Points Mult.": "Pengali Poin",
+          "Max Bet": "Taruhan Maks"
+        },
+        "tasks": {
+          "title": "Tugas",
+          "beforeYouBegin": "Sebelum memulai, tinjau persyaratan Turnamen:",
+          "WIN_MONEY_IN_TOTAL": "Pemenangnya adalah pemain dengan total jumlah uang kemenangan tertinggi. Cashout harus minimal {{pointsConversionFactor}} {{currency}} = 1 Poin.",
+          "BET_IN_TOTAL": "Pemenangnya adalah pemain dengan total jumlah taruhan yang dipasang tertinggi. {{pointsConversionFactor}} {{currency}} = 1 Poin.",
+          "PLACE_BETS": "Pemenangnya adalah pemain yang memasang total jumlah taruhan individual tertinggi. {{pointsConversionFactor}} = 1 Poin.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Pemenangnya adalah pemain dengan total gabungan tertinggi dari semua pengali kemenangan mereka. {{pointsConversionFactor}}x = 1 Poin.",
+          "CATCH_HIGHEST_MULTIPLIER": "Pemenangnya adalah pemain yang mendapatkan satu pengali tertinggi di turnamen. {{pointsConversionFactor}}x = 1 Poin.",
+          "NET_PROFIT_IN_TOTAL": "Pemenangnya adalah pemain dengan total laba bersih tertinggi (total kemenangan dikurangi total jumlah taruhan). {{pointsConversionFactor}} {{currency}} = 1 Poin."
+        },
+        "prizes": {
+          "title": "Hadiah",
+          "point1": "Untuk mengklaim hadiah, berkompetisilah di Turnamen sampai berakhir.",
+          "point2": "Setiap pemenang akan menerima hadiah sesuai posisi akhirnya.",
+          "point2-1": "Progres tantangan hanya diperbarui saat tantangan aktif. Begitu prize pool habis atau waktu berakhir, progres berhenti diperbarui.",
+          "point3": "Jika ada hadiah yang terkait dengan posisi akhir, hadiah akan ditambahkan ke akun Anda secara otomatis setelah Turnamen berakhir.",
+          "point3-1": "Waktu penerimaan Hadiah Spesial dapat berbeda tergantung operator. Silakan hubungi penyedia kasino Anda untuk informasi lebih lanjut.",
+          "point4": "Anda dapat melihat daftar peserta di jendela modal Papan Peringkat."
+        },
+        "pleaseNote": "Harap perhatikan ukuran taruhan minimum yang diperlukan untuk berpartisipasi dalam Turnamen. Pastikan taruhan Anda memenuhi atau melebihi ambang batas yang ditentukan agar memenuhi syarat."
+      },
+      "shared": {
+        "point1": "Hanya taruhan yang dipasang dengan saldo uang sungguhan yang dihitung untuk progres tantangan. Taruhan yang dipasang menggunakan dana bonus tidak berkontribusi pada tantangan ini."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Dapatkan pengali {{targetMinMultiplier}}x atau lebih",
+      "WIN_MONEY_IN_TOTAL": "Menang total {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Taruhan total {{goal}} {{currency}}",
+      "PLACE_BETS": "Pasang total {{goal}} taruhan individual",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Kumpulkan total {{goal}}x dalam pengali",
+      "NET_PROFIT_IN_TOTAL": "Capai laba bersih {{goal}} {{currency}}",
+      "Min. bet": "Taruhan min. - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Kumpulkan Kemenangan",
+          "description": "Pemenangnya adalah pemain dengan total jumlah uang kemenangan tertinggi. {{pointsConversionFactor}} {{currency}} = 1 Poin."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Pasang Taruhan",
+          "description": "Pemenangnya adalah pemain dengan total jumlah taruhan yang dipasang tertinggi. {{pointsConversionFactor}} {{currency}} = 1 Poin."
+        },
+        "PLACE_BETS": {
+          "name": "Pasang taruhan individual",
+          "description": "Pemenangnya adalah pemain yang memasang total jumlah taruhan individual tertinggi. {{pointsConversionFactor}} = 1 Poin."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Kumpulkan pengali",
+          "description": "Pemenangnya adalah pemain dengan total gabungan tertinggi dari semua pengali kemenangan mereka. {{pointsConversionFactor}}x = 1 Poin."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Dapatkan Pengali Tertinggi",
+          "description": "Pemenangnya adalah pemain yang mendapatkan satu pengali tertinggi di turnamen. {{pointsConversionFactor}}x = 1 Poin."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Dengan laba bersih tertinggi",
+          "description": "Pemenangnya adalah pemain dengan total laba bersih tertinggi (total kemenangan dikurangi total jumlah taruhan). {{pointsConversionFactor}} {{currency}} = 1 Poin."
+        },
+        "Min. bet": "Taruhan min. - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Tugas selesai:",
+        "Challenge completed. Take your prize!": "Misi selesai. Ambil hadiah Anda!",
+        "Prize has been paid. Congratulations!": "Hadiah telah dibayarkan. Selamat!",
+        "Challenge ended: all prizes have been won": "Misi berakhir: semua hadiah telah dimenangkan",
+        "Challenge has been paused": "Misi telah dijeda",
+        "Challenge has been resumed": "Misi telah dilanjutkan",
+        "You have been removed from the Challenge by the Administrator": "Anda telah dikeluarkan dari Misi oleh Administrator",
+        "Challenge was canceled": "Misi dibatalkan",
+        "Challenge is over! See you at the next challenge!": "Misi berakhir! Sampai jumpa di tantangan berikutnya!",
+        "Challenge has started! Good luck!": "Misi telah dimulai! Semoga berhasil!"
+      },
+      "Tournament": {
+        "Task completed:": "Tugas selesai:",
+        "Challenge completed. Take your prize!": "Turnamen selesai. Ambil hadiah Anda!",
+        "Prize has been paid. Congratulations!": "Hadiah telah dibayarkan. Selamat!",
+        "Challenge ended: all prizes have been won": "Turnamen berakhir: semua hadiah telah dimenangkan",
+        "Challenge has been paused": "Turnamen telah dijeda",
+        "Challenge has been resumed": "Turnamen telah dilanjutkan",
+        "You have been removed from the Challenge by the Administrator": "Anda telah dikeluarkan dari Turnamen oleh Administrator",
+        "Challenge was canceled": "Turnamen dibatalkan",
+        "Challenge is over! See you at the next challenge!": "Turnamen berakhir! Sampai jumpa di tantangan berikutnya!",
+        "Challenge has started! Good luck!": "Turnamen telah dimulai! Semoga berhasil!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Online:",
+    "Pinned Messages": "Pesan yang Disematkan",
+    "New messages": "Pesan baru",
+    "Send Rain": "Kirim Rain",
+    "Your message...": "Pesan Anda...",
+    "Total amount": "Jumlah total",
+    "Total:": "Total:",
+    "Rain": "Hujan",
+    "Quantity:": "Kuantitas:",
+    "Claim": "Klaim",
+    "Claimed": "Diklaim",
+    "Distributed": "Didistribusikan",
+    "Expired": "Kedaluwarsa",
+    "Tickets Giveaway": "Giveaway Tiket",
+    "Tickets": "Tiket",
+    "Spam Filter...": "Filter spam...",
+    "Search emoji..": "Cari emoji..",
+    "Number of players": "Jumlah pemain",
+    "Amount per player": "Jumlah per pemain",
+    "This feature will give selected amount to random users in chat.": "Fitur ini akan memberikan jumlah yang dipilih kepada pengguna acak di chat.",
+    "chat-message": {
+      "Good job! 😮": "Bagus! 😮",
+      "Wow! 😮": "Wah! 😮",
+      "Awesome! 🌟": "Luar biasa! 🌟",
+      "Cool! 😎": "Keren! 😎",
+      "That's huge! 🛩": "Itu sangat besar! 🛩",
+      "Congratulations 👏": "Selamat 👏",
+      "Best in this round with HUGE WIN! 👏": "Terbaik di putaran ini dengan KEMENANGAN BESAR! 👏",
+      "chat-message-ban": {
+        "you": " Anda",
+        "have been": " telah",
+        "has been": " telah",
+        "banned-other": " dilarang",
+        "banned-me": " dilarang",
+        "from chat": " dari chat",
+        "from chat for": " dari chat selama",
+        "from chat until": " dari chat sampai",
+        "from chat permanently": " dari chat secara permanen",
+        "day": " h",
+        "hour": " j",
+        "min": " m",
+        "sec": " d",
+        "reason": ". Alasan: ",
+        "Reason:": "Alasan:",
+        "strong language": "Bahasa kasar",
+        "spam": "Spam",
+        "players": " pemain"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Akses chat dibatasi untuk pemain dengan saldo kurang dari {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Akses chat dibatasi untuk pemain dengan jumlah taruhan selama {{duration}} hari terakhir kurang dari {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Akses chat dibatasi untuk pemain yang akunnya telah aktif kurang dari {{duration}} hari.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Pesan diblokir karena melanggar aturan chat. Pelanggaran lebih lanjut dapat mengakibatkan pemblokiran.",
+        "You have been banned from chat. Reason: {reason}.": "Anda telah diblokir dari chat. Alasan: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Anda telah diblokir dari chat sampai {{date}}. Alasan: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Filter spam...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Favorit",
+          "people": "Orang",
+          "nature": "Alam",
+          "objects": "Objek",
+          "places": "Tempat",
+          "symbols": "Simbol"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Membuat koneksi chat",
+      "Chat has been disconnected.": "Chat terputus.",
+      "Under maintenance": "Dalam pemeliharaan"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "ATURAN CHAT",
+        "point1": "Jangan mengirim spam atau menggunakan huruf kapital secara berlebihan saat mengobrol.",
+        "point2": "Harap saling menghormati; jangan melecehkan atau menyinggung pemain lain.",
+        "point3": "Jangan membagikan informasi pribadi tentang Anda sendiri atau pemain lain.",
+        "point4": "Jangan mengemis atau meminta pinjaman, rain, atau tip.",
+        "point5": "Hindarilah perilaku yang mungkin dianggap berpotensi penipuan.",
+        "point6": "Jangan terlibat dalam segala bentuk iklan, perdagangan, penjualan, pembelian, atau penawaran layanan.",
+        "point7": "Akses chat dibatasi untuk pemain dengan saldo kurang dari {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Akses chat dibatasi untuk pemain dengan jumlah taruhan selama {{minWagerPeriodInDays}} hari terakhir kurang dari {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Akses chat dibatasi untuk pemain yang akunnya telah aktif kurang dari {{minLifetimePeriodInDays}} hari."
+      }
+    }
+  }
+}

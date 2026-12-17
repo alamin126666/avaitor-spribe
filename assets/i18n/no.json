@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "FLØY AV STED!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Auto-innsats",
+        "auto cashout": "Autoutbetaling",
+        "Auto Play": "Autospill"
+      },
+      "auto-play": {
+        "Auto play options": "Autospill-alternativer",
+        "Number of Rounds:": "Antall runder:",
+        "Stop if cash decreases by": "Stopp hvis beløpet reduseres med",
+        "Stop if cash increases by": "Stopp hvis beløpet øker med",
+        "Stop if single win exceeds": "Stopp hvis enkeltgevinst overstiger",
+        "Reset": "Nullstill",
+        "Start": "Start",
+        "Bet amount": "Innsatsbeløp",
+        "Autoplay total amount:": "Totalt beløp for autospill:",
+        "Start Auto": "Start autospill"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Alle innsatser",
+      "Previous": "Forrige",
+      "Round Result": "Runderesultat",
+      "Bet": "Innsats",
+      "Bets": "Innsatser",
+      "Top": "Topp",
+      "Total win": "Totalgevinst",
+      "date": "Dato",
+      "Player": "Spiller",
+      "fairness": "Rettferdighet",
+      "Win": "Gevinst",
+      "Result": "Resultat",
+      "Round max.": "Rundens maks.",
+      "top": {
+        "Date & Time": "Dato og tid",
+        "X": "X",
+        "Win": "Gevinst",
+        "Rounds": "Runder",
+        "Day": "Dag",
+        "Month": "Måned",
+        "Year": "År"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Regler",
+      "New messages": "Nye meldinger",
+      "Total:": "Totalt:",
+      "Rain": "Regn",
+      "Claim": "Hent",
+      "Claimed": "Hentet",
+      "Expired": "Utløper",
+      "Number of players": "Antall spillere",
+      "Amount per player": "Beløp per spiller",
+      "chat-message": {
+        "Good job! 😮": "Godt jobbet! 😮",
+        "Wow! 😮": "Oj! 😮",
+        "Awesome! 🌟": "Fantastisk! 🌟",
+        "Cool! 😎": "Kult! 😎",
+        "That's huge! 🛩": "Det er stort! 🛩",
+        "Congratulations 👏": "Gratulerer 👏",
+        "Best in this round with HUGE WIN! 👏": "Best i denne runden med STORGEVINST! 👏",
+        " made a rain! 🌧😊": " fikk det til å regne! 🌧😊",
+        "Free bets for everyone! 😊": "Gratisinnsats for alle! 😊",
+        "chat-message-ban": {
+          "you": " Du",
+          "have been": " har blitt",
+          "has been": " har blitt",
+          "banned-other": " utestengt",
+          "banned-me": " utestengt",
+          "from chat for": " fra chatten i",
+          "day": " d",
+          "hour": " t",
+          "min": " m",
+          "sec": " s",
+          "reason": ". Årsak: ",
+          "strong language": "Grovt språk",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Spamfilter...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Søk etter emoji...",
+            "favorites": "Favoritter",
+            "people": "Mennesker",
+            "nature": "Natur",
+            "objects": "Gjenstander",
+            "places": "Steder",
+            "symbols": "Symboler"
+          },
+          "chat-input-tool-rain": {
+            "description": "Denne funksjonen gir valgt beløp til tilfeldige brukere i chatten.",
+            "amount per player": "Beløp per spiller,",
+            "number of players": "Antall spillere"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Godta",
+    "animation": "Animasjon",
+    "archive": "Arkiv",
+    "auto": "Auto",
+    "avatar": "Avatar",
+    "back": "Tilbake",
+    "bet": "Innsats",
+    "cancel": "Avbryt",
+    "cash_out": "Utbetal",
+    "cashed_out": "Utbetalt",
+    "Challenge Tickets": "Utfordring Billetter",
+    "change": "Endre",
+    "CHANGE": "ENDRE",
+    "claim": "Krev",
+    "CLAIM": "KREV",
+    "close": "Lukk",
+    "Game Room: Room #": "Spillrom: rom nr. {{value}}",
+    "Room #": "Rom #{{value}}",
+    "multiplier": "Multiplikator",
+    "continue": "Fortsett",
+    "emoji": "Emoji",
+    "End balance": "Sluttsaldo",
+    "free_bets": "Gratisinnsats",
+    "game_limits": "Spillgrenser",
+    "game_rules": "Spilleregler",
+    "home": "Hjem",
+    "how_to_play": "Hvordan spille",
+    "load_more": "Last inn mer",
+    "music": "Musikk",
+    "my_bet_history": "Min innsatshistorikk",
+    "notification": "Melding",
+    "Other_Settings": "Andre innstillinger",
+    "provably_fair_settings": "Provably Fair-innstillinger",
+    "rain": "Regn",
+    "random": "Tilfeldig",
+    "reply": "Svar",
+    "round": "Runde",
+    "round_history": "Rundehistorikk",
+    "save": "Lagre",
+    "Settings": "Innstillinger",
+    "sound": "Lyd",
+    "Start_balance": "Startsaldo",
+    "stop": "Stopp",
+    "thank_you_for_playing": "Takk for at du spilte",
+    "This_functionality_is_disabled": "Denne funksjonen er deaktivert",
+    "total": "Totalt",
+    "WAITING_FOR_NEXT_ROUND": "VENTER PÅ NESTE RUNDE",
+    "waiting_for_next_round": "Venter på neste runde",
+    "watch": "Se på",
+    "what_is_provably_fair": "Hva er Provably Fair",
+    "win": "Vinn",
+    "Connection...": "Tilkobling ...",
+    "modals": {
+      "free-bets-management": {
+        "title": "HÅNDTERING AV GRATISINNSATSER",
+        "play with cash": "Spill med penger",
+        "active free bets": "AKTIVE GRATISINNSATSER",
+        "quantity": "Antall",
+        "granted": "Tildelt:",
+        "min cashout coefficient": "Min. utbetalingsmultiplikator:",
+        "expires": "Utløper:",
+        "no active free bets": "Ingen aktive gratisinnsatser. Ennå!",
+        "nothing yet": "Ingenting ennå"
+      },
+      "fairness": {
+        "server seed": "Serverstartverdi:",
+        "server tip": "Generert på vår side",
+        "client seed": "Klientstartverdi:",
+        "client tip": "Generert på spillerens side",
+        "player": "Spiller N{{value}}:",
+        "seed": "Startverdi:",
+        "not enough": "Ikke nok spillere",
+        "hash": "Kombinert SHA512 Hash:",
+        "hash tip": "Startverdiene ovenfor kombineres og konverteres til SHA512 Hash. Dette er ditt spillresultat",
+        "hex": "Hex:",
+        "decimal": "Desimal:",
+        "result": "Resultat:",
+        "help": "For instruksjoner, se"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Dette spillet bruker Provably Fair-teknologi for å fastsette spillresultatet. Dette verktøyet gir deg mulighet til å endre seed-en din og kontrollere spillets rettferdighet."
+        },
+        "seed-change": {
+          "change seed": "ENDRE STARTVERDI",
+          "enter new seed": "Oppgi ny startverdi:"
+        },
+        "alert": "Du kan ikke endre startverdien mens innsatsen er aktiv",
+        "client-part": {
+          "title": "Klientstartverdi (din):",
+          "text": "Runderesultatet bestemmes av en kombinasjon av serverstartverdien og de første 3 innsatsene i runden.",
+          "random": "Tilfeldig for hvert nye spill",
+          "current": "Nåværende:",
+          "manual": "Oppgi manuelt"
+        },
+        "server seed": "Serverstartverdi SHA256:",
+        "bottom": "Du kan kontrollere rettferdigheten for hver innsats fra spillhistorikken"
+      },
+      "game-avatar": {
+        "title": "ENDRE AVATAR"
+      },
+      "Change Room": {
+        "title": "ENDRE ROM",
+        "text": "Endring av rom omstarter spillet. Vil du fortsette?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator er en ny generasjon iGaming-underholdning. Du kan vinne mange ganger mer, på sekunder! Aviator er bygget på et provably fair-system, som for øyeblikket er den eneste reelle garantien for ærlighet i gamblingbransjen.",
+          "main-text-neutral": "Dette spillet er en ny generasjon iGaming-underholdning. Du kan vinne mange ganger mer, på sekunder! Spillet er bygget på et provably fair-system, som for øyeblikket er den eneste reelle garantien for ærlighet i gamblingbransjen.",
+          "link": "Les mer om provably fair-systemet",
+          "steps": {
+            "title": "Aviator er like lett å spille som 1–2–3:",
+            "title-neutral": "Spillet er like lett å spille som 1–2–3:",
+            "first-step": " før du letter",
+            "second-step": " mens lykkeflyet ditt tar av og gevinstene dine øker.",
+            "third-step": "før flyet forsvinner og vinner X-ganger mer!",
+            "text": "Men husk at hvis du ikke rekker å ta ut pengene før lykkeflyet flyr av sted, går innsatsen din tapt. Aviator er ren spenning! Den som våger vinner. Alt ligger i dine hender!",
+            "text-neutral": "Men husk at hvis du ikke rekker å ta ut pengene før lykkeflyet flyr av sted, går innsatsen din tapt. Spillet er ren spenning! Den som våger vinner. Alt ligger i dine hender!"
+          },
+          "details": {
+            "title": "Mer informasjon",
+            "point1": "Gevinstmultiplikatoren starter på 1x og vokser mer og mer etter hvert som lykkeflyet tar av.",
+            "point2": "Gevinstene dine er resultatet av innsatsen din multiplisert med multiplikatoren du valgte ved utbetalingstidspunktet.",
+            "point3": "Før starten av hver runde genererer vår provably fair-tilfeldigtallgenerator multiplikatoren som Lucky Plane vil fly bort ved. Du kan kontrollere at denne genereringen er ærlig ved å klikke på {{icon}}-ikonet i fanen Topp.",
+            "multiplierFormula": "Multiplikatorens økningshastighet varierer, og kan avgjøres ved hjelp av formelen: multiplier = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "SPILLFUNKSJONER",
+            "bet-cashout": {
+              "title": "Innsatser og utbetalinger",
+              "point1": "Velg et beløp og trykk på «Innsats»-knappen for å plassere en innsats.",
+              "point2": "Du kan plassere to innsatser samtidig ved å legge til et ekstra innsatspanel. For å legge til et ekstra innsatspanel, trykker du på plussikonet som er plassert øverst til høyre på det første innsatspanelet.",
+              "point3": "Trykk på «Utbetaling»-knappen for å ta ut gevinstene dine. Gevinsten er innsatsen din multiplisert med utbetalingsmultiplikatoren.",
+              "point4": "Innsatsen din går tapt hvis du ikke tok ut pengene før flyet fløy av sted.",
+              "point4-example-1": "For eksempel:",
+              "point4-example-2": "Hvis flyet krasjer med en multiplikator på 1,25x, betyr det at multiplikatoren nådde 1,24x og så krasjet.",
+              "point4-example-3": "1,25x anses å være krasjmultiplikatoren. Hvis du angir automatisk uttak på 1,25x, tapes innsatsen din fordi flyet krasjet rett før det nådde punktet for automatisk uttak.",
+              "point4-example-4": "Sørg for å ta ut før krasj-multiplikatoren, for å sikre gevinstene dine!",
+              "point5": "Du kan annullere innsatsen ved å trykke på «Avbryt»-knappen hvis runden ikke har startet ennå.",
+              "point6": "Juster innsatsstørrelsen ved å bruke knappene med «+» og «-» for å endre innsatsbeløpet. Alternativt kan du velge innsatsstørrelsen ved å bruke de forhåndsinnstilte verdiene eller angi en verdi manuelt."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Autospill og automatisk utbetaling",
+              "point1": "Autospill aktiveres fra «Auto»-fanen på innsatspanelet, ved å trykke på «Autospill»-knappen.",
+              "point2": "Hvis «Stopp når saldoen reduseres med» er valgt i autospill-panelet, deaktiveres autospill-funksjonen når saldoen er redusert med det valgte beløpet.",
+              "point3": "Hvis «Stopp når saldoen økes med» er valgt i autospill-panelet, deaktiveres autospill-funksjonen når saldoen øker med det valgte beløpet.",
+              "point4": "Hvis «Stopp når et enkelt gevinstbeløp overstiger» er valgt i autospill-panelet, deaktiveres autospill-funksjonen når én enkelt gevinst overskrider det valgte beløpet.",
+              "point5": "Automatisk utbetaling er tilgjengelig via «Auto»-fanen i innsatspanelet. Etter å ha aktivert funksjonen utbetales gevinstbeløpet automatisk til deg når multiplikatoren du har valgt er nådd.",
+              "point6": "Autospill aktiveres fra Auto-fanen i innsatspanelet ved å merke av for «Auto-innsats». Etter aktivering plasseres innsatsene dine automatisk. Men for uttak må du selv trykke på «Uttak»-knappen i hver runde. Hvis du vil at gevinstene dine skal utbetales automatisk, bruker du alternativet med «Auto-utbetaling».",
+              "point5-detailed": "Automatisk utbetaling er tilgjengelig fra «Auto»-fanen på innsatspanelet. Etter aktivering utbetales innsatsen din automatisk når den når multiplikatoren som er angitt. Hvis flyet tar av nøyaktig når multiplikatoren samsvarer med den du har valgt for automatisk utbetaling, regnes runden som et tap. Hvis for eksempel den automatiske utbetalingsmultiplikatoren er satt til 1,5x og flyet tar av med den samme 1,5x multiplikatoren, er runden tapt.",
+              "point7": "Velg innsatsstørrelsen du vil spille med før du starter autospill. Hvordan du gjør dette er beskrevet i delen om Innsats og utbetaling.",
+              "point8": "Når du konfigurerer autospill, velger du antall runder fra de angitte alternativene og én eller flere stoppbetingelser som «Stopp hvis saldoen minker med», «Stopp hvis saldoen øker med», «Stopp hvis enkeltgevinst overskrider».",
+              "point9": "Du kan stoppe autospill ved å trykke på stoppknappen.",
+              "point10": "Når du konfigurerer autospill, velger du antall runder fra de tilgjengelige alternativene, og deretter stopper autospill automatisk.",
+              "point11": "Du kan også endre innsatsbeløpet, som automatisk blir plassert i det valgte antallet runder. "
+            },
+            "live-bets-statistics": {
+              "title": "Direkteinnsats og statistikk",
+              "point1": "På venstre side av spillgrensesnittet (eller under innsatspanelet på mobil), er Direkteinnsats-panelet. Her kan du se alle innsatser som plasseres i den aktuelle runden.",
+              "point2": "Del resultater fra runden ved å klikke på {{icon}} og lime inn i chatten.",
+              "point3": "I «Topp»-panelet finner du spillstatistikken. Du kan bla gjennom gevinster etter beløp eller uttaks-multiplikator, og se de største runde-multiplikatorene."
+            },
+            "in-game-chat": {
+              "title": "Chat i spillet",
+              "point1": "Chat-panelet er plassert på høyre side av spillgrensesnittet (eller etter å ha trykket på chat-ikonet, øverst til høyre hjørne i mobilgrensesnittet). Der kan du kommunisere med andre spillere, i tillegg legges informasjon om storgevinster automatisk ut i chatten."
+            },
+            "free-bets": {
+              "point1": "Du kan se statusen til gratisinnsatser fra Spillmenyen > Gratisinnsatser. Gratisinnsatser tildeles av operatøren eller av regnfunksjonen."
+            },
+            "rain-feature": {
+              "title": "Regnfunksjon",
+              "point1": "Operatøren kan slippe gratisspill inn i chatten gjennom Rain-funksjonen. For å gjøre krav på disse gratisspillene, bare trykk på \"Krev\"-knappen når de vises i chatten.",
+              "point2": "Spillere kan slippe gratisspill for andre ved å bruke \"Rain\"-panelet. For å dele gratisspill, trykk på \"Rain\"-knappen nederst i chatten. Andre spillere kan ta dem ved å trykke på \"Krev\"-knappen."
+            },
+            "randomization": {
+              "title": "Randomisering",
+              "point1": "Multiplikatoren for hver runde genereres av en «Provably Fair»-algoritme og er fullstendig transparent, og 100 % rettferdig. ",
+              "point2": "Du kan kontrollere og endre Provably Fair-innstillingene fra Spillmeny > Provably Fair-innstillinger.",
+              "point3": "Du kan sjekke rettferdigheten av hver runde ved å trykke på {{icon}} ikonet, ved siden av resultatene i “Mine innsatser” eller i “Topp” fanene."
+            },
+            "minimum_bet_value": {
+              "title": "Minste innsatsverdi",
+              "point1": "Minste innsatsverdi for dette spillet er {{minBankValue}} {{currency}} (minsteinnsatsen multiplisert med 1,01)."
+            },
+            "return-to-player": {
+              "title": "Retur til spiller",
+              "point1": "Den totale teoretiske tilbakebetalingen til spilleren er {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Spillmeny",
+              "point1": "Få tilgang til spillmenyen ved å trykke på menyknappen øverst til høyre på skjermen.",
+              "point2": "Trykk på «Lyd»-bryteren for å slå spilllydene på eller av.",
+              "point3": "Trykk på «Musikk»-bryteren for å slå bakgrunnsmusikken på eller av.",
+              "point4": "Trykk på «Animasjon»-bryteren for å slå flyanimasjonen på eller av.",
+              "point5": "Trykk på «Grenser»-knappen for å se grensene for minimums- og maksimumsinnsatser, samt maksimal gevinstgrense.",
+              "point6": "Trykk på «Min spillhistorikk»-knappen for å se historikken til spillene dine",
+              "point7": "Åpne «Spillregler» for å lese detaljerte regler for spillet"
+            },
+            "multi-rooms": {
+              "title": "Flere rom",
+              "point1": "Ved starten av hver spilløkt tildeles spillerne tilfeldige rom og blir i det rommet til økten avsluttes. Spilleren kan endre spillrommet ved å velge ett av de tilgjengelige alternativene i delen «Spillrom» i spillmenyen.",
+              "point2": "Hvert rom genererer runderesultater uavhengig, ved å bruke unike innstillinger for Server Seed og Players Seed for å garantere Provably Fair-resultater."
+            },
+            "other": {
+              "title": "Annet",
+              "point1": "Hvis internettforbindelsen blir avbrutt når innsatsen er aktiv, utbetaler spillet automatisk med den gjeldende multiplikatoren og gevinstbeløpet legges til saldoen din.",
+              "point1Version2": "Hvis internettforbindelsen blir avbrutt mens innsatsen er aktiv, vil innsatsen gå tapt, med mindre kontantuttaket eller maksimumsgevinsten er nådd.",
+              "point2": "I tilfelle feil på spillmaskinvaren/programvaren, annulleres alle innsatser og utbetalinger, og alle berørte innsatser refunderes.",
+              "unfinished game": "Uferdig spill utbetales automatisk.",
+              "max_win": "Spillet vil automatisk utbetale hvis gevinsten din når {{maxWin}} {{currency}} eller mer.",
+              "inactivityTime": "Hvis spillere forblir inaktive i mer enn {{min}} minutter, vil systemet automatisk avslutte økten til den inaktive spilleren."
+            },
+            "version": "Versjon"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100 % RETTFERDIG SPILL",
+        "top text": "\"Aviator\" er basert på kryptografisk teknologi kalt \"Provably Fair\". Denne teknologien garanterer 100 % rettferdighet i spillresultatet. Med denne teknologien er det umulig for en tredjepart å gripe inn i spillprosessen.",
+        "top text-neutral": "Dette spillet er basert på kryptografisk teknologi kalt \"Provably Fair\". Denne teknologien garanterer 100 % rettferdighet i spillresultatet. Med denne teknologien er det umulig for en tredjepart å gripe inn i spillprosessen.",
+        "How does it work": "Slik fungerer det",
+        "Simple": "Rask forklaring:",
+        "text1": "Resultatet av hver runde (spillets «Fly avsted»-multiplikator) genereres ikke på våre servere. Det genereres ved hjelp av spillere som deltar i runden og er fullstendig åpent. På denne måten er det umulig for noen å manipulere spillets utdata. Alle kan også kontrollere og bekrefte spillets rettferdighet",
+        "more": "Mer informasjon:",
+        "text2-1": "Runderesultatet genereres fra fire uavhengige deltakere i runden: spilloperatøren og de tre første deltakerne i runden. Operatøren genererer serverstartverdien (16 tilfeldige symboler). Den hashede versjonen av denne serverstartverdien er offentlig tilgjengelig før runden starter",
+        "text2-2": "(I brukermenyen, velg \"Provably Fair Settings\" og deretter \"Next server seed SHA256\")",
+        "text2-3": "Klientstartverdien genereres på siden av hver spiller. Når runden starter, er de tre første deltakerne med på å generere runderesultatene. ",
+        "text2-4": "Når runden starter, slår spillet sammen serverstartverdien med tre klientstartverdier. Fra de sammenslåtte symbolene genereres SHA512-hash, og fra denne hashen genereres spillresultatet.",
+        "video title": "Hvordan kontrollere",
+        "stats-1": "Du kan kontrollere rettferdigheten for hver runde fra spillhistorikken ved å klikke på det grønne ikonet.",
+        "stats-2": "I det åpnede vinduet ser du serverstartverdien, 3 par med spillerstartverdier, kombinert hash- og runderesultat.",
+        "settings-1": "En hash-versjon av server-seed-en for neste runder er offentlig tilgjengelig i innstillingsvinduet (i brukermenyen, velg \"Provably Fair Settings\" og deretter \"Next server seed SHA256\").",
+        "settings-2": "Du kan også endre verdien for din klientstartverdi her.",
+        "settings-3": "Hvis du vil delta i generering av runderesultater, må du sørge for at du er blant de 3 første spillerne som satser i den runden."
+      },
+      "quick-help": {
+        "step1": "Plasser en innsats eller til og med to samtidige, og vent til runden starter.",
+        "step2": "Se etter lykkeflyet. Gevinsten din er innsatsen multiplisert med en koeffisient av lykkeflyet.",
+        "step3": "Ta ut gevinsten før flyet flyr avsted, og pengene blir dine!",
+        "details": "detaljerte regler"
+      },
+      "game-limits": {
+        "min-bet": "Minimum innsats",
+        "max-bet": "Maksimum innsats",
+        "max-win-one-bet": "Maksimum gevinst for en innsats",
+        "Maximum Multiplier, X:": "Maksimal multiplikator, X:"
+      },
+      "other_settings": {
+        "title": "ANDRE INNSTILLINGER",
+        "Hide_My_Activity": "Skjul min aktivitet",
+        "Hide_Live_Bets_and_Statistics": "Skjul direkteinnsatser og statistikk"
+      },
+      "notification": {
+        "account_history": "Kontohistorikk",
+        "alderney_message": "Dette spillet er testet av et sertifisert laboratorium, lisensiert av UKGC, MGA og andre myndigheter.\nSpillet reguleres og overvåkes ikke av Alderney Gambling Control Commission, og AGCC er ikke forpliktet til å reagere på klager."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Prøver å koble til ...",
+        "slow connection": "Treg tilkobling"
+      },
+      "disconnect-message": {
+        "text": "Du har blitt frakoblet. Kontroller tilkoblingen og oppdater nettleseren din, eller gå tilbake til landingssiden",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "For din region kan spillet bare spilles med {{allowedCurrencies}} valuta(er)",
+        "Sorry, the game is not available in your region": "Beklager, spillet er ikke tilgjengelig i din region",
+        "Session ended. The game was opened in another browser window.": "Økten er avsluttet. Spillet ble åpnet i et annet nettleservindu."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Handling nektet på grunn av mistenkelig aktivitet",
+          "New seed not saved!": "Ny startverdi er ikke lagret!",
+          "New seed saved!": "Ny startverdi er lagret!",
+          "This bet has already been added": "Denne innsatsen er allerede plassert",
+          "Not enough balance": "Ikke nok saldo",
+          "Bad request": "Dårlig forespørsel",
+          "Bet exists": "Innsats finnes",
+          "Free bet is not ready to cash out": "Gratisinnsatsen er ikke klar for utbetaling",
+          "Bet is already cashed out": "Innsatsen er allerede utbetalt",
+          "Free bet is not found": "Gratisinnsatsen er ikke funnet",
+          "No free bets left": "Ingen gratisinnsatser igjen",
+          "Stage time out": "Tiden er ute",
+          "Something went wrong": "Noe gikk galt",
+          "You have cashed out!": "Du har gjort uttak!",
+          "Bet {{betId}} has been cashed out!": "Innsatsen {{betId}} har blitt utbetalt!",
+          "Low balance": "Lav saldo",
+          "chat-low-balance": "For å bruke chatten kan ikke saldoen din være 0",
+          "Free bet has expired": "Gratisspill er utløpt",
+          "No free bets remaining": "Ingen gjenværende gratisspill",
+          "Rain can't be claimed": "Regn kan ikke kreves",
+          "Rain place not found": "Regnsted ikke funnet",
+          "Anti spam delay time has not expired": "Forsinkelsestiden for anti-spam har ikke utløpt",
+          "copied": "Kopiert!",
+          "copied-for-chat": "Kopiert til chat!",
+          "rain-has-been-dropped": "🌧Det har falt regn. Få tak i din del raskt! →",
+          "Please, set number of rounds": "Oppgi antall runder",
+          "Can't set 0.00 as stop point": "Kan ikke angi 0,00 som stoppunkt",
+          "Please, specify decrease or exceed stop point": "Spesifiser reduksjon eller overskridelse av stoppunktet",
+          "Loss limit has been reached": "Tapsgrensen er nådd",
+          "Daily loss limit has been reached": "Daglig tapsgrense er nådd",
+          "Weekly loss limit has been reached": "Ukentlig tapsgrense er nådd",
+          "Monthly loss limit has been reached": "Månedlig tapsgrense er nådd",
+          "Yearly loss limit has been reached": "Årlig tapsgrense er nådd",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Minste omsetning i de siste {{duration}} min. bør være {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Ikke nok saldo. Min. saldo {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Din gratisinnsats ble kansellert av administratoren.",
+          "Your freebet was claimed by the administrator": "Din gratisinnsats ble gjort krav på av administratoren.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Du har ikke vært aktiv på en stund. Plasser en innsats for å unngå å bli koblet fra.",
+          "You can claim up to {amount} freebets within the promo": "Du kan kreve opptil {{amount}} gratisbet innen kampanjen",
+          "You can claim up to {amount} freebets within {duration} days": "Du kan kreve opptil {{amount}} gratisbet innen {{duration}} dager",
+          "You can claim up to {amount} freebets within {duration} hours": "Du kan kreve opptil {{amount}} gratisbet innen {{duration}} timer",
+          "You can claim up to {amount} freebets within {duration} minutes": "Du kan kreve opptil {{amount}} gratisbet innen {{duration}} minutter",
+          "You already have a ticket for this challenge": "Du har allerede en billett til denne utfordringen",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Siste sjanse til å plassere en innsats. Økten din vil bli avsluttet på grunn av inaktivitet.",
+          "You've got a Free Bet!": "Du har fått en gratisinnsats!",
+          "You have reached the Maximum Win amount!": "Du har nådd det maksimale vinnerbeløpet!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "For å hente gratisinnsatsen må minimumsinnsatsen din fra de siste {{duration}} minuttene være minst {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "For å kreve gratisspillet må minimumsaldoen din være minst {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Meldingen er blokkert på grunn av forbudt innhold eller søppelpost.",
+          "The selected room is unavailable. You have been connected to another room.": "Det valgte rommet er utilgjengelig. Du har blitt koblet til et annet rom.",
+          "Too many requests": "For mange forespørsler",
+          "Round details are not available for this round": "Rundedetaljer er ikke tilgjengelige for denne runden"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Gratisinnsats tilgjengelig:",
+        "All free bets spent!": "Alle gratisinnsatsene brukt!",
+        "Minimum cashout multiplier:": "Min. uttak:",
+        "Manage": "Håndtere"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Jan",
+        "Feb": "Feb",
+        "Mar": "Mar",
+        "Apr": "Apr",
+        "May": "Mai",
+        "Jun": "Jun",
+        "Jul": "Jul",
+        "Aug": "Aug",
+        "Sep": "Sep",
+        "Oct": "Okt",
+        "Nov": "Nov",
+        "Dec": "Des"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Innsats {{betId}}",
+    "Cash Out": "Uttak"
+  },
+  "challenges": {
+    "Active": "Aktiv",
+    "Archive": "Arkiv",
+    "Guaranteed": "Garantert",
+    "How to play": "Hvordan spille?",
+    "Tasks": "Oppgaver",
+    "Tickets": "Billetter",
+    "Start:": "Start:",
+    "End:": "Slutt:",
+    "Players": "Spillere",
+    "Scored": "Oppnådd",
+    "By joining the event, you are agreeing to the:": "Ved å bli med i arrangementet godtar du:",
+    "Leaderboard": "Toppliste",
+    "No players yet :(": "Ingen spillere ennå :(",
+    "You can be one of the first!": "Du kan være en av de første!",
+    "Total Players": "Totalt antall spillere",
+    "Total Prizes": "Totalt antall premier",
+    "Detailed rules": "Detaljerte regler",
+    "Other Information": "Annen informasjon",
+    "Min. Bet:": "Min. innsats:",
+    "Prizes": "Premier",
+    "Left": "Gjenstår",
+    "Points scored": "Oppnådde poeng",
+    "About Points": "Om poeng",
+    "Points Mult.": "Poengmult.",
+    "Yes": "Ja",
+    "Position": "Posisjon",
+    "Place": "Plassering",
+    "Prize pool": "Premiepott",
+    "Show all": "Vis alle",
+    "No Active Tickets. Yet!": "Ingen aktive billetter. Ennå!",
+    "No Archive Tickets. Yet!": "Ingen arkiverte billetter. Ennå!",
+    "Joining the Challenge requires Ticket": "For å bli med i utfordringen kreves det en billett",
+    "CASH PRIZE": "KONTANTPREMIE",
+    "Cash Prize": "Kontantpremie",
+    "Tournament": "Turnering",
+    "Mission": "Oppdrag",
+    "action": {
+      "Back to top": "Til toppen",
+      "Take my Prize": "Hent premien min",
+      "Join": "Bli med"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Du har blitt med i Mission. Vent på at det starter.",
+        "You've already claimed your prize! See you at the next challenge": "Du har allerede hentet premien din! Vi sees ved neste utfordring 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Oops! Mission er satt på pause. Det vil bli gjenopptatt straks 😕",
+        "xMission is over! See you at the next challenge": "Mission er over! Vi sees ved neste utfordring 😊",
+        "xMission is over! Try harder next time!": "Mission er over! 😕\nPrøv hardere neste gang!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Innsatsen din er under minimumsbeløpet på {{amount}} {{currency}} for Mission! Fremdriften er satt på pause."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Du er med i Tournament. Vent på at den skal starte.",
+        "You've already claimed your prize! See you at the next challenge": "Du har allerede hentet premien din! Vi sees ved neste utfordring 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Oops! Tournament er pauset. Den vil snart fortsette 😕",
+        "xTournament is over! See you at the next challenge": "Tournament er over! Vi sees på neste utfordring 😊",
+        "xTournament is over! Try harder next time!": "Tournament er over! 😕\nPrøv hardere neste gang!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Innsatsen din er under minimumsbeløpet på {{amount}} {{currency}} for Tournament! Fremdriften er satt på pause."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Hvordan spille?",
+        "Welcome": "Velkommen til oppdraget! Gjør deg klar til å ta fatt på spennende utfordringer og få fantastiske belønninger.",
+        "Here’s how it works:": "Slik fungerer det:",
+        "joinTheChallenge": {
+          "title": "Bli med i oppdraget",
+          "text": "Når et oppdrag annonseres, klikker du bare på “Bli med”-knappen for å bekrefte deltakelsen din. Pass på at du ikke går glipp av det!"
+        },
+        "taskProgress": {
+          "title": "Oppdriftsfremdrift",
+          "text": "Når oppdraget starter, vil du se en fremdriftslinje som sporer fullføringen av oppgavene dine. Spill spillet og utfør de spesifikke oppgavene som er tildelt oppdraget."
+        },
+        "fightForYourPrize": {
+          "title": "Kjemp for premien din",
+          "text": "Skynd deg! Tiden er begrenset, så du må fullføre oppdraget i tide for å få premien.",
+          "textPrizeFundLimited": "Skynd deg! Premiefondet for Mission er begrenset, så jo raskere du fullfører alle oppgavene, desto større sjanse har du for å hente belønningene dine."
+        },
+        "challengeCompletion": {
+          "title": "Fullføring av oppdrag",
+          "text": "Når du har fullført alle oppgavene for oppdraget, vil du være kvalifisert til å motta premier. Spennende, ikke sant?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Bli med i oppdraget, spill ditt beste, og sikt på å være en av vinnerne. Lykke til med oppdraget ditt!",
+        "Detailed rules": "Detaljerte regler"
+      },
+      "xTournament": {
+        "title": "Hvordan spille?",
+        "Welcome": "Velkommen til turneringen! Gjør deg klar til å ta fatt på spennende utfordringer og få fantastiske belønninger.",
+        "Here’s how it works:": "Slik fungerer det:",
+        "joinTheChallenge": {
+          "title": "Bli med i turneringen",
+          "text": "Når en turnering annonseres, klikker du bare på \"Bli med\"-knappen for å bekrefte deltakelsen din. Pass på at du ikke går glipp av det!"
+        },
+        "taskProgress": {
+          "title": "Oppgavefremdrift",
+          "text": "Når turneringen starter, vil du se en poenglinje som sporer poengene dine. Spill spillet og utfør de spesifikke oppgavene som er tildelt turneringen."
+        },
+        "fightForYourPrize": {
+          "title": "Kjemp for premien din",
+          "text": "Skynd deg! Premiefondet for turneringen deles mellom plasseringene, så jo flere poeng du samler, desto større er sjansen for å vinne premien."
+        },
+        "challengeCompletion": {
+          "title": "Fullføring av turneringen",
+          "text": "Når turneringen er avsluttet og plasseringene er avgjort, kan du være kvalifisert til å motta premier. Spennende, ikke sant?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Bli med i turneringen, spill ditt beste, og sikt på å være en av vinnerne. Lykke til i turneringen din!",
+        "Detailed rules": "Detaljerte regler"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Oppdragsregler",
+        "stepInto": "Gå inn i Spribe Missions-verdenen, der spennende utfordringer og oppgaver venter på deg. Fullfør dem i tide for å få belønningene dine. Det er ditt personlige kappløp mot tiden, med fristende premier å vinne. Bli med nå, fullfør oppdraget ditt og hent belønningen din!",
+        "rules": {
+          "title": "Regler",
+          "point1": "For å delta i oppdraget, klikk på \"Bli med\"-knappen og vent til oppdraget starter.",
+          "point2": "For å fullføre oppdraget, fullfør alle oppgavene i tide.",
+          "point3": "Delta i oppdragsoppgaver og sørg for at alle handlinger og innsatser følger oppdragsreglene og de aktive tidsrammene.",
+          "point4": "Kun innsatser gjort med den valgte valutaen teller med i oppdraget.",
+          "point5": "Hvis en handling oppfyller kravene til flere oppgaver, bidrar den til å fullføre alle disse oppgavene.",
+          "point6": "Du kan bruke gratisinnsatser i tillegg til vanlige innsatser når du deltar i oppdrag.",
+          "point7": "Hvis operatøren avlyser oppdraget før det er fullført, anses det som avsluttet på avlysningstidspunktet, og premier vil bli tildelt alle spillere som har oppfylt oppdragsvilkårene.",
+          "point8": "Oppdraget kan settes på pause på grunn av tekniske problemer eller andre uforutsette omstendigheter.",
+          "point9": "Mens det er satt på pause, vil fremdriften holdes tilbake, og handlinger vil ikke telle med mot fullføring.",
+          "point10": "Operatøren forbeholder seg retten til å avlyse oppdraget på grunn av tekniske problemer eller andre uforutsette omstendigheter.",
+          "point11": "Operatøren kan velge å dele ut noen eller alle premier manuelt, etter operatørens eget skjønn og i samsvar med plattformens vilkår og betingelser.",
+          "betTypes": {
+            "noneAllowed": "Du kan ikke bruke bonuspenger eller gratisinnsatser i tillegg til vanlige innsatser når du deltar i oppdrag.",
+            "bonusMoneyAllowed": "Du kan bruke bonuspenger i tillegg til vanlige innsatser når du deltar i oppdrag.",
+            "bonusMoneyNotAllowed": "Bonuspenger kan ikke brukes i tillegg til vanlige innsatser når du deltar i oppdrag.",
+            "freeBetsNotAllowed": "Gratisinnsatser kan ikke brukes i tillegg til vanlige innsatser når du deltar i oppdrag.",
+            "allAllowed": "Du kan bruke bonuspenger og gratisinnsatser i tillegg til vanlige innsatser når du deltar i oppdrag."
+          }
+        },
+        "tasks": {
+          "title": "Oppgaver",
+          "beforeYouBegin": "Før du begynner, se gjennom oppdragskravene:",
+          "WIN_MONEY_IN_TOTAL": "For å fullføre denne oppgaven må spilleren oppnå en samlet gevinstutbetaling på {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "For å fullføre denne oppgaven må du få én enkelt gevinst med en multiplikator på minst {{targetMinMultiplier}}x i én runde.",
+          "BET_IN_TOTAL": "For å fullføre denne oppgaven må spilleren oppnå et samlet innsatsbeløp på {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "For å fullføre denne oppgaven må spilleren oppnå en samlet sum på {{goal}}x fra alle sine vinnende multiplikatorer.",
+          "NET_PROFIT_IN_TOTAL": "For å fullføre denne oppgaven må spilleren oppnå en samlet nettofortjeneste på {{goal}} {{currency}} (total gevinstbeløp minus total innsatsbeløp).",
+          "PLACE_BETS": "For å fullføre denne oppgaven må spilleren plassere totalt {{goal}} individuelle innsatser.",
+          "The bet should be at least minBet currency.": "Innsatsen må være minst {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Premier",
+          "point1": "For å kreve en premie må du fullføre oppdraget før det avsluttes.",
+          "point2": "Etter å ha fullført alle oppdragsoppgaver innenfor den angitte tidsrammen, kan du kreve premien din ved å klikke på \"Hent premien min\"-knappen.",
+          "point2-1": "Utfordringsfremdriften oppdateres kun mens utfordringen er aktiv. Så snart premiepotten er tømt eller tiden er ute, slutter fremdriften å oppdateres.",
+          "point3": "Hvis du vinner en premie, men ikke krever den, blir den automatisk lagt til kontoen din etter at oppdraget avsluttes.",
+          "point3-1": "Tidspunktet for mottak av spesialpremien kan variere avhengig av operatøren. Kontakt casinoleverandøren din for mer informasjon.",
+          "point4": "Hvis operatøren avlyser oppdraget før det er fullført, vil det anses som avsluttet på avlysningstidspunktet, og premier vil bli tildelt alle spillere som har oppfylt oppdragsvilkårene."
+        },
+        "pleaseNote": "Vennligst merk minste innsatsstørrelse som kreves for å delta i oppdraget. Sørg for at innsatsen din oppfyller eller overstiger denne terskelen for å kvalifisere."
+      },
+      "xTournament": {
+        "title": "Turneringsregler",
+        "stepInto": "Trå inn i Spribe Tournaments-verdenen, der du tar på deg spennende utfordringer og oppgaver. Samle så mange poeng du kan, og dominer topplisten. Det er et kappløp mot tiden og andre spillere, med spennende premier å vinne. Bli med nå og vis hva du kan!",
+        "rules": {
+          "title": "Regler",
+          "point1": "For å delta i turneringen, klikk på \"Bli med\"-knappen og vent til utfordringen starter.",
+          "point2": "For å vinne turneringen, samle poeng ved å fullføre oppgaver og klatre på topplisten for å få den beste premien.",
+          "point3": "Kun innsatser gjort med den valgte valutaen teller med i turneringen.",
+          "point4": "Du kan bruke gratisinnsatser i tillegg til vanlige innsatser når du deltar i turneringen.",
+          "point5": "Turneringen kan settes på pause på grunn av tekniske problemer eller andre uforutsette omstendigheter.",
+          "point6": "Mens det er satt på pause, vil fremdriften holdes tilbake, og handlinger vil ikke telle med mot fullføring.",
+          "point7": "Operatøren forbeholder seg retten til å avlyse turneringen på grunn av tekniske problemer eller andre uforutsette omstendigheter.",
+          "point8": "Operatøren kan velge å dele ut noen eller alle premier manuelt, etter operatørens eget skjønn og i samsvar med plattformens vilkår og betingelser.",
+          "betTypes": {
+            "noneAllowed": "Du kan ikke bruke bonuspenger eller gratisinnsatser i tillegg til vanlige innsatser når du deltar i turneringen.",
+            "bonusMoneyAllowed": "Du kan bruke bonuspenger i tillegg til vanlige innsatser når du deltar i turneringen.",
+            "bonusMoneyNotAllowed": "Bonuspenger kan ikke brukes i tillegg til vanlige innsatser når du deltar i turneringen.",
+            "freeBetsNotAllowed": "Gratisinnsatser kan ikke brukes i tillegg til vanlige innsatser når du deltar i turneringen.",
+            "allAllowed": "Du kan bruke bonuspenger og gratisinnsatser i tillegg til vanlige innsatser når du deltar i turneringen."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Poengmultiplikator",
+          "description": "Jo større innsats, jo større boost! Høyere innsatser låser opp høyere poengmultiplikatorer. Sjekk innsatsintervallene nedenfor for å se din nåværende multiplikator.",
+          "From": "Fra",
+          "To": "Til",
+          "Points Mult.": "Poengmult.",
+          "Max Bet": "Maks. innsats"
+        },
+        "tasks": {
+          "title": "Oppgaver",
+          "beforeYouBegin": "Før du begynner, se gjennom turneringskravene:",
+          "WIN_MONEY_IN_TOTAL": "Vinneren er spilleren med høyest samlet beløp vunnet. Uttak må være på minst {{pointsConversionFactor}} {{currency}} = 1 poeng.",
+          "BET_IN_TOTAL": "Vinneren er spilleren med høyest samlet sum av plasserte innsatser. {{pointsConversionFactor}} {{currency}} = 1 poeng.",
+          "PLACE_BETS": "Vinneren er spilleren som plasserer flest individuelle innsatser totalt. {{pointsConversionFactor}} = 1 poeng.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Vinneren er spilleren med høyest samlet sum av alle sine vinnende multiplikatorer. {{pointsConversionFactor}}x = 1 poeng.",
+          "CATCH_HIGHEST_MULTIPLIER": "Vinneren er spilleren som får den høyeste enkeltmultiplikatoren i turneringen. {{pointsConversionFactor}}x = 1 poeng.",
+          "NET_PROFIT_IN_TOTAL": "Vinneren er spilleren med høyest samlet nettofortjeneste (total gevinstbeløp minus total innsatsbeløp). {{pointsConversionFactor}} {{currency}} = 1 poeng."
+        },
+        "prizes": {
+          "title": "Premier",
+          "point1": "For å kreve en premie må du konkurrere i turneringen til den avsluttes.",
+          "point2": "Hver vinner vil motta en premie i henhold til sin sluttplassering.",
+          "point2-1": "Utfordringsfremdriften oppdateres kun mens utfordringen er aktiv. Så snart premiepotten er tømt eller tiden er ute, slutter fremdriften å oppdateres.",
+          "point3": "Hvis det er en premie knyttet til plasseringen, blir den automatisk lagt til kontoen din etter at turneringen avsluttes.",
+          "point3-1": "Tidspunktet for mottak av spesialpremien kan variere avhengig av operatøren. Kontakt casinoleverandøren din for mer informasjon.",
+          "point4": "Du kan se listen over deltakere i topplistens modalvindu."
+        },
+        "pleaseNote": "Vennligst merk minste innsatsstørrelse som kreves for deltakelse i turneringen. Sørg for at innsatsen din oppfyller eller overstiger denne terskelen for å kvalifisere."
+      },
+      "shared": {
+        "point1": "Bare innsatser plassert med saldo for ekte penger teller mot fremdriften i utfordringen. Innsetser plassert med bonusmidler bidrar ikke til denne utfordringen."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Få multiplikator {{targetMinMultiplier}}x eller mer",
+      "WIN_MONEY_IN_TOTAL": "Vinn {{goal}} {{currency}} totalt",
+      "BET_IN_TOTAL": "Spill {{goal}} {{currency}} totalt",
+      "PLACE_BETS": "Plasser totalt {{goal}} individuelle innsatser",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Samle {{goal}}x i multiplikatorer totalt",
+      "NET_PROFIT_IN_TOTAL": "Oppnå {{goal}} {{currency}} i nettofortjeneste",
+      "Min. bet": "Min. innsats – {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Samle gevinster",
+          "description": "Vinneren er spilleren med høyest samlet beløp vunnet. {{pointsConversionFactor}} {{currency}} = 1 poeng."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Plasser innsatser",
+          "description": "Vinneren er spilleren med høyest samlet beløp i plasserte innsatser. {{pointsConversionFactor}} {{currency}} = 1 poeng."
+        },
+        "PLACE_BETS": {
+          "name": "Plasser individuelle innsatser",
+          "description": "Vinneren er spilleren som plasserer flest individuelle innsatser totalt. {{pointsConversionFactor}} = 1 poeng."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Samle multiplikatorer",
+          "description": "Vinneren er spilleren med høyest samlet sum av alle sine vinnende multiplikatorer. {{pointsConversionFactor}}x = 1 poeng."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Få høyeste multiplikator",
+          "description": "Vinneren er spilleren som får den høyeste enkeltmultiplikatoren i turneringen. {{pointsConversionFactor}}x = 1 poeng."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Med høyest NETTOfortjeneste",
+          "description": "Vinneren er spilleren med høyest samlet nettofortjeneste (total gevinstbeløp minus total innsatsbeløp). {{pointsConversionFactor}} {{currency}} = 1 poeng."
+        },
+        "Min. bet": "Min. innsats – {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Oppgave fullført:",
+        "Challenge completed. Take your prize!": "Oppdrag fullført. Hent premien din!",
+        "Prize has been paid. Congratulations!": "Premien er utbetalt. Gratulerer!",
+        "Challenge ended: all prizes have been won": "Oppdrag avsluttet: alle premier er vunnet",
+        "Challenge has been paused": "Oppdraget er satt på pause",
+        "Challenge has been resumed": "Oppdraget er gjenopptatt",
+        "You have been removed from the Challenge by the Administrator": "Du har blitt fjernet fra oppdraget av administratoren",
+        "Challenge was canceled": "Oppdraget ble avlyst",
+        "Challenge is over! See you at the next challenge!": "Oppdraget er over! Vi sees i neste utfordring!",
+        "Challenge has started! Good luck!": "Oppdraget har startet! Lykke til!"
+      },
+      "Tournament": {
+        "Task completed:": "Oppgave fullført:",
+        "Challenge completed. Take your prize!": "Turnering fullført. Hent premien din!",
+        "Prize has been paid. Congratulations!": "Premien er utbetalt. Gratulerer!",
+        "Challenge ended: all prizes have been won": "Turnering avsluttet: alle premier er vunnet",
+        "Challenge has been paused": "Turneringen er satt på pause",
+        "Challenge has been resumed": "Turneringen er gjenopptatt",
+        "You have been removed from the Challenge by the Administrator": "Du har blitt fjernet fra turneringen av administratoren",
+        "Challenge was canceled": "Turneringen ble avlyst",
+        "Challenge is over! See you at the next challenge!": "Turneringen er over! Vi sees i neste utfordring!",
+        "Challenge has started! Good luck!": "Turneringen har startet! Lykke til!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Pålogget:",
+    "Pinned Messages": "Festede meldinger",
+    "New messages": "Nye meldinger",
+    "Send Rain": "Send regn",
+    "Your message...": "Meldingen din...",
+    "Total amount": "Totalt beløp",
+    "Total:": "Totalt:",
+    "Rain": "Regn",
+    "Quantity:": "Antall:",
+    "Claim": "Krev",
+    "Claimed": "Krevd",
+    "Distributed": "Utdelt",
+    "Expired": "Utløpt",
+    "Tickets Giveaway": "Billettgiveaway",
+    "Tickets": "Billetter",
+    "Spam Filter...": "Spamfilter...",
+    "Search emoji..": "Søk etter emoji..",
+    "Number of players": "Antall spillere",
+    "Amount per player": "Beløp per spiller",
+    "This feature will give selected amount to random users in chat.": "Denne funksjonen gir valgt beløp til tilfeldige brukere i chatten.",
+    "chat-message": {
+      "Good job! 😮": "Godt jobbet! 😮",
+      "Wow! 😮": "Oj! 😮",
+      "Awesome! 🌟": "Fantastisk! 🌟",
+      "Cool! 😎": "Kult! 😎",
+      "That's huge! 🛩": "Det er stort! 🛩",
+      "Congratulations 👏": "Gratulerer 👏",
+      "Best in this round with HUGE WIN! 👏": "Best i denne runden med STORGEVINST! 👏",
+      "chat-message-ban": {
+        "you": " Du",
+        "have been": " har blitt",
+        "has been": " har blitt",
+        "banned-other": " utestengt",
+        "banned-me": " utestengt",
+        "from chat": " fra chat",
+        "from chat for": " fra chatten i",
+        "from chat until": " fra chat til",
+        "from chat permanently": " fra chat permanent",
+        "day": " d",
+        "hour": " t",
+        "min": " m",
+        "sec": " s",
+        "reason": ". Årsak: ",
+        "Reason:": "Årsak:",
+        "strong language": "Grovt språk",
+        "spam": "Spam",
+        "players": " spillere"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Tilgang til chatten er begrenset for spillere med saldo under {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Tilgang til chatten er begrenset for spillere med innsatsbeløp i løpet av de siste {{duration}} dag(ene) under {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Tilgang til chatten er begrenset for spillere med en konto som har vært aktiv i mindre enn {{duration}} dag(er).",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Melding blokkert på grunn av brudd på chatteregler. Ytterligere brudd kan føre til utestengelse.",
+        "You have been banned from chat. Reason: {reason}.": "Du er utestengt fra chatten. Årsak: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Du er utestengt fra chatten frem til {{date}}. Årsak: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Spamfilter...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Favoritter",
+          "people": "Mennesker",
+          "nature": "Natur",
+          "objects": "Gjenstander",
+          "places": "Steder",
+          "symbols": "Symboler"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Etablerer en chattetilkobling",
+      "Chat has been disconnected.": "Chatten har blitt frakoblet.",
+      "Under maintenance": "Under vedlikehold"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "CHATTEREGLER",
+        "point1": "Ikke send spam eller bruk en overdreven mengde store bokstaver når du chatter.",
+        "point2": "Vis respekt. Ikke trakasser eller oppfør deg støtende ovenfor andre spillere.",
+        "point3": "Ikke del personlig informasjon om deg selv eller andre spillere.",
+        "point4": "Ikke tigg eller be om lån, rains eller tips.",
+        "point5": "Unngå atferd som kan sees på som potensiell svindel.",
+        "point6": "Ikke delta i noen form for annonsering, handel, salg, kjøp eller tilby tjenester.",
+        "point7": "Tilgang til chatten er begrenset for spillere med en saldo under {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Tilgang til chatten er begrenset for spillere med innsatsbeløp i løpet av de siste {{minWagerPeriodInDays}} dagene under {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Tilgang til chatten er begrenset for spillere med en konto som har vært aktiv i mindre enn {{minLifetimePeriodInDays}} dag(er)."
+      }
+    }
+  }
+}

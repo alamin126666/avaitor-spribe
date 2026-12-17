@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "LENSI POIS!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Automaattipanos",
+        "auto cashout": "Autom. voitonm",
+        "Auto Play": "Automaattipeli"
+      },
+      "auto-play": {
+        "Auto play options": "Automaattipelin asetukset",
+        "Number of Rounds:": "Kierrosten määrä:",
+        "Stop if cash decreases by": "Pysäytä, jos käteissaldo pienenee summalla",
+        "Stop if cash increases by": "Pysäytä, jos käteissaldo kasvaa summalla",
+        "Stop if single win exceeds": "Pysäytä, jos yksittäinen voitto ylittää summan",
+        "Reset": "Palauta",
+        "Start": "Aloita",
+        "Bet amount": "Panoksen määrä",
+        "Autoplay total amount:": "Autopelin kokonaismäärä:",
+        "Start Auto": "Käynnistä autopeli"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Kaikki vedot",
+      "Previous": "Edellinen",
+      "Round Result": "Kierroksen tulos",
+      "Bet": "Panos",
+      "Bets": "Panokset",
+      "Top": "Parhaat",
+      "Total win": "Kokonaisvoitto",
+      "date": "Pvm",
+      "Player": "Pelaaja",
+      "fairness": "Reiluus",
+      "Win": "Voitto",
+      "Result": "Tulos",
+      "Round max.": "Kierros enimmillään",
+      "top": {
+        "Date & Time": "Päivämäärä ja aika",
+        "X": "X",
+        "Win": "Voitto",
+        "Rounds": "Kierrokset",
+        "Day": "Päivä",
+        "Month": "Kuukausi",
+        "Year": "Vuosi"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Säännöt",
+      "New messages": "Uusia viestejä",
+      "Total:": "Yhteensä:",
+      "Rain": "Sade",
+      "Claim": "Lunasta",
+      "Claimed": "Lunastettu",
+      "Expired": "Vanhentunut",
+      "Number of players": "Pelaajien määrä",
+      "Amount per player": "Summa per pelaaja",
+      "chat-message": {
+        "Good job! 😮": "Hyvää työtä! 😮",
+        "Wow! 😮": "Vau! 😮",
+        "Awesome! 🌟": "Mahtavaa! 🌟",
+        "Cool! 😎": "Siistiä! 😎",
+        "That's huge! 🛩": "Nyt on valtava! 🛩",
+        "Congratulations 👏": "Onnittelut 👏",
+        "Best in this round with HUGE WIN! 👏": "Kierroksen paras ISOLLA VOITOLLA! 👏",
+        " made a rain! 🌧😊": " sai aikaan sateen! 🌧😊",
+        "Free bets for everyone! 😊": "Ilmaisia vetoja kaikille! 😊",
+        "chat-message-ban": {
+          "you": " Sinä",
+          "have been": " olet ollut",
+          "has been": " on ollut",
+          "banned-other": " kiellossa",
+          "banned-me": " kiellossa",
+          "from chat for": " keskustelusta",
+          "day": " p",
+          "hour": " t",
+          "min": " min",
+          "sec": " s",
+          "reason": ". Syy: ",
+          "strong language": "Voimakas kielenkäyttö",
+          "spam": "Roskapostitus"
+        }
+      },
+      "chat-input": {
+        "please wait": "Roskapostisuodatin...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Hae emojia...",
+            "favorites": "Suosikit",
+            "people": "Ihmiset",
+            "nature": "Luonto",
+            "objects": "Esineet",
+            "places": "Paikat",
+            "symbols": "Symbolit"
+          },
+          "chat-input-tool-rain": {
+            "description": "Tämä ominaisuus antaa valitun summan satunnaisille käyttäjille keskustelussa.",
+            "amount per player": "Summa per pelaaja,",
+            "number of players": "Pelaajien määrä"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Hyväksy",
+    "animation": "Animaatio",
+    "archive": "Arkisto",
+    "auto": "Automaatti",
+    "avatar": "Avatar",
+    "back": "Takaisin",
+    "bet": "Panos",
+    "cancel": "Peruuta",
+    "cash_out": "Lunasta",
+    "cashed_out": "Otettu voitto",
+    "Challenge Tickets": "Haaste liput",
+    "change": "Vaihda",
+    "CHANGE": "VAIHDA",
+    "claim": "Lunasta",
+    "CLAIM": "LUNASTA",
+    "close": "Sulje",
+    "Game Room: Room #": "Pelihuone: huone #{{value}}",
+    "Room #": "Huone #{{value}}",
+    "multiplier": "Kerroin",
+    "continue": "Jatka",
+    "emoji": "Emoji",
+    "End balance": "Loppusaldo",
+    "free_bets": "Ilmaisvedot",
+    "game_limits": "Minimi- ja maksimipanokset",
+    "game_rules": "Peliohjeet",
+    "home": "Koti",
+    "how_to_play": "Pelaaminen",
+    "load_more": "Lataa lisää",
+    "music": "Musiikki",
+    "my_bet_history": "Pelihistoriani",
+    "notification": "Ilmoitus",
+    "Other_Settings": "Muut asetukset",
+    "provably_fair_settings": "Provably Fair -arvonta",
+    "rain": "Sade",
+    "random": "Satunnainen",
+    "reply": "Vastaa",
+    "round": "Kierros",
+    "round_history": "Kierroshistoria",
+    "save": "Tallenna",
+    "Settings": "Asetukset",
+    "sound": "Äänet",
+    "Start_balance": "Aloitussaldo",
+    "stop": "Pysäytä",
+    "thank_you_for_playing": "Kiitos, kun pelasit",
+    "This_functionality_is_disabled": "Tämä toiminto on pois käytöstä",
+    "total": "Yhteensä",
+    "WAITING_FOR_NEXT_ROUND": "ODOTETAAN SEURAAVAA KIERROSTA",
+    "waiting_for_next_round": "Odotetaan seuraavaa kierrosta",
+    "watch": "Katso",
+    "what_is_provably_fair": "Mikä on Provably Fair",
+    "win": "Voitto",
+    "Connection...": "Yhdistetään...",
+    "modals": {
+      "free-bets-management": {
+        "title": "ILMAISVETOJEN HALLINTA",
+        "play with cash": "Pelaa käteisellä",
+        "active free bets": "AKTIIVISET ILMAISVEDOT",
+        "quantity": "Määrä",
+        "granted": "Myönnetty:",
+        "min cashout coefficient": "Voitonmaksun vähimmäiskerroin:",
+        "expires": "Erääntyy:",
+        "no active free bets": "Ei aktiivisia ilmaisvetoja. Vielä!",
+        "nothing yet": "Ei vielä mitään"
+      },
+      "fairness": {
+        "server seed": "Palvelimen siemenlause:",
+        "server tip": "Luotu meidän toimestamme",
+        "client seed": "Käyttäjän siemenlause:",
+        "client tip": "Luotu pelaajan toimesta",
+        "player": "Pelaaja N{{value}}:",
+        "seed": "Siemenlause:",
+        "not enough": "Ei tarpeeksi pelaajia",
+        "hash": "Yhdistetty SHA512-tarkiste:",
+        "hash tip": "Yläpuoliset siemenlauseet yhdistettiin ja muunnettiin SHA512-tarkisteeksi. Tämä on pelisi tulos",
+        "hex": "Heksa:",
+        "decimal": "Desimaali:",
+        "result": "Tulos:",
+        "help": "Ohjeet löytyvät"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Peli käyttää Provably Fair teknologiaa tuloksen ratkaisemiseksi. Tämä työkalu tarjoaa mahdollisuuden vaihtaa siemenlauseesi ja tarkistaa pelin reiluus."
+        },
+        "seed-change": {
+          "change seed": "VAIHDA SIEMENLAUSE",
+          "enter new seed": "Syötä uusi siemenlause:"
+        },
+        "alert": "Et voi vaihtaa siemenlausetta panoksen ollessa aktiivinen",
+        "client-part": {
+          "title": "Asiakkaan (sinun) siemenlause:",
+          "text": "Kierroksen tulos määritellään palvelimen siemenlauseen ja kierroksen kolmen ensimmäisen panoksen yhdistelmästä.",
+          "random": "Satunnainen jokaisessa uudessa pelissä",
+          "current": "Nykyinen:",
+          "manual": "Anna käsin"
+        },
+        "server seed": "Palvelimen siemenlause SHA256:",
+        "bottom": "Voit tarkistaa jokaisen panoksen reiluuden pelihistoriasta"
+      },
+      "game-avatar": {
+        "title": "VAIHDA AVATAR"
+      },
+      "Change Room": {
+        "title": "VAIHDA HUONETTA",
+        "text": "Palvelimen vaihtaminen käynnistää pelin alusta. Haluatko jatkaa?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator on verkkovedonlyöntiviihteen uusi sukupolvi. Voit voittaa paljon enemmän, vain sekunneissa! Aviator on rakennettu provably fair -järjestelmään, joka on tällä hetkellä vedonlyöntialan takuulla rehellisin järjestelmä.",
+          "main-text-neutral": "Tämä peli on uuden sukupolven iGaming-viihdettä. Voit voittaa moninkertaisesti, sekunneissa! Peli on rakennettu provably fair -järjestelmän pohjalle, joka on tällä hetkellä ainoa todellinen rehellisyyden tae rahapelialalla.",
+          "link": "Lue lisää provably fair -järjestelmästä",
+          "steps": {
+            "title": "Aviatorin pelaaminen on yhtä helppoa kuin 1-2-3:",
+            "title-neutral": "Peliä on yhtä helppo pelata kuin 1-2-3:",
+            "first-step": " ennen lentoon lähtöä",
+            "second-step": " koneen noustessa ja voittojen kasvaessa.",
+            "third-step": "ennen kuin kone katoaa ja voittaa X kertaa enemmän!",
+            "text": "Mutta muista, että jos et ehtinyt ottaa voittojasi ennen Lucky Planen lentämistä pois, panoksesi häviää. Aviator on täyttä jännitystä! Riskeeraa ja voita. Kaikki on omissa käsissäsi!",
+            "text-neutral": "Mutta muista, että jos et ehtinyt ottaa voittojasi ennen kuin Lucky Plane lentää pois, panoksesi häviää. Peli on täyttä jännitystä! Riskeeraa ja voita. Kaikki on omissa käsissäsi!"
+          },
+          "details": {
+            "title": "Lisätietoja",
+            "point1": "Voittokerroin alkaa arvosta x1 ja kasvaa kasvamistaan Onnenkoneen noustessa ilmaan.",
+            "point2": "Voittosi lasketaan panoksesi ja sen kertoimen mukaan, joka on voimassa ottaessasi voittosi.",
+            "point3": "Ennen jokaisen kierroksen alkua provably fair -satunnaislukugeneraattorimme luo kertoimen, jonka kohdalla Lucky Plane lentää pois. Voit tarkistaa tämän arvonnan rehellisyyden klikkaamalla Top-välilehden {{icon}}-kuvaketta.",
+            "multiplierFormula": "Kertoimen kasvunopeus vaihtelee, ja se voidaan määrittää seuraavalla laskukaavalla: kerroin = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "PELIN TOIMINNOT",
+            "bet-cashout": {
+              "title": "Panokset ja voitonmaksu",
+              "point1": "Aseta panos valitsemalla summa ja painamalla Panos-painiketta.",
+              "point2": "Voit asettaa samanaikaisesti kaksi panosta lisäämällä toisen panostuspaneelin. Lisää toisen panostuspaneeli painamalla ensimmäisen panostuspaneelin oikeassa yläkulmassa olevaa plus-kuvaketta.",
+              "point3": "Ota voitot painamalla Voitonmaksu-painiketta. Voittosi on panoksesi kerrottuna Voitonmaksun kertoimella.",
+              "point4": "Panoksesi häviää, jos et ota voittoja ulos ennen koneen lentämistä pois.",
+              "point4-example-1": "Esimerkiksi:",
+              "point4-example-2": "Jos lentokone törmää kertoimella 1,25x, se tarkoittaa, että kerroin saavutti 1,24x ja törmäsi sitten.",
+              "point4-example-3": "1,25x katsotaan olevan törmäyskerroin. Jos asetat automaattisen kotiutuksen 1,25x:een, panos häviää, koska lentokone törmäsi juuri ennen automaattisen kotiutuksen kohtaa.",
+              "point4-example-4": "Varmista, että nostat voitot aina ennen törmäyskerrointa, jottta varmistat voitot!",
+              "point5": "Voit peruuttaa panoksen painamalla Peruuta-painiketta, jos kierros ei ole vielä alkanut.",
+              "point6": "Muuta panossummaa ”+”- ja ”-”-painikkeilla. Vaihtoehtoisesti voit valita panoskoon käyttämällä esiasetettuja arvoja tai syöttää panoksen käsin."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Automaattinen voitonmaksu",
+              "point1": "Automaattipeli aktivoidaan panostuspaneelin Automaatti-välilehdeltä painamalla Automaatti-painiketta.",
+              "point2": "Automaatti-paneelissa ”Pysäytä, jos käteissaldo pienenee summalla” pysäyttää Automaattipelin, jos saldo laskee valitulla summalla.",
+              "point3": "Automaatti-paneelissa ”Pysäytä, jos käteissaldo kasvaa summalla” pysäyttää Automaattipelin, jos saldo kasvaa valitulla summalla.",
+              "point4": "Automaatti-paneelissa ”Pysäytä, jos yksittäinen voitto ylittää summan” pysäyttää Automaattipelin, jos yksittäinen voitto on suurempi kuin valittu summa.",
+              "point5": "Automaattinen voitonmaksu on saatavilla Panostuspaneelin välilehdeltä Automaatti. Käyttöönoton jälkeen vetosi voitonmaksu tapahtuu automaattisesti, kun valittu kerroin on saavutettu.",
+              "point6": "Automaattipeli aktivoidaan Automaatti-välilehdeltä panostuspaneelissa valitsemalla Automaatti-valintaruutu. Käyttöönoton jälkeen panokset asetetaan automaattisesti, mutta voittojen kotiuttamista varten sinun tulee painaa Voitonmaksu-painiketta jokaisella kierroksella. Jos haluat asettaa voitonmaksun automaattiseksi, käytä Automaattinen voitonmaksu -valintaa.",
+              "point5-detailed": "Automaattinen voitonmaksu on saatavilla panospaneelin Automaatti-välilehdessä. Käyttöönoton jälkeen panoksesi kotiutetaan automaattisesti, kun se saavuttaa syötetyn kertoimen. Jos kone nousee tarkalleen silloin, kun kerroin täsmää automaattista kotiutusta varten valitsemaasi kerrointa, kierros katsotaan tappioksi. Jos esimerkiksi automaattisen kotiutuksen kerroin on asetettu arvoon 1,5x ja kone nousee samaan aikaan 1,5x kertoimen kanssa, on kierros hävitty.",
+              "point7": "Ennen automaattipelin käynnistämistä valitse panoskoko, jolla haluat pelata. Toiminnon käyttö kuvaillaan Panostaminen ja voitonmaksu -osiossa.",
+              "point8": "Kun määrität automaattipeliä, valitse kierrosten määrä annetuista vaihtoehdoista ja yksi tai useampi pysäytysehto, esimerkiksi ”Pysäytä, jos saldo laskee summalla”, ”Pysäytä, jos saldo kasvaa summalla”, ”Pysäytä, jos yksittäinen voitto on yli”.",
+              "point9": "Voit pysäyttää automaattipelin painamalla Pysäytä-painiketta.",
+              "point10": "Kun määrität autopelin, valitse annetuista vaihtoehdoista kierrosten määrä, jonka jälkeen autopeli pysähtyy automaattisesti.",
+              "point11": "Voit myös muuttaa panoksen määrää, joka asetetaan automaattisesti valitulle kierrosmäärälle."
+            },
+            "live-bets-statistics": {
+              "title": "Livepanokset ja tilastot",
+              "point1": "Pelin käyttöliittymän vasemmalla puolella (tai Panostuspaneelin alapuolella mobiilissa) on Livepanospaneeli. Täältä näet kaikki panokset, jotka on asetettu kuluvalle kierrokselle.",
+              "point2": "Jaa kierroksen tulokset klikkaamalla {{icon}} ja liittämällä ne keskusteluun.",
+              "point3": "Yläpaneelista löytyvät pelin tilastot. Voit selata voittoja summan, voitonmaksukertoimen ja isoimman kierroskertoimen mukaan."
+            },
+            "in-game-chat": {
+              "title": "Pelin sisäinen keskustelu (chat)",
+              "point1": "Pelin käyttöliittymän oikealla puolella (tai Keskustelu-kuvakkeen painamisen jälkeen mobiilikäyttöliittymän oikeassa yläkulmassa) sijaitsee Keskustelupaneeli. Keskustelussa voit kommunikoida muiden pelaajien kanssa. Lisäksi tiedot valtavista voitoista lähetetään Keskusteluun automaattisesti."
+            },
+            "free-bets": {
+              "point1": "Voit tarkistaa Ilmaisvetojen tilan kohdassa Pelin Asetukset > Ilmaisvedot. Operaattori tai Sade-ominaisuus antaa ilmaisvetoja."
+            },
+            "rain-feature": {
+              "title": "Sade-ominaisuus",
+              "point1": "Operaattori voi pudottaa ilmaisvetoja keskustelussa Sadetoiminnon kautta. Nämä Ilmaisvedot voi lunastaa painamalla Lunasta-painiketta, kun ne ilmestyvät keskusteluun.",
+              "point2": "Pelaajat voivat pudottaa Ilmaisvetoja käyttämällä Sade-paneelia. Jaa Ilmaisvetoja painamalla Sade-painiketta keskustelun alaosassa. Muut pelaajat voivat napata niitä painamalla Lunasta-painiketta."
+            },
+            "randomization": {
+              "title": "Satunnaistaminen",
+              "point1": "Jokaisen kierroksen kerroin luodaan käyttämällä Provably Fair -algoritmia, joka on täysin läpinäkyvä ja 100 % reilu. ",
+              "point2": "Voit tarkistaa ja muuttaa Provably Fair -asetuksia kohdassa Pelivalikko > Provably Fair -asetukset.",
+              "point3": "Voit tarkistaa jokaisen kierroksen rehellisyyden painamalla {{icon}}-ikonia, joka on vastapäätä tuloksia “Omat panokseni” tai “Yläpalkki” välilehdissä."
+            },
+            "minimum_bet_value": {
+              "title": "Vähimmäispanosarvo",
+              "point1": "Tämän pelin panoksen vähimmäisarvo on {{minBankValue}} {{currency}} (vähimmäispanos kerrottuna 1,01:lla)."
+            },
+            "return-to-player": {
+              "title": "Palautus pelaajalle",
+              "point1": "Pelin kokonaisteoreettinen palautusprosentti pelaajalle on {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Pelivalikko",
+              "point1": "Avaa pelivalikko napauttamalla valikkopainiketta näytön oikeassa yläkulmassa.",
+              "point2": "Kytke peliäänet päälle tai pois päältä Äänet-kytkimellä.",
+              "point3": "Kytke taustamusiikki päälle tai pois päältä Musiikki-kytkimellä.",
+              "point4": "Kytke lentokoneanimaatio päälle tai pois päältä Animaatio-kytkimellä.",
+              "point5": "Tarkastele minimi- ja maksimipanosten rajoja sekä maksimivoittorajaa painamalla Minimi- ja maksimipanokset -painiketta.",
+              "point6": "Tarkastele panoshistoriaasi painamalla Oma panoshistoria -painiketta",
+              "point7": "Lue yksityiskohtaisemmat pelisäännöt avaamalla Peliohjeet"
+            },
+            "multi-rooms": {
+              "title": "Monihuoneet",
+              "point1": "Jokaisen pelituokion alussa pelaajalle määritetään satunnaisesti yksi käytettävissä olevista huoneista ja hän pysyy tässä huoneessa tuokion loppuun asti. Pelaaja voi vaihtaa huonetta valitsemalla toisen käytettävissä olevista vaihtoehdoista pelivalikon Pelihuone-osiossa.",
+              "point2": "Jokainen huone luo kierroksen tulokset itsenäisesti käyttämällä yksilöllisiä palvelimen ja pelaajien siemenlauseasetuksia Provably Fair -tulosten takaamista varten."
+            },
+            "other": {
+              "title": "Muuta",
+              "point1": "Jos verkkoyhteys katkeaa vedon ollessa aktiivinen, peli ottaa voitonmaksun automaattisesti senhetkisellä kertoimella ja voittosumma lisätään saldollesi.",
+              "point1Version2": "Jos verkkoyhteys katkeaa vedon ollessa aktiivinen, veto menetetään, ellei rahaa ulos oteta tai suurin voittosumma ole saavutettu.",
+              "point2": "Pelin laitteiston tai ohjelmiston vikatilanteessa kaikki pelin panokset ja maksut, joihin vikatilanne on vaikuttanut mitätöidään ja panokset palautetaan.",
+              "unfinished game": "Kesken jäänyt peli ottaa voitonmaksun automaattisesti.",
+              "max_win": "Peli ottaa voitonmaksun automaattisesti, jos voittosi saavuttaa {{maxWin}} {{currency}} tai enemmän.",
+              "inactivityTime": "Jos pelaaja on toimettomana yli {{min}} minuuttia, järjestelmä keskeyttää toimettoman pelaajan istunnon automaattisesti."
+            },
+            "version": "Versio"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100 % REILU PELI",
+        "top text": "\"Aviator\" perustuu kryptografiseen teknologiaan, jota kutsutaan \"Provably Fair\". Tämä teknologia takaa pelin tulosten 100 % reiluuden. Tämän teknologian avulla varmistetaan, että minkä tahansa kolmannen osapuolen on mahdotonta puuttua pelin kulkuun.",
+        "top text-neutral": "Tämä peli perustuu kryptografiseen teknologiaan, jota kutsutaan \"Provably Fair\". Tämä teknologia takaa pelin tulosten 100 % reiluuden. Tämän teknologian avulla varmistetaan, että minkä tahansa kolmannen osapuolen on mahdotonta puuttua pelin kulkuun.",
+        "How does it work": "Miten se toimii",
+        "Simple": "Nopea selitys:",
+        "text1": "Jokaisen kierroksen tulos (Pelin ”Lensi pois” -kerroin) luodaan muualla kuin meidän palvelimellamme. Se luodaan kierroksen pelaajien avulla ja on täysin läpinäkyvä. Tällä tavalla pelin tuloksen manipuloiminen on täysin mahdotonta kenenkään toimesta. Lisäksi kuka tahansa voi tarkistaa ja todeta pelin reiluuden",
+        "more": "Lisätietoa:",
+        "text2-1": "Kierroksen tuloksen luovat neljä itsenäistä kierroksen osallistujaa: pelin operaattori sekä kierroksen kolme ensimmäistä panostajaa. Operaattori luo palvelimen siemenlauseen (satunnaiset 16 symbolia). Palvelimen siemenlauseen tarkisteellinen versio on nähtävissä julkisesti ennen kierroksen alkua",
+        "text2-2": "(Tarkista käyttäjävalikosta \"Provably Fair -asetukset\" ja sitten \"Seuraava palvelimen siemenlause SHA256\")",
+        "text2-3": "Asiakkaan siemenlause luodaan kunkin pelaajan toimesta ja kierroksen alkaessa kolme ensimmäistä panostajaa osallistuvat kierroksen tuloksen luomiseen. ",
+        "text2-4": "Kierroksen alkaessa peli yhdistää palvelimen siemenlauseen ja kolme eri asiakkaan siemenlausetta. Yhdistetyistä symboleista luodaan SHA512-tarkiste ja tästä puolestaan pelin tulos.",
+        "video title": "Tarkastaminen",
+        "stats-1": "Voit tarkastaa jokaisen pelikierroksen reiluuden pelihistoriasta klikkaamalla vihreää kuvaketta.",
+        "stats-2": "Avautuvassa ikkunassa näet palvelimen siemenlauseen, kolme siemenlausetta, yhdistetyn tarkisteen sekä kierroksen tuloksen.",
+        "settings-1": "Seuraavan kierroksen palvelimen siemenlauseen tarkisteellinen versio on julkisesti näkyvillä asetukset-ikkunassa (käyttäjävalikosta, tarkista \"Provably Fair -asetukset\" ja sitten \"Seuraava palvelimen siemenlause SHA256\").",
+        "settings-2": "Voit myös vaihtaa asiakkaan siemenlauseen täältä.",
+        "settings-3": "Jos haluat olla osallisena kierroksen tuloksen luomiseen, varmista, että olet kolmen ensimmäisen panostajan joukossa kyseisellä kierroksella."
+      },
+      "quick-help": {
+        "step1": "Aseta panos ja odota kierroksen alkamista.",
+        "step2": "Seuraa lentokoneen lentämistä. Voittosi on panos kerrottuna kuvaruudulla näkyvällä kertoimella.",
+        "step3": "Paina Lunasta-painiketta ennen kuin kone lentää pois, niin voitat!",
+        "details": "tarkemmat ohjeet"
+      },
+      "game-limits": {
+        "min-bet": "Vähimmäispanos",
+        "max-bet": "Enimmäispanos",
+        "max-win-one-bet": "Enimmäisvoitto yhdellä panoksella",
+        "Maximum Multiplier, X:": "Enimmäiskerroin, X:"
+      },
+      "other_settings": {
+        "title": "MUUT ASETUKSET",
+        "Hide_My_Activity": "Piilota toimintani",
+        "Hide_Live_Bets_and_Statistics": "Piilota livepanokset ja tilastot"
+      },
+      "notification": {
+        "account_history": "Tilihistoria",
+        "alderney_message": "Tämä peli on testattu UKGC:n, MGA:n ja muiden viranomaisten lisensioimassa valtuutetussa laboratoriossa.\nPeliä ei säännellä tai valvota Alderney Gambling Control Commission taholta eikä AGCC ole velvoitettu toimimaan valitusten pohjalta."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Yritetään yhdistää...",
+        "slow connection": "Hidas yhteys"
+      },
+      "disconnect-message": {
+        "text": "Yhteytesi on katkennut. Tarkista yhteytesi ja päivitä selaimen sivu, tai palaa kotisivulle",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Peliä voidaan pelata alueellasi vain valuutalla/valuutoilla {{allowedCurrencies}}",
+        "Sorry, the game is not available in your region": "Valitettavasti peli ei ole saatavilla alueellasi.",
+        "Session ended. The game was opened in another browser window.": "Istunto päättyi. Peli avattiin toisessa selainikkunassa."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Toimenpide hylätty epäilyttävän toiminnan vuoksi",
+          "New seed not saved!": "Uutta siemenlausetta ei tallennettu!",
+          "New seed saved!": "Uusi siemenlause tallennettu!",
+          "This bet has already been added": "Tämä panos on jo asetettu",
+          "Not enough balance": "Saldo ei riitä",
+          "Bad request": "Huono pyyntö",
+          "Bet exists": "Panos on jo asetettu",
+          "Free bet is not ready to cash out": "Ilmaispanos ei ole valmis voitonmaksua varten",
+          "Bet is already cashed out": "Panos on jo maksettu",
+          "Free bet is not found": "Ilmaispanosta ei löytynyt",
+          "No free bets left": "Ei ilmaispanoksia jäljellä",
+          "Stage time out": "Vaihe aikakatkaistu",
+          "Something went wrong": "Jotain meni vikaan",
+          "You have cashed out!": "Olet ottanut voiton!",
+          "Bet {{betId}} has been cashed out!": "Panos {{betId}} on lunastettu!",
+          "Low balance": "Alhainen saldo",
+          "chat-low-balance": "Käyttääksesi keskustelua, saldosi ei voi olla 0",
+          "Free bet has expired": "Ilmaisveto on vanhentunut",
+          "No free bets remaining": "Ilmaisvetoja ei ole jäljellä",
+          "Rain can't be claimed": "Sadetta ei voida lunastaa",
+          "Rain place not found": "Sadepaikkaa ei löytynyt",
+          "Anti spam delay time has not expired": "Roskapostieston viive ei ole kulunut loppuun",
+          "copied": "Kopioitu!",
+          "copied-for-chat": "Kopioitu keskustelua varten!",
+          "rain-has-been-dropped": "🌧Sadetta on tiputeltu. Poimi osasi pian! →",
+          "Please, set number of rounds": "Ole hyvä ja aseta kierrosten määrä",
+          "Can't set 0.00 as stop point": "Ei voi asettaa 0.00 lopetuspisteeksi",
+          "Please, specify decrease or exceed stop point": "Ole hyvä ja tarkenna laskemalla tai nostamalla lopetuspistettä",
+          "Loss limit has been reached": "Tappioraja on saavutettu",
+          "Daily loss limit has been reached": "Päivittäinen tappioraja on saavutettu",
+          "Weekly loss limit has been reached": "Viikoittainen tappioraja on saavutettu",
+          "Monthly loss limit has been reached": "Kuukausittainen tappioraja on saavutettu",
+          "Yearly loss limit has been reached": "Vuosittainen tappioraja on saavutettu",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Vähimmäiskierrätys viimeisten {{duration}} ajalta tulee olla {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Saldo ei riitä. Vähimmäissaldo {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Järjestelmänvalvoja peruutti ilmaispanoksesi.",
+          "Your freebet was claimed by the administrator": "Järjestelmänvalvoja lunasti ilmaispanoksesi.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Olet ollut toimeton jonkun aikaa. Vältä yhteyden katkaisu asettamalla panos.",
+          "You can claim up to {amount} freebets within the promo": "Voit lunastaa enintään {{amount}} ilmaisvetoa kampanjassa",
+          "You can claim up to {amount} freebets within {duration} days": "Voit lunastaa enintään {{amount}} ilmaisvetoa {{duration}} päivän aikana",
+          "You can claim up to {amount} freebets within {duration} hours": "Voit lunastaa enintään {{amount}} ilmaisvetoa {{duration}} tunnin aikana",
+          "You can claim up to {amount} freebets within {duration} minutes": "Voit lunastaa enintään {{amount}} ilmaisvetoa {{duration}} minuutin aikana",
+          "You already have a ticket for this challenge": "Sinulla on jo lippu tähän haasteeseen",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Viimeinen mahdollisuus asettaa panos. Istuntosi katkaistaan toimettomuuden takia.",
+          "You've got a Free Bet!": "Sinulla on ilmaispanos!",
+          "You have reached the Maximum Win amount!": "Olet saavuttanut enimmäisvoittosumman!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Ilmaispanoksen lunastamista varten on vähimmäiskierrätyksen oltava viimeisiltä {{duration}} minuutilta vähintään {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Ilmaispanoksen lunastamista varten vähimmäissaldon on oltava vähintään {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Viesti estetty kielletyn sisällön tai roskapostin havaitsemisen takia.",
+          "The selected room is unavailable. You have been connected to another room.": "Valittu huone ei ole käytettävissä. Sinut yhdistetään toiseen huoneeseen.",
+          "Too many requests": "Liian monta pyyntöä",
+          "Round details are not available for this round": "Kierroksen tiedot eivät ole saatavilla tälle kierrokselle"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Ilmaispanoksia saatavilla:",
+        "All free bets spent!": "Kaikki ilmaisvedot käytetty!",
+        "Minimum cashout multiplier:": "Min. voitonmaksu:",
+        "Manage": "Hallitse"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Tam",
+        "Feb": "Hel",
+        "Mar": "Maa",
+        "Apr": "Huh",
+        "May": "Tou",
+        "Jun": "Kes",
+        "Jul": "Hei",
+        "Aug": "Elo",
+        "Sep": "Syy",
+        "Oct": "Lok",
+        "Nov": "Mar",
+        "Dec": "Jou"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Panos {{betId}}",
+    "Cash Out": "Lunasta"
+  },
+  "challenges": {
+    "Active": "Aktiiviset",
+    "Archive": "Arkisto",
+    "Guaranteed": "Taattu",
+    "How to play": "Miten pelataan?",
+    "Tasks": "Tehtävät",
+    "Tickets": "Liput",
+    "Start:": "Alku:",
+    "End:": "Loppu:",
+    "Players": "Pelaajat",
+    "Scored": "Pisteet",
+    "By joining the event, you are agreeing to the:": "Liittymällä tapahtumaan hyväksyt seuraavat:",
+    "Leaderboard": "Tulostaulu",
+    "No players yet :(": "Ei vielä pelaajia :(",
+    "You can be one of the first!": "Voit olla yksi ensimmäisistä!",
+    "Total Players": "Pelaajia yhteensä",
+    "Total Prizes": "Palkintoja yhteensä",
+    "Detailed rules": "Tarkemmat säännöt",
+    "Other Information": "Muut tiedot",
+    "Min. Bet:": "Minimipanos:",
+    "Prizes": "Palkinnot",
+    "Left": "Jäljellä",
+    "Points scored": "Kertyneet pisteet",
+    "About Points": "Tietoa pisteistä",
+    "Points Mult.": "Pistekerroin",
+    "Yes": "Kyllä",
+    "Position": "Sijoitus",
+    "Place": "Sija",
+    "Prize pool": "Palkintopotti",
+    "Show all": "Näytä kaikki",
+    "No Active Tickets. Yet!": "Ei aktiivisia lippuja. Vielä!",
+    "No Archive Tickets. Yet!": "Ei arkistolippuja. Vielä!",
+    "Joining the Challenge requires Ticket": "Haasteeseen liittyminen edellyttää lippua",
+    "CASH PRIZE": "RAHAPALKINTO",
+    "Cash Prize": "Rahapalkinto",
+    "Tournament": "Turnaus",
+    "Mission": "Tehtävä",
+    "action": {
+      "Back to top": "Takaisin ylös",
+      "Take my Prize": "Lunasta palkintoni",
+      "Join": "Liity"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Liittyminen Mission-haasteeseen onnistui. Odota sen alkamista.",
+        "You've already claimed your prize! See you at the next challenge": "Olet jo lunastanut palkintosi! Nähdään seuraavassa haasteessa 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Hups! Mission on pysäytetty. Se jatkuu pian 😕",
+        "xMission is over! See you at the next challenge": "Mission on päättynyt! Nähdään seuraavassa haasteessa 😊",
+        "xMission is over! Try harder next time!": "Mission on päättynyt! 😕\nYritä kovemmin ensi kerralla!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Panoksesi on alle Mission-haasteen vähimmäismäärän {{amount}} {{currency}}! Edistyminen on pysäytetty."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Olet liittynyt Tournament-turnaukseen. Odota sen alkamista.",
+        "You've already claimed your prize! See you at the next challenge": "Olet jo lunastanut palkintosi! Nähdään seuraavassa haasteessa 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Hups! Tournament on pysäytetty. Se jatkuu pian 😕",
+        "xTournament is over! See you at the next challenge": "Tournament-turnaus on päättynyt! Nähdään seuraavassa haasteessa 😊",
+        "xTournament is over! Try harder next time!": "Tournament-turnaus on päättynyt! 😕\nYritä kovemmin ensi kerralla!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Panoksesi on alle Tournament-turnauksen vähimmäismäärän {{amount}} {{currency}}! Edistyminen on pysäytetty."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Miten pelataan?",
+        "Welcome": "Tervetuloa tehtävään! Valmistaudu jännittäviin haasteisiin ja ansaitse upeita palkintoja.",
+        "Here’s how it works:": "Näin se toimii:",
+        "joinTheChallenge": {
+          "title": "Liity tehtävään",
+          "text": "Kun tehtävä julkaistaan, vahvista osallistumisesi klikkaamalla ”Liity”-painiketta. Varmista, ettet jää paitsi!"
+        },
+        "taskProgress": {
+          "title": "Tehtävien eteneminen",
+          "text": "Kun tehtävä alkaa, näet etenemispalkin, joka seuraa tehtäviesi suorittamista. Pelaa peliä ja suorita tehtävään määritetyt tehtävät."
+        },
+        "fightForYourPrize": {
+          "title": "Taistele palkinnostasi",
+          "text": "Pidä kiirettä! Aika on rajallinen, joten sinun on suoritettava tehtävä ajoissa saadaksesi palkinnon.",
+          "textPrizeFundLimited": "Kiiruhda! Mission-palkintopotti on rajallinen, joten mitä nopeammin suoritat kaikki tehtävät, sitä paremmat mahdollisuudet sinulla on lunastaa palkintosi."
+        },
+        "challengeCompletion": {
+          "title": "Tehtävän suorittaminen",
+          "text": "Kun olet suorittanut kaikki tehtävän tehtävät onnistuneesti, olet oikeutettu saamaan palkintosi. Jännittävää, eikö?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Liity tehtävään, pelaa parhaasi ja pyri olemaan yksi voittajista. Onnea tehtävääsi!",
+        "Detailed rules": "Tarkemmat säännöt"
+      },
+      "xTournament": {
+        "title": "Miten pelataan?",
+        "Welcome": "Tervetuloa turnaukseen! Valmistaudu jännittäviin haasteisiin ja ansaitse upeita palkintoja.",
+        "Here’s how it works:": "Näin se toimii:",
+        "joinTheChallenge": {
+          "title": "Liity turnaukseen",
+          "text": "Kun turnaus julkaistaan, vahvista osallistumisesi klikkaamalla \"Liity\"-painiketta. Varmista, ettet jää paitsi!"
+        },
+        "taskProgress": {
+          "title": "Tehtävien eteneminen",
+          "text": "Kun turnaus alkaa, näet pistemittarin, joka seuraa pisteitäsi. Pelaa peliä ja suorita turnaukseen määritetyt tehtävät."
+        },
+        "fightForYourPrize": {
+          "title": "Taistele palkinnostasi",
+          "text": "Pidä kiirettä! Turnauksen palkintopotti jaetaan sijoitusten kesken, joten mitä enemmän pisteitä keräät, sitä paremmat mahdollisuudet sinulla on voittaa palkinto."
+        },
+        "challengeCompletion": {
+          "title": "Turnauksen päättyminen",
+          "text": "Kun turnaus on päättynyt ja sijoitukset on päätetty, saatat olla oikeutettu saamaan palkintosi. Jännittävää, eikö?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Liity turnaukseen, pelaa parhaasi ja pyri olemaan yksi voittajista. Onnea turnaukseesi!",
+        "Detailed rules": "Tarkemmat säännöt"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Tehtävän säännöt",
+        "stepInto": "Astu Spriben tehtävien maailmaan, jossa sinua odottavat jännittävät haasteet ja tehtävät. Suorita ne ajoissa ansaitaksesi palkintosi. Se on henkilökohtainen kilpailusi aikaa vastaan, ja tarjolla on houkuttelevia palkintoja. Liity nyt, suorita tehtäväsi ja lunasta palkintosi!",
+        "rules": {
+          "title": "Säännöt",
+          "point1": "Osallistuaksesi tehtävään klikkaa \"Liity\"-painiketta ja odota, että tehtävä alkaa.",
+          "point2": "Suorittaaksesi tehtävän täytä kaikki tehtävät ajoissa.",
+          "point3": "Suorita tehtävän tehtäviä varmistaen, että kaikki toiminnot ja panokset noudattavat tehtävän sääntöjä ja voimassa olevia aikarajoja.",
+          "point4": "Vain valitulla valuutalla tehdyt panokset lasketaan mukaan tehtävään.",
+          "point5": "Jos toiminto täyttää usean tehtävän vaatimukset, se edistää kaikkien näiden tehtävien suorittamista.",
+          "point6": "Voit käyttää ilmaispanoksia tavallisten panosten lisäksi osallistuessasi tehtäviin.",
+          "point7": "Jos operaattori peruuttaa tehtävän ennen sen valmistumista, sen katsotaan päättyneen peruutushetkellä, ja palkinnot myönnetään kaikille pelaajille, jotka ovat täyttäneet tehtävän ehdot.",
+          "point8": "Tehtävä voidaan keskeyttää teknisten ongelmien tai muiden ennalta arvaamattomien olosuhteiden vuoksi.",
+          "point9": "Keskeytyksen aikana eteneminen on pysäytetty, eikä toimintoja lasketa mukaan suorittamiseen.",
+          "point10": "Operaattori pidättää oikeuden peruuttaa tehtävä teknisten ongelmien tai muiden ennalta arvaamattomien olosuhteiden vuoksi.",
+          "point11": "Operaattori voi halutessaan jakaa osan tai kaikki palkinnot manuaalisesti operaattorin harkinnan mukaan ja alustan käyttöehtojen mukaisesti.",
+          "betTypes": {
+            "noneAllowed": "Et voi käyttää Bonurahaa tai ilmaispanoksia tavallisten panosten lisäksi osallistuessasi tehtäviin.",
+            "bonusMoneyAllowed": "Voit käyttää Bonurahaa tavallisten panosten lisäksi osallistuessasi tehtäviin.",
+            "bonusMoneyNotAllowed": "Bonurahaa ei voi käyttää tavallisten panosten lisäksi osallistuessasi tehtäviin.",
+            "freeBetsNotAllowed": "Ilmaispanoksia ei voi käyttää tavallisten panosten lisäksi osallistuessasi tehtäviin.",
+            "allAllowed": "Voit käyttää Bonurahaa ja ilmaispanoksia tavallisten panosten lisäksi osallistuessasi tehtäviin."
+          }
+        },
+        "tasks": {
+          "title": "Tehtävät",
+          "beforeYouBegin": "Ennen kuin aloitat, tutustu tehtävän vaatimuksiin:",
+          "WIN_MONEY_IN_TOTAL": "Suorittaaksesi tämän tehtävän pelaajan tulee saavuttaa yhteensä {{goal}} {{currency}} voittomaksuissa.",
+          "CATCH_MULTIPLIERS": "Suorittaaksesi tämän tehtävän sinun on saatava yhdellä kierroksella yksittäinen voitto, jonka kerroin on vähintään {{targetMinMultiplier}}x.",
+          "BET_IN_TOTAL": "Suorittaaksesi tämän tehtävän pelaajan tulee saavuttaa yhteensä {{goal}} {{currency}} panostettu summa.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Suorittaaksesi tämän tehtävän pelaajan tulee saavuttaa yhteensä {{goal}}x kaikkien voittavien kertoimiensa yhteenlasketusta summasta.",
+          "NET_PROFIT_IN_TOTAL": "Suorittaaksesi tämän tehtävän pelaajan tulee saavuttaa yhteensä {{goal}} {{currency}} nettovoittoa (kokonaisvoitto miinus kokonaispanos).",
+          "PLACE_BETS": "Suorittaaksesi tämän tehtävän pelaajan tulee asettaa yhteensä {{goal}} yksittäistä panosta.",
+          "The bet should be at least minBet currency.": "Panos on oltava vähintään {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Palkinnot",
+          "point1": "Lunastaaksesi palkinnon suorita tehtävä ennen sen päättymistä.",
+          "point2": "Kun olet suorittanut kaikki tehtävän tehtävät annetussa ajassa, voit lunastaa palkintosi klikkaamalla \"Lunasta palkintoni\" -painiketta.",
+          "point2-1": "Haasteen eteneminen päivittyy vain haasteen ollessa aktiivinen. Heti kun palkintopotti tyhjenee tai aika umpeutuu, eteneminen lakkaa päivittymästä.",
+          "point3": "Jos voitat palkinnon mutta et lunasta sitä, se lisätään tilillesi automaattisesti tehtävän päätyttyä.",
+          "point3-1": "Erikoispalkinnon vastaanottoaika voi vaihdella operaattorista riippuen. Ota yhteyttä kasinosi tarjoajaan saadaksesi lisätietoja.",
+          "point4": "Jos operaattori peruuttaa tehtävän ennen sen valmistumista, sen katsotaan päättyneen peruutushetkellä, ja palkinnot myönnetään kaikille pelaajille, jotka ovat täyttäneet tehtävän ehdot."
+        },
+        "pleaseNote": "Huomioi tehtävään osallistumiseen vaadittu minimipanoksen suuruus. Varmista, että panoksesi täyttää tai ylittää tämän rajan, jotta osallistumisesi hyväksytään."
+      },
+      "xTournament": {
+        "title": "Turnauksen säännöt",
+        "stepInto": "Astu Spriben turnausten maailmaan, jossa kohtaat jännittäviä haasteita ja tehtäviä. Kerää niin paljon pisteitä kuin voit ja hallitse tulostaulua. Se on kilpailu aikaa ja muita pelaajia vastaan, ja tarjolla on houkuttelevia palkintoja. Liity nyt ja näytä taitosi!",
+        "rules": {
+          "title": "Säännöt",
+          "point1": "Osallistuaksesi turnaukseen klikkaa \"Liity\"-painiketta ja odota, että haaste alkaa.",
+          "point2": "Voittaaksesi turnauksen kerää pisteitä suorittamalla tehtäviä ja nouse tulostaululla ansaitaksesi parhaan palkinnon.",
+          "point3": "Vain valitulla valuutalla tehdyt panokset lasketaan mukaan turnaukseen.",
+          "point4": "Voit käyttää ilmaispanoksia tavallisten panosten lisäksi osallistuessasi turnaukseen.",
+          "point5": "Turnaus voidaan keskeyttää teknisten ongelmien tai muiden ennalta arvaamattomien olosuhteiden vuoksi.",
+          "point6": "Keskeytyksen aikana eteneminen on pysäytetty, eikä toimintoja lasketa mukaan suorittamiseen.",
+          "point7": "Operaattori pidättää oikeuden peruuttaa turnauksen teknisten ongelmien tai muiden ennalta arvaamattomien olosuhteiden vuoksi.",
+          "point8": "Operaattori voi halutessaan jakaa osan tai kaikki palkinnot manuaalisesti operaattorin harkinnan mukaan ja alustan käyttöehtojen mukaisesti.",
+          "betTypes": {
+            "noneAllowed": "Et voi käyttää Bonurahaa tai ilmaispanoksia tavallisten panosten lisäksi osallistuessasi turnaukseen.",
+            "bonusMoneyAllowed": "Voit käyttää Bonurahaa tavallisten panosten lisäksi osallistuessasi turnaukseen.",
+            "bonusMoneyNotAllowed": "Bonurahaa ei voi käyttää tavallisten panosten lisäksi osallistuessasi turnaukseen.",
+            "freeBetsNotAllowed": "Ilmaispanoksia ei voi käyttää tavallisten panosten lisäksi osallistuessasi turnaukseen.",
+            "allAllowed": "Voit käyttää Bonurahaa ja ilmaispanoksia tavallisten panosten lisäksi osallistuessasi turnaukseen."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Pistekertoimen korotus",
+          "description": "Mitä suurempi panos, sitä suurempi korotus! Suuremmat panokset avaavat korkeammat pistekertoimet. Tarkista alla olevat panosvälit nähdäksesi nykyisen kertoimesi.",
+          "From": "Kohteesta",
+          "To": "–",
+          "Points Mult.": "Pistekrt.",
+          "Max Bet": "Enimmäispanos"
+        },
+        "tasks": {
+          "title": "Tehtävät",
+          "beforeYouBegin": "Ennen kuin aloitat, tutustu turnauksen vaatimuksiin:",
+          "WIN_MONEY_IN_TOTAL": "Voittaja on pelaaja, jolla on suurin kokonaisvoittosumma. Kotiutusten on oltava vähintään {{pointsConversionFactor}} {{currency}} = 1 piste.",
+          "BET_IN_TOTAL": "Voittaja on pelaaja, jolla on suurin panosten kokonaissumma. {{pointsConversionFactor}} {{currency}} = 1 piste.",
+          "PLACE_BETS": "Voittaja on pelaaja, joka asettaa eniten yksittäisiä panoksia yhteensä. {{pointsConversionFactor}} = 1 piste.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Voittaja on pelaaja, jolla on suurin yhteenlaskettu summa kaikista voittavista kertoimistaan. {{pointsConversionFactor}}x = 1 piste.",
+          "CATCH_HIGHEST_MULTIPLIER": "Voittaja on pelaaja, joka saa turnauksessa korkeimman yksittäisen kertoimen. {{pointsConversionFactor}}x = 1 piste.",
+          "NET_PROFIT_IN_TOTAL": "Voittaja on pelaaja, jolla on suurin kokonaisnettovoitto (kokonaisvoitto miinus kokonaispanos). {{pointsConversionFactor}} {{currency}} = 1 piste."
+        },
+        "prizes": {
+          "title": "Palkinnot",
+          "point1": "Lunastaaksesi palkinnon kilpaile turnauksessa sen päättymiseen asti.",
+          "point2": "Jokainen voittaja saa palkinnon lopullisen sijoituksensa mukaan.",
+          "point2-1": "Haasteen eteneminen päivittyy vain haasteen ollessa aktiivinen. Heti kun palkintopotti tyhjenee tai aika umpeutuu, eteneminen lakkaa päivittymästä.",
+          "point3": "Jos sijoitukseen liittyy palkinto, se lisätään tilillesi automaattisesti turnauksen päätyttyä.",
+          "point3-1": "Erikoispalkinnon vastaanottoaika voi vaihdella operaattorista riippuen. Ota yhteyttä kasinosi tarjoajaan saadaksesi lisätietoja.",
+          "point4": "Voit tarkastella osallistujaluetteloa Tulostaulu-ponnahdusikkunassa."
+        },
+        "pleaseNote": "Huomioi turnaukseen osallistumiseen vaadittu minimipanoksen suuruus. Varmista, että panoksesi täyttää tai ylittää tämän rajan, jotta osallistumisesi hyväksytään."
+      },
+      "shared": {
+        "point1": "Vain oikean rahan saldoilla tehdyt panokset lasketaan haasteen etenemiseen. Bonussaldoilla tehdyt panokset eivät kerrytä tätä haastetta."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Saa kerroin {{targetMinMultiplier}}x tai enemmän",
+      "WIN_MONEY_IN_TOTAL": "Voita yhteensä {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Panos yhteensä {{goal}} {{currency}}",
+      "PLACE_BETS": "Aseta yhteensä {{goal}} yksittäistä panosta",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Kerää yhteensä {{goal}}x kertoimissa",
+      "NET_PROFIT_IN_TOTAL": "Saavuta {{goal}} {{currency}} nettovoittoa",
+      "Min. bet": "Minimipanos – {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Kerää voitot",
+          "description": "Voittaja on pelaaja, jolla on suurin kokonaisvoittosumma. {{pointsConversionFactor}} {{currency}} = 1 piste."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Aseta panoksia",
+          "description": "Voittaja on pelaaja, jolla on suurin panosten kokonaismäärä. {{pointsConversionFactor}} {{currency}} = 1 piste."
+        },
+        "PLACE_BETS": {
+          "name": "Aseta yksittäisiä panoksia",
+          "description": "Voittaja on pelaaja, joka asettaa eniten yksittäisiä panoksia yhteensä. {{pointsConversionFactor}} = 1 piste."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Kerää kertoimia",
+          "description": "Voittaja on pelaaja, jolla on suurin yhteenlaskettu summa kaikista voittavista kertoimistaan. {{pointsConversionFactor}}x = 1 piste."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Saa korkein kerroin",
+          "description": "Voittaja on pelaaja, joka saa turnauksessa korkeimman yksittäisen kertoimen. {{pointsConversionFactor}}x = 1 piste."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Suurin nettovoitto",
+          "description": "Voittaja on pelaaja, jolla on suurin kokonaisnettovoitto (kokonaisvoitto miinus kokonaispanos). {{pointsConversionFactor}} {{currency}} = 1 piste."
+        },
+        "Min. bet": "Minimipanos – {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Tehtävä suoritettu:",
+        "Challenge completed. Take your prize!": "Tehtävä suoritettu. Lunasta palkintosi!",
+        "Prize has been paid. Congratulations!": "Palkinto on maksettu. Onnittelut!",
+        "Challenge ended: all prizes have been won": "Tehtävä päättyi: kaikki palkinnot on voitettu",
+        "Challenge has been paused": "Tehtävä on keskeytetty",
+        "Challenge has been resumed": "Tehtävä on jatkunut",
+        "You have been removed from the Challenge by the Administrator": "Ylläpitäjä on poistanut sinut tehtävästä",
+        "Challenge was canceled": "Tehtävä peruutettiin",
+        "Challenge is over! See you at the next challenge!": "Tehtävä on ohi! Nähdään seuraavassa haasteessa!",
+        "Challenge has started! Good luck!": "Tehtävä on alkanut! Onnea!"
+      },
+      "Tournament": {
+        "Task completed:": "Tehtävä suoritettu:",
+        "Challenge completed. Take your prize!": "Turnaus suoritettu. Lunasta palkintosi!",
+        "Prize has been paid. Congratulations!": "Palkinto on maksettu. Onnittelut!",
+        "Challenge ended: all prizes have been won": "Turnaus päättyi: kaikki palkinnot on voitettu",
+        "Challenge has been paused": "Turnaus on keskeytetty",
+        "Challenge has been resumed": "Turnaus on jatkunut",
+        "You have been removed from the Challenge by the Administrator": "Ylläpitäjä on poistanut sinut turnauksesta",
+        "Challenge was canceled": "Turnaus peruutettiin",
+        "Challenge is over! See you at the next challenge!": "Turnaus on ohi! Nähdään seuraavassa haasteessa!",
+        "Challenge has started! Good luck!": "Turnaus on alkanut! Onnea!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Paikalla:",
+    "Pinned Messages": "Kiinnitetyt viestit",
+    "New messages": "Uusia viestejä",
+    "Send Rain": "Lähetä sade",
+    "Your message...": "Viestisi...",
+    "Total amount": "Kokonaissumma",
+    "Total:": "Yhteensä:",
+    "Rain": "Sade",
+    "Quantity:": "Määrä:",
+    "Claim": "Lunasta",
+    "Claimed": "Lunastettu",
+    "Distributed": "Jaettu",
+    "Expired": "Vanhentunut",
+    "Tickets Giveaway": "Lippujen arvonta",
+    "Tickets": "Liput",
+    "Spam Filter...": "Roskapostisuodatin...",
+    "Search emoji..": "Hae emojia..",
+    "Number of players": "Pelaajien määrä",
+    "Amount per player": "Summa per pelaaja",
+    "This feature will give selected amount to random users in chat.": "Tämä ominaisuus antaa valitun summan satunnaisille käyttäjille keskustelussa.",
+    "chat-message": {
+      "Good job! 😮": "Hyvää työtä! 😮",
+      "Wow! 😮": "Vau! 😮",
+      "Awesome! 🌟": "Mahtavaa! 🌟",
+      "Cool! 😎": "Siistiä! 😎",
+      "That's huge! 🛩": "Nyt on valtava! 🛩",
+      "Congratulations 👏": "Onnittelut 👏",
+      "Best in this round with HUGE WIN! 👏": "Kierroksen paras ISOLLA VOITOLLA! 👏",
+      "chat-message-ban": {
+        "you": " Sinä",
+        "have been": " olet ollut",
+        "has been": " on ollut",
+        "banned-other": " kiellossa",
+        "banned-me": " kiellossa",
+        "from chat": " keskustelusta",
+        "from chat for": " keskustelusta",
+        "from chat until": " keskustelusta asti",
+        "from chat permanently": " keskustelusta pysyvästi",
+        "day": " p",
+        "hour": " t",
+        "min": " min",
+        "sec": " s",
+        "reason": ". Syy: ",
+        "Reason:": "Syy:",
+        "strong language": "Voimakas kielenkäyttö",
+        "spam": "Roskapostitus",
+        "players": " pelaajat"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Keskustelun käyttöoikeus on rajoitettu pelaajilta, joiden saldo on alle {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Keskustelun käyttö on rajoitettu pelaajille, joiden panostussumma viimeisten {{duration}} päivän aikana on alle {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Keskustelun käyttö on rajoitettu pelaajille, joiden tili on ollut aktiivinen alle {{duration}} päivän ajan.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Keskustelun sääntöjä rikkova viesti estetty. Seuraavat rikkomukset voivat aiheuttaa kieltoa.",
+        "You have been banned from chat. Reason: {reason}.": "Sinut on estetty keskustelusta. Syy: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Sinut on estetty keskustelusta {{date}} asti. Syy: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Roskapostisuodatin...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Suosikit",
+          "people": "Ihmiset",
+          "nature": "Luonto",
+          "objects": "Esineet",
+          "places": "Paikat",
+          "symbols": "Symbolit"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Muodostetaan yhteyttä keskusteluun",
+      "Chat has been disconnected.": "Yhteys keskusteluun katkennut.",
+      "Under maintenance": "Huollossa"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "KESKUSTELUN SÄÄNNÖT",
+        "point1": "Älä lähetä roskaviestejä tai käytä liikaa isoja kirjaimia keskustellessa.",
+        "point2": "Kunnioita muita; älä kiusaa muita pelaajia tai ole loukkaava.",
+        "point3": "Älä jaa henkilötietoja itsestäsi tai muista pelaajista.",
+        "point4": "Älä kerjää tai pyydä lainaa, sateita tai tippejä.",
+        "point5": "Vältä käytöstä, jota voidaan pitää mahdollisena huijaamisena.",
+        "point6": "Älä osallistu minkäänlaiseen mainontaan, kaupankäyntiin, myyntiin, ostamiseen tai palvelujen tarjoamiseen.",
+        "point7": "Keskustelun käyttöoikeus on rajoitettu pelaajilta, joiden saldo on alle {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Keskustelun käyttöoikeus on rajoitettu pelaajilta, joiden kierrätyssumma viimeisten {{minWagerPeriodInDays}} päivän aikana on alle {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Keskustelun käyttö on rajoitettu pelaajille, joiden tili on ollut aktiivinen alle {{minLifetimePeriodInDays}} päivän ajan."
+      }
+    }
+  }
+}

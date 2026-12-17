@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "HET WEGGEVLIEG!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Outowed",
+        "auto cashout": "Outokontantuit",
+        "Auto Play": "Outospeel"
+      },
+      "auto-play": {
+        "Auto play options": "Outospeelopsies",
+        "Number of Rounds:": "Aantal rondes:",
+        "Stop if cash decreases by": "Stop as kontant verminder teen",
+        "Stop if cash increases by": "Stop as kontant vermeerder teen",
+        "Stop if single win exceeds": "Stop as ’n enkele wen oorskry",
+        "Reset": "Stel terug",
+        "Start": "Begin",
+        "Bet amount": "Inzetbedrag",
+        "Autoplay total amount:": "Outospeel totale bedrag:",
+        "Start Auto": "Begin outo"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Totaal verwed",
+      "Previous": "Vorige",
+      "Round Result": "Ronderesultaat",
+      "Bet": "Wed",
+      "Bets": "Weddenskappe",
+      "Top": "Top",
+      "Total win": "Totale wen",
+      "date": "Datum",
+      "Player": "Speler",
+      "fairness": "Billikheid",
+      "Win": "Wen",
+      "Result": "Resultaat",
+      "Round max.": "Rondemaks.",
+      "top": {
+        "Date & Time": "Datum en tyd",
+        "X": "X",
+        "Win": "Wen",
+        "Rounds": "Rondes",
+        "Day": "Dag",
+        "Month": "Maand",
+        "Year": "Jaar"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Reëls",
+      "New messages": "Nuwe boodskappe",
+      "Total:": "Totaal:",
+      "Rain": "Reën",
+      "Claim": "Eis",
+      "Claimed": "Gedeclareer",
+      "Expired": "Verval",
+      "Number of players": "Aantal spelers",
+      "Amount per player": "Hoeveelheid per speler",
+      "chat-message": {
+        "Good job! 😮": "Mooi so! 😮",
+        "Wow! 😮": "Sjoe! 😮",
+        "Awesome! 🌟": "Verbasend! 🌟",
+        "Cool! 😎": "Koel! 😎",
+        "That's huge! 🛩": "Dis enorm! 🛩",
+        "Congratulations 👏": "Veels geluk 👏",
+        "Best in this round with HUGE WIN! 👏": "Beste in die ronde met YSLIKE WINS! 👏",
+        " made a rain! 🌧😊": " het dit laat reën! 🌧😊",
+        "Free bets for everyone! 😊": "Almal kan gratis wed! 😊",
+        "chat-message-ban": {
+          "you": " Jy",
+          "have been": " is",
+          "has been": " is",
+          "banned-other": " verban",
+          "banned-me": " uit die klets vir",
+          "from chat for": " van die klets vir",
+          "day": " d",
+          "hour": " h",
+          "min": " m.",
+          "sec": " s.",
+          "reason": "Rede: ",
+          "strong language": "Vuil taal",
+          "spam": "Strooipos"
+        }
+      },
+      "chat-input": {
+        "please wait": "Strooiposfilter...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Soek emoji...",
+            "favorites": "Gunstelinge",
+            "people": "Mense",
+            "nature": "Natuur",
+            "objects": "Voorwerpe",
+            "places": "Plekke",
+            "symbols": "Simbole"
+          },
+          "chat-input-tool-rain": {
+            "description": "Hierdie kenmerk sal gekose hoeveelheid aan lukrake gebruikers in ’n klets gee.",
+            "amount per player": "Hoeveelheid per speler,",
+            "number of players": "Aantal spelers"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Erken",
+    "animation": "Animasie",
+    "archive": "Argief",
+    "auto": "Outo",
+    "avatar": "Avatar",
+    "back": "Terug",
+    "bet": "Wed",
+    "cancel": "Kanselleer",
+    "cash_out": "Kontant",
+    "cashed_out": "Uitbetaal",
+    "Challenge Tickets": "Uitdaging Kaartjies",
+    "change": "Verander",
+    "CHANGE": "VERANDER",
+    "claim": "Eis",
+    "CLAIM": "EIS",
+    "close": "Naby",
+    "Game Room: Room #": "Speletjiekamer: Kamer #{{value}}",
+    "Room #": "Kamer #{{value}}",
+    "multiplier": "Vermenigvuldiger",
+    "continue": "Gaan voort",
+    "emoji": "Emoji",
+    "End balance": "Eindsaldo",
+    "free_bets": "Wed gratis",
+    "game_limits": "Speletjieperke",
+    "game_rules": "Speletjiereëls",
+    "home": "Tuis",
+    "how_to_play": "Hoe speel ek",
+    "load_more": "Laai meer",
+    "music": "Musiek",
+    "my_bet_history": "My wedgeskiedenis",
+    "notification": "Kennisgewing",
+    "Other_Settings": "Ander Instellings",
+    "provably_fair_settings": "Provably fair-instellings",
+    "rain": "Reën",
+    "random": "Lukraak",
+    "reply": "Antwoord",
+    "round": "Ronde",
+    "round_history": "Rondegeskiedenis",
+    "save": "Stoor",
+    "Settings": "Instellings",
+    "sound": "Klank",
+    "Start_balance": "Beginsaldo",
+    "stop": "Stop",
+    "thank_you_for_playing": "Dankie dat jy speel",
+    "This_functionality_is_disabled": "Hierdie funksie werk nie meer nie",
+    "total": "Totaal",
+    "WAITING_FOR_NEXT_ROUND": "WAG VIR VOLGENDE RONDE",
+    "waiting_for_next_round": "Wag vir volgende ronde",
+    "watch": "Kyk",
+    "what_is_provably_fair": "Wat is Provably Fair",
+    "win": "Wen",
+    "Connection...": "Verbinding...",
+    "modals": {
+      "free-bets-management": {
+        "title": "BESTUUR VAN WED GRATIS",
+        "play with cash": "Speel met kontant",
+        "active free bets": "WED AKTIEF GRATIS",
+        "quantity": "Hoeveel",
+        "granted": "Gegun:",
+        "min cashout coefficient": "Min. kontantuitbetaler:",
+        "expires": "Verval:",
+        "no active free bets": "Nog niemand wed aktief gratis nie!",
+        "nothing yet": "Nog niks nie"
+      },
+      "fairness": {
+        "server seed": "Bediener gekeur:",
+        "server tip": "Deur ons geskep",
+        "client seed": "Kliënt gekeur:",
+        "client tip": "Geskep deur spelers",
+        "player": "Speler N{{value}}:",
+        "seed": "Gekeur:",
+        "not enough": "Nie genoeg spelers nie",
+        "hash": "Gekombineerde SHA512 hutsmerk:",
+        "hash tip": "Gekeurdes bo gekombineer en omgeskakel in SHA512 huts. Dit is jou potjie se uitslag",
+        "hex": "Seshoek:",
+        "decimal": "Desimaal:",
+        "result": "Resultaat:",
+        "help": "Vir aanwysings sien"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Hierdie speletjie gebruik Provably Fair-tegnologie om uitslag van wedstryd te bepaal. Die nutsding stel jou in staat om jou keuring te verander en billikheid van die wedstryd na te gaan."
+        },
+        "seed-change": {
+          "change seed": "VERANDER KEURING",
+          "enter new seed": "Voer nuwe keuring in:"
+        },
+        "alert": "Jy kan nie keuring verander terwyl jy aktief wed nie",
+        "client-part": {
+          "title": "Kliënt (jou) gekeur:",
+          "text": "Ronderesultaat word bepaal deur ’n kombinasie van bedienerkeurings en die eerste 3 weddenskappe van die ronde.",
+          "random": "Ewekansig op elke nuwe speletjie",
+          "current": "Tans:",
+          "manual": "Voer in met hand"
+        },
+        "server seed": "Bediener gekeur SHA256:",
+        "bottom": "Jy kan billikheid van elke wed in wedgeskiedenis nagaan"
+      },
+      "game-avatar": {
+        "title": "VERANDER AVATAR"
+      },
+      "Change Room": {
+        "title": "VERANDER KAMER",
+        "text": "Verandering van die kamer sal die speletjie herbegin. Wil jy voortgaan?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator is ’n nuwe geslag van iGaming-vermaak. Jy kan baie kere meer wen, in sekondes! Aviator is gebou op ’n provably fair stelsel, wat tans die enigste ware waarborg van eerlikheid in die dobbelbedryf is.",
+          "main-text-neutral": "Hierdie speletjie is ’n nuwe geslag van iGaming-vermaak. Jy kan baie kere meer wen, in sekondes! Die speletjie is gebou op ’n provably fair stelsel, wat tans die enigste ware waarborg van eerlikheid in die dobbelbedryf is.",
+          "link": "Kom meer te wete oor provably fair-stelsel",
+          "steps": {
+            "title": "Jy kan so maklik soos 1-2-3 Aviator speel:",
+            "title-neutral": "Die speletjie is so maklik om te speel soos 1-2-3:",
+            "first-step": " voor opstyging",
+            "second-step": " terwyl jou Gelukkige Vliegtuig opstyg en jou winste meer word.",
+            "third-step": "voordat die vliegtuig verdwyn en X maal meer wen!",
+            "text": "Maar onthou: As jy nie tyd het om uit te betaal voordat die Gelukkige Vliegtuig wegvlieg nie, sal jou weddenskap verlore wees. Aviator is pure opwinding! Waag en wen. Dis alles in jou hande!",
+            "text-neutral": "Maar onthou: As jy nie tyd het vir uitbetaal voordat die Gelukkige Vliegtuig wegvlieg nie, sal jou weddenskap verlore wees. Die speletjie is pure opwinding! Waag en wen. Dis als jou besluit!"
+          },
+          "details": {
+            "title": "Nader besonderhede",
+            "point1": "Die wenveelvuldiger begin by 1X en groei meer en meer terwyl die Gelukkige Vliegtuig opstyg.",
+            "point2": "Jou winste word bereken volgens die vermenigvuldiger waarteen jy ’n kontantuitbetaling gedoen het, vermenigvuldig met jou weddenskap.",
+            "point3": "Voor die begin van elke ronde skep ons provably fair lukrake nommerskepper die faktor waarteen die Lucky Plane sal wegvlieg. Jy kan die eerlikheid van hierdie skepping nagaan deur te klik op die {{icon}}-ikoon in die Top-oortjie.",
+            "multiplierFormula": "Die vermenigvuldiger se toenamespoed wissel en kan bepaal word met die volgende formule: vermenigvuldiger = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "SPELETJIEFUNKSIES",
+            "bet-cashout": {
+              "title": "Wed en kontant uit",
+              "point1": "Kies ’n bedrag en druk die \"Wed\"-knoppie om te wed.",
+              "point2": "Jy kan ook twee keer op ’n slag wed deur ’n tweede wedpaneel by te voeg. Om ’n tweede wedpaneel by te voeg, druk die plusikoon, wat regs bo in die hoek van die eerste wedpaneel geleë is.",
+              "point3": "Druk die \"Kontant uit\"-knoppie om jou winste te laat uitbetaal. Jou wins is jou weddenskap maal die Kontantuitverveeldiger.",
+              "point4": "Jy verloor as jy nie laat uitbetaal voordat die vliegtuig wegvlieg nie.",
+              "point4-example-1": "Byvoorbeeld:",
+              "point4-example-2": "As die vliegtuig neerstort met 'n vermenigvuldiger van 1.25x, beteken dit die vermenigvuldiger het 1.24x bereik en toe neergestort.",
+              "point4-example-3": "1.25x word as die ongelukvermenigvuldiger beskou. As jy outomatiese uitbetaling op 1.25x stel, sal jou weddenskap verloor omdat die vliegtuig net voor die punt van die outomatiese uitbetaling neergestort het.",
+              "point4-example-4": "Maak altyd seker dat jy uitbetaal voor die ongelukvermenigvuldiger om jou wenne te beveilig!",
+              "point5": "Jy kan die weddenskap kanselleer deur die \"Kanselleer\"-knoppie te druk as die ronde nog nie begin het nie.",
+              "point6": "Pas die wedgrootte aan deur die \"+\"- en \"-\" te druk. Anders kan jy die wedgrootte kies deur die vooraf gestelde waardes te gebruik of ’n waarde met die hand in te voer."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Outospeel en outo-uitbetaal",
+              "point1": "Outo-uitbetaal word geaktiveer van die \"Outo\"-oortjie op die Wedpaneel deur die \"Outospeel\"-knoppie te druk.",
+              "point2": "In die Outospeelpaneel stop die opsie “Stop as kontant afneem met\" spel as die saldo met die gekose bedrag afneem.",
+              "point3": "In die Outospeelpaneel stop die opsie “Stop as kontant toeneem met\" spel as die saldo met die gekose bedrag vermeerder.",
+              "point4": "In die Outospeelpaneel stop die opsie “Stop as enkele wins meer is as\" spel as ’n enkele wenslag die gekose bedrag oorskry.",
+              "point5": "Outokontantuit is beskikbaar van die \"Outo\"-oortjie op die Wed-paneel. Ná aktivering sal jou weddenskap outomaties uitbetaal word wanneer dit die vermenigvuldiger ingevoer bereik.",
+              "point6": "Outospeel word geaktiveer van die “Outo”-oortjie in die Wedpaneel, deur die “Outowed” -kassie te merk. Ná aktivering sal die weddenskappe outomaties geplaas word, maar vir Kontantuit moet jy die “Kontantuit”-knoppie in elke ronde druk. As jy wil hê die wed moet outomaties uitbetaal, gebruik jy die “Outokontantuit”-opsie.",
+              "point5-detailed": "Outokontantuit is beskikbaar van die \"Outo\"-oortjie op die Wedpaneel. Ná aktivering sal jou wed outomaties uitbetaal word wanneer dit die vermenigvuldiger ingevoer bereik. As die vliegtuig opstyg presies wanneer die vermenigvuldiger by die een pas wat jy gekies het vir outomatiese uitbetaling word die ronde as ’n verlies beskou. As die outomatierse kontantveelvuldiger op 1.5x gestel word en op dieselfde oomblik styg die vliegtuig op, is die ronder verlore.",
+              "point7": "Voordat jy Outospeel begin, kies jy die grootte wed waarmee jy wil speel. Hoe jy dit doen, word beskryf in die Wed en kontantuit-afdeling.",
+              "point8": "Wanneer jy Outospeel opstel, kies jy die aantal rondes uit die voorsiende opsies, en een of meer om omstandighede te stop soos \"Stop as saldo verminder met\", \"Stop as saldo vermeerder met\", \"Stop as enkele wins meer is as\".",
+              "point9": "Jy kan Outospeel stop deur die Stop-knoppie te druk.",
+              "point10": "Wanneer jy Outospeel opstel, kies die aantal rondtes uit die beskikbare opsies waarna Outospeel outomaties sal stop.",
+              "point11": "Jy kan ook die inzetbedrag verander, wat outomaties geplaas sal word vir die gekose aantal rondtes. "
+            },
+            "live-bets-statistics": {
+              "title": "Direkte wed en syfers",
+              "point1": "Links op die speletjieskerm (of onder die Wedpaneel op mobiel) is die Direkte wed-paneel geleë. Hier kan jy al die weddenskappe sien wat in die huidige ronde verwed word.",
+              "point2": "Deel ronde resultate deur op die {{icon}} te klik en in die klets te plak.",
+              "point3": "In die \"Top\"-paneel is statistieke geleë. Jy kan snuffel deur jou winste volgens bedrag of Kontantuitveelvuldiger en die grootste rondevermenigvuldigers sien."
+            },
+            "in-game-chat": {
+              "title": "Inspeletjieklets",
+              "point1": "Op die regterkantste deel van die speletjieskerm (of nadat jy die Kletsikoon gedruk het, regs bo in die hoek van die selfoonskerm), is die Kletspaneel geleë. In Klets kan jy met ander spelers kommunikeer. Inligting oor yslike winste word outomaties in die Klets geplaas."
+            },
+            "free-bets": {
+              "point1": "Jy kan die status van Wed Gratis nagaan van die Speletjiekieslys > Wed gratis. Die bediener laat spelers gratis wed of die Reënkenmerk."
+            },
+            "rain-feature": {
+              "title": "Reënkenmerk",
+              "point1": "Die operateur kan gratis weddenskappe in die klets laat val deur die Reën-kenmerk. Om hierdie gratis weddenskappe op te eis druk jy net die \"Eis op\"-knoppie wanneer dit in die klets verskyn.",
+              "point2": "Spelers kan gratis weddenskappe vir ander laat val deur die \"Reën\"-paneel te gebruik. Om gratis weddenskappe te deel druk die \"Reën\"-knoppie onderaan die klets. Ander spelers kan dit gryp deur die \"Eis op\"-knoppie te druk."
+            },
+            "randomization": {
+              "title": "Randomisering",
+              "point1": "Die veelvuldiger vir elke ronde word geskep deur ’n “Provably fair”-algoritme en is volkome deursigtig en 100% billik. ",
+              "point2": "Jy kan die Provably Fair-instellings nagaan en wysig vanaf die Speletjie-kieslys > Provably Fair-instellings.",
+              "point3": "Jy kan die billikheid van elke ronde nagaan deur op die {{icon}} ikoon te druk, teenoor die resultate in die “My Bets” of binne die “Top” tab."
+            },
+            "minimum_bet_value": {
+              "title": "Minimum weddenskapwaarde",
+              "point1": "Die minimum weddenskapwaarde vir hierdie speletjie is {{minBankValue}} {{currency}} (minimum weddenskap maal 1,01)."
+            },
+            "return-to-player": {
+              "title": "Keer terug na speler",
+              "point1": "Die algehele teoretiese opbrengs aan die speler is {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Speletjiekieslys",
+              "point1": "Kry toegang tot die speletjiekieslys deur die kieslysknoppie in die hoek regs bo van die skerm te tik.",
+              "point2": "Wissel die \"Klank\"-skakelaar om speletjieklanke aan of af te skakel.",
+              "point3": "Wissel die \"Musiek\"-skakelaar om die agtergrondmusiek aan of af te skakel.",
+              "point4": "Wissel die \"Animasie\"-skakelaar om die vliegtuiganimasie aan of af te skakel.",
+              "point5": "Druk die \"Limiete\"-knoppie om die perke vir minimum en maksimum weddenskappe te sien, asook die maksimum wenlimiet.",
+              "point6": "Druk die \"Ek wed geskiedenis\"-knoppie om die geskiedenis van jou weddenskappe te sien",
+              "point7": "Maak \"Speletjiereëls\" oop om besonderhede van die speletjie se reëls te lees"
+            },
+            "multi-rooms": {
+              "title": "Multikamers",
+              "point1": "Aan die begin van elke speletjiesessie word spelers lukraak aan een van die beskikbare kamers toegewys en bly in daardie kamer totdat die sessie eindig. Die speler kan die speletjiekamer verander deur een van die beskikbare opsies in die \"Speletjiekamer\"-afdeling van die speletjiekieslys te kies.",
+              "point2": "Elke kamer genereer ronde resultate onafhanklik deur unieke Bediener- en Spelers Seed-instellings te gebruik om Provably Fair-resultate te waarborg."
+            },
+            "other": {
+              "title": "Ander",
+              "point1": "As die internetverbinding onderbreek word terwyl die wed aktief is, sal die speletjie outokontantuit met die huidige veelvuldiger. Die totale wins sal by jou saldo gevoeg word.",
+              "point1Version2": "As die internetverbinding onderbreek word terwyl die weddenskap aktief is, sal die weddenskap verloor word, tensy die kontantuitbetaling of die maksimum wenbedrag bereik is.",
+              "point2": "As die speletjiehardeware/sagteware wanfunksioneer, sal alle geraakte speletjieweddenskappe en uitbetalings nietig verklaar word en alle geraakte weddensklappe word terugbetaal.",
+              "unfinished game": "Onvoltooide speletjie sal outomaties kontantuit.",
+              "max_win": "Speletjie sal outomaties uitbetaal as jou winste {{maxWin}} {{currency}} of meer bereik.",
+              "inactivityTime": "As spelers langer as {{min}} minute onaktief bly, sal die speletjie outomaties die onaktiewe speler se sessie afsluit."
+            },
+            "version": "Weergawe"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100% BILLIKE SPELETJIE",
+        "top text": "\"Aviator\" is gebaseer op kriptografiese tegnologie genaamd \"Provably Fair\". Hierdie tegnologie waarborg 100% billikheid van die speletjie-uitslag. Met hierdie tegnologie is dit onmoontlik vir enige derde party om in die speletjieproses in te meng.",
+        "top text-neutral": "Hierdie speletjie is gebaseer op kriptografiese tegnologie genaamd \"Provably Fair\". Hierdie tegnologie waarborg 100% billikheid van die speletjie-uitslag. Met hierdie tegnologie is dit onmoontlik vir enige derde party om in die speletjieproses in te meng.",
+        "How does it work": "Hoe werk dit",
+        "Simple": "Kitsverduideliking:",
+        "text1": "Uitslag van elke ronde (speletjie se \"vlieg weg\"-veelvuldiger) word nie op ons bedieners geskep nie. Dit word geskep met behulp van rondedeelnemers en is volkome deursigtig. Daarom is dit onmoontlik dat enigiemand speletjie-uitset manipuleer. Boonop kan enigeen die speletjie se billikheid nagaan en bevestig",
+        "more": "Nader inligting:",
+        "text2-1": "Ronderesultaat word geskep deur vier onafhanklike deelnemers van die ronde: bedrywer van speletjie en die eerste 3 wedders van die ronde. Bedrywer skep bedienerkeurings (lukrake 16 simbole). Hutsweergawe van hierdie bedienerkeuring is publiek beskikbaar voor ronde begin",
+        "text2-2": "(In die gebruikerskieslys, kies \"Provably Fair Settings\" en dan \"Next server seed SHA256\")",
+        "text2-3": "Kliëntkeuring word aan die kant van elke speler geskep. Wanneer ronde begin, neem die eerste 3 wedders deel aan die skepping van ronderesultaat. ",
+        "text2-4": "Wanneer ronde begin, versoen speletjie bedienerkeurings met eerste drie kliëntkeurings. UIt versoende simbole word SHA512 huts geskep, en van daar – ronderesultaat.",
+        "video title": "Hoe om na te gaan",
+        "stats-1": "Jy kan die billikheid van elke ronde in speletjiegeskiedenis nagaan deur op groen ikoon te klik.",
+        "stats-2": "In oop venster sal jy bedienerkeuring, 3 paar spelerkeurings, versoende huts en ronderesultaat sien.",
+        "settings-1": "Die gehashte weergawe van die volgende rondtes se bedienersaad is publiek beskikbaar in die instellingsvenster (In die gebruikerskieslys, kies \"Provably Fair Settings\" en dan \"Next server seed SHA256\").",
+        "settings-2": "Jy kan ook jou kliëntkeuring hier verander.",
+        "settings-3": "As jy wil deelneem aan die skepping van die volgende ronderesultaat, maak seker dat jy onder die eerste 3 spelers is wat in daardie ronde wed."
+      },
+      "quick-help": {
+        "step1": "Wed een of twee keer terselfdertyd en wag dat die ronde begin.",
+        "step2": "Kyk na die gelukkige vliegtuig. Jou wed word word gemaal met ’n faktor van die gelukkige vliegtuig.",
+        "step3": "Kontantuit voor die vliegtuig wegvlieg en geld is joune!",
+        "details": "reëlsdetail"
+      },
+      "game-limits": {
+        "min-bet": "Minimum wed",
+        "max-bet": "Maksimum wed",
+        "max-win-one-bet": "Maksimum wins vir een wed",
+        "Maximum Multiplier, X:": "Maksimum veelvuldiger, X:"
+      },
+      "other_settings": {
+        "title": "ANDER INSTELLINGS",
+        "Hide_My_Activity": "Verberg my aktiwiteit",
+        "Hide_Live_Bets_and_Statistics": "Verberg direkte wed en syfers"
+      },
+      "notification": {
+        "account_history": "Rekening tot dusver",
+        "alderney_message": "Hierdie speletjie word getoets deur ’n gesertifiseerde laboratorium, gelisensieer deur UKGC, MGA en ander owerhede.\nSpeletjie word nie gereguleer of gemoniteer deur die Alderney Gambling Control Commission nie, en AGCC word nie verplig om op klagtes te antwoord nie."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Probeer om te verbind...",
+        "slow connection": "Stadige verbinding"
+      },
+      "disconnect-message": {
+        "text": "Jy is ontkoppel. Gaan verbinding na en herlaai jou blaaier, of gaan terug na aankombladsy",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Vir jou streek kan die speletjie net gespeel word met {{allowedCurrencies}} geldeenhede",
+        "Sorry, the game is not available in your region": "Jammer, die spel is nie beskikbaar in jou streek nie.",
+        "Session ended. The game was opened in another browser window.": "Sessie beëindig. Die speletjie is in ’n ander blaaiervenster oopgemaak."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Optrede geweier deur verdagte aktiwiteit",
+          "New seed not saved!": "Nuwe keuring nie gestoor nie!",
+          "New seed saved!": "Nuwe keuring gestoor!",
+          "This bet has already been added": "Hierdie wed is reeds geplaas",
+          "Not enough balance": "Saldo te min",
+          "Bad request": "Swak versoek",
+          "Bet exists": "Wed bestaan",
+          "Free bet is not ready to cash out": "Gratis wed is nie gereed vir kontantuit nie",
+          "Bet is already cashed out": "Wed is reeds kontantuit",
+          "Free bet is not found": "Gratis wed nie gevind nie",
+          "No free bets left": "Gratis wed opgebruik",
+          "Stage time out": "Verhoogtyd verby",
+          "Something went wrong": "Iets is fout",
+          "You have cashed out!": "Jy het kontantuit!",
+          "Bet {{betId}} has been cashed out!": "Weddenskap {{betId}} is uitbetaal!",
+          "Low balance": "Lae saldo",
+          "chat-low-balance": "Om klets te gebruik, moet jou saldo nie 0 wees nie",
+          "Free bet has expired": "Gratis weddenskap het verval",
+          "No free bets remaining": "Geen gratis weddenskappe oor nie",
+          "Rain can't be claimed": "Reën kan nie geëis word nie",
+          "Rain place not found": "Reënplek nie gevind nie",
+          "Anti spam delay time has not expired": "Straftyd oor strooipos het nie verval nie",
+          "copied": "Gekopieer!",
+          "copied-for-chat": "Gekopieer vir klets!",
+          "rain-has-been-dropped": "🌧Reën het geval. Kry jou deel gou! →",
+          "Please, set number of rounds": "Stel asseblief aantal rondes",
+          "Can't set 0.00 as stop point": "Kan nie 0.00 as stoppunt stel nie",
+          "Please, specify decrease or exceed stop point": "Stel asseblief verminder of vermeerder stoppunt",
+          "Loss limit has been reached": "Verlieslimiet is bereik",
+          "Daily loss limit has been reached": "Daaglikse verlieslimiet is bereik",
+          "Weekly loss limit has been reached": "Weeklikse verlieslimiet is bereik",
+          "Monthly loss limit has been reached": "Maandelikse verlieslimiet is bereik",
+          "Yearly loss limit has been reached": "Jaarlikse verlieslimiet is bereik",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Min. wed in die laaste {{duration}} min. moet {{amount}} {{currency}} wees",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Saldo te min. Min. saldo {{minBalance}}{{currency}}",
+          "Your freebet was canceled by the administrator": "Die admin het jou gratis wed gekanselleer.",
+          "Your freebet was claimed by the administrator": "Die admin het jou gratis wed opgeëis.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Jy was ’n tyd lank onaktief. Plaas 'n wed om ontkoppeling te vermy.",
+          "You can claim up to {amount} freebets within the promo": "Jy kan tot {{amount}} gratisweddenskappe binne die promo eis",
+          "You can claim up to {amount} freebets within {duration} days": "Jy kan tot {{amount}} gratisweddenskappe binne {{duration}} dae eis",
+          "You can claim up to {amount} freebets within {duration} hours": "Jy kan tot {{amount}} gratisweddenskappe binne {{duration}} uur eis",
+          "You can claim up to {amount} freebets within {duration} minutes": "Jy kan tot {{amount}} gratisweddenskappe binne {{duration}} minute eis",
+          "You already have a ticket for this challenge": "Jy het reeds 'n kaart vir hierdie uitdaging",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Laaste kans om te wed. Jou sessie sal weens onaktiwiteit afgesluit word.",
+          "You've got a Free Bet!": "Jy het ’n gratis wed!",
+          "You have reached the Maximum Win amount!": "Jy het die maksimum wenbedrag bereik!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Om die gratis wed jou minimum weddenskap van die laaste {{duration}} minute op te eis, moet dit ten minste {{amount}} {{currency}} wees.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Om die gratis wed op te eis, moet jou minimum saldo ten minste {{amount}} {{currency}} wees.",
+          "Message blocked due to prohibited content or spam detection.": "Boodskap geblokkeer weens verbode inhoud of strooiposbespeuring.",
+          "The selected room is unavailable. You have been connected to another room.": "Die gekose kamer is nie beskikbaar nie. Jy is aan ’n ander kamer gekoppel.",
+          "Too many requests": "Te veel versoeke",
+          "Round details are not available for this round": "Rondebesonderhede is nie vir hierdie ronde beskikbaar nie"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Gratis wed beskikbaar:",
+        "All free bets spent!": "Alle gratis weddenskappe op!",
+        "Minimum cashout multiplier:": "Min. kontantuit:",
+        "Manage": "Bestuur"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Jan",
+        "Feb": "Feb",
+        "Mar": "Mar",
+        "Apr": "Apr",
+        "May": "Mei",
+        "Jun": "Jun",
+        "Jul": "Jul",
+        "Aug": "Aug",
+        "Sep": "Sep",
+        "Oct": "Okt",
+        "Nov": "Nov",
+        "Dec": "Des"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Weddenskap {{betId}}",
+    "Cash Out": "Betaal uit"
+  },
+  "challenges": {
+    "Active": "Aktief",
+    "Archive": "Argief",
+    "Guaranteed": "Gewaarborg",
+    "How to play": "Hoe speel ek?",
+    "Tasks": "Take",
+    "Tickets": "Kaartjies",
+    "Start:": "Begin:",
+    "End:": "Einde:",
+    "Players": "Spelers",
+    "Scored": "Aangeteken",
+    "By joining the event, you are agreeing to the:": "Deur by die geleentheid aan te sluit, stem jy in tot die:",
+    "Leaderboard": "Ranglys",
+    "No players yet :(": "Nog geen spelers nie :(",
+    "You can be one of the first!": "Jy kan een van die eerstes wees!",
+    "Total Players": "Totale spelers",
+    "Total Prizes": "Totale pryse",
+    "Detailed rules": "Gedetailleerde reëls",
+    "Other Information": "Ander inligting",
+    "Min. Bet:": "Min. weddenskap:",
+    "Prizes": "Pryse",
+    "Left": "Oor",
+    "Points scored": "Punte aangeteken",
+    "About Points": "Oor punte",
+    "Points Mult.": "Punte-vermenigv.",
+    "Yes": "Ja",
+    "Position": "Posisie",
+    "Place": "Plek",
+    "Prize pool": "Pryspot",
+    "Show all": "Wys alles",
+    "No Active Tickets. Yet!": "Nog geen aktiewe kaartjies nie!",
+    "No Archive Tickets. Yet!": "Nog geen argiefkaartjies nie!",
+    "Joining the Challenge requires Ticket": "Om by die uitdaging aan te sluit, word ’n kaartjie vereis",
+    "CASH PRIZE": "KONTANTPRYS",
+    "Cash Prize": "Kontantprys",
+    "Tournament": "Toernooi",
+    "Mission": "Missie",
+    "action": {
+      "Back to top": "Terug na bo",
+      "Take my Prize": "Neem my prys",
+      "Join": "Sluit aan"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Jou het suksesvol by die Mission aangesluit. Wag dat dit begin.",
+        "You've already claimed your prize! See you at the next challenge": "Jy het reeds jou prys opgeëis! Sien jou by die volgende uitdaging 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Oeps! Die Mission is onderbreek. Dit sal binnekort hervat word 😕",
+        "xMission is over! See you at the next challenge": "Mission is verby! Sien jou by die volgende uitdaging 😊",
+        "xMission is over! Try harder next time!": "Mission is verby! 😕\nProbeer volgende keer beter!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Jou weddenskap is onder die {{amount}} {{currency}}-minimum vir die Mission! Vordering is onderbreek."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Jy het suksesvol by die Tournament aangesluit. Wag dat dit begin.",
+        "You've already claimed your prize! See you at the next challenge": "Jy het reeds jou prys opgeëis! Sien jou by die volgende uitdaging 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Oeps! Die Tournament is onderbreek. Dit sal binnekort hervat word 😕",
+        "xTournament is over! See you at the next challenge": "Tournament is verby! Sien jou by die volgende uitdaging 😊",
+        "xTournament is over! Try harder next time!": "Tournament is verby! 😕\nProbeer volgende keer beter!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Jou weddenskap is onder die {{amount}} {{currency}}-minimum vir die Tournament! Vordering is onderbreek."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Hoe speel ek?",
+        "Welcome": "Welkom by die Sending! Maak gereed om opwindende uitdagings aan te pak en ongelooflike belonings te verdien.",
+        "Here’s how it works:": "Só werk dit:",
+        "joinTheChallenge": {
+          "title": "Sluit by die Sending aan",
+          "text": "Wanneer ’n Sending aangekondig word, klik eenvoudig die “Sluit aan”-knoppie om jou deelname te bevestig. Maak seker jy mis dit nie!"
+        },
+        "taskProgress": {
+          "title": "Taakvordering",
+          "text": "Sodra die Sending begin, sal jy ’n vorderingsbalk sien wat jou taakvoltooiing naspoor. Speel die speletjie en voer die spesifieke take uit wat aan die Sending toegeken is."
+        },
+        "fightForYourPrize": {
+          "title": "Veg vir jou prys",
+          "text": "Maak gou! Die tyd is beperk, so jy moet die Sending betyds voltooi om die prys te kry.",
+          "textPrizeFundLimited": "Maak gou! Die prysfonds vir die Sending is beperk, so hoe vinniger jy al die take voltooi, hoe groter kans het jy om jou belonings op te eis."
+        },
+        "challengeCompletion": {
+          "title": "Sendingvoltooiing",
+          "text": "Sodra jy al die take vir die Sending suksesvol voltooi het, sal jy in aanmerking kom om jou pryse te ontvang. Opwindend, né?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Sluit by die Sending aan, speel jou beste en mik om een van die wenners te wees. Sterkte met jou Sending!",
+        "Detailed rules": "Gedetailleerde reëls"
+      },
+      "xTournament": {
+        "title": "Hoe speel ek?",
+        "Welcome": "Welkom by die Toernooi! Maak gereed om opwindende uitdagings aan te pak en ongelooflike belonings te verdien.",
+        "Here’s how it works:": "Só werk dit:",
+        "joinTheChallenge": {
+          "title": "Sluit by die Toernooi aan",
+          "text": "Wanneer ’n Toernooi aangekondig word, klik eenvoudig die \"Sluit aan\"-knoppie om jou deelname te bevestig. Maak seker jy mis dit nie!"
+        },
+        "taskProgress": {
+          "title": "Taakvordering",
+          "text": "Sodra die Toernooi begin, sal jy ’n puntbalk sien wat jou punte naspoor. Speel die speletjie en voer die spesifieke take uit wat aan die Toernooi toegeken is."
+        },
+        "fightForYourPrize": {
+          "title": "Veg vir jou prys",
+          "text": "Maak gou! Die prysfonds vir die Toernooi word tussen eindposisies verdeel, so hoe meer punte jy verdien, hoe beter is jou kans om die prys te wen."
+        },
+        "challengeCompletion": {
+          "title": "Toernooivoltooiing",
+          "text": "Sodra die Toernooi eindig en eindposisies bepaal is, kan jy in aanmerking kom om jou pryse te ontvang. Opwindend, né?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Sluit by die Toernooi aan, speel jou beste en mik om een van die wenners te wees. Sterkte met jou Toernooi!",
+        "Detailed rules": "Gedetailleerde reëls"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Sendingreëls",
+        "stepInto": "Betree die wêreld van Spribe-sendinge, waar opwindende uitdagings en take op jou wag. Voltooi dit betyds om jou belonings te verdien. Dit is jou persoonlike wedloop teen tyd, met aanloklike pryse wat op die spel is. Sluit nou aan, voltooi jou sending en eis jou beloning op!",
+        "rules": {
+          "title": "Reëls",
+          "point1": "Om aan die Sending deel te neem, klik die \"Sluit aan\"-knoppie en wag dat die sending begin.",
+          "point2": "Om die sending te voltooi, voltooi al die take betyds.",
+          "point3": "Neem deel aan Sending-take en maak seker dat alle aksies en weddenskappe aan die sendingreëls en aktiewe tydraamwerke voldoen.",
+          "point4": "Slegs weddenskappe wat met die gekose geldeenheid geplaas word, sal vir die Sending tel.",
+          "point5": "As ’n aksie aan die vereistes van verskeie take voldoen, dra dit by tot die sukses van al daardie take.",
+          "point6": "Jy kan Gratis Weddenskappe, benewens basiese weddenskappe, gebruik wanneer jy aan sendinge deelneem.",
+          "point7": "As die operateur die sending voor voltooiing kanselleer, word dit as voltooi beskou op die tydstip van kansellasie, en pryse sal toegeken word aan alle spelers wat aan die sendingvoorwaardes voldoen het.",
+          "point8": "Die Sending kan weens tegniese probleme of ander onvoorsiene omstandighede gepouseer word.",
+          "point9": "Terwyl dit gepouseer is, sal vordering op wag wees en aksies sal nie vir voltooiing tel nie.",
+          "point10": "Die operateur behou die reg voor om die Sending weens tegniese probleme of ander onvoorsiene omstandighede te kanselleer.",
+          "point11": "Die operateur kan kies om sommige of alle pryse handmatig te versprei, na die operateur se diskresie en in ooreenstemming met die platform se bepalings en voorwaardes.",
+          "betTypes": {
+            "noneAllowed": "Jy kan nie Bonusgeld of Gratis Weddenskappe, benewens basiese weddenskappe, gebruik wanneer jy aan sendinge deelneem nie.",
+            "bonusMoneyAllowed": "Jy kan Bonusgeld, benewens basiese weddenskappe, gebruik wanneer jy aan sendinge deelneem.",
+            "bonusMoneyNotAllowed": "Bonusgeld kan nie, benewens basiese weddenskappe, gebruik word wanneer jy aan sendinge deelneem nie.",
+            "freeBetsNotAllowed": "Gratis Weddenskappe kan nie, benewens basiese weddenskappe, gebruik word wanneer jy aan sendinge deelneem nie.",
+            "allAllowed": "Jy kan Bonusgeld en Gratis Weddenskappe, benewens basiese weddenskappe, gebruik wanneer jy aan sendinge deelneem."
+          }
+        },
+        "tasks": {
+          "title": "Take",
+          "beforeYouBegin": "Voordat jy begin, hersien die Sendingvereistes:",
+          "WIN_MONEY_IN_TOTAL": "Om hierdie taak te voltooi, moet die speler ’n totale wenuitbetaling van {{goal}} {{currency}} bereik.",
+          "CATCH_MULTIPLIERS": "Om hierdie taak te voltooi, moet jy in een ronde ’n enkelwen behaal met ’n vermenigvuldiger van minstens {{targetMinMultiplier}}x.",
+          "BET_IN_TOTAL": "Om hierdie taak te voltooi, moet die speler ’n totale weddenskapbedrag van {{goal}} {{currency}} bereik.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Om hierdie taak te voltooi, moet die speler ’n gekombineerde totaal van {{goal}}x bereik uit al hul wenvermenigvuldigers.",
+          "NET_PROFIT_IN_TOTAL": "Om hierdie taak te voltooi, moet die speler ’n totale netto wins van {{goal}} {{currency}} bereik (totale wenbedrag minus totale weddenskapbedrag).",
+          "PLACE_BETS": "Om hierdie taak te voltooi, moet die speler altesaam {{goal}} individuele weddenskappe plaas.",
+          "The bet should be at least minBet currency.": "Die weddenskap moet minstens {{minBet}} {{currency}} wees."
+        },
+        "prizes": {
+          "title": "Pryse",
+          "point1": "Om ’n prys op te eis, voltooi die Sending voordat dit eindig.",
+          "point2": "Nadat jy al die Sendingtake suksesvol binne die gegewe tydraamwerk voltooi het, kan jy jou prys opeis deur die \"Neem my prys\"-knoppie te klik.",
+          "point2-1": "Uitdagingsvordering word slegs bygewerk terwyl die uitdaging aktief is. Sodra die pryspot uitgeput is of die tyd verstryk, hou vordering op om bygewerk te word.",
+          "point3": "As jy ’n prys wen maar dit nie opeis nie, sal dit outomaties by jou rekening gevoeg word nadat die Sending eindig.",
+          "point3-1": "Die ontvangsdatum van die Spesiale Prys kan wissel na gelang van die operateur. Kontak asseblief jou casino-verskaffer vir meer inligting.",
+          "point4": "As die operateur die Sending voor voltooiing kanselleer, sal dit as voltooi beskou word op die tydstip van kansellasie, en pryse sal toegeken word aan alle spelers wat aan die Sendingvoorwaardes voldoen het."
+        },
+        "pleaseNote": "Let asseblief op die minimum weddenskapgrootte wat vir deelname aan die Sending vereis word. Maak seker jou weddenskap voldoen aan of oorskry hierdie gespesifiseerde drempel om te kwalifiseer."
+      },
+      "xTournament": {
+        "title": "Toernooireëls",
+        "stepInto": "Tree die wêreld van Spribe-toernooie binne, waar jy opwindende uitdagings en take aanpak. Teken soveel punte as moontlik aan en oorheers die ranglys. Dis ’n wedloop teen tyd en ander spelers, met opwindende pryse wat op die spel is. Sluit nou aan en wys jou vaardighede!",
+        "rules": {
+          "title": "Reëls",
+          "point1": "Om aan die Toernooi deel te neem, klik die \"Sluit aan\"-knoppie en wag dat die uitdaging begin.",
+          "point2": "Om die Toernooi te wen, versamel punte deur take te voltooi en skuif op in die ranglys om die beste prys te verdien.",
+          "point3": "Slegs weddenskappe wat met die gekose geldeenheid geplaas word, sal vir die Toernooi tel.",
+          "point4": "Jy kan Gratis Weddenskappe, benewens basiese weddenskappe, gebruik wanneer jy aan die Toernooi deelneem.",
+          "point5": "Die Toernooi kan weens tegniese probleme of ander onvoorsiene omstandighede gepouseer word.",
+          "point6": "Terwyl dit gepouseer is, sal vordering op wag wees en aksies sal nie vir voltooiing tel nie.",
+          "point7": "Die operateur behou die reg voor om die Toernooi weens tegniese probleme of ander onvoorsiene omstandighede te kanselleer.",
+          "point8": "Die operateur kan kies om sommige of alle pryse handmatig te versprei, na die operateur se diskresie en in ooreenstemming met die platform se bepalings en voorwaardes.",
+          "betTypes": {
+            "noneAllowed": "Jy kan nie Bonusgeld of Gratis Weddenskappe, benewens basiese weddenskappe, gebruik wanneer jy aan die Toernooi deelneem nie.",
+            "bonusMoneyAllowed": "Jy kan Bonusgeld, benewens basiese weddenskappe, gebruik wanneer jy aan die Toernooi deelneem.",
+            "bonusMoneyNotAllowed": "Bonusgeld kan nie, benewens basiese weddenskappe, gebruik word wanneer jy aan die Toernooi deelneem nie.",
+            "freeBetsNotAllowed": "Gratis Weddenskappe kan nie, benewens basiese weddenskappe, gebruik word wanneer jy aan die Toernooi deelneem nie.",
+            "allAllowed": "Jy kan Bonusgeld en Gratis Weddenskappe, benewens basiese weddenskappe, gebruik wanneer jy aan die Toernooi deelneem."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Puntevermenigvuldiger",
+          "description": "Hoe groter jou weddenskap, hoe groter jou hupstoot! Hoër weddenskappe ontsluit hoër puntevermenigvuldigers. Kyk na die weddenskapsreekse hieronder om jou huidige vermenigvuldiger te sien.",
+          "From": "Vanaf",
+          "To": "Tot",
+          "Points Mult.": "Punteverm.",
+          "Max Bet": "Maks. weddenskap"
+        },
+        "tasks": {
+          "title": "Take",
+          "beforeYouBegin": "Voordat jy begin, hersien die Toernooivereistes:",
+          "WIN_MONEY_IN_TOTAL": "Die wenner is die speler met die hoogste totale bedrag geld gewen. Uitbetalings moet minstens {{pointsConversionFactor}} {{currency}} wees = 1 punt.",
+          "BET_IN_TOTAL": "Die wenner is die speler met die hoogste totale som weddenskappe geplaas. {{pointsConversionFactor}} {{currency}} = 1 punt.",
+          "PLACE_BETS": "Die wenner is die speler wat die hoogste totale aantal individuele weddenskappe plaas. {{pointsConversionFactor}} = 1 punt.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Die wenner is die speler met die hoogste gekombineerde som van al hul wenvermenigvuldigers. {{pointsConversionFactor}}x = 1 punt.",
+          "CATCH_HIGHEST_MULTIPLIER": "Die wenner is die speler wat die enkele hoogste vermenigvuldiger in die toernooi haal. {{pointsConversionFactor}}x = 1 punt.",
+          "NET_PROFIT_IN_TOTAL": "Die wenner is die speler met die hoogste totale netto wins (totale wenbedrag minus totale weddenskapbedrag). {{pointsConversionFactor}} {{currency}} = 1 punt."
+        },
+        "prizes": {
+          "title": "Pryse",
+          "point1": "Om ’n prys op te eis, neem in die Toernooi deel totdat dit eindig.",
+          "point2": "Elke wenner sal ’n prys ontvang volgens hul eindposisie.",
+          "point2-1": "Uitdagingsvordering word slegs bygewerk terwyl die uitdaging aktief is. Sodra die pryspot uitgeput is of die tyd verstryk, hou vordering op om bygewerk te word.",
+          "point3": "As daar ’n prys aan die eindplek gekoppel is, sal dit outomaties by jou rekening gevoeg word nadat die Toernooi eindig.",
+          "point3-1": "Die ontvangsdatum van die Spesiale Prys kan wissel na gelang van die operateur. Kontak asseblief jou casino-verskaffer vir meer inligting.",
+          "point4": "Jy kan die lys van deelnemers in die Ranglys-modale venster sien."
+        },
+        "pleaseNote": "Let asseblief op die minimum weddenskapgrootte wat vir deelname aan die Toernooi vereis word. Maak seker jou weddenskap voldoen aan of oorskry hierdie gespesifiseerde drempel om te kwalifiseer."
+      },
+      "shared": {
+        "point1": "Slegs weddenskappe wat met ’n regte-geldsaldo geplaas word, tel vir uitdagingvordering. Weddenskappe wat met bonusfondse geplaas word, dra nie tot hierdie uitdaging by nie."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Haal vermenigvuldiger {{targetMinMultiplier}}x of meer",
+      "WIN_MONEY_IN_TOTAL": "Wen altesaam {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Wed altesaam {{goal}} {{currency}}",
+      "PLACE_BETS": "Plaas altesaam {{goal}} individuele weddenskappe",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Versamel altesaam {{goal}}x in vermenigvuldigers",
+      "NET_PROFIT_IN_TOTAL": "Bereik {{goal}} {{currency}} in netto wins",
+      "Min. bet": "Min. weddenskap - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Versamel wengeld",
+          "description": "Die wenner is die speler met die hoogste totale bedrag geld gewen. {{pointsConversionFactor}} {{currency}} = 1 punt."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Plaas weddenskappe",
+          "description": "Die wenner is die speler met die hoogste totale bedrag weddenskappe geplaas. {{pointsConversionFactor}} {{currency}} = 1 punt."
+        },
+        "PLACE_BETS": {
+          "name": "Plaas individuele weddenskappe",
+          "description": "Die wenner is die speler wat die hoogste totale aantal individuele weddenskappe plaas. {{pointsConversionFactor}} = 1 punt."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Versamel vermenigvuldigers",
+          "description": "Die wenner is die speler met die hoogste gekombineerde som van al hul wenvermenigvuldigers. {{pointsConversionFactor}}x = 1 punt."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Haal hoogste vermenigvuldiger",
+          "description": "Die wenner is die speler wat die enkele hoogste vermenigvuldiger in die toernooi haal. {{pointsConversionFactor}}x = 1 punt."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Met die hoogste NETTO wins",
+          "description": "Die wenner is die speler met die hoogste totale netto wins (totale wenbedrag minus totale weddenskapbedrag). {{pointsConversionFactor}} {{currency}} = 1 punt."
+        },
+        "Min. bet": "Min. weddenskap - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Taak voltooi:",
+        "Challenge completed. Take your prize!": "Sending voltooi. Neem jou prys!",
+        "Prize has been paid. Congratulations!": "Prys is uitbetaal. Veels geluk!",
+        "Challenge ended: all prizes have been won": "Sending geëindig: al die pryse is gewen",
+        "Challenge has been paused": "Sending is gepouseer",
+        "Challenge has been resumed": "Sending is hervat",
+        "You have been removed from the Challenge by the Administrator": "Jy is deur die administrateur uit die Sending verwyder",
+        "Challenge was canceled": "Sending is gekanselleer",
+        "Challenge is over! See you at the next challenge!": "Sending is verby! Sien jou by die volgende uitdaging!",
+        "Challenge has started! Good luck!": "Die Sending het begin! Sterkte!"
+      },
+      "Tournament": {
+        "Task completed:": "Taak voltooi:",
+        "Challenge completed. Take your prize!": "Toernooi voltooi. Neem jou prys!",
+        "Prize has been paid. Congratulations!": "Prys is uitbetaal. Veels geluk!",
+        "Challenge ended: all prizes have been won": "Toernooi geëindig: al die pryse is gewen",
+        "Challenge has been paused": "Toernooi is gepouseer",
+        "Challenge has been resumed": "Toernooi is hervat",
+        "You have been removed from the Challenge by the Administrator": "Jy is deur die administrateur uit die Toernooi verwyder",
+        "Challenge was canceled": "Toernooi is gekanselleer",
+        "Challenge is over! See you at the next challenge!": "Toernooi is verby! Sien jou by die volgende uitdaging!",
+        "Challenge has started! Good luck!": "Die Toernooi het begin! Sterkte!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Aanlyn:",
+    "Pinned Messages": "Vasgesteekte boodskappe",
+    "New messages": "Nuwe boodskappe",
+    "Send Rain": "Stuur Reën",
+    "Your message...": "Jou boodskap...",
+    "Total amount": "Totale bedrag",
+    "Total:": "Totaal:",
+    "Rain": "Reën",
+    "Quantity:": "Hoeveel:",
+    "Claim": "Eis",
+    "Claimed": "Opgeëis",
+    "Distributed": "Versprei",
+    "Expired": "Verval",
+    "Tickets Giveaway": "Kaartjie-weggee",
+    "Tickets": "Kaartjies",
+    "Spam Filter...": "Strooiposfilter...",
+    "Search emoji..": "Soek emoji..",
+    "Number of players": "Aantal spelers",
+    "Amount per player": "Bedrag per speler",
+    "This feature will give selected amount to random users in chat.": "Hierdie kenmerk sal die gekose bedrag aan lukrake gebruikers in die klets gee.",
+    "chat-message": {
+      "Good job! 😮": "Mooi so! 😮",
+      "Wow! 😮": "Sjoe! 😮",
+      "Awesome! 🌟": "Verbasend! 🌟",
+      "Cool! 😎": "Koel! 😎",
+      "That's huge! 🛩": "Dis enorm! 🛩",
+      "Congratulations 👏": "Veels geluk 👏",
+      "Best in this round with HUGE WIN! 👏": "Beste in hierdie ronde met ’n YSLIKE WEN! 👏",
+      "chat-message-ban": {
+        "you": " Jy",
+        "have been": " is",
+        "has been": " is",
+        "banned-other": " verban",
+        "banned-me": " verban",
+        "from chat": " uit die klets",
+        "from chat for": " uit die klets vir",
+        "from chat until": " uit die klets tot",
+        "from chat permanently": " permanent uit die klets",
+        "day": " d",
+        "hour": " h",
+        "min": " m",
+        "sec": " s",
+        "reason": ". Rede: ",
+        "Reason:": "Rede:",
+        "strong language": "Vuil taal",
+        "spam": "Strooipos",
+        "players": " spelers"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Kletstoegang word beperk vir spelers met saldo minder as {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Kletstoegang word beperk vir spelers met ’n weddenskapbedrag oor die afgelope {{duration}} dag(e) onder {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Kletstoegang word beperk vir spelers wie se rekening vir minder as {{duration}} dag(e) aktief was.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Boodskap geblokkeer omdat kletsreëls oortree is. Nog oortredings kan tot ’n verbanning lei.",
+        "You have been banned from chat. Reason: {reason}.": "Jy is uit die klets verban. Rede: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Jy is uit die klets verban tot {{date}}. Rede: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Strooiposfilter...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Gunstelinge",
+          "people": "Mense",
+          "nature": "Natuur",
+          "objects": "Voorwerpe",
+          "places": "Plekke",
+          "symbols": "Simbole"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Vestig ’n kletsverbinding",
+      "Chat has been disconnected.": "Klets is ontkoppel.",
+      "Under maintenance": "Onder onderhoud"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "KLETSREËLS",
+        "point1": "Moenie strooipos stuur of buitensporige hoofletters gebruik tydens kletse nie.",
+        "point2": "Toon respek; moenie ander spelers teister of aanstoot gee nie.",
+        "point3": "Moenie persoonlike inligting van jouself of ander spelers deel nie.",
+        "point4": "Moenie vir lenings, reëns of wenke bedel of vra nie.",
+        "point5": "Vermy gedrag wat as potensiële swendelarye verstaan kan word.",
+        "point6": "Moenie deelneem aan enige vorm van reklame, ruiling, verkopery, kopery of dienste aanbied nie.",
+        "point7": "Kletstoegang word beperk vir spelers met saldo minder as {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Kletstoegang word beperk vir spelers met weddenskapbedrag oor die afgelope {{minWagerPeriodInDays}} dae minder as {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Kletstoegang word beperk vir spelers wie se rekening vir minder as {{minLifetimePeriodInDays}} dag(e) aktief was."
+      }
+    }
+  }
+}

@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "VOOU PARA LONGE!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Autoaposta",
+        "auto cashout": "Auto Saque",
+        "Auto Play": "Autojogo"
+      },
+      "auto-play": {
+        "Auto play options": "Opções de Auto Jogo",
+        "Number of Rounds:": "Números de Rodadas:",
+        "Stop if cash decreases by": "Parar se o dinheiro cair para",
+        "Stop if cash increases by": "Parar se o dinheiro subir para",
+        "Stop if single win exceeds": "Parar se uma única vitória exceder",
+        "Reset": "Redefinir",
+        "Start": "Começar",
+        "Bet amount": "Valor da aposta",
+        "Autoplay total amount:": "Valor total do Auto Play:",
+        "Start Auto": "Iniciar Auto"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Apostas",
+      "Previous": "Anterior",
+      "Round Result": "Resultado da rodada",
+      "Bet": "Aposta",
+      "Bets": "Apostas",
+      "Top": "Topo",
+      "Total win": "Ganho total",
+      "date": "Data",
+      "Player": "Jogador",
+      "fairness": "Justiça",
+      "Win": "Prêmio",
+      "Result": "Resultado",
+      "Round max.": "Máx. de rodadas",
+      "top": {
+        "Date & Time": "Data e hora",
+        "X": "X",
+        "Win": "Prêmio",
+        "Rounds": "Rodadas",
+        "Day": "Dia",
+        "Month": "Mês",
+        "Year": "Ano"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Regras",
+      "New messages": "Novas Mensagens",
+      "Total:": "Total:",
+      "Rain": "Chuva",
+      "Claim": "Resgatar",
+      "Claimed": "Resgatado",
+      "Expired": "Expirado",
+      "Number of players": "Nº DE JOGADORES",
+      "Amount per player": "QUANTIA POR JOGADOR",
+      "chat-message": {
+        "Good job! 😮": "Bom trabalho! 😮",
+        "Wow! 😮": "Uau! 😮",
+        "Awesome! 🌟": "Impressionante! 🌟",
+        "Cool! 😎": "Legal! 😎",
+        "That's huge! 🛩": "Quanto dinheiro! 🛩",
+        "Congratulations 👏": "Parabéns 👏",
+        "Best in this round with HUGE WIN! 👏": "O melhor nessa rodada com um ENORME GANHO! 👏",
+        " made a rain! 🌧😊": " fez chuver! 🌧😊",
+        "Free bets for everyone! 😊": "Apostas gratuitas para todos! 😊",
+        "chat-message-ban": {
+          "you": " Você",
+          "have been": " foi",
+          "has been": " foi",
+          "banned-other": " banido",
+          "banned-me": " banido",
+          "from chat for": " do chat por",
+          "day": "d",
+          "hour": "h",
+          "min": "m",
+          "sec": "s",
+          "reason": ". Motivo: ",
+          "strong language": "Linguagem forte",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Filtro de Spam...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Procurar Emoji...",
+            "favorites": "Favoritos",
+            "people": "Pessoas",
+            "nature": "Natureza",
+            "objects": "Objetos",
+            "places": "Lugares",
+            "symbols": "Símbolos"
+          },
+          "chat-input-tool-rain": {
+            "description": "Essa funcionalidade dará a quantia selecionada para usuários aleatórios no chat.",
+            "amount per player": "QUANTIA POR JOGADOR,",
+            "number of players": "Nº DE JOGADORES"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Confirmar",
+    "animation": "Animação",
+    "archive": "Arquivo",
+    "auto": "Auto",
+    "avatar": "Avatar",
+    "back": "Voltar",
+    "bet": "Aposta",
+    "cancel": "Cancelar",
+    "cash_out": "Levantar",
+    "cashed_out": "Levantou",
+    "Challenge Tickets": "Ingressos de Desafio",
+    "change": "Alterar",
+    "CHANGE": "ALTERAR",
+    "claim": "Reivindicar",
+    "CLAIM": "REIVINDICAR",
+    "close": "Fechar",
+    "Game Room: Room #": "Sala de jogo: sala nº {{value}}",
+    "Room #": "Sala nº {{value}}",
+    "multiplier": "Multiplicador",
+    "continue": "Continuar",
+    "emoji": "Emoji",
+    "End balance": "Saldo final",
+    "free_bets": "Apostas grátis",
+    "game_limits": "Limites do jogo",
+    "game_rules": "Regras do jogo",
+    "home": "Principal",
+    "how_to_play": "Como jogar",
+    "load_more": "Carregar mais",
+    "music": "Música",
+    "my_bet_history": "Meu histórico de apostas",
+    "notification": "Notificação",
+    "Other_Settings": "Outras configurações",
+    "provably_fair_settings": "Configurações de Provably Fair",
+    "rain": "Chuva",
+    "random": "Aleatório",
+    "reply": "Resposta",
+    "round": "Rodada",
+    "round_history": "Histórico de rodadas",
+    "save": "Guardar",
+    "Settings": "Configurações",
+    "sound": "Som",
+    "Start_balance": "Saldo inicial",
+    "stop": "Parar",
+    "thank_you_for_playing": "Obrigado por jogar",
+    "This_functionality_is_disabled": "Esta funcionalidade está desabilitada",
+    "total": "Total\n",
+    "WAITING_FOR_NEXT_ROUND": "AGUARDANDO A PRÓXIMA RODADA",
+    "waiting_for_next_round": "Aguardar a próxima rodada",
+    "watch": "Assistir",
+    "what_is_provably_fair": "O que é Provably Fair",
+    "win": "Vencer",
+    "Connection...": "Conexão...",
+    "modals": {
+      "free-bets-management": {
+        "title": "GERENCIAMENTO DE APOSTAS GRATUITAS",
+        "play with cash": "Jogar com dinheiro",
+        "active free bets": "APOSTAS GRATUITAS ATIVAS",
+        "quantity": "Quantidade",
+        "granted": "Concedido:",
+        "min cashout coefficient": "Coef. Min. de saque:",
+        "expires": "Expira:",
+        "no active free bets": "Sem Apostas Gratuidas ativas. Ainda!",
+        "nothing yet": "Ainda nada"
+      },
+      "fairness": {
+        "server seed": "Semente do servidor:",
+        "server tip": "Gerada da Nossa parte",
+        "client seed": "Semente do Cliente:",
+        "client tip": "Gerada da parte do Jogador",
+        "player": "Jogador N{{value}}:",
+        "seed": "Semente:",
+        "not enough": "Não há jogadores suficientes",
+        "hash": "Hash SHA512 combinado:",
+        "hash tip": "As sementes acima combinam e convertem em uma hash SHA512. Esse é o resultado do seu jogo",
+        "hex": "Hex:",
+        "decimal": "Decimal:",
+        "result": "Resultado:",
+        "help": "Para instruções, verifique"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Esse jogo usa a tecnologia Provably Fair para determinar o resultado do jogo. Essa ferramente lhe dá a habilidade de mudar sua semente e comprovar a justiça do jogo."
+        },
+        "seed-change": {
+          "change seed": "MUDAR SEMENTE",
+          "enter new seed": "Entrar nova semente:"
+        },
+        "alert": "Você não pode mudar a semente enquanto a aposta está ativa",
+        "client-part": {
+          "title": "Semente do cliente (sua):",
+          "text": "O resultado da rodada é determinado da combinação da semente do servidor e dos 3 primeiros a apostarem na rodada.",
+          "random": "Aleatório a cada novo jogo",
+          "current": "Atual:",
+          "manual": "Entre manualmente"
+        },
+        "server seed": "Semente do servidor SHA256:",
+        "bottom": "Você pode verificar a justiça de cada aposta no histórico de apostas"
+      },
+      "game-avatar": {
+        "title": "TROCAR AVATAR"
+      },
+      "Change Room": {
+        "title": "MUDAR DE SALA",
+        "text": "Ao mudar de sala, o jogo será reiniciado. Quer continuar?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator é um entretenimento de apostas da nova geração. Ganhe muitas vezes mais em segundos! Aviator é construído em cima do sistema Provably Fair, o qual é atualmente a única garantia real de honestidade na indústria de apostas.",
+          "main-text-neutral": "Este jogo é um entretenimento de iGaming da nova geração. Você pode ganhar muitas vezes mais em segundos! O jogo é construído em cima do sistema Provably Fair, que atualmente é a única garantia real de honestidade na indústria de jogos de azar.",
+          "link": "Ler mais sobre o sistema Provably Fair",
+          "steps": {
+            "title": "Aviator é tão fácil de jogar quanto 1-2-3:",
+            "title-neutral": "O jogo é tão fácil de jogar quanto 1-2-3:",
+            "first-step": " antes da decolagem.",
+            "second-step": " conforme seu Avião da Sorte decola e seus ganhos crescem.",
+            "third-step": "antes do avião desaparecer e ganhe X vezes mais!",
+            "text": "Mas lembre-se: se você não tiver tempo de sacar antes de o Lucky Plane voar para longe, sua aposta será perdida. Aviator é pura emoção! Arrisque e ganhe. Está tudo em suas mãos!",
+            "text-neutral": "Mas lembre-se, se você não teve tempo de sacar antes que o Avião da Sorte voe para longe, sua aposta será perdida. O jogo é emoção pura! Arrisque e ganhe. Tudo está em suas mãos!"
+          },
+          "details": {
+            "title": "Mais detalhes",
+            "point1": "O multiplicador de ganhos começa em 1x e cresce mais e mais conforme o Avião da Sorte levanta voo.",
+            "point2": "Seus ganhos são o multiplicador o qual você faz o saque multiplicado pela sua aposta.",
+            "point3": "Antes do início de cada rodada, nosso gerador de números aleatórios provably fair gera o multiplicador no qual o Lucky Plane vai voar para longe. Você pode verificar a honestidade dessa geração clicando no ícone {{icon}} na aba Top.",
+            "multiplierFormula": "A velocidade de aumento do multiplicador varia e pode ser determinada usando a fórmula: multiplicador = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "FUNÇÕES DO JOGO",
+            "bet-cashout": {
+              "title": "Aposta & Saque",
+              "point1": "Selecione a quantidade e clique em “Apostar“ para fazer uma aposta.",
+              "point2": "Você pode fazer duas apostas simultâneas ao adicionar um segundo painel de apostas. Para adicionar o segundo painel, clique no ícone mais, localizado no canto direito superior do primeiro painel.",
+              "point3": "Clique em “Saque“ para sacar seus ganhos. Seu ganho é multiplicado pelo coeficiente de saque.",
+              "point4": "Sua aposta será perdida se você não sacar antes do avião decolar.",
+              "point4-example-1": "Por exemplo:",
+              "point4-example-2": "Se o avião cair com um multiplicador de 1,25x, significa que o multiplicador atingiu 1,24x e caiu.",
+              "point4-example-3": "1,25x é considerado o multiplicador da queda. Se você definir o saque automático como1,25x, perderá a aposta porque o avião caiu antes de atingir o ponto de saque automático.",
+              "point4-example-4": "Para garantir seus ganhos, procure sempre sacar antes do multiplicador de queda (crash).",
+              "point5": "Cancele a aposta a qualquer momento pressionando o botão \"Cancelar\" se a rodada ainda não tiver começado.",
+              "point6": "Ajuste a aposta usando os botões \"+\" e \"-\" para alterar o valor. Você também pode selecionar a aposta usando os valores predefinidos ou inserir um valor manualmente."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Auto Jogo & Saque Automático",
+              "point1": "O Auto Jogo é ativado na aba “Auto“ no painel de Apostas, ao clicar no botão “Auto Jogo“.",
+              "point2": "No painel de Auto Jogo, “Pare se o dinheiro cair para“ cessa o Auto Jogo caso o saldo caia até a quantia selecionada.",
+              "point3": "No painel de Auto Jogo, “Pare se o dinheiro subir para“ cessa o Auto Jogo se o saldo for aumentado até a quantia selecionada.",
+              "point4": "No painel de Auto Jogo, “Pare se uma única vitória exceder“ cessa o Jogo se um único ganho exceder a quantia selecionada.",
+              "point5": "Saque Automático é ativado na aba “Auto“ no painel de aposta. Após ativá-lo, sua aposta será automaticamente sacada ao entrar no coeficiente.",
+              "point6": "Auto Jogo é ativado na aba “Auto“ do painel de aposta, ao marcar a caixa “Aposta Automática“. Após ativado, as apostas serão feitas automaticamente, mas para o saque, você precisará clicar no botão “Sacar“ a cada rodada. Se você quer sacar automaticamente, você precisa usar a opção “Saque Automático“",
+              "point5-detailed": "O Auto Saque está disponível na guia \"Auto\" do painel de apostas. Após a ativação, sua aposta será automaticamente sacada quando alcançar o multiplicador inserido. Se o avião decolar exatamente quando o multiplicador alcançar o valor de saque automático escolhido, a rodada será considerada uma derrota. Por exemplo, se o multiplicador do saque automático for definido como 1,5 e o avião decolar no multiplicador 1,5, a rodada será perdida.",
+              "point7": "Antes de iniciar o Auto Jogo, selecione quanto quer apostar. Veja a seção Aposta e Saque para obter mais informações sobre isso.",
+              "point8": "Ao configurar o Auto Jogo, escolha o número de rodadas entre as opções fornecidas, além de uma ou mais condições de parada como \"Parar se o saldo diminuir em\", \"Parar se o saldo aumentar em\" e \"Parar se um único prêmio exceder\".",
+              "point9": "Você também pode interromper o Auto Jogo pressionando o botão Parar.",
+              "point10": "Ao configurar o Auto Play, escolha, nas opções fornecidas, o número de rodadas após as quais o Auto Play será interrompido automaticamente.",
+              "point11": "Você também pode alterar o valor da aposta, que será feita automaticamente pelo número de rodadas selecionado. "
+            },
+            "live-bets-statistics": {
+              "title": "Apostas Ao Vivo & Estatísticas",
+              "point1": "No lado esquerdo da interface do jogo (ou abaixo do painel de aposta no mobile) está localizado o painel de Apostas Ao Vivo. Nele você pode ver todas as apostas que estão sendo feitas na rodada atual.",
+              "point2": "Compartilhe os resultados da rodada clicando no {{icon}} e colando no chat.",
+              "point3": "No painel “Top“, estão as estatísticas de jogo. Você pode navegar nos ganhos pela quantidade ou coeficiente de saque, e ver os maiores coeficientes de rodadas."
+            },
+            "in-game-chat": {
+              "title": "Chat dentro do jogo",
+              "point1": "No lado direito da interface de jogo (ou então ao clicar no ícone de chat, no canto direito superior no mobile), está localizado o painel de chat. No chat, você pode se comunicar com outros jogadores. Além disso, informações sobre grandes ganhos são postadas automaticamente."
+            },
+            "free-bets": {
+              "point1": "Você pode verificar o estado das Apostas Gratuitas, no Menu do Jogo > Apostas Gratuidas. Apostas Gratuitas são dadas pelo operador ou então pela funcionalidade da Chuva."
+            },
+            "rain-feature": {
+              "title": "Funcionalidade de Chuva",
+              "point1": "O operador pode distribuir Apostas Grátis no chat através da funcionalidade Chuva. Para resgatá-las, pressione o botão \"Resgatar\" exibido no chat.",
+              "point2": "Os jogadores podem distribuir Apostas Grátis para outras pessoas usando o painel \"Chuva\". Para compartilhar Apostas Grátis, pressione o botão \"Chuva\" na parte inferior do chat. Os outros jogadores podem pegá-las pressionando o botão \"Resgatar\"."
+            },
+            "randomization": {
+              "title": "Aleatorização",
+              "point1": "O multiplicador de cada rodada é gerado por um algoritmo “Provably Fair” e é completamente transparente e 100% justo. ",
+              "point2": "Você pode conferir e modificar as configurações de Provably Fair no menu do jogo > configurações de Provably Fair.",
+              "point3": "Você pode verificar a honestidade de cada rodada pressionando o ícone {{icon}}, oposto aos resultados nas abas 'Meus Palpites' ou dentro das abas 'Top'."
+            },
+            "minimum_bet_value": {
+              "title": "Valor mínimo da aposta",
+              "point1": "O valor mínimo da aposta neste jogo é de {{currency}} {{minBankValue}} (aposta mínima multiplicada por 1,01)."
+            },
+            "return-to-player": {
+              "title": "Voltar ao Jogador",
+              "point1": "O retorno teórico geral ao jogador é de {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Menu do jogo",
+              "point1": "Acesse o menu do jogo tocando no botão do menu no canto superior direito da tela.",
+              "point2": "Ative ou desative os sons do jogo com o botão \"Som\".",
+              "point3": "Ative ou desative a música de fundo com o botão \"Música\".",
+              "point4": "Ative ou desative a animação do avião com o botão \"Animação\".",
+              "point5": "Pressione o botão \"Limites\" para visualizar os limites para apostas mínimas e máximas, bem como o limite máximo de prêmio.",
+              "point6": "Pressione o botão \"Meu histórico de apostas\" para visualizar o histórico das suas apostas",
+              "point7": "Abra as \"Regras do Jogo\" para ler regras detalhadas do jogo"
+            },
+            "multi-rooms": {
+              "title": "Várias salas",
+              "point1": "No início de cada sessão de jogo, os jogadores são designados aleatoriamente a uma das salas disponíveis e ficam nela até o final da sessão. O jogador pode mudar de sala selecionando uma das opções disponíveis na seção “Sala de jogo” do menu do jogo.",
+              "point2": "Cada sala gera os resultados das rodadas de forma independente, usando configurações exclusivas de Server e Players Seed para garantir resultados Provably Fair."
+            },
+            "other": {
+              "title": "Outros",
+              "point1": "Se a conexão de internet for interrompida enquanto houver uma aposta ativa, o jogo automaticamente irá sacar com o coeficiente atual e a quantia ganha será adicionada ao seu saldo.",
+              "point1Version2": "Se a conexão de internet for interrompida enquanto a aposta estiver ativa, a aposta será perdida, a menos que o saque ou o ganho máximo tenha sido alcançado.",
+              "point2": "No caso de funcionamento defeituoso do hardware/software do jogo, todas as apostas afetadas e pagamentos serão anulados e todos afetados serão estornados.",
+              "unfinished game": "O jogo inacabado será automaticamente sacado.",
+              "max_win": "O jogo será sacado automaticamente se sua vitória atingir {{maxWin}} {{currency}} ou mais.",
+              "inactivityTime": "Se os jogadores ficarem inativos por mais de {{min}} minutos, o sistema encerrará automaticamente a sessão deles."
+            },
+            "version": "Versão"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "JOGO 100% JUSTO",
+        "top text": "\"Aviator\" é baseado na tecnologia criptográfica chamada \"Provably Fair\". Essa tecnologia garante 100% de justiça no resultado do jogo. Com essa tecnologia, é impossível que qualquer terceiro interfira no processo do jogo.",
+        "top text-neutral": "Este jogo é baseado na tecnologia criptográfica chamada \"Provably Fair\". Essa tecnologia garante 100% de justiça no resultado do jogo. Com essa tecnologia, é impossível que qualquer terceiro interfira no processo do jogo.",
+        "How does it work": "Como funciona",
+        "Simple": "Explicação rápida:",
+        "text1": "O resultado de cada rodada (coeficiente de \"Decolagem\" do Jogo) não é gerado em nossos servidores. É generado com a ajuda de uma rodada de jogadores e é totalmente transparente. Dessa forma, é impossível que qualquer um manipule a saída do jogo. Além disso, qualquer um pode verificar a justiça do jogo",
+        "more": "Mais informações:",
+        "text2-1": "O resultado de cada rodada é gerado a partir de quatro participantes independentes na rodada: o operador do jogo e 3 apostadores da rodada. O operador está gerando a semente do servidor (16 símbolos aleatórios). A versão hashed da semente desse servidor está disponível publicamente antes da rodada começar",
+        "text2-2": "(No menu do usuário, verifique \"Configurações do Provably Fair\" e, em seguida, \"Próxima semente SHA256 do servidor\")",
+        "text2-3": "A semente do cliente é gerada no lado de cada jogador e quando a rodada começa, os primeiros 3 apostadores estão participando na geração do resultado da rodada'. ",
+        "text2-4": "Quando a rodada começa, o jogo mescla a semente do servidor com as sementes dos clientes. Dos símbolos mesclados, é gerada a hash SHA512, e dessa hash - o resultado do jogo.",
+        "video title": "Como verificar",
+        "stats-1": "Você pode verificar a justiça de cada rodada no histórico de jogo, clicando no ícone verde.",
+        "stats-2": "Na janela aberta, você verá a semente do servidor, 3 pares de sementes de jogadores, a hash combinada e o resultado da rodada.",
+        "settings-1": "A versão com hash da semente do servidor das próximas rodadas fica disponível publicamente na janela de configurações (no menu do usuário, verifique \"Configurações do Provably Fair\" e, em seguida, \"Próxima semente SHA256 do servidor\").",
+        "settings-2": "Você também pode mudar sua semente de cliente aqui.",
+        "settings-3": "Se você deseja participar na geração de resultado da rodada, certifique-se de estar entre os 3 primeiros jogadores a apostarem naquela rodada."
+      },
+      "quick-help": {
+        "step1": "Faça uma aposta, ou até mesmo duas ao mesmo tempo e espere pelo começo da rodada.",
+        "step2": "Fique de olho no avião da sorte. Seu ganho é a aposta multiplicada pelo coeficiente do avião da sorte.",
+        "step3": "Saque antes que o avião voe e o dinheiro será seu!",
+        "details": "regras detalhadas"
+      },
+      "game-limits": {
+        "min-bet": "Aposta Mínima",
+        "max-bet": "Aposta Máxima",
+        "max-win-one-bet": "Máximo ganho em uma aposta",
+        "Maximum Multiplier, X:": "Multiplicador máximo, X:"
+      },
+      "other_settings": {
+        "title": "OUTRAS CONFIGURAÇÕES",
+        "Hide_My_Activity": "Ocultar minha atividade",
+        "Hide_Live_Bets_and_Statistics": "Ocultar Apostas ao vivo e Estatísticas"
+      },
+      "notification": {
+        "account_history": "Histórico da conta",
+        "alderney_message": "Este jogo é testado por um laboratório certificado, licenciado pela UKGC, MGA e outras autoridades.\nOs jogos não são regulamentados ou monitorados pela Alderney Gambling Control Commission, e a AGCC não é obrigada a agir sobre quaisquer reclamações."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Tentando se conectar...",
+        "slow connection": "Conexão Lenta"
+      },
+      "disconnect-message": {
+        "text": "Você foi desconectado. Verifique sua conexão e atualize seu navegador, ou volte a página de início",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Na sua região, o jogo só pode ser jogado com as moedas de {{allowedCurrencies}}.",
+        "Sorry, the game is not available in your region": "Desculpe, o jogo não está disponível na sua região.",
+        "Session ended. The game was opened in another browser window.": "Sessão encerrada. O jogo foi aberto em outra janela do navegador."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Ação recusado devido à atividade suspeita",
+          "New seed not saved!": "Nova semente não salva!",
+          "New seed saved!": "Nova semente salva!",
+          "This bet has already been added": "Essa aposta já foi feita",
+          "Not enough balance": "Saldo insuficiente",
+          "Bad request": "Solicitação com problema",
+          "Bet exists": "Aposta existente",
+          "Free bet is not ready to cash out": "A aposta grátis ainda não pode ser sacada",
+          "Bet is already cashed out": "Aposta já sacada",
+          "Free bet is not found": "Aposta grátis não encontrada",
+          "No free bets left": "Nenhuma aposta grátis disponível",
+          "Stage time out": "Tempo esgotado do estágio",
+          "Something went wrong": "Algo deu errado",
+          "You have cashed out!": "Você sacou o dinheiro!",
+          "Bet {{betId}} has been cashed out!": "A aposta {{betId}} foi sacada!",
+          "Low balance": "Saldo baixo",
+          "chat-low-balance": "Para usar o chat, seu saldo não deve ser 0",
+          "Free bet has expired": "A aposta grátis expirou",
+          "No free bets remaining": "Não há mais apostas grátis",
+          "Rain can't be claimed": "A chuva não pôde ser reinvidicada",
+          "Rain place not found": "Local de chuva não encontrado",
+          "Anti spam delay time has not expired": "O tempo de atraso de spam ainda não expirou",
+          "copied": "Copiado!",
+          "copied-for-chat": "Copiado para o chat!",
+          "rain-has-been-dropped": "🌧A chuva está caindo. Pegue sua parte rápido! →",
+          "Please, set number of rounds": "Por favor, entre o número de rodadas rounds",
+          "Can't set 0.00 as stop point": "Não é possível definir 0.00 como ponto de parada",
+          "Please, specify decrease or exceed stop point": "Por favor, especifique acréscimo ou decréscimo do ponto de parada",
+          "Loss limit has been reached": "O limite de perdas foi atingido",
+          "Daily loss limit has been reached": "O limite de perdas diário foi atingido",
+          "Weekly loss limit has been reached": "O limite de perdas semanal foi atingido",
+          "Monthly loss limit has been reached": "O limite de perdas mensal foi atingido",
+          "Yearly loss limit has been reached": "O limite de perdas anual foi atingido",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "A aposta mínima no(s) último(s) {{duration}} min. deve ser de {{currency}} {{amount}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Saldo insuficiente. Saldo mínimo: {{currency}} {{minBalance}}",
+          "Your freebet was canceled by the administrator": "Sua aposta grátis foi cancelada pelo administrador.",
+          "Your freebet was claimed by the administrator": "Sua aposta grátis foi reivindicada pelo administrador.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Você está inativo há muito tempo. Faça uma aposta para evitar a desconexão.",
+          "You can claim up to {amount} freebets within the promo": "Você pode reivindicar até {{amount}} apostas grátis dentro da promoção",
+          "You can claim up to {amount} freebets within {duration} days": "Você pode reivindicar até {{amount}} apostas grátis dentro de {{duration}} dias",
+          "You can claim up to {amount} freebets within {duration} hours": "Você pode reivindicar até {{amount}} apostas grátis dentro de {{duration}} horas",
+          "You can claim up to {amount} freebets within {duration} minutes": "Você pode reivindicar até {{amount}} apostas grátis dentro de {{duration}} minutos",
+          "You already have a ticket for this challenge": "Você já tem um bilhete para este desafio",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Última chance de fazer uma aposta. Sua sessão será encerrada por inatividade.",
+          "You've got a Free Bet!": "Você recebeu uma aposta grátis!",
+          "You have reached the Maximum Win amount!": "Você alcançou o valor de ganho máximo!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Para resgatar a aposta grátis, sua aposta mínima nos últimos {{duration}} minutos deve ser de pelo menos {{currency}} {{amount}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Para resgatar a aposta grátis, seu saldo mínimo deve ser de pelo menos {{currency}} {{amount}}.",
+          "Message blocked due to prohibited content or spam detection.": "Mensagem bloqueada, pois foi detectado spam ou conteúdo proibido.",
+          "The selected room is unavailable. You have been connected to another room.": "A sala selecionada está indisponível. Você foi conectado a outra sala.",
+          "Too many requests": "Muitas solicitações.",
+          "Round details are not available for this round": "Os detalhes da rodada não estão disponíveis para esta rodada"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Apostas gratuitas disponíveis:",
+        "All free bets spent!": "Todas as apostas gratuitas foram gastas!",
+        "Minimum cashout multiplier:": "Saque min.:",
+        "Manage": "Gerenciar"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Jan",
+        "Feb": "Fev",
+        "Mar": "Mar\n",
+        "Apr": "Abr",
+        "May": "Mai",
+        "Jun": "Jun",
+        "Jul": "Jul",
+        "Aug": "Ago",
+        "Sep": "Set",
+        "Oct": "Out",
+        "Nov": "Nov",
+        "Dec": "Dez"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Aposta {{betId}}",
+    "Cash Out": "Saque"
+  },
+  "challenges": {
+    "Active": "Ativo",
+    "Archive": "Arquivo",
+    "Guaranteed": "Garantido",
+    "How to play": "Como jogar?",
+    "Tasks": "Tarefas",
+    "Tickets": "Ingressos",
+    "Start:": "Início:",
+    "End:": "Fim:",
+    "Players": "Jogadores",
+    "Scored": "Pontuados",
+    "By joining the event, you are agreeing to the:": "Ao participar do evento, você concorda com:",
+    "Leaderboard": "Ranking",
+    "No players yet :(": "Ainda não há jogadores :(",
+    "You can be one of the first!": "Você pode ser um dos primeiros!",
+    "Total Players": "Total de jogadores",
+    "Total Prizes": "Total de prêmios",
+    "Detailed rules": "Regras detalhadas",
+    "Other Information": "Outras informações",
+    "Min. Bet:": "Aposta mín.:",
+    "Prizes": "Prêmios",
+    "Left": "Restante",
+    "Points scored": "Pontos marcados",
+    "About Points": "Sobre os pontos",
+    "Points Mult.": "Mult. de pontos",
+    "Yes": "Sim",
+    "Position": "Posição",
+    "Place": "Lugar",
+    "Prize pool": "Fundo de prêmios",
+    "Show all": "Mostrar tudo",
+    "No Active Tickets. Yet!": "Ainda não há ingressos ativos!",
+    "No Archive Tickets. Yet!": "Ainda não há ingressos no arquivo!",
+    "Joining the Challenge requires Ticket": "Para entrar no Desafio, é necessário um ingresso",
+    "CASH PRIZE": "PRÊMIO EM DINHEIRO",
+    "Cash Prize": "Prêmio em dinheiro",
+    "Tournament": "Torneio",
+    "Mission": "Missão",
+    "action": {
+      "Back to top": "Voltar ao topo",
+      "Take my Prize": "Pegar meu prêmio",
+      "Join": "Entrar"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Você entrou na Missão. Espere o início.",
+        "You've already claimed your prize! See you at the next challenge": "Você já resgatou seu prêmio! Até o próximo desafio 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Opa! A Missão está pausada. Ela será\nretomada em breve 😕",
+        "xMission is over! See you at the next challenge": "A Missão acabou! Nos vemos no próximo desafio 😊",
+        "xMission is over! Try harder next time!": "A Missão acabou! 😕\nTente mais da próxima vez!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Sua aposta está abaixo do mínimo de {{amount}} {{currency}} para a Missão! O progresso está pausado."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Inscrição no Torneio concluída. Aguarde o início.",
+        "You've already claimed your prize! See you at the next challenge": "Você já resgatou seu prêmio! Até o próximo desafio 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Ops! O Torneio foi pausado. Retomaremos em breve 😕",
+        "xTournament is over! See you at the next challenge": "O Torneio acabou! Até o próximo desafio 😊",
+        "xTournament is over! Try harder next time!": "O Torneio acabou! 😕\nDê o seu melhor na próxima vez!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Sua aposta está abaixo do mínimo de {{amount}} {{currency}} para o Torneio! O progresso está pausado."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Como jogar?",
+        "Welcome": "Bem-vindo à Missão! Prepare-se para encarar desafios eletrizantes e ganhar recompensas incríveis.",
+        "Here’s how it works:": "Veja como funciona:",
+        "joinTheChallenge": {
+          "title": "Entre na Missão",
+          "text": "Quando uma Missão for anunciada, basta clicar no botão \"Entrar\" para confirmar sua participação. Não fique de fora!"
+        },
+        "taskProgress": {
+          "title": "Progresso da tarefa",
+          "text": "Assim que a Missão começar, você verá uma barra de progresso que acompanha a conclusão das suas tarefas. Jogue e execute as tarefas específicas atribuídas à Missão."
+        },
+        "fightForYourPrize": {
+          "title": "Lute pelo seu prêmio",
+          "text": "Corra! O tempo é limitado, então você precisa concluir a Missão dentro do prazo para obter o prêmio.",
+          "textPrizeFundLimited": "Corra! O fundo de prêmios da missão é limitado, então quanto mais rápido você concluir todas as tarefas, melhores serão suas chances de resgatar suas recompensas."
+        },
+        "challengeCompletion": {
+          "title": "Conclusão da missão",
+          "text": "Depois de concluir com sucesso todas as tarefas da Missão, você estará apto a receber seus prêmios. Empolgante, não é?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Entre na Missão, dê o seu melhor e tente ser um dos vencedores. Boa sorte na sua Missão!",
+        "Detailed rules": "Regras detalhadas"
+      },
+      "xTournament": {
+        "title": "Como jogar?",
+        "Welcome": "Bem-vindo ao Torneio! Prepare-se para encarar desafios eletrizantes e ganhar recompensas incríveis.",
+        "Here’s how it works:": "Veja como funciona:",
+        "joinTheChallenge": {
+          "title": "Entre no Torneio",
+          "text": "Quando um Torneio for anunciado, basta clicar no botão \"Entrar\" para confirmar sua participação. Não fique de fora!"
+        },
+        "taskProgress": {
+          "title": "Progresso da tarefa",
+          "text": "Assim que o Torneio começar, você verá uma barra de pontuação que acompanha seus pontos. Jogue e execute as tarefas específicas atribuídas ao Torneio."
+        },
+        "fightForYourPrize": {
+          "title": "Lute pelo seu prêmio",
+          "text": "Corra! O fundo de prêmios do Torneio é dividido entre as colocações finais. Então, quanto mais pontos você fizer, maiores as chances de ganhar o prêmio."
+        },
+        "challengeCompletion": {
+          "title": "Conclusão do torneio",
+          "text": "Após o fim do Torneio e quando as colocações finais forem definidas, você poderá estar apto a receber seus prêmios. Empolgante, não é?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Entre no Torneio, dê o seu melhor e tente ser um dos vencedores. Boa sorte no seu Torneio!",
+        "Detailed rules": "Regras detalhadas"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Regras da Missão",
+        "stepInto": "Entre no mundo do Spribe Missions, onde desafios e tarefas empolgantes esperam por você. Conclua tudo a tempo para ganhar suas recompensas. É a sua corrida pessoal contra o tempo, com prêmios tentadores em jogo. Entre agora, cumpra sua missão e resgate sua recompensa!",
+        "rules": {
+          "title": "Regras",
+          "point1": "Para participar da Missão, clique no botão \"Entrar\" e aguarde o início da missão.",
+          "point2": "Para concluir a missão, cumpra todas as tarefas a tempo.",
+          "point3": "Realize as tarefas da Missão, garantindo que todas as ações e apostas estejam de acordo com as regras e com os períodos de atividade da missão.",
+          "point4": "Apenas apostas feitas com a moeda selecionada contarão para a Missão.",
+          "point5": "Se uma ação cumprir os requisitos de várias tarefas, ela contribuirá para o sucesso de todas essas tarefas.",
+          "point6": "Você pode usar Apostas Grátis além das apostas básicas ao participar de missões.",
+          "point7": "Se o operador cancelar a missão antes da conclusão, ela é considerada encerrada no momento do cancelamento, e os prêmios serão concedidos a todos os jogadores que tiverem cumprido as condições da missão.",
+          "point8": "A Missão pode ser pausada devido a problemas técnicos ou outras circunstâncias imprevistas.",
+          "point9": "Enquanto estiver pausada, o progresso ficará suspenso e as ações não contarão para a conclusão.",
+          "point10": "O operador se reserva o direito de cancelar a Missão devido a problemas técnicos ou outras circunstâncias imprevistas.",
+          "point11": "O operador pode optar por distribuir alguns ou todos os prêmios manualmente, a seu critério e de acordo com os termos e condições da plataforma.",
+          "betTypes": {
+            "noneAllowed": "Você não pode usar Dinheiro de Bônus ou Apostas Grátis além das apostas básicas ao participar de missões.",
+            "bonusMoneyAllowed": "Você pode usar Dinheiro de Bônus além das apostas básicas ao participar de missões.",
+            "bonusMoneyNotAllowed": "O Dinheiro de Bônus não pode ser usado além das apostas básicas ao participar de missões.",
+            "freeBetsNotAllowed": "As Apostas Grátis não podem ser usadas além das apostas básicas ao participar de missões.",
+            "allAllowed": "Você pode usar Dinheiro de Bônus e Apostas Grátis além das apostas básicas ao participar de missões."
+          }
+        },
+        "tasks": {
+          "title": "Tarefas",
+          "beforeYouBegin": "Antes de começar, revise os requisitos da Missão:",
+          "WIN_MONEY_IN_TOTAL": "Para concluir esta tarefa, o jogador deve atingir um pagamento total de ganhos de {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Para concluir esta tarefa, você deve obter um único ganho com um multiplicador de pelo menos {{targetMinMultiplier}}x em uma rodada.",
+          "BET_IN_TOTAL": "Para concluir esta tarefa, o jogador deve atingir um valor total apostado de {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Para concluir esta tarefa, o jogador deve atingir um total combinado de {{goal}}x de todos os seus multiplicadores vencedores.",
+          "NET_PROFIT_IN_TOTAL": "Para concluir esta tarefa, o jogador deve atingir um lucro líquido total de {{goal}} {{currency}} (valor total ganho menos valor total apostado).",
+          "PLACE_BETS": "Para concluir esta tarefa, o jogador deve fazer um total de {{goal}} apostas individuais.",
+          "The bet should be at least minBet currency.": "A aposta deve ser de pelo menos {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Prêmios",
+          "point1": "Para resgatar um prêmio, conclua a Missão antes que ela termine.",
+          "point2": "Após concluir com sucesso todas as tarefas da Missão dentro do prazo estabelecido, você pode resgatar seu prêmio clicando no botão \"Pegar meu prêmio\".",
+          "point2-1": "O progresso do desafio é atualizado apenas enquanto o desafio estiver ativo. Assim que o fundo de prêmios se esgotar ou o tempo expirar, o progresso deixa de ser atualizado.",
+          "point3": "Se você ganhar um prêmio e não o resgatar, ele será adicionado à sua conta automaticamente após o fim da Missão.",
+          "point3-1": "O prazo para recebimento do Prêmio Especial pode variar dependendo do operador. Entre em contato com o provedor do seu cassino para mais informações.",
+          "point4": "Se o operador cancelar a Missão antes da conclusão, ela será considerada encerrada no momento do cancelamento, e os prêmios serão concedidos a todos os jogadores que tiverem cumprido as condições da Missão."
+        },
+        "pleaseNote": "Observe o valor mínimo de aposta necessário para participar da Missão. Certifique-se de que sua aposta atenda ou exceda esse limite especificado para se qualificar."
+      },
+      "xTournament": {
+        "title": "Regras do Torneio",
+        "stepInto": "Entre no mundo dos Torneios Spribe, onde você vai encarar desafios e tarefas empolgantes. Faça o máximo de pontos que puder e domine o ranking. É uma corrida contra o tempo e outros jogadores, com prêmios incríveis em jogo. Entre agora e mostre suas habilidades!",
+        "rules": {
+          "title": "Regras",
+          "point1": "Para participar do Torneio, clique no botão \"Entrar\" e aguarde o início do desafio.",
+          "point2": "Para vencer o Torneio, acumule pontos ao concluir tarefas e suba no ranking para ganhar o melhor prêmio.",
+          "point3": "Apenas apostas feitas com a moeda selecionada contarão para o Torneio.",
+          "point4": "Você pode usar Apostas Grátis além das apostas básicas ao participar do Torneio.",
+          "point5": "O Torneio pode ser pausado devido a problemas técnicos ou outras circunstâncias imprevistas.",
+          "point6": "Enquanto estiver pausado, o progresso ficará suspenso e as ações não contarão para a conclusão.",
+          "point7": "O operador se reserva o direito de cancelar o Torneio devido a problemas técnicos ou outras circunstâncias imprevistas.",
+          "point8": "O operador pode optar por distribuir alguns ou todos os prêmios manualmente, a seu critério e de acordo com os termos e condições da plataforma.",
+          "betTypes": {
+            "noneAllowed": "Você não pode usar Dinheiro de Bônus ou Apostas Grátis além das apostas básicas ao participar do Torneio.",
+            "bonusMoneyAllowed": "Você pode usar Dinheiro de Bônus além das apostas básicas ao participar do Torneio.",
+            "bonusMoneyNotAllowed": "O Dinheiro de Bônus não pode ser usado além das apostas básicas ao participar do Torneio.",
+            "freeBetsNotAllowed": "As Apostas Grátis não podem ser usadas além das apostas básicas ao participar do Torneio.",
+            "allAllowed": "Você pode usar Dinheiro de Bônus e Apostas Grátis além das apostas básicas ao participar do Torneio."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Multiplicador de pontos",
+          "description": "Quanto maior a sua aposta, maior o seu boost! Apostas mais altas desbloqueiam multiplicadores de pontos maiores. Confira as faixas de aposta abaixo para ver seu multiplicador atual.",
+          "From": "De",
+          "To": "Para",
+          "Points Mult.": "Mult. de pontos",
+          "Max Bet": "Aposta máx."
+        },
+        "tasks": {
+          "title": "Tarefas",
+          "beforeYouBegin": "Antes de começar, revise os requisitos do Torneio:",
+          "WIN_MONEY_IN_TOTAL": "O vencedor é o jogador com o maior valor total de dinheiro ganho. Os cashouts devem ser de pelo menos {{pointsConversionFactor}} {{currency}} = 1 Ponto.",
+          "BET_IN_TOTAL": "O vencedor é o jogador com o maior valor total de apostas feitas. {{pointsConversionFactor}} {{currency}} = 1 Ponto.",
+          "PLACE_BETS": "O vencedor é o jogador que fizer o maior número total de apostas individuais. {{pointsConversionFactor}} = 1 Ponto.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "O vencedor é o jogador com a maior soma combinada de todos os seus multiplicadores vencedores. {{pointsConversionFactor}}x = 1 Ponto.",
+          "CATCH_HIGHEST_MULTIPLIER": "O vencedor é o jogador que obtiver o maior multiplicador único no torneio. {{pointsConversionFactor}}x = 1 Ponto.",
+          "NET_PROFIT_IN_TOTAL": "O vencedor é o jogador com o maior lucro líquido total (valor total ganho menos valor total apostado). {{pointsConversionFactor}} {{currency}} = 1 Ponto."
+        },
+        "prizes": {
+          "title": "Prêmios",
+          "point1": "Para resgatar um prêmio, dispute o Torneio até que ele termine.",
+          "point2": "Cada vencedor receberá um prêmio de acordo com sua posição final.",
+          "point2-1": "O progresso do desafio é atualizado apenas enquanto o desafio estiver ativo. Assim que o fundo de prêmios se esgotar ou o tempo expirar, o progresso deixa de ser atualizado.",
+          "point3": "Se houver um prêmio associado à colocação, ele será adicionado automaticamente à sua conta após o fim do Torneio.",
+          "point3-1": "O prazo para recebimento do Prêmio Especial pode variar dependendo do operador. Entre em contato com o provedor do seu cassino para mais informações.",
+          "point4": "Você pode ver a lista de participantes na janela modal do Ranking."
+        },
+        "pleaseNote": "Observe o valor mínimo de aposta necessário para participar do Torneio. Certifique-se de que sua aposta atenda ou exceda esse limite especificado para se qualificar."
+      },
+      "shared": {
+        "point1": "Apenas apostas feitas com saldo de dinheiro real contam para o progresso do desafio. Apostas feitas usando fundos de bônus não contribuem para este desafio."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Pegue multiplicador de {{targetMinMultiplier}}x ou mais",
+      "WIN_MONEY_IN_TOTAL": "Ganhe {{goal}} {{currency}} no total",
+      "BET_IN_TOTAL": "Aposte {{goal}} {{currency}} no total",
+      "PLACE_BETS": "Faça um total de {{goal}} apostas individuais",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Some {{goal}}x no total em multiplicadores",
+      "NET_PROFIT_IN_TOTAL": "Alcance {{goal}} {{currency}} de lucro líquido",
+      "Min. bet": "Aposta mín. - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Coletar ganhos",
+          "description": "O vencedor é o jogador com o maior valor total de dinheiro ganho. {{pointsConversionFactor}} {{currency}} = 1 Ponto."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Fazer apostas",
+          "description": "O vencedor é o jogador com o maior valor total de apostas feitas. {{pointsConversionFactor}} {{currency}} = 1 Ponto."
+        },
+        "PLACE_BETS": {
+          "name": "Fazer apostas individuais",
+          "description": "O vencedor é o jogador que fizer o maior número total de apostas individuais. {{pointsConversionFactor}} = 1 Ponto."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Coletar multiplicadores",
+          "description": "O vencedor é o jogador com a maior soma combinada de todos os seus multiplicadores vencedores. {{pointsConversionFactor}}x = 1 Ponto."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Pegue o maior multiplicador",
+          "description": "O vencedor é o jogador que obtiver o maior multiplicador único no torneio. {{pointsConversionFactor}}x = 1 Ponto."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Com o maior lucro LÍQUIDO",
+          "description": "O vencedor é o jogador com o maior lucro líquido total (valor total ganho menos valor total apostado). {{pointsConversionFactor}} {{currency}} = 1 Ponto."
+        },
+        "Min. bet": "Aposta mín. - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Tarefa concluída:",
+        "Challenge completed. Take your prize!": "Missão concluída. Pegue seu prêmio!",
+        "Prize has been paid. Congratulations!": "O prêmio foi pago. Parabéns!",
+        "Challenge ended: all prizes have been won": "Missão encerrada: todos os prêmios foram ganhos",
+        "Challenge has been paused": "A Missão foi pausada",
+        "Challenge has been resumed": "A Missão foi retomada",
+        "You have been removed from the Challenge by the Administrator": "Você foi removido da Missão pelo Administrador",
+        "Challenge was canceled": "A Missão foi cancelada",
+        "Challenge is over! See you at the next challenge!": "A Missão terminou! Vejo você no próximo desafio!",
+        "Challenge has started! Good luck!": "A Missão começou! Boa sorte!"
+      },
+      "Tournament": {
+        "Task completed:": "Tarefa concluída:",
+        "Challenge completed. Take your prize!": "Torneio concluído. Pegue seu prêmio!",
+        "Prize has been paid. Congratulations!": "O prêmio foi pago. Parabéns!",
+        "Challenge ended: all prizes have been won": "Torneio encerrado: todos os prêmios foram ganhos",
+        "Challenge has been paused": "O Torneio foi pausado",
+        "Challenge has been resumed": "O Torneio foi retomado",
+        "You have been removed from the Challenge by the Administrator": "Você foi removido do Torneio pelo Administrador",
+        "Challenge was canceled": "O Torneio foi cancelado",
+        "Challenge is over! See you at the next challenge!": "O Torneio terminou! Vejo você no próximo desafio!",
+        "Challenge has started! Good luck!": "O Torneio começou! Boa sorte!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Online:",
+    "Pinned Messages": "Mensagens fixadas",
+    "New messages": "Novas mensagens",
+    "Send Rain": "Enviar Chuva",
+    "Your message...": "Sua mensagem...",
+    "Total amount": "Valor total",
+    "Total:": "Total:",
+    "Rain": "Chuva",
+    "Quantity:": "Quantidade:",
+    "Claim": "Resgatar",
+    "Claimed": "Resgatado",
+    "Distributed": "Distribuído",
+    "Expired": "Expirado",
+    "Tickets Giveaway": "Sorteio de ingressos",
+    "Tickets": "Ingressos",
+    "Spam Filter...": "Filtro de spam...",
+    "Search emoji..": "Pesquisar emoji..",
+    "Number of players": "Número de jogadores",
+    "Amount per player": "Valor por jogador",
+    "This feature will give selected amount to random users in chat.": "Este recurso dará o valor selecionado para usuários aleatórios no chat.",
+    "chat-message": {
+      "Good job! 😮": "Bom trabalho! 😮",
+      "Wow! 😮": "Uau! 😮",
+      "Awesome! 🌟": "Incrível! 🌟",
+      "Cool! 😎": "Legal! 😎",
+      "That's huge! 🛩": "É muita grana! 🛩",
+      "Congratulations 👏": "Parabéns 👏",
+      "Best in this round with HUGE WIN! 👏": "O melhor nesta rodada com um GANHO ENORME! 👏",
+      "chat-message-ban": {
+        "you": " Você",
+        "have been": " foi",
+        "has been": " foi",
+        "banned-other": " banido",
+        "banned-me": " banido",
+        "from chat": " do chat",
+        "from chat for": " do chat por",
+        "from chat until": " do chat até",
+        "from chat permanently": " do chat permanentemente",
+        "day": " d",
+        "hour": " h",
+        "min": " m",
+        "sec": " s",
+        "reason": ". Motivo: ",
+        "Reason:": "Motivo:",
+        "strong language": "Linguagem forte",
+        "spam": "Spam",
+        "players": " jogadores"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "O acesso ao chat é restrito para jogadores com saldo abaixo de {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "O acesso ao chat é restrito para jogadores com valor apostado nos últimos {{duration}} dia(s) abaixo de {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "O acesso ao chat é restrito para jogadores cuja conta está ativa há menos de {{duration}} dia(s).",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Mensagem bloqueada por violar as regras do chat. Novas violações podem resultar em banimento.",
+        "You have been banned from chat. Reason: {reason}.": "Você foi banido do chat. Motivo: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Você foi banido do chat até {{date}}. Motivo: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Filtro de spam...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Favoritos",
+          "people": "Pessoas",
+          "nature": "Natureza",
+          "objects": "Objetos",
+          "places": "Lugares",
+          "symbols": "Símbolos"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Estabelecendo conexão com o chat",
+      "Chat has been disconnected.": "O chat foi desconectado.",
+      "Under maintenance": "Em manutenção"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "REGRAS DO CHAT",
+        "point1": "Não faça spam nem use letras maiúsculas em excesso ao conversar.",
+        "point2": "Seja respeitoso; não assedie nem ofenda outros jogadores.",
+        "point3": "Não compartilhe informações pessoais suas nem de outros jogadores.",
+        "point4": "Não implore nem peça empréstimos, chuvas ou gorjetas.",
+        "point5": "Evite comportamentos que possam ser interpretados como possíveis golpes.",
+        "point6": "Não participe de nenhuma forma de publicidade, trocas, venda, compra ou oferta de serviços.",
+        "point7": "O acesso ao chat é restrito para jogadores com saldo abaixo de {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "O acesso ao chat é restrito para jogadores com valor apostado nos últimos {{minWagerPeriodInDays}} dias abaixo de {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "O acesso ao chat é restrito para jogadores cuja conta está ativa há menos de {{minLifetimePeriodInDays}} dia(s)."
+      }
+    }
+  }
+}

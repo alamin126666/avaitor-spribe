@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "UCHIB KETDI!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Avtomatik pul tikish",
+        "auto cashout": "Avto pul olish",
+        "Auto Play": "Avto oʻyin"
+      },
+      "auto-play": {
+        "Auto play options": "Avto oʻyin imkoniyatlari",
+        "Number of Rounds:": "Bo'limlar soni:",
+        "Stop if cash decreases by": "Pul shuncha kamaysa toʻxtatish",
+        "Stop if cash increases by": "Pul shuncha koʻpaysa toʻxtatish",
+        "Stop if single win exceeds": "Bir raundda shundan koʻp yutsam toʻxtatish",
+        "Reset": "Bekor qilish",
+        "Start": "Boshlash",
+        "Bet amount": "Tikish miqdori",
+        "Autoplay total amount:": "Avtomatik o‘yin umumiy miqdori:",
+        "Start Auto": "Avto rejimni boshlash"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Pul tikishlar",
+      "Previous": "Oldingi",
+      "Round Result": "Aylana Natijasi",
+      "Bet": "Pul tikish",
+      "Bets": "Pul tikishlar",
+      "Top": "Eng yuqori",
+      "Total win": "Jami yutuq",
+      "date": "Sana",
+      "Player": "Oʻyinchi",
+      "fairness": "Adolat",
+      "Win": "Yutish",
+      "Result": "Natija",
+      "Round max.": "Maksimal aylana.",
+      "top": {
+        "Date & Time": "Sana va vaqt",
+        "X": "X",
+        "Win": "Yutish",
+        "Rounds": "Aylanalar",
+        "Day": "Kun",
+        "Month": "Oy",
+        "Year": "Yil"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Qoidalar",
+      "New messages": "Yangi xabarlar",
+      "Total:": "Umumiy:",
+      "Rain": "Yomgʻir",
+      "Claim": "Talab qilish",
+      "Claimed": "Talab qilingan",
+      "Expired": "Tugadi",
+      "Number of players": "Oʻyinchilar soni",
+      "Amount per player": "Bir o'yinchi uchun miqdor",
+      "chat-message": {
+        "Good job! 😮": "Juda yaxshi! 😮",
+        "Wow! 😮": "Qoyil! 😮",
+        "Awesome! 🌟": "Zoʻr! 🌟",
+        "Cool! 😎": "Ajoyib! 😎",
+        "That's huge! 🛩": "Juda katta! 🛩",
+        "Congratulations 👏": "Tabriklaymiz 👏",
+        "Best in this round with HUGE WIN! 👏": "ULKAN YUTUQ olgan bu raunddagi eng yaxshi ishtirokchi! 👏",
+        " made a rain! 🌧😊": " yomgʻir qildik! 🌧😊",
+        "Free bets for everyone! 😊": "Hammaga tekin pul tikish! 😊",
+        "chat-message-ban": {
+          "you": " Siz",
+          "have been": " bo'lgan",
+          "has been": " bo'lgan",
+          "banned-other": " bloklandi",
+          "banned-me": " bloklangan",
+          "from chat for": " suhbat uchun",
+          "day": " d",
+          "hour": " h",
+          "min": " m",
+          "sec": " s",
+          "reason": ". Sabab: ",
+          "strong language": "Kuchli til",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Spam filtri...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Emoji qidirish...",
+            "favorites": "Sevimlilar",
+            "people": "Odamlar",
+            "nature": "Tabiat",
+            "objects": "Narsalar",
+            "places": "Joylar",
+            "symbols": "Belgilar"
+          },
+          "chat-input-tool-rain": {
+            "description": "Ushbu funksiya belgilangan summani chatdagi tasodifiy foydalanuvchilarga beradi.",
+            "amount per player": "Bir o'yinchi uchun miqdor,",
+            "number of players": "Oʻyinchilar soni"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Bilmoq",
+    "animation": "Animatsiya",
+    "archive": "Arxiv",
+    "auto": "Avto",
+    "avatar": "Profil rasmi",
+    "back": "Orqaga",
+    "bet": "Pul tikish",
+    "cancel": "Bekor qilish",
+    "cash_out": "Pulni olish",
+    "cashed_out": "Olingan pul",
+    "Challenge Tickets": "Chaqiruv chiptalari",
+    "change": "O'zgartirish",
+    "CHANGE": "OʻZGARTIRISH",
+    "claim": "Talab qilish",
+    "CLAIM": "TALAB QILISH",
+    "close": "Yopish",
+    "Game Room: Room #": "Oʻyin xona: Xona #{{value}}",
+    "Room #": "Xona #{{value}}",
+    "multiplier": "Ko'paytuvchi",
+    "continue": "Davom etish",
+    "emoji": "Emoji",
+    "End balance": "Yakuniy balans",
+    "free_bets": "Bepul pul tikishlar",
+    "game_limits": "O'yin cheklovlari",
+    "game_rules": "O'yin qoidalari",
+    "home": "Bosh sahifa",
+    "how_to_play": "Qanday o'ynaladi",
+    "load_more": "Ko'proq ko'rish",
+    "music": "Musiqa",
+    "my_bet_history": "Mening pul tikish tarixim",
+    "notification": "Bildirishnoma",
+    "Other_Settings": "Boshqa moslanmalar",
+    "provably_fair_settings": "Provably Fair sozlamalari",
+    "rain": "Yomgʻir",
+    "random": "Tasodifiy",
+    "reply": "Qayta javob berish",
+    "round": "Bo'lim",
+    "round_history": "Aylana tarixi",
+    "save": "Saqlash",
+    "Settings": "Moslanmalar",
+    "sound": "Ovoz",
+    "Start_balance": "Boshlang'ich balans",
+    "stop": "To'xtash",
+    "thank_you_for_playing": "O'ynaganingiz uchun raxmat",
+    "This_functionality_is_disabled": "Bu funksiya o'chirilgan",
+    "total": "Umumiy",
+    "WAITING_FOR_NEXT_ROUND": "KEYINGI RAUND KUTILMOQDA",
+    "waiting_for_next_round": "Keyingi bo'limni kutish",
+    "watch": "Ko'rish",
+    "what_is_provably_fair": "Provably Fair nima",
+    "win": "Yutish",
+    "Connection...": "Ulanish...",
+    "modals": {
+      "free-bets-management": {
+        "title": "BEPUL PUL TIKISH MENEJMENTI",
+        "play with cash": "Pul bilan oʻynash",
+        "active free bets": "FAOL BONUS PUL TIKISHLAR",
+        "quantity": "Soni",
+        "granted": "Olingan:",
+        "min cashout coefficient": "Min. pul yechish koeffitsienti:",
+        "expires": "Tugash vaqti:",
+        "no active free bets": "Faol bonus pul tikish yoʻq. Hozircha!",
+        "nothing yet": "Hech narsa yoʻq"
+      },
+      "fairness": {
+        "server seed": "Server sidi:",
+        "server tip": "Biz tomonimizda yaratilgan",
+        "client seed": "Mijoz asosi:",
+        "client tip": "Oʻyinchilar tomonida yaratilgan",
+        "player": "Oʻyinchi N{{value}}:",
+        "seed": "Asos:",
+        "not enough": "Oʻyinchilar yetishmayapti",
+        "hash": "Birlashtirilgan SHA512 xesh:",
+        "hash tip": "Yuqoridagi asoslar birlashtirilib, SHA512 xeshga aylantirildi. Bu sizning o'yin natijangiz",
+        "hex": "Oltiburchak:",
+        "decimal": "Kasr:",
+        "result": "Natija:",
+        "help": "Koʻrsatmalar uchun, qarang"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Bu oʻyinda oʻyin natijalarni aniqlash uchun Provably Fair texnologiyasidan foydalanadi. Bu vosita orqali siz oʻz sidingizni oʻzgartirishingiz va oʻyinning adolatli ekanligini tekshirishingiz mumkin."
+        },
+        "seed-change": {
+          "change seed": "SIDNI OʻZGARTIRISH",
+          "enter new seed": "Yangi sidni kiriting:"
+        },
+        "alert": "Pul tikilgan vaqtda sidni oʻzgartira olmaysiz",
+        "client-part": {
+          "title": "Mijoz (sizning) sidi:",
+          "text": "Raund natijasi server sidi va raundning dastlabki 3 ta garov tikishning kombinatsiyasi orqali aniqlanadi.",
+          "random": "Har yangi oʻyinda tasodifiy",
+          "current": "Joriy:",
+          "manual": "Qoʻlda kiriting"
+        },
+        "server seed": "Server sidi SHA256:",
+        "bottom": "Siz pul tikish tarixidan har bir pul tikishning adolatli ekanligini tekshirishingiz mumkin"
+      },
+      "game-avatar": {
+        "title": "AVATARNI O‘ZGARTIRISH"
+      },
+      "Change Room": {
+        "title": "XONANI OʻZGARTIRISH",
+        "text": "Xonani o'zgartirish o'yinni qaytadan boshlaydi. Davom etishni xohlaysizmi?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator iGaming ko‘ngilochar o‘yinlarining yangi avlodi. Soniyalar ichida bir necha barobar ko‘proq yutishingiz mumkin! Aviator provably fair tizimiga asoslangan bo‘lib, hozirda u qimor sanoatida halollikning yagona haqiqiy kafolatidir.",
+          "main-text-neutral": "Ushbu o‘yin iGaming ko‘ngilochar o‘yinlarining yangi avlodi. Soniyalar ichida bir necha barobar ko‘proq yutishingiz mumkin! O‘yin provably fair tizimiga asoslangan bo‘lib, hozirda u qimor sanoatida halollikning yagona haqiqiy kafolatidir.",
+          "link": "Provably Fair tizimi haqida batafsil o‘qing",
+          "steps": {
+            "title": "Aviatorni o‘ynash oson, xuddi 1-2-3 kabi:",
+            "title-neutral": "Oʻyinni oʻynash xuddi 1-2-3 kabi oson:",
+            "first-step": " uchishdan oldin",
+            "second-step": " sizning Baxtli Samolyotingiz uchishidan va yutuqlaringiz koʻpayishidan oldin.",
+            "third-step": "samolyot gʻoyib boʻlishidan va X marta koʻproq gʻalaba qozonishidan oldin!",
+            "text": "Ammo esingizda bo‘lsin, agar siz Omadli Samolyot uchib ketgunga qadar Cash Out qilishga ulgurmasangiz, sizning pul tikishingiz yo‘qoladi. Aviator — sof hayajon! Tavakkal qiling va yuting. Hammasi o‘z qo‘lingizda!",
+            "text-neutral": "Ammo esingizda boʻlsin, agar siz Omadli Samolyot uchib ketgunga qadar Cash Out qilishga ulgurmasangiz, tikishingiz yoʻqoladi. Oʻyin sof hayajon! Tavakkal qiling va yuting. Hammasi oʻz qoʻlingizda!"
+          },
+          "details": {
+            "title": "Batafsil maʼlumotlar",
+            "point1": "Yutuq multiplikatori 1x dan boshlanadi va Omadli Samolyot parvoz qilgan sari tobora oʻsib boradi.",
+            "point2": "Yutugʻingiz pulni olgan vaqtingizdagi multiplikatorning pul tikkan summangiz koʻpaytmasiga teng.",
+            "point3": "Har bir raund boshlanishidan oldin provably fair tasodifiy son generatorimiz Lucky Plane uchib ketadigan multiplikatorni yaratadi. Ushbu generatsiyaning halolligini Top ichki oynasidagi {{icon}} belgisini bosish orqali tekshirishingiz mumkin.",
+            "multiplierFormula": "Multiplikatorning oshish tezligi turlicha bo‘lib, quyidagi formula yordamida aniqlanadi: multiplikator = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "OʻYIN FUNKSIYALARI",
+            "bet-cashout": {
+              "title": "Pul tikish va olish",
+              "point1": "Mablagʻni tanlang va pul tikish uchun “Pul tikish” tugmasini bosing.",
+              "point2": "Ikkinchi panelni qoʻshib, bir vaqtning oʻzida ikki marta pul tikishingiz mumkin. Ikkinchi panelni qoʻshish uchun birinchi panelning yuqori oʻng burchagida joylashgan qoʻshuv belgisiga bosing.",
+              "point3": "Yutugʻingizni olish uchun “Pulni olish” tugmasini bosing. Sizning yutugʻingiz pul tikish koeffitsientiga koʻpaytiriladi.",
+              "point4": "Agar samolyot uchib ketishidan oldin pulingizni olmagan boʻlsangiz, sizning tikkan pulingiz yoʻqoladi.",
+              "point4-example-1": "Masalan:",
+              "point4-example-2": "Agar samolyot 1.25x koeffitsient bilan qulab ketsa, bu koeffitsient 1.24x ga yetgan va keyin qulaganligini anglatadi.",
+              "point4-example-3": "Agar siz avtomatik pul yechib olish qiymatini 1,25x baravar oshirsangiz, samolyot avtomatik pul yechib olish nuqtasiga yetmasdan oldin halokatga uchragani uchun garovingiz yo'qoladi.",
+              "point4-example-4": "Har doim yutug'ingizni himoya qilish uchun avval tushirish koeffitsiyentidan pulni chiqarishni unutmang!",
+              "point5": "Agar raund hali boshlanmagan bo‘lsa, “Bekor qilish” tugmasini bosish orqali stavkani bekor qilishingiz mumkin.",
+              "point6": "Stavka miqdorini o‘zgartirish uchun “+” va “-” tugmalari yordamida uning hajmini sozlang. Shu bilan bir qatorda, siz oldindan o‘rnatilgan qiymatlardan foydalangan holda, stavka hajmini tanlashingiz yoki qiymatni qo‘lda kiritishingiz mumkin."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Avtomatik oʻynash va pulni olish",
+              "point1": "Avtomatik oʻynash Pul tikish panelidagi “Avto” boʻlimida joylashgan “Avto oʻyin” tugmasini bosib faollashtiriladi.",
+              "point2": "Agar balans belgilangan summaga kamaysa, avtomatik oʻynash panelidagi “Pul shuncha kamaysa toʻxtatish” varianti avtomatik oʻynashni toʻxtatadi.",
+              "point3": "Agar balans belgilangan summaga koʻpaysa, avtomatik oʻynash panelidagi  “Pul shuncha koʻpaysa toʻxtatish” varianti avtomatik oʻynashni toʻxtatadi.",
+              "point4": "Agar balans belgilangan summaga koʻpaysa, avtomatik oʻynash panelidagi “Bir raundda shundan koʻp yutsam toʻxtatish” varianti avtomatik oʻynashni toʻxtatadi.",
+              "point5": "Pulni avtomatik olish funksiyasi pul tikish panelidagi “Avto” boʻlimida mavjud. Faollashtirilgandan soʻng, siz kiritgan koeffitsientga erishilganda, hisobingizdagi summa avtomatik ravishda hisobdan chiqariladi.",
+              "point6": "Avtomatik oʻynash Pul tikish panelidagi “Avto” boʻlimida joylashgan “Avtomatik pul tikish” katagiga belgi qoʻyish orqali faollashtiriladi. Faollashtirilgandan soʻng, pul tikish avtomatik ravishda amalga oshiriladi, ammo pulni olish uchun har bir raundda “pulni olish” tugmasini bosishingiz kerak. Agar siz pulni avtomatik ravishda olishni istasangiz, “Avtomatik pul olish” variantidan foydalaning.",
+              "point5-detailed": "Pullarni avtomatik ravishda chiqarib olish “Stavkalar” panelidagi “Avto” yorlig‘i orqali amalga oshirish mumkin. Faollashtirilgandan so‘ng stavkangiz kiritilgan ko‘paytirgich darajasiga yetib bo‘lgach, avtomatik ravishda chiqarib olinadi. Agar samolyot avtomatik ravishda chiqarib olish uchun siz tanlagan ko‘paytirgich darajasiga yetgan paytda parvoz qilsa, raund yutqazilgan deb hisoblanadi. Misol uchun, agar avtomatik ravishda chiqarib olish ko‘paytirgichi 1,5x ga o‘rnatilgan bo‘lsa va samolyot xuddi shu 1,5x ko‘paytirgichi bilan parvoz qilsa, raund yutqazilgan deb hisoblanadi.",
+              "point7": "Avtomatik ravishda o‘ynashni boshlashdan oldin, siz o‘ynamoqchi bo‘lgan stavka hajmini tanlang. Buni qanday qilish mumkinligi, “Stavkalar va pulni chiqarib olish” bo‘limida tasvirlangan.",
+              "point8": "Avtomatik ravishda o‘ynashni sozlashda, taqdim etilgan variantlardan raundlar sonini va bir yoki bir nechta to‘xtash shartlarini tanlang, masalan, “Balans quyidagidan kamaysa, to‘xtatish”, “Balans quyidagidan ko‘paysa, to‘xtatish”, “Agar bitta yutuq quyidagidan oshib ketsa, to‘xtatish”.",
+              "point9": "To‘xtatish tugmasini bosish orqali siz Avtomatik ravishda o‘ynashni to‘xtatishingiz mumkin.",
+              "point10": "Avtomatik o‘yin sozlamalarini o‘rnatishda, berilgan variantlardan Avtomatik o‘yin qaysi raundlar sonidan keyin avtomatik to‘xtashini tanlang.",
+              "point11": "Shuningdek, tanlangan raundlar soni uchun avtomatik ravishda qo‘yiladigan tikish miqdorini ham o‘zgartirishingiz mumkin."
+            },
+            "live-bets-statistics": {
+              "title": "Hozirgi pul tikish va statistikalar",
+              "point1": "Oʻyin interfeysining chap tomonida (yoki mobil telefonda Pul tikish paneli ostida) Soʻnggi pul tikishlar paneli joylashgan. Bu yerda siz joriy raunddagi barcha tikilgan pullarni koʻrishingiz mumkin.",
+              "point2": "Aylanish natijalarini {{icon}} tugmasiga bosib va ​​chatga joylashtirib baham ko'ring.",
+              "point3": "“Eng yuqori” panelida oʻyin statistikasi joylashgan. Siz yutuqlarni ularning summasi yoki pul olish koeffitsienti boʻyicha koʻrishingiz, shuningdek raundning eng katta koeffitsientlarni koʻrishingiz mumkin."
+            },
+            "in-game-chat": {
+              "title": "Oʻyin ichidagi chat",
+              "point1": "Oʻyin interfeysining oʻng tomonida (yoki mobil interfeysda chat belgisini bosgandan soʻng ekranning yuqori oʻng burchagida) Chat paneli joylashgan. Chatda siz boshqa oʻyinchilar bilan muloqot qilishingiz mumkin. Shuningdek, chatda yirik yutuqlar haqidagi maʼlumotlar avtomatik ravishda joylashtiriladi."
+            },
+            "free-bets": {
+              "point1": "Bonus pul tikish holatini Oʻyin Menyusi > Bonus pul tikish menyusidan koʻrishingiz mumkin. Bepul pul tikish imkoniyati operator yoki Yomgʻir funksiyasi tomonidan beriladi."
+            },
+            "rain-feature": {
+              "title": "Yomgʻir funksiyasi",
+              "point1": "Operator chat orqali Yomgʻir funksiyasi yordamida Fribetlarni tarqatishi mumkin. Ushbu Fribetlarni olish uchun ular chatda paydo bo‘lganda, shunchaki “Olish” tugmasini bosing.",
+              "point2": "O'yinchilar boshqalar uchun Fribetlarni \"Yomg'ir\" paneli orqali tashlab ketishlari mumkin. Fribetlarni ulashish uchun, suhbatning pastki qismidagi \"Yomg'ir\" tugmasini bosing. Boshqa o'yinchilar ularni \"Olish\" tugmasini bosish orqali olishlari mumkin."
+            },
+            "randomization": {
+              "title": "Randomizatsiya",
+              "point1": "Har bir raund uchun multiplikator “Provably Fair” algoritmi orqali yaratiladi va to‘liq shaffof hamda 100% adolatli. ",
+              "point2": "Siz Provably Fair sozlamalarini O‘yin menyusi > Provably Fair sozlamalari orqali tekshirishingiz va o‘zgartirishingiz mumkin.",
+              "point3": "Siz har bir raundning adolatini {{icon}} tugmasini bosish orqali “Mening Tikishlarim” yoki “Top” olish tablaridagi natijalar qarshisidan tekshirishingiz mumkin."
+            },
+            "minimum_bet_value": {
+              "title": "Tikiladigan pulning minimal miqdori",
+              "point1": "Ushbu o'yin uchun bankning minimal summasi {{minBankValue}} {{currency}} (minimal stavka 1.01 ga ko'paytiriladi)."
+            },
+            "return-to-player": {
+              "title": "Oʻyinchining yutuq olishi",
+              "point1": "O‘yinchiga nazariy umumiy qaytish darajasi {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "O‘yin menyusi",
+              "point1": "Ekranning yuqori o‘ng burchagidagi menyu tugmasini bosish orqali o‘yin menyusini oching.",
+              "point2": "O‘yin tovushlarini yoqish yoki o‘chirish uchun “Tovush” tugmasini bosing.",
+              "point3": "Fon musiqasini yoqish yoki o‘chirish uchun “Musiqa” tugmasini bosing.",
+              "point4": "Samolyot animatsiyasini yoqish yoki o‘chirish uchun “Animatsiya” tugmasini bosing.",
+              "point5": "Minimal va maksimal stavka cheklovlarini, shuningdek maksimal yutuq cheklovini ko‘rish uchun “Cheklovlar” tugmasini bosing.",
+              "point6": "Stavkalaringiz tarixini ko‘rish uchun “Mening stavkalarim tarixi” tugmasini bosing",
+              "point7": "Batafsil o‘yin qoidalarini o‘qib chiqish uchun “O‘yin qoidalari” bo‘limini oching"
+            },
+            "multi-rooms": {
+              "title": "Ko'p xonalar",
+              "point1": "Har bir o'yin sessiyasi boshida o'yinchilar tasodifiy ravishda mavjud xonalaridan biriga tayinlanadi va sessiya tugaguncha ushbu xonada qoladi. O'yinchi o'yin menyusidagi “O'yin xonasi” bo'limidan mavjud variantlardan birini tanlab, o'yin xonasini almashtirishi mumkin.",
+              "point2": "Har bir xona Provably Fair natijalarni kafolatlash uchun noyob Server va Players Seed sozlamalaridan foydalanib, raund natijalarini mustaqil ravishda yaratadi."
+            },
+            "other": {
+              "title": "Boshqalar",
+              "point1": "Agar pul tikish paytida Internetga ulanish uzilib qolsa, oʻyin avtomatik ravishda pulni joriy koeffitsient bilan toʻlaydi va yutuq miqdori sizning balansingizga qoʻshiladi.",
+              "point1Version2": "Agar pul tikish faol vaqtda internetga ulanish uzilib qolsa, pul tikish yutqaziladi, agar naqd pul chiqishi yoki maksimal yutish miqdori yetib borilmagan bo'lsa.",
+              "point2": "Oʻyin uskunasi/dasturiy taʻminoti ishlamay qolsa, buning natijasida zarar yetgan oʻyindagi pul tikish va toʻlovlar bekor qilinadi va barcha pul tikishlar qaytariladi.",
+              "unfinished game": "Tugallanmagan o'yin avtomatik ravishda naqd pulga tushadi.",
+              "max_win": "Agar g'alabangiz {{maxWin}} {{currency}} yoki undan ko'p bo'lsa, o'yin avtomatik ravishda naqdlanadi.",
+              "inactivityTime": "Agar o'yinchilar {{min}} daqiqadan ko'proq vaqt davomida harakatsiz qolsalar, tizim avtomatik ravishda faol bo'lmagan o'yinchi sessiyasini yakunlaydi."
+            },
+            "version": "Versiya"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100% ADOLATLI OʻYIN",
+        "top text": "\"Aviator\" oʻyini \"Provably Fair\" deb nomlangan kriptografik texnologiyaga asoslangan. Ushbu texnologiya oʻyin natijasining 100% adolatli boʻlishini kafolatlaydi. Ushbu texnologiyada hech bir uchinchi tomon oʻyin jarayoniga aralasha olmaydi.",
+        "top text-neutral": "Ushbu o‘yin \"Provably Fair\" deb nomlangan kriptografik texnologiyaga asoslangan. Ushbu texnologiya o‘yin natijasining 100% adolatli bo‘lishini kafolatlaydi. Ushbu texnologiyada hech bir uchinchi tomon o‘yin jarayoniga aralasha olmaydi.",
+        "How does it work": "Qanday ishlaydi",
+        "Simple": "Qisqacha tushuntirish:",
+        "text1": "Raundlar natijasi (Oʻyindagi \"Uchib ketish\" koeffitsienti) bizning serverimizda yaratilmaydi. U raund oʻyinchilari yordamida ishlab chiqariladi va toʻliq shaffof. Shu tarzda, hech kim oʻyin natijalarini boshqara olmaydi. Shuningdek, istalgan oʻyinchi oʻyinning adolatli ekanligini tekshirishi va tasdiqlashi mumkin",
+        "more": "Qoʻshimcha maʼlumot:",
+        "text2-1": "Raund natijasi raundning toʻrtta mustaqil qatnashuvchisidan olinadi: oʻyin operatori va raundning dastlabki 3 ta pul tikkan ishtirokchisi. Operator server sidini (tasodifiy 16 ta belgi) yaratadi. Ushbu server sidining xeshlangan versiyasi raund boshlanishidan oldin hammaga ochiq boʻladi",
+        "text2-2": "(Foydalanuvchi menyusida \"Provably Fair Sozlamalari\" va keyin \"Keyingi server sidi SHA256\" boʻlimiga oʻting)",
+        "text2-3": "Oʻyinchi sidi har bir oʻyinchi tomonida yaratiladi va raund boshlanganda 3 ta pul tikkan oʻyinchi raund natijasini yaratishda qatnashadi. ",
+        "text2-4": "Raund boshlanganda oʻyin server sidini uchta oʻyinchi sidi bilan birlashtiradi. Birlashtirilgan belgilardan SHA512 keltirib chiqariladi, bu xeshdan esa oʻyin natijasi hosil boʻladi.",
+        "video title": "Qanday tekshirish kerak",
+        "stats-1": "Har bir raundning adolatli ekanligini oʻyinlar tarixidagi yashil belgini bosish orqali tekshirishingiz mumkin.",
+        "stats-2": "Ochilgan oynada siz server sidini, 3 ta oʻyinchi sidini, bilashtirilgan xeshni va raund natijasini koʻrasiz.",
+        "settings-1": "Keyingi raund sidining shifrlangan versiyasi sozlamalar oynasida hammaga koʻrinadi (Foydalanuvchi menyusida \"Provably Fair Sozlamalari\" va keyin \"Keyingi server sidi SHA256\" boʻlimiga oʻting).",
+        "settings-2": "Siz shuningdek bu yerda oʻzingizning mijozlik sidingizni oʻzgartirishingiz mumkin.",
+        "settings-3": "Agar siz raund natijasini ishlab chiqarishda ishtirok etmoqchi boʻlsangiz, raundda pul tikadigan dastlabki 3 oʻyinchi orasida ekanligingizga ishonch hosil qiling."
+      },
+      "quick-help": {
+        "step1": "Bir marta yoki bir vaqtning oʻzida ikki marta pul tikib, raund boshlanishini kuting.",
+        "step2": "Omadli Samolyotni kuzating. Sizning yutugʻingiz Omadli Samolyot koeffitsientiga koʻpaytiriladi.",
+        "step3": "Samolyot uchib ketgunga qadar pulni oling va pul sizniki!",
+        "details": "batafsil qoidalar"
+      },
+      "game-limits": {
+        "min-bet": "Minimal pul tikish",
+        "max-bet": "Maksimal pul tikish",
+        "max-win-one-bet": "Bir pul tikish uchun maksimal yutuq",
+        "Maximum Multiplier, X:": "Maksimal ko‘paytirgich, X:"
+      },
+      "other_settings": {
+        "title": "BOSHQA MOSLANMALAR",
+        "Hide_My_Activity": "Mening faoliyatimni yashirish",
+        "Hide_Live_Bets_and_Statistics": "Jonli garov va statistikani yashirish"
+      },
+      "notification": {
+        "account_history": "Hisob qaydnomasi tarixi",
+        "alderney_message": "Ushbu o'yin UKGC, MGA va boshqa organlar tomonidan litsenziyalangan sertifikatlangan laboratoriya tomonidan sinovdan o'tgan.\n O'yin Alderney Qimor o'yinlarini nazorat qilish komissiyasi tomonidan tartibga solinmaydi yoki nazorat qilinmaydi va AGCC har qanday shikoyatlar bo'yicha harakat qilishga majbur emas."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Ulanishga urinish...",
+        "slow connection": "Ulanish tezligi past"
+      },
+      "disconnect-message": {
+        "text": "Server bilan aloqa uzilib qoldi. Intenetga ulanishni tekshiring va brauzeringizni yangilang yoki asosiy sahifaga qayting",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Sizning hududingizda o‘yin faqat {{allowedCurrencies}} valyutasi(lari) bilan o‘ynalishi mumkin.",
+        "Sorry, the game is not available in your region": "Kechirasiz, o'yin sizning mintaqangizda mavjud emas",
+        "Session ended. The game was opened in another browser window.": "Seans yakunlandi. Oʻyin boshqa brauzer oynasida ochilgan."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Shubhali harakat tufayli amaliyot rad etildi",
+          "New seed not saved!": "Yangi sid saqlanmadi!",
+          "New seed saved!": "Yangi sid saqlandi!",
+          "This bet has already been added": "Bu garov allaqachon qoʻshilgan",
+          "Not enough balance": "Balansingizda mablagʻ yetarli emas",
+          "Bad request": "Notoʻgʻri soʻrov",
+          "Bet exists": "Stavka mavjud",
+          "Free bet is not ready to cash out": "Fribet pul chiqarib olishga tayyor emas",
+          "Bet is already cashed out": "Stavka allaqachon chiqarib olindi",
+          "Free bet is not found": "Fribet topilmadi",
+          "No free bets left": "Fribetlar qolmadi",
+          "Stage time out": "Bosqich vaqti tugadi",
+          "Something went wrong": "Nimadir notoʻgʻri bajarildi",
+          "You have cashed out!": "Siz pulni oldingiz!",
+          "Bet {{betId}} has been cashed out!": "{{betId}} raqamli tikish keshaut qilindi!",
+          "Low balance": "Balansingizda mablagʻ kam",
+          "chat-low-balance": "Chatdan foydalanish uchun sizning balansingiz 0 ga teng boʻlmasligi kerak",
+          "Free bet has expired": "Fribetlar muddati tugagan",
+          "No free bets remaining": "Fribetlar qolmagan",
+          "Rain can't be claimed": "Yomgʻirni olib boʻlmadi",
+          "Rain place not found": "Yomg'ir joyi topilmadi",
+          "Anti spam delay time has not expired": "Antispam vaqti hali tugamagan",
+          "copied": "Koʻchirildi!",
+          "copied-for-chat": "Chat uchun koʻchirildi!",
+          "rain-has-been-dropped": "🌧Chatda yomgʻir! Oʻz qismingizni tezroq oling! →",
+          "Please, set number of rounds": "Iltimos, raundlar sonini belgilang",
+          "Can't set 0.00 as stop point": "0.00 ni to‘xtash nuqtasi sifatida o‘rnatib bo‘lmadi",
+          "Please, specify decrease or exceed stop point": "Iltimos, toʻxtash nuqtalarini koʻrsating",
+          "Loss limit has been reached": "Yo'qotishlar chegarasiga erishildi",
+          "Daily loss limit has been reached": "Kundalik yo'qotishlar chegarasiga erishildi",
+          "Weekly loss limit has been reached": "Haftalik yo'qotishlar chegarasiga erishildi",
+          "Monthly loss limit has been reached": "Oylik yo'qotishlar chegarasiga erishildi",
+          "Yearly loss limit has been reached": "Yillik yo'qotishlar chegarasiga erishildi",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Oxirgi minimal stavka {{duration}} min. {{amount}} {{currency}} bo’lishi kerak",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Balans yetarli emas. Min. balans {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Sizning fribetingiz administrator tomonidan bekor qilindi.",
+          "Your freebet was claimed by the administrator": "Sizning fribetingiz administrator tomonidan olindi.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Siz bir muncha vaqt faol bo'lmagansiz. Aloqani uzmaslik uchun stavka qiling.",
+          "You can claim up to {amount} freebets within the promo": "Siz promo’da {{amount}} bepul tikish olish imkoniyatiga egasiz",
+          "You can claim up to {amount} freebets within {duration} days": "Siz {{duration}} kun ichida {{amount}} bepul tikish olish imkoniyatiga egasiz",
+          "You can claim up to {amount} freebets within {duration} hours": "Siz {{duration}} soat ichida {{amount}} bepul tikish olish imkoniyatiga egasiz",
+          "You can claim up to {amount} freebets within {duration} minutes": "Siz {{duration}} daqiqa ichida {{amount}} bepul tikish olish imkoniyatiga egasiz",
+          "You already have a ticket for this challenge": "Siz bu chalenge uchun allaqachon tiketga egasiz",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Stavka qilish uchun oxirgi imkoniyat. Sizning sessiyangiz harakatsizlik tufayli to'xtatiladi.",
+          "You've got a Free Bet!": "Sizda bepul stavka mavjud!",
+          "You have reached the Maximum Win amount!": "Siz maksimal yutuq miqdoriga erishdingiz!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Bepul stavkani olish uchun so'nggi {{duration}} daqiqalardagi minimal daromadingiz kamida {{amount}} {{currency}} bo'lishi kerak.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Bepul stavkani olish uchun sizning minimal balansingiz kamida {{amount}} {{currency}} bo'lishi kerak.",
+          "Message blocked due to prohibited content or spam detection.": "Xabar taqiqlangan tarkib yoki spam topilganligi sababli bloklangan.",
+          "The selected room is unavailable. You have been connected to another room.": "Tanlangan xona mavjud emas. Siz boshqa xonaga ulandingiz.",
+          "Too many requests": "Koʻp soʻrovlar",
+          "Round details are not available for this round": "Bu raund uchun raund tafsilotlari mavjud emas"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Bonus pul tikish soni:",
+        "All free bets spent!": "Bonus tugadi!",
+        "Minimum cashout multiplier:": "Min. pul yechib olish:",
+        "Manage": "Boshqarish"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Yan",
+        "Feb": "Fev",
+        "Mar": "Mar",
+        "Apr": "Apr",
+        "May": "May",
+        "Jun": "Iyu",
+        "Jul": "Iyu",
+        "Aug": "Avg",
+        "Sep": "Sen",
+        "Oct": "Okt",
+        "Nov": "Noy",
+        "Dec": "Dek"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Tikish raqami: {{betId}}",
+    "Cash Out": "Pulni olish"
+  },
+  "challenges": {
+    "Active": "Faol",
+    "Archive": "Arxiv",
+    "Guaranteed": "Kafolatlangan",
+    "How to play": "Qanday oʻynaladi?",
+    "Tasks": "Vazifalar",
+    "Tickets": "Chiptalar",
+    "Start:": "Boshlanish:",
+    "End:": "Tugash:",
+    "Players": "Oʻyinchilar",
+    "Scored": "Toʻplangan",
+    "By joining the event, you are agreeing to the:": "Tadbirga qoʻshilish orqali siz quyidagilarga rozilik bildirasiz:",
+    "Leaderboard": "Peshqadamlar jadvali",
+    "No players yet :(": "Hozircha oʻyinchilar yoʻq :(",
+    "You can be one of the first!": "Siz birinchilardan boʻlishingiz mumkin!",
+    "Total Players": "Jami oʻyinchilar",
+    "Total Prizes": "Jami sovrinlar",
+    "Detailed rules": "Batafsil qoidalar",
+    "Other Information": "Boshqa maʼlumot",
+    "Min. Bet:": "Min. tikish:",
+    "Prizes": "Sovrinlar",
+    "Left": "Qoldi",
+    "Points scored": "Toʻplangan ballar",
+    "About Points": "Ballar haqida",
+    "Points Mult.": "Ballar ko‘payt.",
+    "Yes": "Ha",
+    "Position": "Pozitsiya",
+    "Place": "Oʻrin",
+    "Prize pool": "Sovrin jamgʻarmasi",
+    "Show all": "Barchasini koʻrsatish",
+    "No Active Tickets. Yet!": "Faol chiptalar yoʻq. Hozircha!",
+    "No Archive Tickets. Yet!": "Arxiv chiptalari yoʻq. Hozircha!",
+    "Joining the Challenge requires Ticket": "Chempionatda qatnashish uchun chipta talab qilinadi",
+    "CASH PRIZE": "PUL MUKOFOTI",
+    "Cash Prize": "Pul mukofoti",
+    "Tournament": "Turnir",
+    "Mission": "Missiya",
+    "action": {
+      "Back to top": "Yuqoriga qaytish",
+      "Take my Prize": "Sovrinimni olish",
+      "Join": "Qoʻshilish"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Siz Missiyaga muvaffaqiyatli qo‘shildingiz. Boshlanishini kuting.",
+        "You've already claimed your prize! See you at the next challenge": "Siz sovriningizni allaqachon oldingiz! Keyingi chaqiriqda ko‘rishamiz 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Voy! Missiya pauza qilindi. Tez orada\nqayta davom ettiriladi 😕",
+        "xMission is over! See you at the next challenge": "Missiya tugadi! Keyingi chaqiriqda ko‘rishamiz 😊",
+        "xMission is over! Try harder next time!": "Missiya tugadi! 😕\nKeyingi safar ko‘proq harakat qiling!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Tikishingiz Missiya uchun minimal {{amount}} {{currency}} miqdoridan past! Jarayon pauza qilindi."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Siz Turnirga muvaffaqiyatli qo‘shildingiz. Boshlanishini kuting.",
+        "You've already claimed your prize! See you at the next challenge": "Siz sovriningizni allaqachon oldingiz! Keyingi chaqiriqda ko‘rishamiz 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Voy! Turnir pauza qilindi. Tez orada\nqayta davom ettiriladi 😕",
+        "xTournament is over! See you at the next challenge": "Turnir tugadi! Keyingi chaqiriqda ko‘rishamiz 😊",
+        "xTournament is over! Try harder next time!": "Turnir tugadi! 😕\nKeyingi safar ko‘proq harakat qiling!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Tikishingiz Turnir uchun minimal {{amount}} {{currency}} miqdoridan past! Jarayon pauza qilindi."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Qanday oʻynaladi?",
+        "Welcome": "Missiyaga xush kelibsiz! Hayajonli sinovlarga tayyorlaning va ajoyib mukofotlarni qoʻlga kiriting.",
+        "Here’s how it works:": "Qanday ishlaydi:",
+        "joinTheChallenge": {
+          "title": "Missiyaga qoʻshiling",
+          "text": "Missiya eʼlon qilinganda, ishtirokingizni tasdiqlash uchun shunchaki “Qoʻshilish” tugmasini bosing. Oʻtkazib yubormang!"
+        },
+        "taskProgress": {
+          "title": "Vazifa jarayoni",
+          "text": "Missiya boshlangach, vazifalaringiz bajarilishini kuzatib boradigan progress panelini koʻrasiz. Oʻyinni oʻynang va Missiyaga biriktirilgan aniq vazifalarni bajaring."
+        },
+        "fightForYourPrize": {
+          "title": "Sovriningiz uchun kurashing",
+          "text": "Shoshiling! Vaqt cheklangan, shuning uchun sovrinni olish uchun Missiyani oʻz vaqtida yakunlashingiz kerak.",
+          "textPrizeFundLimited": "Shoshiling! Missiya uchun mukofot jamg‘armasi cheklangan, shuning uchun barcha vazifalarni qanchalik tez bajarsangiz, mukofotlaringizni olish imkoniyatingiz shunchalik yuqori bo‘ladi."
+        },
+        "challengeCompletion": {
+          "title": "Missiyani yakunlash",
+          "text": "Missiya uchun barcha vazifalarni muvaffaqiyatli bajarganingizdan soʻng, sovrinlarni olish huquqiga ega boʻlasiz. Qiziqarli-a?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Missiyaga qoʻshiling, bor kuchingiz bilan oʻynang va gʻoliblardan biri boʻlishni maqsad qiling. Missiyangizda omad!",
+        "Detailed rules": "Batafsil qoidalar"
+      },
+      "xTournament": {
+        "title": "Qanday oʻynaladi?",
+        "Welcome": "Turnirga xush kelibsiz! Hayajonli sinovlarga tayyorlaning va ajoyib mukofotlarni qoʻlga kiriting.",
+        "Here’s how it works:": "Qanday ishlaydi:",
+        "joinTheChallenge": {
+          "title": "Turnirga qoʻshiling",
+          "text": "Turnir eʼlon qilinganda, ishtirokingizni tasdiqlash uchun shunchaki \"Qoʻshilish\" tugmasini bosing. Oʻtkazib yubormang!"
+        },
+        "taskProgress": {
+          "title": "Vazifa jarayoni",
+          "text": "Turnir boshlangach, ballaringizni kuzatib boradigan ball panelini koʻrasiz. Oʻyinni oʻynang va Turnirga biriktirilgan aniq vazifalarni bajaring."
+        },
+        "fightForYourPrize": {
+          "title": "Sovriningiz uchun kurashing",
+          "text": "Shoshiling! Turnir sovrin jamgʻarmasi yakuniy oʻrinlar oʻrtasida taqsimlanadi, shuning uchun qancha koʻp ball toʻplasangiz, sovrinni yutish imkoniyatingiz shunchalik yuqori boʻladi."
+        },
+        "challengeCompletion": {
+          "title": "Turnirni yakunlash",
+          "text": "Turnir yakunlanib, yakuniy oʻrinlar aniqlangandan soʻng, sovrinlarni olish huquqiga ega boʻlishingiz mumkin. Qiziqarli-a?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Turnirga qoʻshiling, bor kuchingiz bilan oʻynang va gʻoliblardan biri boʻlishni maqsad qiling. Turniringizda omad!",
+        "Detailed rules": "Batafsil qoidalar"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Missiya qoidalari",
+        "stepInto": "Spribe missiyalari olamiga kiring — bu yerda sizni hayajonli sinovlar va vazifalar kutadi. Mukofotlarni olish uchun ularni oʻz vaqtida bajaring. Bu sizning vaqtga qarshi shaxsiy poygangiz bo‘lib, qoʻlga kiritish mumkin boʻlgan jozibali sovrinlar bor. Hozir qoʻshiling, missiyangizni bajaring va mukofotingizni oling!",
+        "rules": {
+          "title": "Qoidalar",
+          "point1": "Missiyada ishtirok etish uchun \"Qoʻshilish\" tugmasini bosing va missiya boshlanishini kuting.",
+          "point2": "Missiyani yakunlash uchun barcha vazifalarni o‘z vaqtida bajaring.",
+          "point3": "Missiya vazifalarini bajaring, barcha harakatlar va tikishlar missiya qoidalari hamda amaldagi vaqt oraligʻiga mos ekanligiga ishonch hosil qiling.",
+          "point4": "Faqat tanlangan valyutada qilingan tikishlar Missiya hisobiga kiritiladi.",
+          "point5": "Agar biror harakat bir nechta vazifa talablarini bajarsa, ularning barchasi bajarilishiga hissa qoʻshadi.",
+          "point6": "Missiyalarda qatnashishda asosiy tikishlardan tashqari Free Bet’lardan ham foydalanishingiz mumkin.",
+          "point7": "Agar operator missiyani yakunlanishidan oldin bekor qilsa, u bekor qilingan paytda tugagan hisoblanadi va missiya shartlarini bajargan barcha oʻyinchilarga sovrinlar beriladi.",
+          "point8": "Missiya texnik muammolar yoki boshqa kutilmagan holatlar sabab toʻxtatib turilishi mumkin.",
+          "point9": "Toʻxtatilgan paytda jarayon muzlatiladi va harakatlar yakunlash hisobiga kiritilmaydi.",
+          "point10": "Operator texnik muammolar yoki boshqa kutilmagan holatlar sabab Missiyani bekor qilish huquqini oʻzida saqlab qoladi.",
+          "point11": "Operator platforma shartlari va qoidalariga muvofiq hamda oʻz ixtiyoriga koʻra ayrim yoki barcha sovrinlarni qoʻlda taqsimlashni tanlashi mumkin.",
+          "betTypes": {
+            "noneAllowed": "Missiyalarda qatnashishda asosiy tikishlardan tashqari Bonus Money yoki Free Bet’lardan foydalana olmaysiz.",
+            "bonusMoneyAllowed": "Missiyalarda qatnashishda asosiy tikishlardan tashqari Bonus Money’dan foydalanishingiz mumkin.",
+            "bonusMoneyNotAllowed": "Missiyalarda qatnashishda asosiy tikishlardan tashqari Bonus Money’dan foydalanib bo‘lmaydi.",
+            "freeBetsNotAllowed": "Missiyalarda qatnashishda asosiy tikishlardan tashqari Free Bet’lardan foydalanib bo‘lmaydi.",
+            "allAllowed": "Missiyalarda qatnashishda asosiy tikishlardan tashqari Bonus Money va Free Bet’lardan foydalanishingiz mumkin."
+          }
+        },
+        "tasks": {
+          "title": "Vazifalar",
+          "beforeYouBegin": "Boshlashdan oldin Missiya talablarini koʻrib chiqing:",
+          "WIN_MONEY_IN_TOTAL": "Ushbu vazifani bajarish uchun oʻyinchi jami yutuq toʻlovi {{goal}} {{currency}} ga yetishi kerak.",
+          "CATCH_MULTIPLIERS": "Ushbu vazifani bajarish uchun siz bitta raundda kamida {{targetMinMultiplier}}x ko‘paytirgichli bitta yutuqqa erishishingiz kerak.",
+          "BET_IN_TOTAL": "Ushbu vazifani bajarish uchun oʻyinchi jami tikish summasini {{goal}} {{currency}} ga yetkazishi kerak.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Ushbu vazifani bajarish uchun oʻyinchi barcha yutuqli ko‘paytirgichlari bo‘yicha jamlangan yig‘indini {{goal}}x ga yetkazishi kerak.",
+          "NET_PROFIT_IN_TOTAL": "Ushbu vazifani bajarish uchun oʻyinchi jami sof foydani {{goal}} {{currency}} ga yetkazishi kerak (jami yutuq summasi minus jami tikish summasi).",
+          "PLACE_BETS": "Ushbu vazifani bajarish uchun oʻyinchi jami {{goal}} ta alohida tikish qoʻyishi kerak.",
+          "The bet should be at least minBet currency.": "Tikish kamida {{minBet}} {{currency}} boʻlishi kerak."
+        },
+        "prizes": {
+          "title": "Sovrinlar",
+          "point1": "Sovrinni olish uchun Missiya tugashidan oldin uni yakunlang.",
+          "point2": "Berilgan vaqt ichida Missiyaning barcha vazifalarini muvaffaqiyatli bajarganingizdan soʻng, \"Sovrinimni olish\" tugmasini bosib sovriningizni olishingiz mumkin.",
+          "point2-1": "Chempionat jarayoni faqat chempionat faol bo‘lganida yangilanadi. Sovrin jamgʻarmasi tugashi yoki vaqt yakunlanishi bilan jarayon yangilanishi toʻxtaydi.",
+          "point3": "Agar siz sovrin yutsangiz-u, lekin uni talab qilmasangiz, Missiya tugagach u avtomatik ravishda hisobingizga qoʻshiladi.",
+          "point3-1": "Maxsus sovrinni olish vaqti operatorga qarab farq qilishi mumkin. Batafsil maʼlumot uchun kazino provayderingiz bilan bogʻlaning.",
+          "point4": "Agar operator Missiyani yakunlanishidan oldin bekor qilsa, u bekor qilingan paytda tugagan hisoblanadi va Missiya shartlarini bajargan barcha oʻyinchilarga sovrinlar beriladi."
+        },
+        "pleaseNote": "Missiyada ishtirok etish uchun talab qilinadigan minimal tikish miqdoriga eʼtibor bering. Malakaga ega boʻlish uchun tikishingiz ushbu belgilangan chegaraga teng yoki undan yuqori ekanligiga ishonch hosil qiling."
+      },
+      "xTournament": {
+        "title": "Turnir qoidalari",
+        "stepInto": "Spribe turnirlari olamiga qadam qoʻying — bu yerda sizni hayajonli sinovlar va vazifalar kutadi. Imkon qadar koʻproq ball toʻplang va peshqadamlar jadvalida yetakchilik qiling. Bu vaqt va boshqa oʻyinchilar bilan poyga bo‘lib, qoʻlga kiritish mumkin boʻlgan ajoyib sovrinlar bor. Hozir qoʻshiling va mahoratingizni namoyish eting!",
+        "rules": {
+          "title": "Qoidalar",
+          "point1": "Turnirda ishtirok etish uchun \"Qoʻshilish\" tugmasini bosing va chempionat boshlanishini kuting.",
+          "point2": "Turnirda gʻolib boʻlish uchun vazifalarni bajarib ball toʻplang va eng yaxshi sovrinni yutish uchun peshqadamlar jadvalida yuqoriga koʻtariling.",
+          "point3": "Faqat tanlangan valyutada qilingan tikishlar Turnir hisobiga kiritiladi.",
+          "point4": "Turnirda qatnashishda asosiy tikishlardan tashqari Free Bet’lardan ham foydalanishingiz mumkin.",
+          "point5": "Turnir texnik muammolar yoki boshqa kutilmagan holatlar sabab toʻxtatib turilishi mumkin.",
+          "point6": "Toʻxtatilgan paytda jarayon muzlatiladi va harakatlar yakunlash hisobiga kiritilmaydi.",
+          "point7": "Operator texnik muammolar yoki boshqa kutilmagan holatlar sabab Turnirni bekor qilish huquqini oʻzida saqlab qoladi.",
+          "point8": "Operator platforma shartlari va qoidalariga muvofiq hamda oʻz ixtiyoriga koʻra ayrim yoki barcha sovrinlarni qoʻlda taqsimlashni tanlashi mumkin.",
+          "betTypes": {
+            "noneAllowed": "Turnirda qatnashishda asosiy tikishlardan tashqari Bonus Money yoki Free Bet’lardan foydalana olmaysiz.",
+            "bonusMoneyAllowed": "Turnirda qatnashishda asosiy tikishlardan tashqari Bonus Money’dan foydalanishingiz mumkin.",
+            "bonusMoneyNotAllowed": "Turnirda qatnashishda asosiy tikishlardan tashqari Bonus Money’dan foydalanib bo‘lmaydi.",
+            "freeBetsNotAllowed": "Turnirda qatnashishda asosiy tikishlardan tashqari Free Bet’lardan foydalanib bo‘lmaydi.",
+            "allAllowed": "Turnirda qatnashishda asosiy tikishlardan tashqari Bonus Money va Free Bet’lardan foydalanishingiz mumkin."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Ballar ko‘paytirgichi",
+          "description": "Tikishingiz qancha katta bo‘lsa, kuchaytirishingiz shuncha katta! Yuqoriroq tikishlar yuqoriroq ballar ko‘paytirgichlarini ochadi. Joriy ko‘paytirgichingizni bilish uchun quyidagi tikish diapazonlarini tekshiring.",
+          "From": "Dan",
+          "To": "Gacha",
+          "Points Mult.": "Ballar ko‘p.",
+          "Max Bet": "Maks. tikish"
+        },
+        "tasks": {
+          "title": "Vazifalar",
+          "beforeYouBegin": "Boshlashdan oldin Turnir talablarini koʻrib chiqing:",
+          "WIN_MONEY_IN_TOTAL": "Gʻolib — jami eng ko‘p pul yutgan oʻyinchi. Cashoutlar kamida {{pointsConversionFactor}} {{currency}} = 1 ball boʻlishi kerak.",
+          "BET_IN_TOTAL": "Gʻolib — jami eng katta tikish summasini qoʻygan oʻyinchi. {{pointsConversionFactor}} {{currency}} = 1 ball.",
+          "PLACE_BETS": "Gʻolib — jami eng koʻp alohida tikish qoʻygan oʻyinchi. {{pointsConversionFactor}} = 1 ball.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Gʻolib — barcha yutuqli ko‘paytirgichlari yig‘indisi eng katta boʻlgan oʻyinchi. {{pointsConversionFactor}}x = 1 ball.",
+          "CATCH_HIGHEST_MULTIPLIER": "Gʻolib — turnirdagi bitta eng yuqori ko‘paytirgichni ushlagan oʻyinchi. {{pointsConversionFactor}}x = 1 ball.",
+          "NET_PROFIT_IN_TOTAL": "Gʻolib — jami sof foydasi eng yuqori boʻlgan oʻyinchi (jami yutuq summasi minus jami tikish summasi). {{pointsConversionFactor}} {{currency}} = 1 ball."
+        },
+        "prizes": {
+          "title": "Sovrinlar",
+          "point1": "Sovrinni olish uchun Turnir tugaguncha unda bellashing.",
+          "point2": "Har bir gʻolib yakuniy oʻrniga qarab sovrin oladi.",
+          "point2-1": "Chempionat jarayoni faqat chempionat faol bo‘lganida yangilanadi. Sovrin jamgʻarmasi tugashi yoki vaqt yakunlanishi bilan jarayon yangilanishi toʻxtaydi.",
+          "point3": "Agar yakuniy o‘rin uchun sovrin belgilangan bo‘lsa, Turnir tugagach u avtomatik ravishda hisobingizga qoʻshiladi.",
+          "point3-1": "Maxsus sovrinni olish vaqti operatorga qarab farq qilishi mumkin. Batafsil maʼlumot uchun kazino provayderingiz bilan bogʻlaning.",
+          "point4": "Ishtirokchilar roʻyxatini Peshqadamlar jadvali modal oynasida koʻrishingiz mumkin."
+        },
+        "pleaseNote": "Turnirda ishtirok etish uchun talab qilinadigan minimal tikish miqdoriga eʼtibor bering. Malakaga ega boʻlish uchun tikishingiz ushbu belgilangan chegaraga teng yoki undan yuqori ekanligiga ishonch hosil qiling."
+      },
+      "shared": {
+        "point1": "Faqat real pul balansidan tikilgan garovlar chaqiriqdagi taraqqiyotga hisoblanadi. Bonus mablag‘lari hisobidan tikilgan garovlar ushbu chaqiriqqa hissa qo‘shmaydi."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "{{targetMinMultiplier}}x yoki undan yuqori ko‘paytirgichni ushlang",
+      "WIN_MONEY_IN_TOTAL": "Jami {{goal}} {{currency}} yuting",
+      "BET_IN_TOTAL": "Jami {{goal}} {{currency}} tikish qoʻying",
+      "PLACE_BETS": "Jami {{goal}} ta alohida tikish qoʻying",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Jami ko‘paytirgichlarda {{goal}}x toʻplang",
+      "NET_PROFIT_IN_TOTAL": "Sof foydani {{goal}} {{currency}} ga yetkazing",
+      "Min. bet": "Min. tikish — {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Yutuqlarni yigʻish",
+          "description": "Gʻolib — jami eng ko‘p pul yutgan oʻyinchi. {{pointsConversionFactor}} {{currency}} = 1 ball."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Tikish qoʻying",
+          "description": "Gʻolib — jami eng katta tikish summasini qoʻygan oʻyinchi. {{pointsConversionFactor}} {{currency}} = 1 ball."
+        },
+        "PLACE_BETS": {
+          "name": "Alohida tikishlar qoʻying",
+          "description": "Gʻolib — jami eng koʻp alohida tikish qoʻygan oʻyinchi. {{pointsConversionFactor}} = 1 ball."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Ko‘paytirgichlarni toʻplang",
+          "description": "Gʻolib — barcha yutuqli ko‘paytirgichlari yig‘indisi eng katta boʻlgan oʻyinchi. {{pointsConversionFactor}}x = 1 ball."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Eng yuqori ko‘paytirgichni ushlang",
+          "description": "Gʻolib — turnirdagi bitta eng yuqori ko‘paytirgichni ushlagan oʻyinchi. {{pointsConversionFactor}}x = 1 ball."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Eng yuqori sof foyda bilan",
+          "description": "Gʻolib — jami sof foydasi eng yuqori boʻlgan oʻyinchi (jami yutuq summasi minus jami tikish summasi). {{pointsConversionFactor}} {{currency}} = 1 ball."
+        },
+        "Min. bet": "Min. tikish — {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Vazifa bajarildi:",
+        "Challenge completed. Take your prize!": "Missiya yakunlandi. Sovriningizni oling!",
+        "Prize has been paid. Congratulations!": "Sovrin toʻlandi. Tabriklaymiz!",
+        "Challenge ended: all prizes have been won": "Missiya tugadi: barcha sovrinlar yutib olindi",
+        "Challenge has been paused": "Missiya toʻxtatib turildi",
+        "Challenge has been resumed": "Missiya qayta davom ettirildi",
+        "You have been removed from the Challenge by the Administrator": "Siz administrator tomonidan Missiyadan chiqarib yuborildingiz",
+        "Challenge was canceled": "Missiya bekor qilindi",
+        "Challenge is over! See you at the next challenge!": "Missiya tugadi! Keyingi chempionatda koʻrishamiz!",
+        "Challenge has started! Good luck!": "Missiya boshlandi! Omad!"
+      },
+      "Tournament": {
+        "Task completed:": "Vazifa bajarildi:",
+        "Challenge completed. Take your prize!": "Turnir yakunlandi. Sovriningizni oling!",
+        "Prize has been paid. Congratulations!": "Sovrin toʻlandi. Tabriklaymiz!",
+        "Challenge ended: all prizes have been won": "Turnir tugadi: barcha sovrinlar yutib olindi",
+        "Challenge has been paused": "Turnir toʻxtatib turildi",
+        "Challenge has been resumed": "Turnir qayta davom ettirildi",
+        "You have been removed from the Challenge by the Administrator": "Siz administrator tomonidan Turnirdan chiqarib yuborildingiz",
+        "Challenge was canceled": "Turnir bekor qilindi",
+        "Challenge is over! See you at the next challenge!": "Turnir tugadi! Keyingi chempionatda koʻrishamiz!",
+        "Challenge has started! Good luck!": "Turnir boshlandi! Omad!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Onlayn:",
+    "Pinned Messages": "Qadalgan xabarlar",
+    "New messages": "Yangi xabarlar",
+    "Send Rain": "Rain yuborish",
+    "Your message...": "Xabaringiz...",
+    "Total amount": "Jami miqdor",
+    "Total:": "Jami:",
+    "Rain": "Yomgʻir",
+    "Quantity:": "Soni:",
+    "Claim": "Talab qilish",
+    "Claimed": "Talab qilindi",
+    "Distributed": "Taqsimlandi",
+    "Expired": "Muddati tugagan",
+    "Tickets Giveaway": "Chiptalar tarqatilishi",
+    "Tickets": "Chiptalar",
+    "Spam Filter...": "Spam filtri...",
+    "Search emoji..": "Emoji qidirish..",
+    "Number of players": "Oʻyinchilar soni",
+    "Amount per player": "Har bir oʻyinchiga miqdor",
+    "This feature will give selected amount to random users in chat.": "Ushbu funksiya belgilangan summani chatdagi tasodifiy foydalanuvchilarga beradi.",
+    "chat-message": {
+      "Good job! 😮": "Juda yaxshi! 😮",
+      "Wow! 😮": "Qoyil! 😮",
+      "Awesome! 🌟": "Zoʻr! 🌟",
+      "Cool! 😎": "Ajoyib! 😎",
+      "That's huge! 🛩": "Juda katta! 🛩",
+      "Congratulations 👏": "Tabriklaymiz 👏",
+      "Best in this round with HUGE WIN! 👏": "ULKAN YUTUQ bilan bu raunddagi eng yaxshi natija! 👏",
+      "chat-message-ban": {
+        "you": " Siz",
+        "have been": " chetlatildingiz",
+        "has been": " chetlatildi",
+        "banned-other": " bloklangan",
+        "banned-me": " bloklangan",
+        "from chat": " chatdan",
+        "from chat for": " chatdan ",
+        "from chat until": " chatdan qadar",
+        "from chat permanently": " chatdan butunlay",
+        "day": " k",
+        "hour": " soat",
+        "min": " daq",
+        "sec": " son",
+        "reason": ". Sabab: ",
+        "Reason:": "Sabab:",
+        "strong language": "Qoʻpol soʻzlash",
+        "spam": "Spam",
+        "players": " oʻyinchilar"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Balansi {{amount}} {{currency}} dan kam bo‘lgan o‘yinchilar uchun chatga kirish cheklangan",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Soʻnggi {{duration}} kun ichida veyjer miqdori {{amount}} {{currency}} dan kam bo‘lgan o‘yinchilar uchun chatga kirish cheklangan",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Hisobi {{duration}} kundan kam vaqt davomida faol bo‘lgan o‘yinchilar uchun chatga kirish cheklangan.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Xabar chat qoidalarini buzganlik uchun bloklandi. Keyingi buzilishlar taqiq bilan yakunlanishi mumkin.",
+        "You have been banned from chat. Reason: {reason}.": "Siz chatdan chetlatildingiz. Sabab: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Siz chatdan {{date}} gacha chetlatildingiz. Sabab: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Spam filtri...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Sevimlilar",
+          "people": "Odamlar",
+          "nature": "Tabiat",
+          "objects": "Narsalar",
+          "places": "Joylar",
+          "symbols": "Belgilar"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Chat bilan aloqani o'rnatish",
+      "Chat has been disconnected.": "Chat uzildi.",
+      "Under maintenance": "Texnik ishlar olib borilmoqda"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "CHAT QOIDALARI",
+        "point1": "Chatda spam qilmang yoki ortiqcha katta harflardan foydalanmang.",
+        "point2": "Hurmatli bo‘ling; boshqa oʻyinchilarni bezovta qilmang yoki haqorat qilmang.",
+        "point3": "O‘zingiz yoki boshqa oʻyinchilarning shaxsiy maʼlumotlarini ulashmang.",
+        "point4": "Tilanchilik qilmang yoki qarz, rain yoki choy puli so‘ramang.",
+        "point5": "Potensial firibgarlik sifatida ko‘rilishi mumkin bo‘lgan xatti-harakatlardan saqlaning.",
+        "point6": "Hech qanday reklama, savdo, sotish, sotib olish yoki xizmatlar taklif qilish bilan shug‘ullanmang.",
+        "point7": "Balansi {{minBalanceInPlayerCurrency}} {{currency}} dan kam bo‘lgan o‘yinchilar uchun chatga kirish cheklangan",
+        "point8": "Soʻnggi {{minWagerPeriodInDays}} kun ichida veyjer miqdori {{minWagerInPlayerCurrency}} {{currency}} dan kam bo‘lgan o‘yinchilar uchun chatga kirish cheklangan",
+        "point9": "Hisobi {{minLifetimePeriodInDays}} kundan kam vaqt davomida faol bo‘lgan o‘yinchilar uchun chatga kirish cheklangan."
+      }
+    }
+  }
+}

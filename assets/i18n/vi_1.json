@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "ĐÃ BAY ĐI!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Cược tự động",
+        "auto cashout": "Rút tiền tự động",
+        "Auto Play": "Tự động Chơi"
+      },
+      "auto-play": {
+        "Auto play options": "Lựa chọn chơi tự động",
+        "Number of Rounds:": "Số vòng:",
+        "Stop if cash decreases by": "Dừng nếu tiền giảm bằng",
+        "Stop if cash increases by": "Dừng nếu tiền tăng bằng",
+        "Stop if single win exceeds": "Dừng nếu chiến thắng đơn lẻ vượt quá",
+        "Reset": "Cài lại",
+        "Start": "Bắt đầu",
+        "Bet amount": "Số tiền cược",
+        "Autoplay total amount:": "Tổng số tiền Tự động chơi:",
+        "Start Auto": "Bắt đầu Tự động chơi"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Tất cả cược",
+      "Previous": "Trước đó",
+      "Round Result": "Kết quả Vòng chơi",
+      "Bet": "Cược",
+      "Bets": "Cược",
+      "Top": "Dẫn đầu",
+      "Total win": "Tổng số tiền thắng cược",
+      "date": "Ngày",
+      "Player": "Người chơi",
+      "fairness": "Tính công bằng",
+      "Win": "Thắng",
+      "Result": "Kết quả",
+      "Round max.": "Cược tối đa của vòng chơi",
+      "top": {
+        "Date & Time": "Ngày & Giờ",
+        "X": "X",
+        "Win": "Thắng",
+        "Rounds": "Vòng chơi",
+        "Day": "Ngày",
+        "Month": "Tháng",
+        "Year": "Năm"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Quy tắc",
+      "New messages": "Tin nhắn mới",
+      "Total:": "Tổng cộng:",
+      "Rain": "Mưa",
+      "Claim": "Nhận",
+      "Claimed": "Đã nhận",
+      "Expired": "Quá hạn",
+      "Number of players": "Số người chơi",
+      "Amount per player": "Số tiền từng người",
+      "chat-message": {
+        "Good job! 😮": "Giỏi lắm! 😮",
+        "Wow! 😮": "Chà! 😮",
+        "Awesome! 🌟": "Tuyệt vời! 🌟",
+        "Cool! 😎": "Xịn! 😎",
+        "That's huge! 🛩": "Thật là lớn! 🛩",
+        "Congratulations 👏": "Chúc mừng 👏",
+        "Best in this round with HUGE WIN! 👏": "Tuyệt nhất vòng này với CHIẾN THẮNG VANG DỘI! 👏",
+        " made a rain! 🌧😊": " tạo mưa! 🌧😊",
+        "Free bets for everyone! 😊": "Cược miễn phí cho mọi người! 😊",
+        "chat-message-ban": {
+          "you": " Bạn",
+          "have been": " đã",
+          "has been": " đã",
+          "banned-other": " bị cấm",
+          "banned-me": " bị cấm",
+          "from chat for": " chat với",
+          "day": " n",
+          "hour": " t",
+          "min": " p",
+          "sec": " g",
+          "reason": ". Lý do: ",
+          "strong language": "Ngôn ngữ thô tục",
+          "spam": "Thư rác"
+        }
+      },
+      "chat-input": {
+        "please wait": "Lọc thư rác...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Tìm biểu tượng...",
+            "favorites": "Yêu thích",
+            "people": "Người",
+            "nature": "Thiên nhiên",
+            "objects": "Vật thể",
+            "places": "Địa điểm",
+            "symbols": "Ký hiệu"
+          },
+          "chat-input-tool-rain": {
+            "description": "Tính năng này sẽ chia khoản tiền nhất định cho người dùng ngẫu nhiên trong hội thoại.",
+            "amount per player": "Số tiền từng người,",
+            "number of players": "Số người chơi"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Công nhận",
+    "animation": "Hoạt ảnh",
+    "archive": "Lưu trữ",
+    "auto": "Tự động",
+    "avatar": "Hình đại diện",
+    "back": "Quay lại",
+    "bet": "Cược",
+    "cancel": "Hủy bỏ",
+    "cash_out": "Rút tiền",
+    "cashed_out": "Tiền đã rút",
+    "Challenge Tickets": "Giấy Thách Thức",
+    "change": "Đổi",
+    "CHANGE": "THAY ĐỔI",
+    "claim": "Nhận",
+    "CLAIM": "NHẬN",
+    "close": "Đóng",
+    "Game Room: Room #": "Phòng trò chơi: Phòng #{{value}}",
+    "Room #": "Phòng #{{value}}",
+    "multiplier": "Hệ số",
+    "continue": "Tiếp tục",
+    "emoji": "Biểu tượng cảm xúc",
+    "End balance": "Số dư cuối",
+    "free_bets": "Cược miễn phí",
+    "game_limits": "Giới hạn Trò chơi",
+    "game_rules": "Luật chơi",
+    "home": "Trang chủ",
+    "how_to_play": "Cách chơi",
+    "load_more": "Tải thêm",
+    "music": "Âm nhạc",
+    "my_bet_history": "Lịch sử đặt cược của tôi",
+    "notification": "Thông báo",
+    "Other_Settings": "Cài đặt khác",
+    "provably_fair_settings": "Cài đặt Provably Fair",
+    "rain": "Mưa",
+    "random": "Ngẫu nhiên",
+    "reply": "Trả lời",
+    "round": "Vòng",
+    "round_history": "Lịch sử Vòng chơi",
+    "save": "Lưu",
+    "Settings": "Cài đặt",
+    "sound": "Âm thanh",
+    "Start_balance": "Số dư bắt đầu",
+    "stop": "Dừng",
+    "thank_you_for_playing": "Cảm ơn bạn đã chơi",
+    "This_functionality_is_disabled": "Chức năng này đã tắt",
+    "total": "Tổng cộng",
+    "WAITING_FOR_NEXT_ROUND": "CHỜ VÒNG KẾ TIẾP",
+    "waiting_for_next_round": "Chờ vòng kế tiếp",
+    "watch": "Xem",
+    "what_is_provably_fair": "Provably Fair là gì",
+    "win": "Giải thưởng",
+    "Connection...": "Kết nối...",
+    "modals": {
+      "free-bets-management": {
+        "title": "QUẢN LÝ CƯỢC MIỄN PHÍ",
+        "play with cash": "Chơi bằng tiền mặt",
+        "active free bets": "CƯỢC MIỄN PHÍ ĐANG CÓ",
+        "quantity": "Số lượng",
+        "granted": "Đã nhận:",
+        "min cashout coefficient": "Hệ số rút tiền tối thiểu:",
+        "expires": "Quá hạn:",
+        "no active free bets": "Không có cược miễn phí đang hoạt động. Chưa có!",
+        "nothing yet": "Chưa có gì"
+      },
+      "fairness": {
+        "server seed": "Hạt giống máy chủ:",
+        "server tip": "Tạo bởi phía chúng tôi",
+        "client seed": "Hạt giống máy khách:",
+        "client tip": "Tạo bởi phía người chơi",
+        "player": "Người chơi N{{value}}:",
+        "seed": "Hạt giống:",
+        "not enough": "Không đủ người chơi",
+        "hash": "Tổng hợp SHA512 Hash:",
+        "hash tip": "Hạt giống phía trên được tổng hợp và chuyển thành SHA512 Hash. Đây là kết quả trò chơi của bạn",
+        "hex": "Thập lục:",
+        "decimal": "Thập phân:",
+        "result": "Kết quả:",
+        "help": "Xem hướng dẫn"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Trò chơi này sử dụng công nghệ Provably Fair để quyết định kết quả. Công cụ này cho phép bạn thay đổi hạt giống của mình và kiểm tra tính công bằng của trò chơi."
+        },
+        "seed-change": {
+          "change seed": "THAY ĐỔI HẠT GIỐNG",
+          "enter new seed": "Điền hạt giống mới:"
+        },
+        "alert": "Bạn không thể thay đổi hạt giống khi đang đặt cược",
+        "client-part": {
+          "title": "Hạt giống máy khách (của bạn):",
+          "text": "Kết quả của vòng được quyết định bởi tổng hợp hạt giống của máy chủ và 3 cược đầu tiên theo vòng.",
+          "random": "Tạo ngẫu nhiên cho mỗi ván",
+          "current": "Hiện tại:",
+          "manual": "Điền bằng tay"
+        },
+        "server seed": "Hạt giống máy chủ SHA256:",
+        "bottom": "Bạn có thể kiểm tra tính công bằng của mỗi cược tại lịch sử cược"
+      },
+      "game-avatar": {
+        "title": "THAY ĐỔI AVATAR"
+      },
+      "Change Room": {
+        "title": "THAY ĐỔI PHÒNG",
+        "text": "Việc thay đổi phòng sẽ khởi động lại trò chơi. Bạn có muốn tiếp tục không?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator là trò chơi cá cược giải trí thế hệ mới. Thắng giải thưởng lớn hơn chỉ trong vài giây. Aviator được xây dựng dụa trên hệ thống provably fair, bảo chứng trung thực duy nhất của ngành công nghiệp cá cược.",
+          "main-text-neutral": "Trò chơi này là thế hệ giải trí iGaming mới. Bạn có thể thắng gấp nhiều lần chỉ trong vài giây! Trò chơi được xây dựng dựa trên hệ thống provably fair, hiện là sự đảm bảo thực sự duy nhất về tính trung thực trong ngành công nghiệp cờ bạc.",
+          "link": "Đọc thêm về hệ thống provably fair",
+          "steps": {
+            "title": "Aviator dễ chơi như 1-2-3:",
+            "title-neutral": "Trò chơi đơn giản như 1-2-3:",
+            "first-step": " trước khi cất cán",
+            "second-step": " khi chiếc Máy bay May mắn của bạn bay lên và giải thưởng tăng lên.",
+            "third-step": "trước khi chiếc máy bay biến mất và thắng thêm X lần!",
+            "text": "Tuy nhiên hãy ghi nhớ, nếu bạn không kịp Rút tiền trước khi Máy bay may mắn bay mất, bạn sẽ bị mất cược. Aviator hoàn toàn phấn khích! Chiến thắng và rủi ro. Tất cả đều trong tay bạn!",
+            "text-neutral": "Nhưng hãy nhớ, nếu bạn không kịp Rút tiền trước khi Máy bay may mắn bay mất, cược của bạn sẽ bị mất. Trò chơi đầy phấn khích! Mạo hiểm và chiến thắng. Tất cả nằm trong tay bạn!"
+          },
+          "details": {
+            "title": "Chi tiết thêm",
+            "point1": "Hệ số nhân giải thưởng bắt đầu từ 1x và tăng dần khi Máy bay may mắn bay lên.",
+            "point2": "Phần thưởng của bạn sẽ bằng tiền cược được nhân theo cấp số nhân tại thời điểm bạn Rút tiền.",
+            "point3": "Trước khi bắt đầu mỗi vòng, trình tạo số ngẫu nhiên provably fair của chúng tôi sẽ tạo ra hệ số nhân mà tại đó Lucky Plane sẽ bay mất. Bạn có thể kiểm tra tính trung thực của quá trình tạo này bằng cách nhấp vào biểu tượng {{icon}} trong tab Top.",
+            "multiplierFormula": "Tốc độ tăng hệ số nhân thay đổi và có thể được xác định bằng công thức: hệ số nhân = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "TÍNH NĂNG TRÒ CHƠI",
+            "bet-cashout": {
+              "title": "Cược & Rút tiền",
+              "point1": "Chọn số tiền và ấn nút “Cược” để đặt cược.",
+              "point2": "Bạn có thể đặt hai cược cùng lúc, bằng cách thêm bảng đặt cược thứ hai. Để thêm bảng đặt cược thứ hai, ấn nút dấu cộng nằm trên góc phải của bảng đặt cược thứ nhất.",
+              "point3": "Nhấn nút “Rút tiền” để rút phần thưởng của bạn. Phần thưởng sẽ được tính bằng đặt cược nhân với hệ số rút tiền.",
+              "point4": "Bạn sẽ mất phần cược nếu không rút tiền trước khi máy bay đi mất.",
+              "point4-example-1": "Ví dụ:",
+              "point4-example-2": "Nếu máy bay gặp nạn ở mức hệ số nhân 1,25x, điều đó có nghĩa là mức hệ số nhân đã đạt 1,24x và sau đó gặp nạn.",
+              "point4-example-3": "1,25x được coi là hệ số nhân của vụ tai nạn. Nếu bạn đặt tự động rút tiền ở mức 1,25x, bạn sẽ mất cược vì máy bay đã gặp nạn ngay trước khi đến điểm tự động rút tiền.",
+              "point4-example-4": "Luôn đảm bảo rút tiền trước khi đạt hệ số nhân của vụ gặp nạn để đảm bảo số tiền thắng cược của bạn!",
+              "point5": "Bạn có thể hủy khoản cược bằng cách nhấn nút \"Hủy\" nếu vòng chơi chưa bắt đầu.",
+              "point6": "Bạn có thể điều chỉnh mức cược bằng cách sử dụng nút \"+\" và \"-\" để thay đổi giá trị của khoản cược. Ngoài ra, bạn có thể chọn mức cược bằng cách sử dụng các giá trị cài đặt sẵn hoặc nhập giá trị theo cách thủ công."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Chơi tự động & Rút tiền tự động",
+              "point1": "Kích hoạt Chơi tự động bằng cách ấn nút “Chơi tự động” trong tab “Tự động” của bảng Cược.",
+              "point2": "Trong Bảng Chơi tự động, lựa chọn “Dừng nếu tiền giảm bằng” giúp ngừng chơi tự động nếu số dư giảm một giá trị chọn sẵn.",
+              "point3": "Trong Bảng Chơi tự động, lựa chọn “Dừng nếu tiền tăng bằng” giúp ngừng chơi tự động nếu số dư tăng một giá trị chọn sẵn.",
+              "point4": "Trong Bảng Chơi tự động, lựa chọn “Dừng nếu giải đơn vượt quá” giúp ngừng chơi tự động nếu giá trị giải thưởng đơn vượt quá một giá trị chọn sẵn.",
+              "point5": "Rút tiền tự động có sẵn trong phần “Tự động” trên bảng cược. Sau khi kích hoạt, đặt cược của bạn sẽ tự động được rút khi đạt được hệ số định sẵn.",
+              "point6": "Kích hoạt Chơi tự động bằng cách ấn nút “Chơi tự động” trong tab “Tự động” trên bảng cược. Sau khi kích hoạt, cược sẽ được đặt tự động, nhưng để rút tiền, bạn phải ấn nút “rút tiền” cho từng vòng. Nếu bạn muốn rút tiền thắng cược tự động, hãy sử dụng lựa chọn “Rút tự động”",
+              "point5-detailed": "Người chơi có thể Rút tiền tự động từ tab “Tự động” trên bảng Cược. Sau khi kích hoạt, khoản cược của bạn sẽ tự động được rút ra khi đạt đến mức hệ số được nhập. Nếu máy bay cấp cánh đúng lúc hệ số khớp với mức bạn đã chọn để rút tiền tự động, thì vòng chơi sẽ được tính là thua. Ví dụ, nếu hệ số rút tiền tự động được cài đặt ở mức 1,5x và máy bay cũng cất cánh ở cùng hệ số 1,5x đó thì vòng chơi sẽ được tính là thua.",
+              "point7": "Trước khi bắt đầu Tự động Chơi, hãy chọn mức cược mà bạn muốn chơi. Cách thực hiện việc này được mô tả trong phần Cược & rút tiền mặt.",
+              "point8": "Khi định cấu hình Tự động Chơi, hãy chọn số vòng chơi từ các tùy chọn được cung cấp và một hoặc nhiều điều kiện dừng, ví dụ như \"Dừng nếu số dư giảm đi\", \"Dừng nếu số dư tăng lên\", \"Dừng nếu vượt quá một chiến thắng đơn lẻ\".",
+              "point9": "Bạn có thể dừng tính năng Tự động Chơi bằng cách nhấn nút Dừng.",
+              "point10": "Khi cấu hình Tự động chơi, hãy chọn số vòng từ các tùy chọn được cung cấp, sau đó Tự động chơi sẽ tự động dừng lại.",
+              "point11": "Bạn cũng có thể thay đổi số tiền cược, số tiền này sẽ được đặt tự động cho số vòng đã chọn. "
+            },
+            "live-bets-statistics": {
+              "title": "Cược trực tiếp & Số liệu",
+              "point1": "Bảng Cược trực tiếp nằm ở bên trái giao diện trò chơi (hoặc dưới bảng Cược trên di động). Bạn có thể xem tất cả đặt cược trong vòng hiện tại ở đây.",
+              "point2": "Chia sẻ kết quả vòng bằng cách nhấp vào {{icon}} và dán vào trò chuyện.",
+              "point3": "Trong bảng “Dẫn đầu” là số liệu của trò chơi. Bạn có thể xem giải thưởng theo giá trị hoặc hệ số rút tiền, cùng với hệ số rút tiền theo vòng lớn nhất."
+            },
+            "in-game-chat": {
+              "title": "Chat trong trò chơi",
+              "point1": "Bảng Chat nằm ở bên tay phải giao diện trò chơi (hoặc sau khi ấn nút chat ở góc trên bên phải của giao diện di động). Bạn có thể liên lạc với những người chơi khác qua Chat. Thông tin về siêu giải thưởng cũng được đăng tự động trong Chat."
+            },
+            "free-bets": {
+              "point1": "Bạn có thể xem trạng thải của Cược miễn phí tại Game Menu > Cược miễn phí. Cược miễn phí được tạo bởi nhà điều hành hoặc do tính năng Tạo mưa."
+            },
+            "rain-feature": {
+              "title": "Tính năng Tạo mưa",
+              "point1": "Nhà điều hành có thể đặt Cược miễn phí vào mục trò chuyện thông qua tính năng Rain. Để yêu cầu Cược miễn phí này, chỉ cần nhấn nút \"Yêu cầu\" khi chúng xuất hiện trong mục trò chuyện.",
+              "point2": "Người chơi có thể đặt Cược miễn phí cho người khác bằng bảng điều khiển “Rain”. Để chia sẻ Cược miễn phí, hãy nhấn nút “Rain” ở cuối mục trò chuyện. Người chơi khác có thể lấy chúng bằng cách nhấn nút “Yêu cầu”."
+            },
+            "randomization": {
+              "title": "Ngẫu nhiên",
+              "point1": "Hệ số của từng vòng tạo bởi thuật toán “Provably Fair” là hoàn toàn minh bạch và công bằng 100%. ",
+              "point2": "Bạn có thể xem và điều chỉnh cài đặt Provably Fair tại Game menu > Cài đặt Provably Fair.",
+              "point3": "Bạn có thể kiểm tra sự công bằng của mỗi vòng bằng cách nhấn vào biểu tượng {{icon}}, đối diện với kết quả trong “My Bets” hoặc trong các tab “Top”."
+            },
+            "minimum_bet_value": {
+              "title": "Giá trị đặt cược tối thiểu",
+              "point1": "Giá trị đặt cược tối thiểu cho trò chơi này là {{minBankValue}} {{currency}} (mức cược tối thiểu nhân với 1,01)."
+            },
+            "return-to-player": {
+              "title": "Lợi nhuận của người chơi",
+              "point1": "Tỷ lệ hoàn trả lý thuyết tổng thể cho người chơi là {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Menu Trò chơi",
+              "point1": "Truy cập menu trò chơi bằng cách nhấn vào nút menu ở góc trên bên phải của màn hình.",
+              "point2": "Chuyển đổi công tắc \"Âm thanh\" sẽ bật hoặc tắt âm thanh trò chơi.",
+              "point3": "Chuyển đổi công tắc \"Âm nhạc\" sẽ bật hoặc tắt nhạc nền.",
+              "point4": "Chuyển đổi công tắc \"Hoạt ảnh\" sẽ bật hoặc tắt hoạt ảnh máy bay.",
+              "point5": "Bạn có thể nhấn nút \"Giới hạn\" để xem giới hạn đặt cược tối thiểu và tối đa cũng như giới hạn thắng tối đa.",
+              "point6": "Nhấn nút \"Lịch sử đặt cược của tôi\" để xem lịch sử các khoản cược của bạn",
+              "point7": "Mở \"Luật chơi\" để đọc chi tiết quy định của trò chơi"
+            },
+            "multi-rooms": {
+              "title": "Nhiều Phòng",
+              "point1": "Vào đầu mỗi phiên chơi, người chơi được chỉ định ngẫu nhiên vào một trong các phòng chơi hiện có và ở lại phòng chơi đó cho đến khi phiên chơi kết thúc. Người chơi có thể thay đổi phòng trò chơi bằng cách chọn một trong các tùy chọn hiện có trong phần \"Phòng Trò chơi\" của menu trò chơi.",
+              "point2": "Mỗi phòng tạo kết quả vòng chơi một cách độc lập, sử dụng cài đặt Server Seed và Players Seed riêng để đảm bảo kết quả Provably Fair."
+            },
+            "other": {
+              "title": "Khác",
+              "point1": "Nếu kết nối mạng bị ngắt khi cược vẫn đang đặt, trò chơi sẽ tự động rút tiền với hệ số hiện tại & giải thưởng sẽ được thêm vào số dư của bạn.",
+              "point1Version2": "Nếu kết nối internet bị gián đoạn khi cược đang hoạt động, sẽ thua cược trừ khi đã đạt đến mức rút tiền hoặc mức thắng tối đa.",
+              "point2": "Trong trường hợp trục trắc phần cứng/ phần mềm của trò chơi, mọi cược và giải thưởng bị ảnh hưởng sẽ được hủy và tất cả cược bị ảnh hưởng sẽ được hoàn lại.",
+              "unfinished game": "Trò chơi chưa hoàn thành sẽ được tự động rút tiền mặt.",
+              "max_win": "Trò chơi sẽ tự động rút tiền nếu chiến thắng của bạn đạt {{maxWin}} {{currency}} trở lên.",
+              "inactivityTime": "Nếu người chơi duy trì tình trạng không hoạt động trong hơn {{min}} phút thì hệ thống sẽ tự động chấm dứt phiên chơi của người chơi không hoạt động."
+            },
+            "version": "Phiên bản"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "TRÒ CHƠI CÔNG BẰNG 100%",
+        "top text": "\"Aviator\" dựa trên công nghệ tiền điện tử có tên \"Provably Fair\". Công nghệ này đảm bảo 100% công bằng cho kết quả trò chơi. Không bên thứ ba nào có thể can thiệp vào trò chơi với công nghệ này.",
+        "top text-neutral": "Trò chơi này dựa trên công nghệ tiền điện tử có tên \"Provably Fair\". Công nghệ này đảm bảo 100% công bằng cho kết quả trò chơi. Không bên thứ ba nào có thể can thiệp vào trò chơi với công nghệ này.",
+        "How does it work": "Cách nó hoạt động",
+        "Simple": "Giải thích nhanh:",
+        "text1": "Kết quả của mỗi vòng (Hệ số \"Fly away\" của trò chơi ) không được tạo trên máy chủ của chúng tôi. Nó được tạo bằng sự giúp đỡ của những người chơi trong vòng đó và hoàn toàn minh bạch. Bằng cách này, không một ai có thể thao túng kết quả. Ai cũng có thể xem và xác nhận tính công bằng của trò chơi",
+        "more": "Thông tin thêm:",
+        "text2-1": "Kết quả mỗi vòng được tạo từ 4 người độc lập trong vòng: nhà điều hành và 3 người đặt cược đầu tiên. Nhà điều hành tạo hạt giống máy chủ (16 ký tự ngẫu nhiên). Bản phân nhỏ của hạt giống máy chủ này được thể hiện công khai trước khi mỗi vòng bắt đầu",
+        "text2-2": "(Trong bảng điều khiển người dùng, xem \"Cài đặt Provably Fair\" và \"Next server seed SHA256\")",
+        "text2-3": "Hạt giống khách được tạo từ phía người chơi và khi mỗi vòng bắt đầu, 3 người đặt cược đầu tiên sẽ tham gia tạo ra kết quả của vòng đó. ",
+        "text2-4": "Khi vòng cược bắt đầu, trò chơi ghép hạt giống máy chủ và 3 hạt giống khách. Các ký tự được ghép tạo ra SHA512 hash, và hash này sẽ tạo ra kết quả trò chơi.",
+        "video title": "Cách kiểm tra",
+        "stats-1": "Bạn có thể kiểm tra tính công bằng của mỗi vòng từ lịch sử trò chơi bằng cách ấn vào biểu tượng màu xanh lá.",
+        "stats-2": "Khi cửa sổ mở, bạn sẽ thấy hạt giống máy chủ, hạt giống của 3 cặp người chơi, hash tổng hợp và kết quả của vòng.",
+        "settings-1": "Phiên bản đã băm của server seed của các vòng tiếp theo được công khai trong cửa sổ cài đặt (Trong bảng điều khiển người dùng, xem \"Provably Fair Settings\" và sau đó \"Next server seed SHA256\").",
+        "settings-2": "Bạn có thể thay đổi hạt giống khách của mình tại đây.",
+        "settings-3": "Nếu bạn muốn tham gia tạo ra kết quả cho vòng, hãy đảm bảo mình là một trong 3 người đặt cược đầu tiên vòng đó."
+      },
+      "quick-help": {
+        "step1": "Đặt một hoặc hai cược cùng lúc và chờ vòng chơi bắt đầu.",
+        "step2": "Tìm chiếc phi cơ may mắn. Giải thưởng của bạn sẽ được nhân theo hệ số của chiếc phi cơ may mắn.",
+        "step3": "Rút tiền trước khi máy bay đi mất và tiền sẽ là của bạn!",
+        "details": "điều lệ chi tiết"
+      },
+      "game-limits": {
+        "min-bet": "Cược tối thiểu",
+        "max-bet": "Cược tối đa",
+        "max-win-one-bet": "Giải thưởng tối đa cho mỗi cược",
+        "Maximum Multiplier, X:": "Hệ số nhân tối đa, X:"
+      },
+      "other_settings": {
+        "title": "CÀI ĐẶT KHÁC",
+        "Hide_My_Activity": "Ẩn Hoạt động Của tôi",
+        "Hide_Live_Bets_and_Statistics": "Ẩn Cược Trực tiếp và Thống kê"
+      },
+      "notification": {
+        "account_history": "Lịch sử tài khoản",
+        "alderney_message": "Trò chơi này được thử nghiệm bởi phòng thí nghiệm được chứng nhận, được cấp phép bởi UKGC, MGA và các cơ quan có thẩm quyền khác.\nCác trò chơi không được quy định hoặc giám sát bởi Alderney Gambling Control Commission và AGCC không có nghĩa vụ phải hành động theo bất kỳ khiếu nại nào."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Đang kết nối...",
+        "slow connection": "Mạng chậm"
+      },
+      "disconnect-message": {
+        "text": "Bạn đã mất kết nối. Kiểm tra kết nối và làm mới trình duyệt, hoặc quay về trang đích",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Đối với khu vực của bạn, chỉ có thể chơi trò chơi bằng {{allowedCurrencies}} loại tiền tệ",
+        "Sorry, the game is not available in your region": "Rất tiếc, trò chơi không khả dụng ở khu vực của bạn",
+        "Session ended. The game was opened in another browser window.": "Phiên đã kết thúc. Trò chơi đã được mở trong một cửa sổ trình duyệt khác."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Hành động bị từ chối thông qua hoạt động đáng ngờ",
+          "New seed not saved!": "Hạt giống mới chưa được lưu!",
+          "New seed saved!": "Đã lưu hạt giống mới!",
+          "This bet has already been added": "Cược này đã được đặt",
+          "Not enough balance": "Không đủ sổ dư",
+          "Bad request": "Yêu cầu sai",
+          "Bet exists": "Cược hiện có",
+          "Free bet is not ready to cash out": "Cược miễn phí chưa sẵn sàng để rút tiền",
+          "Bet is already cashed out": "Cược đã rút tiền",
+          "Free bet is not found": "Không tìm thấy cược miễn phí",
+          "No free bets left": "Không còn cược miễn phí nào",
+          "Stage time out": "Thời gian chờ",
+          "Something went wrong": "Đã xảy ra sự cố",
+          "You have cashed out!": "Bạn đã rút tiền!",
+          "Bet {{betId}} has been cashed out!": "Cược {{betId}} đã được thanh toán!",
+          "Low balance": "Số dư thấp",
+          "chat-low-balance": "Số dư của bạn phải lớn hơn 0 để dùng chat",
+          "Free bet has expired": "Khoản cược miễn phí đã hết hạn",
+          "No free bets remaining": "Không còn khoản cược miễn phí nào nữa",
+          "Rain can't be claimed": "Không thể nhận mưa",
+          "Rain place not found": "Không tìm thấy nơi có mưa",
+          "Anti spam delay time has not expired": "Chưa hết hạn thời gian chống thư rác",
+          "copied": "Đã sao chép!",
+          "copied-for-chat": "Đã sao chép cho chat!",
+          "rain-has-been-dropped": "🌧Mưa vừa được tạo. Hãy nhận phần của bạn ngay! →",
+          "Please, set number of rounds": "Vui lòng, cài đặt số vòng",
+          "Can't set 0.00 as stop point": "Không thể đặt điểm dừng tại 0.00",
+          "Please, specify decrease or exceed stop point": "Vui lòng xác định điểm dừng tăng hoặc giảm",
+          "Loss limit has been reached": "Đã đạt giới hạn thua",
+          "Daily loss limit has been reached": "Đã đạt giới hạn thua theo ngày",
+          "Weekly loss limit has been reached": "Đã đạt giới hạn thua theo tuần",
+          "Monthly loss limit has been reached": "Đã đạt giới hạn thua theo tháng",
+          "Yearly loss limit has been reached": "Đã đạt giới hạn thua theo năm",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Khoản cược tối thiếu trong {{duration}} phút gần nhất. Phải là {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Số dư không đủ. Số dư tối thiểu {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Khoản cược miễn phí của bạn đã bị quản trị viên hủy bỏ.",
+          "Your freebet was claimed by the administrator": "Khoản cược miễn phí của bạn đã được quản trị viên nhận.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Bạn đã không hoạt động trong một khoảng thời gian. Hãy đặt cược để tránh bị mất kết nối.",
+          "You can claim up to {amount} freebets within the promo": "Bạn có thể yêu cầu tối đa {{amount}} cược miễn phí trong chương trình khuyến mãi",
+          "You can claim up to {amount} freebets within {duration} days": "Bạn có thể yêu cầu tối đa {{amount}} cược miễn phí trong {{duration}} ngày",
+          "You can claim up to {amount} freebets within {duration} hours": "Bạn có thể yêu cầu tối đa {{amount}} cược miễn phí trong {{duration}} giờ",
+          "You can claim up to {amount} freebets within {duration} minutes": "Bạn có thể yêu cầu tối đa {{amount}} cược miễn phí trong {{duration}} phút",
+          "You already have a ticket for this challenge": "Bạn đã có một vé cho thử thách này",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Đây là cơ hội cuối cùng để đặt cược. Phiên chơi của bạn sẽ bị chấm dứt do không hoạt động.",
+          "You've got a Free Bet!": "Bạn có một khoản Cược Miễn Phí!",
+          "You have reached the Maximum Win amount!": "Bạn đã đạt giá trị Thắng Tối Đa!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Để nhận khoản cược miễn phí, giá trị tiền đặt cược tối thiểu của bạn từ {{duration}} gần nhất phải đạt mức tối thiểu {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Để nhận khoản cược miễn phí, số dư tối thiểu của bạn phải đạt mức tối thiểu {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Tin nhắn bị chặn do có chứa nội dung bị cấm hoặc bị phát hiện là tin nhắn rác.",
+          "The selected room is unavailable. You have been connected to another room.": "Phòng chơi đã chọn hiện không hoạt động. Bạn đã được kết nối với phòng chơi khác.",
+          "Too many requests": "Yêu cầu quá nhiều",
+          "Round details are not available for this round": "Chi tiết vòng chơi không khả dụng cho vòng này"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Cược miễn phí đang có:",
+        "All free bets spent!": "Đã dùng hết cược miễn phí!",
+        "Minimum cashout multiplier:": "Rút tiền tối thiểu:",
+        "Manage": "Quản lý"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Tháng 1",
+        "Feb": "Tháng 2",
+        "Mar": "Tháng 3",
+        "Apr": "Tháng 4",
+        "May": "Tháng 5",
+        "Jun": "Tháng 6",
+        "Jul": "Tháng 7",
+        "Aug": "Tháng 8",
+        "Sep": "Tháng 9",
+        "Oct": "Tháng 10",
+        "Nov": "Tháng 11",
+        "Dec": "Tháng 12"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Cược {{betId}}",
+    "Cash Out": "Rút Tiền"
+  },
+  "challenges": {
+    "Active": "Đang hoạt động",
+    "Archive": "Lưu trữ",
+    "Guaranteed": "Đảm bảo",
+    "How to play": "Cách chơi?",
+    "Tasks": "Nhiệm vụ",
+    "Tickets": "Vé",
+    "Start:": "Bắt đầu:",
+    "End:": "Kết thúc:",
+    "Players": "Người chơi",
+    "Scored": "Đã ghi",
+    "By joining the event, you are agreeing to the:": "Khi tham gia sự kiện, bạn đồng ý với:",
+    "Leaderboard": "Bảng xếp hạng",
+    "No players yet :(": "Chưa có người chơi nào :(",
+    "You can be one of the first!": "Bạn có thể là một trong những người đầu tiên!",
+    "Total Players": "Tổng số người chơi",
+    "Total Prizes": "Tổng giải thưởng",
+    "Detailed rules": "Điều lệ chi tiết",
+    "Other Information": "Thông tin khác",
+    "Min. Bet:": "Cược tối thiểu:",
+    "Prizes": "Giải thưởng",
+    "Left": "Còn lại",
+    "Points scored": "Điểm đã ghi",
+    "About Points": "Giới thiệu về điểm",
+    "Points Mult.": "Hệ số điểm",
+    "Yes": "Có",
+    "Position": "Vị trí",
+    "Place": "Hạng",
+    "Prize pool": "Quỹ giải thưởng",
+    "Show all": "Hiển thị tất cả",
+    "No Active Tickets. Yet!": "Chưa có Vé đang hoạt động. Chưa!",
+    "No Archive Tickets. Yet!": "Chưa có Vé lưu trữ. Chưa!",
+    "Joining the Challenge requires Ticket": "Tham gia Thử thách yêu cầu có Vé",
+    "CASH PRIZE": "GIẢI THƯỞNG TIỀN MẶT",
+    "Cash Prize": "Giải thưởng tiền mặt",
+    "Tournament": "Giải đấu",
+    "Mission": "Nhiệm vụ",
+    "action": {
+      "Back to top": "Quay lại đầu trang",
+      "Take my Prize": "Nhận giải của tôi",
+      "Join": "Tham gia"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Bạn đã tham gia Nhiệm vụ thành công. Hãy chờ để bắt đầu.",
+        "You've already claimed your prize! See you at the next challenge": "Bạn đã nhận được giải thưởng của mình rồi! Hẹn gặp lại bạn ở thử thách tiếp theo 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Ồ! xMission đã tạm dừng. Trò chơi sẽ sớm được tiếp tục 😕",
+        "xMission is over! See you at the next challenge": "xMission đã kết thúc! Hẹn gặp lại các bạn ở thử thách tiếp theo 😊",
+        "xMission is over! Try harder next time!": "xMission đã kết thúc! 😕\nHãy cố gắng hơn vào lần sau nhé!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Cược của bạn thấp hơn mức tối thiểu {{amount}} {{currency}} cho xMission! Tiến trình đang tạm dừng."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Bạn đã tham gia Giải đấu thành công. Hãy đợi để bắt đầu.",
+        "You've already claimed your prize! See you at the next challenge": "Bạn đã nhận được giải thưởng của mình rồi! Hẹn gặp lại bạn ở thử thách tiếp theo 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Ồ! Giải đấu đã tạm dừng. Trò chơi sẽ sớm được tiếp tục 😕",
+        "xTournament is over! See you at the next challenge": "Giải đấu đã kết thúc! Hẹn gặp lại các bạn ở thử thách tiếp theo 😊",
+        "xTournament is over! Try harder next time!": "Giải đấu đã kết thúc! 😕\nHãy cố gắng hơn vào lần sau nhé!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Cược của bạn thấp hơn mức tối thiểu {{amount}} {{currency}} cho Giải đấu! Tiến trình đang tạm dừng."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Cách chơi?",
+        "Welcome": "Chào mừng đến với Nhiệm vụ! Hãy sẵn sàng bước vào những thử thách kịch tính và nhận các phần thưởng hấp dẫn.",
+        "Here’s how it works:": "Cách thức hoạt động:",
+        "joinTheChallenge": {
+          "title": "Tham gia Nhiệm vụ",
+          "text": "Khi Nhiệm vụ được công bố, chỉ cần nhấn nút \"Tham gia\" để xác nhận tham gia. Đừng bỏ lỡ nhé!"
+        },
+        "taskProgress": {
+          "title": "Tiến độ nhiệm vụ",
+          "text": "Khi Nhiệm vụ bắt đầu, bạn sẽ thấy thanh tiến độ theo dõi việc hoàn thành nhiệm vụ. Chơi game và thực hiện các nhiệm vụ cụ thể được giao trong Nhiệm vụ."
+        },
+        "fightForYourPrize": {
+          "title": "Chiến đấu để giành giải",
+          "text": "Nhanh lên! Thời gian có hạn, vì vậy bạn cần hoàn thành Nhiệm vụ đúng hạn để nhận giải thưởng.",
+          "textPrizeFundLimited": "Nhanh lên! Quỹ giải thưởng của Nhiệm vụ có hạn, vì vậy, bạn hoàn thành tất cả các nhiệm vụ càng nhanh thì cơ hội nhận phần thưởng của bạn càng cao."
+        },
+        "challengeCompletion": {
+          "title": "Hoàn thành Nhiệm vụ",
+          "text": "Khi bạn hoàn thành thành công tất cả nhiệm vụ của Nhiệm vụ, bạn sẽ đủ điều kiện nhận giải. Hấp dẫn phải không?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Tham gia Nhiệm vụ, chơi hết mình và hướng tới trở thành một trong những người chiến thắng. Chúc bạn may mắn trong Nhiệm vụ!",
+        "Detailed rules": "Điều lệ chi tiết"
+      },
+      "xTournament": {
+        "title": "Cách chơi?",
+        "Welcome": "Chào mừng đến với Giải đấu! Hãy sẵn sàng bước vào những thử thách kịch tính và nhận các phần thưởng hấp dẫn.",
+        "Here’s how it works:": "Cách thức hoạt động:",
+        "joinTheChallenge": {
+          "title": "Tham gia Giải đấu",
+          "text": "Khi Giải đấu được công bố, chỉ cần nhấn nút \"Tham gia\" để xác nhận tham gia. Đừng bỏ lỡ nhé!"
+        },
+        "taskProgress": {
+          "title": "Tiến độ nhiệm vụ",
+          "text": "Khi Giải đấu bắt đầu, bạn sẽ thấy thanh điểm theo dõi số điểm của mình. Chơi game và thực hiện các nhiệm vụ cụ thể được giao trong Giải đấu."
+        },
+        "fightForYourPrize": {
+          "title": "Chiến đấu để giành giải",
+          "text": "Nhanh lên! Quỹ giải thưởng của Giải đấu được chia theo thứ hạng, vì vậy bạn kiếm càng nhiều điểm thì cơ hội giành giải càng cao."
+        },
+        "challengeCompletion": {
+          "title": "Hoàn thành Giải đấu",
+          "text": "Khi Giải đấu kết thúc và thứ hạng được quyết định, bạn có thể đủ điều kiện để nhận giải. Hấp dẫn phải không?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Tham gia Giải đấu, chơi hết mình và hướng tới trở thành một trong những người chiến thắng. Chúc bạn may mắn trong Giải đấu!",
+        "Detailed rules": "Điều lệ chi tiết"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Quy tắc Nhiệm vụ",
+        "stepInto": "Bước vào thế giới Spribe Missions, nơi các thử thách và nhiệm vụ kịch tính đang chờ bạn. Hoàn thành đúng thời hạn để nhận thưởng. Đây là cuộc đua cá nhân của bạn với thời gian, cùng những giải thưởng hấp dẫn đang chờ. Tham gia ngay, hoàn thành nhiệm vụ và nhận phần thưởng!",
+        "rules": {
+          "title": "Quy tắc",
+          "point1": "Để tham gia Nhiệm vụ, hãy nhấn nút \"Tham gia\" và chờ nhiệm vụ bắt đầu.",
+          "point2": "Để hoàn thành nhiệm vụ, hãy hoàn thành tất cả nhiệm vụ đúng thời hạn.",
+          "point3": "Tham gia các nhiệm vụ của Nhiệm vụ, đảm bảo mọi hành động và cược tuân thủ quy tắc nhiệm vụ và khung thời gian đang diễn ra.",
+          "point4": "Chỉ những cược bằng loại tiền tệ đã chọn mới được tính cho Nhiệm vụ.",
+          "point5": "Nếu một hành động đáp ứng yêu cầu của nhiều nhiệm vụ, hành động đó sẽ được tính cho việc hoàn thành tất cả các nhiệm vụ đó.",
+          "point6": "Bạn có thể dùng Cược miễn phí ngoài các cược cơ bản khi tham gia nhiệm vụ.",
+          "point7": "Nếu nhà vận hành hủy nhiệm vụ trước khi hoàn thành, nhiệm vụ sẽ được coi là kết thúc tại thời điểm hủy và giải thưởng sẽ được trao cho tất cả người chơi đáp ứng điều kiện nhiệm vụ.",
+          "point8": "Nhiệm vụ có thể bị tạm dừng do sự cố kỹ thuật hoặc các tình huống không lường trước khác.",
+          "point9": "Trong thời gian tạm dừng, tiến độ sẽ bị giữ lại và các hành động sẽ không được tính để hoàn thành.",
+          "point10": "Nhà vận hành có quyền hủy Nhiệm vụ do sự cố kỹ thuật hoặc các tình huống không lường trước khác.",
+          "point11": "Nhà vận hành có thể chọn phân phối một phần hoặc toàn bộ giải thưởng thủ công, theo quyết định của nhà vận hành và phù hợp với các điều khoản và điều kiện của nền tảng.",
+          "betTypes": {
+            "noneAllowed": "Bạn không thể dùng Tiền thưởng hoặc Cược miễn phí ngoài các cược cơ bản khi tham gia nhiệm vụ.",
+            "bonusMoneyAllowed": "Bạn có thể dùng Tiền thưởng ngoài các cược cơ bản khi tham gia nhiệm vụ.",
+            "bonusMoneyNotAllowed": "Không thể dùng Tiền thưởng ngoài các cược cơ bản khi tham gia nhiệm vụ.",
+            "freeBetsNotAllowed": "Không thể dùng Cược miễn phí ngoài các cược cơ bản khi tham gia nhiệm vụ.",
+            "allAllowed": "Bạn có thể dùng Tiền thưởng và Cược miễn phí ngoài các cược cơ bản khi tham gia nhiệm vụ."
+          }
+        },
+        "tasks": {
+          "title": "Nhiệm vụ",
+          "beforeYouBegin": "Trước khi bắt đầu, hãy xem lại các yêu cầu của Nhiệm vụ:",
+          "WIN_MONEY_IN_TOTAL": "Để hoàn thành nhiệm vụ này, người chơi cần đạt tổng số tiền thắng chi trả là {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Để hoàn thành nhiệm vụ này, bạn phải đạt một lần thắng với hệ số nhân ít nhất {{targetMinMultiplier}}x trong một vòng.",
+          "BET_IN_TOTAL": "Để hoàn thành nhiệm vụ này, người chơi cần đạt tổng số tiền cược là {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Để hoàn thành nhiệm vụ này, người chơi cần đạt tổng cộng {{goal}}x từ tất cả các hệ số nhân thắng của họ.",
+          "NET_PROFIT_IN_TOTAL": "Để hoàn thành nhiệm vụ này, người chơi cần đạt tổng lợi nhuận ròng là {{goal}} {{currency}} (tổng tiền thắng trừ tổng tiền cược).",
+          "PLACE_BETS": "Để hoàn thành nhiệm vụ này, người chơi cần đặt tổng cộng {{goal}} cược riêng lẻ.",
+          "The bet should be at least minBet currency.": "Mức cược phải ít nhất là {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Giải thưởng",
+          "point1": "Để nhận giải, hãy hoàn thành Nhiệm vụ trước khi kết thúc.",
+          "point2": "Sau khi hoàn thành thành công tất cả nhiệm vụ của Nhiệm vụ trong khung thời gian quy định, bạn có thể nhận giải bằng cách nhấn nút \"Nhận giải của tôi\".",
+          "point2-1": "Tiến độ thử thách chỉ được cập nhật khi thử thách đang hoạt động. Ngay khi quỹ giải thưởng cạn hoặc hết thời gian, tiến độ sẽ ngừng cập nhật.",
+          "point3": "Nếu bạn trúng giải nhưng không nhận, giải thưởng sẽ tự động được cộng vào tài khoản của bạn sau khi Nhiệm vụ kết thúc.",
+          "point3-1": "Thời gian nhận Giải đặc biệt có thể khác nhau tùy theo nhà vận hành. Vui lòng liên hệ nhà cung cấp casino của bạn để biết thêm thông tin.",
+          "point4": "Nếu nhà vận hành hủy Nhiệm vụ trước khi hoàn thành, Nhiệm vụ sẽ được coi là kết thúc tại thời điểm hủy và giải thưởng sẽ được trao cho tất cả người chơi đáp ứng điều kiện Nhiệm vụ."
+        },
+        "pleaseNote": "Vui lòng lưu ý mức cược tối thiểu cần có để tham gia Nhiệm vụ. Đảm bảo cược của bạn đạt hoặc vượt ngưỡng được chỉ định để đủ điều kiện."
+      },
+      "xTournament": {
+        "title": "Quy tắc Giải đấu",
+        "stepInto": "Bước vào thế giới Spribe Tournaments, nơi bạn sẽ tham gia các thử thách và nhiệm vụ kịch tính. Hãy ghi càng nhiều điểm càng tốt và thống trị bảng xếp hạng. Đây là cuộc đua với thời gian và những người chơi khác với các giải thưởng hấp dẫn đang chờ. Tham gia ngay và thể hiện kỹ năng của bạn!",
+        "rules": {
+          "title": "Quy tắc",
+          "point1": "Để tham gia Giải đấu, hãy nhấn nút \"Tham gia\" và chờ thử thách bắt đầu.",
+          "point2": "Để thắng Giải đấu, hãy tích điểm bằng cách hoàn thành nhiệm vụ và leo lên bảng xếp hạng để giành giải thưởng cao nhất.",
+          "point3": "Chỉ những cược bằng loại tiền tệ đã chọn mới được tính cho Giải đấu.",
+          "point4": "Bạn có thể dùng Cược miễn phí ngoài các cược cơ bản khi tham gia Giải đấu.",
+          "point5": "Giải đấu có thể bị tạm dừng do sự cố kỹ thuật hoặc các tình huống không lường trước khác.",
+          "point6": "Trong thời gian tạm dừng, tiến độ sẽ bị giữ lại và các hành động sẽ không được tính để hoàn thành.",
+          "point7": "Nhà vận hành có quyền hủy Giải đấu do sự cố kỹ thuật hoặc các tình huống không lường trước khác.",
+          "point8": "Nhà vận hành có thể chọn phân phối một phần hoặc toàn bộ giải thưởng thủ công, theo quyết định của nhà vận hành và phù hợp với các điều khoản và điều kiện của nền tảng.",
+          "betTypes": {
+            "noneAllowed": "Bạn không thể dùng Tiền thưởng hoặc Cược miễn phí ngoài các cược cơ bản khi tham gia Giải đấu.",
+            "bonusMoneyAllowed": "Bạn có thể dùng Tiền thưởng ngoài các cược cơ bản khi tham gia Giải đấu.",
+            "bonusMoneyNotAllowed": "Không thể dùng Tiền thưởng ngoài các cược cơ bản khi tham gia Giải đấu.",
+            "freeBetsNotAllowed": "Không thể dùng Cược miễn phí ngoài các cược cơ bản khi tham gia Giải đấu.",
+            "allAllowed": "Bạn có thể dùng Tiền thưởng và Cược miễn phí ngoài các cược cơ bản khi tham gia Giải đấu."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Hệ số nhân điểm",
+          "description": "Cược càng lớn, bạn càng được tăng nhiều! Cược cao hơn sẽ mở khóa hệ số nhân điểm cao hơn. Hãy kiểm tra các khoảng cược bên dưới để xem hệ số hiện tại của bạn.",
+          "From": "Từ",
+          "To": "Đến",
+          "Points Mult.": "HS nhân điểm",
+          "Max Bet": "Cược tối đa"
+        },
+        "tasks": {
+          "title": "Nhiệm vụ",
+          "beforeYouBegin": "Trước khi bắt đầu, hãy xem lại các yêu cầu của Giải đấu:",
+          "WIN_MONEY_IN_TOTAL": "Người chiến thắng là người chơi có tổng số tiền thắng cao nhất. Cash out phải ít nhất {{pointsConversionFactor}} {{currency}} = 1 Điểm.",
+          "BET_IN_TOTAL": "Người chiến thắng là người chơi có tổng số tiền cược cao nhất. {{pointsConversionFactor}} {{currency}} = 1 Điểm.",
+          "PLACE_BETS": "Người chiến thắng là người chơi đặt tổng số cược riêng lẻ cao nhất. {{pointsConversionFactor}} = 1 Điểm.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Người chiến thắng là người chơi có tổng cộng lớn nhất của tất cả hệ số nhân thắng {{pointsConversionFactor}}x = 1 Điểm.",
+          "CATCH_HIGHEST_MULTIPLIER": "Người chiến thắng là người chơi bắt được một hệ số nhân cao nhất trong giải đấu. {{pointsConversionFactor}}x = 1 Điểm.",
+          "NET_PROFIT_IN_TOTAL": "Người chiến thắng là người chơi có tổng lợi nhuận ròng cao nhất (tổng tiền thắng trừ tổng tiền cược). {{pointsConversionFactor}} {{currency}} = 1 Điểm."
+        },
+        "prizes": {
+          "title": "Giải thưởng",
+          "point1": "Để nhận giải, hãy thi đấu trong Giải đấu cho đến khi kết thúc.",
+          "point2": "Mỗi người chiến thắng sẽ nhận giải theo thứ hạng của mình.",
+          "point2-1": "Tiến độ thử thách chỉ được cập nhật khi thử thách đang hoạt động. Ngay khi quỹ giải thưởng cạn hoặc hết thời gian, tiến độ sẽ ngừng cập nhật.",
+          "point3": "Nếu có giải thưởng gắn với thứ hạng, giải thưởng sẽ tự động được cộng vào tài khoản của bạn sau khi Giải đấu kết thúc.",
+          "point3-1": "Thời gian nhận Giải đặc biệt có thể khác nhau tùy theo nhà vận hành. Vui lòng liên hệ nhà cung cấp casino của bạn để biết thêm thông tin.",
+          "point4": "Bạn có thể xem danh sách người tham gia trong cửa sổ modal Bảng xếp hạng."
+        },
+        "pleaseNote": "Vui lòng lưu ý mức cược tối thiểu cần có để tham gia Giải đấu. Đảm bảo cược của bạn đạt hoặc vượt ngưỡng được chỉ định để đủ điều kiện."
+      },
+      "shared": {
+        "point1": "Chỉ những cược được đặt bằng số dư tiền thật mới được tính vào tiến độ thử thách. Những cược được đặt bằng tiền thưởng sẽ không được tính vào thử thách này."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Bắt hệ số nhân {{targetMinMultiplier}}x trở lên",
+      "WIN_MONEY_IN_TOTAL": "Thắng tổng cộng {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Cược tổng cộng {{goal}} {{currency}}",
+      "PLACE_BETS": "Đặt tổng cộng {{goal}} cược riêng lẻ",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Tổng cộng thu thập {{goal}}x hệ số nhân",
+      "NET_PROFIT_IN_TOTAL": "Đạt {{goal}} {{currency}} lợi nhuận ròng",
+      "Min. bet": "Cược tối thiểu - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Thu thập tiền thắng",
+          "description": "Người chiến thắng là người chơi có tổng số tiền thắng cao nhất. {{pointsConversionFactor}} {{currency}} = 1 Điểm."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Đặt cược",
+          "description": "Người chiến thắng là người chơi có tổng số tiền cược cao nhất. {{pointsConversionFactor}} {{currency}} = 1 Điểm."
+        },
+        "PLACE_BETS": {
+          "name": "Đặt cược riêng lẻ",
+          "description": "Người chiến thắng là người chơi đặt tổng số cược riêng lẻ cao nhất. {{pointsConversionFactor}} = 1 Điểm."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Thu thập hệ số nhân",
+          "description": "Người chiến thắng là người chơi có tổng cộng lớn nhất của tất cả hệ số nhân thắng {{pointsConversionFactor}}x = 1 Điểm."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Bắt hệ số nhân cao nhất",
+          "description": "Người chiến thắng là người chơi bắt được một hệ số nhân cao nhất trong giải đấu. {{pointsConversionFactor}}x = 1 Điểm."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Có lợi nhuận RÒNG cao nhất",
+          "description": "Người chiến thắng là người chơi có tổng lợi nhuận ròng cao nhất (tổng tiền thắng trừ tổng tiền cược). {{pointsConversionFactor}} {{currency}} = 1 Điểm."
+        },
+        "Min. bet": "Cược tối thiểu - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Đã hoàn thành nhiệm vụ:",
+        "Challenge completed. Take your prize!": "Đã hoàn thành Nhiệm vụ. Nhận giải của bạn!",
+        "Prize has been paid. Congratulations!": "Giải thưởng đã được trả. Chúc mừng!",
+        "Challenge ended: all prizes have been won": "Nhiệm vụ kết thúc: tất cả giải thưởng đã được thắng",
+        "Challenge has been paused": "Nhiệm vụ đã tạm dừng",
+        "Challenge has been resumed": "Nhiệm vụ đã được tiếp tục",
+        "You have been removed from the Challenge by the Administrator": "Bạn đã bị Quản trị viên loại khỏi Nhiệm vụ",
+        "Challenge was canceled": "Nhiệm vụ đã bị hủy",
+        "Challenge is over! See you at the next challenge!": "Nhiệm vụ đã kết thúc! Hẹn gặp bạn ở thử thách tiếp theo!",
+        "Challenge has started! Good luck!": "Nhiệm vụ đã bắt đầu! Chúc may mắn!"
+      },
+      "Tournament": {
+        "Task completed:": "Đã hoàn thành nhiệm vụ:",
+        "Challenge completed. Take your prize!": "Giải đấu đã hoàn thành. Nhận giải của bạn!",
+        "Prize has been paid. Congratulations!": "Giải thưởng đã được trả. Chúc mừng!",
+        "Challenge ended: all prizes have been won": "Giải đấu kết thúc: tất cả giải thưởng đã được thắng",
+        "Challenge has been paused": "Giải đấu đã tạm dừng",
+        "Challenge has been resumed": "Giải đấu đã được tiếp tục",
+        "You have been removed from the Challenge by the Administrator": "Bạn đã bị Quản trị viên loại khỏi Giải đấu",
+        "Challenge was canceled": "Giải đấu đã bị hủy",
+        "Challenge is over! See you at the next challenge!": "Giải đấu đã kết thúc! Hẹn gặp bạn ở thử thách tiếp theo!",
+        "Challenge has started! Good luck!": "Giải đấu đã bắt đầu! Chúc may mắn!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Trực tuyến:",
+    "Pinned Messages": "Tin nhắn đã ghim",
+    "New messages": "Tin nhắn mới",
+    "Send Rain": "Gửi Rain",
+    "Your message...": "Tin nhắn của bạn...",
+    "Total amount": "Tổng số tiền",
+    "Total:": "Tổng cộng:",
+    "Rain": "Mưa",
+    "Quantity:": "Số lượng:",
+    "Claim": "Nhận",
+    "Claimed": "Đã nhận",
+    "Distributed": "Đã phân phối",
+    "Expired": "Hết hạn",
+    "Tickets Giveaway": "Tặng vé",
+    "Tickets": "Vé",
+    "Spam Filter...": "Bộ lọc spam...",
+    "Search emoji..": "Tìm emoji..",
+    "Number of players": "Số người chơi",
+    "Amount per player": "Số tiền mỗi người chơi",
+    "This feature will give selected amount to random users in chat.": "Tính năng này sẽ tặng khoản tiền đã chọn cho người dùng ngẫu nhiên trong chat.",
+    "chat-message": {
+      "Good job! 😮": "Giỏi lắm! 😮",
+      "Wow! 😮": "Chà! 😮",
+      "Awesome! 🌟": "Tuyệt vời! 🌟",
+      "Cool! 😎": "Xịn! 😎",
+      "That's huge! 🛩": "Quá khủng! 🛩",
+      "Congratulations 👏": "Chúc mừng 👏",
+      "Best in this round with HUGE WIN! 👏": "Đỉnh nhất vòng này với CHIẾN THẮNG KHỦNG! 👏",
+      "chat-message-ban": {
+        "you": " Bạn",
+        "have been": " đã",
+        "has been": " đã",
+        "banned-other": " bị cấm",
+        "banned-me": " bị cấm",
+        "from chat": " khỏi chat",
+        "from chat for": " khỏi chat trong",
+        "from chat until": " khỏi chat cho đến",
+        "from chat permanently": " khỏi chat vĩnh viễn",
+        "day": " n",
+        "hour": " g",
+        "min": " p",
+        "sec": " g",
+        "reason": ". Lý do: ",
+        "Reason:": "Lý do:",
+        "strong language": "Ngôn ngữ thô tục",
+        "spam": "Thư rác",
+        "players": " người Chơi"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Quyền truy cập chat bị hạn chế đối với người chơi có số dư dưới {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Quyền truy cập trò chuyện bị hạn chế đối với người chơi có số tiền cược trong {{duration}} ngày qua dưới {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Quyền truy cập trò chuyện bị hạn chế đối với người chơi có tài khoản hoạt động chưa đủ {{duration}} ngày.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Tin nhắn bị chặn vì vi phạm quy tắc chat. Những lần vi phạm tiếp theo có thể khiến bạn bị cấm.",
+        "You have been banned from chat. Reason: {reason}.": "Bạn đã bị cấm chat. Lý do: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Bạn đã bị cấm chat cho đến ngày {{date}}. Lý do: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Bộ lọc spam...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Yêu thích",
+          "people": "Người",
+          "nature": "Thiên nhiên",
+          "objects": "Vật thể",
+          "places": "Địa điểm",
+          "symbols": "Ký hiệu"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Đang thiết lập kết nối trò chuyện",
+      "Chat has been disconnected.": "Chat đã bị ngắt kết nối.",
+      "Under maintenance": "Đang bảo trì"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "QUY TẮC CHAT",
+        "point1": "Không spam hoặc sử dụng quá nhiều chữ in hoa khi chat.",
+        "point2": "Hãy tôn trọng; không quấy rối hoặc xúc phạm người chơi khác.",
+        "point3": "Không chia sẻ thông tin cá nhân của bạn hoặc người chơi khác.",
+        "point4": "Đừng xin hay hỏi vay, rain hoặc tiền boa.",
+        "point5": "Tránh những hành vi có thể bị coi là lừa đảo tiềm ẩn.",
+        "point6": "Không tham gia vào bất kỳ hình thức quảng cáo, giao dịch, mua bán hoặc cung cấp dịch vụ nào.",
+        "point7": "Quyền truy cập chat bị hạn chế đối với người chơi có số dư dưới {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Quyền truy cập chat bị hạn chế đối với người chơi có số tiền cược trong {{minWagerPeriodInDays}} ngày qua dưới {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Quyền truy cập trò chuyện bị hạn chế đối với người chơi có tài khoản hoạt động chưa đủ {{minLifetimePeriodInDays}} ngày."
+      }
+    }
+  }
+}

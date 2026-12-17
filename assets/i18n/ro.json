@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "A ZBURAT!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Pariu automat",
+        "auto cashout": "Încasare auto",
+        "Auto Play": "Joc automat"
+      },
+      "auto-play": {
+        "Auto play options": "Opțiuni joc automat",
+        "Number of Rounds:": "Număr runde:",
+        "Stop if cash decreases by": "Stop dacă soldul scade cu",
+        "Stop if cash increases by": "Stop dacă soldul crește cu",
+        "Stop if single win exceeds": "Stop când câștigul unic depășește",
+        "Reset": "Resetare",
+        "Start": "Start",
+        "Bet amount": "Suma pariului",
+        "Autoplay total amount:": "Suma totală pentru redare automată:",
+        "Start Auto": "Pornește redarea automată"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Pariuri",
+      "Previous": "Anterior",
+      "Round Result": "Rezultatul rundei",
+      "Bet": "Pariu",
+      "Bets": "Pariuri",
+      "Top": "Top",
+      "Total win": "Câștig total",
+      "date": "Dată",
+      "Player": "Jucător",
+      "fairness": "Corectitudine",
+      "Win": "Câștig",
+      "Result": "Rezultat",
+      "Round max.": "Max. rundă",
+      "top": {
+        "Date & Time": "Data și ora",
+        "X": "X",
+        "Win": "Câștig",
+        "Rounds": "Runde",
+        "Day": "Zi",
+        "Month": "Lună",
+        "Year": "An"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Reguli",
+      "New messages": "Mesaje noi",
+      "Total:": "Total:",
+      "Rain": "Cadou",
+      "Claim": "Revendicare",
+      "Claimed": "Revendicat",
+      "Expired": "Expirate",
+      "Number of players": "Număr de jucători",
+      "Amount per player": "Sumă per jucător",
+      "chat-message": {
+        "Good job! 😮": "Bravo! 😮",
+        "Wow! 😮": "Uau! 😮",
+        "Awesome! 🌟": "Fantastic! 🌟",
+        "Cool! 😎": "Super! 😎",
+        "That's huge! 🛩": "E excelent! 🛩",
+        "Congratulations 👏": "Felicitări 👏",
+        "Best in this round with HUGE WIN! 👏": "Cel mai bun în această rundă cu CÂȘTIG IMENS! 👏",
+        " made a rain! 🌧😊": " a oferit un cadou! 🌧😊",
+        "Free bets for everyone! 😊": "Pariuri gratuite pentru toată lumea! 😊",
+        "chat-message-ban": {
+          "you": " Tu",
+          "have been": " ai fost",
+          "has been": " a fost",
+          "banned-other": " blocat",
+          "banned-me": " blocat",
+          "from chat for": " pe chat pentru",
+          "day": " z",
+          "hour": " h",
+          "min": " m",
+          "sec": " s",
+          "reason": ". Motiv: ",
+          "strong language": "Limbaj nepotrivit",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Filtru spam...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Caută emoji...",
+            "favorites": "Favorite",
+            "people": "Oameni",
+            "nature": "Natură",
+            "objects": "Obiecte",
+            "places": "Locuri",
+            "symbols": "Simboluri"
+          },
+          "chat-input-tool-rain": {
+            "description": "Această funcție va oferi suma selectată unor utilizatori aleatorii de pe chat.",
+            "amount per player": "Sumă per jucător,",
+            "number of players": "Număr de jucători"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Confirmare",
+    "animation": "Animație",
+    "archive": "Arhivă",
+    "auto": "Automat",
+    "avatar": "Avatar",
+    "back": "Înapoi",
+    "bet": "Pariu",
+    "cancel": "Anulare",
+    "cash_out": "Încasare",
+    "cashed_out": "Încasat",
+    "Challenge Tickets": "Bilete de provocare",
+    "change": "Schimbare",
+    "CHANGE": "SCHIMBĂ",
+    "claim": "Revendicare",
+    "CLAIM": "REVENDICARE",
+    "close": "Închidere",
+    "Game Room: Room #": "Cameră joc: camera #{{value}}",
+    "Room #": "Camera #{{value}}",
+    "multiplier": "Multiplicator",
+    "continue": "Continuare",
+    "emoji": "Emoji",
+    "End balance": "Sold final",
+    "free_bets": "Pariuri gratuite",
+    "game_limits": "Limite joc",
+    "game_rules": "Reguli joc",
+    "home": "Acasă",
+    "how_to_play": "Cum se joacă",
+    "load_more": "Încarcă mai mult",
+    "music": "Muzică",
+    "my_bet_history": "Istoricul pariurilor mele",
+    "notification": "Notificare",
+    "Other_Settings": "Alte setări",
+    "provably_fair_settings": "Setări Provably Fair",
+    "rain": "Cadou",
+    "random": "Aleatoriu",
+    "reply": "Răspunde",
+    "round": "Rundă",
+    "round_history": "Istoric runde",
+    "save": "Salvează",
+    "Settings": "Setări",
+    "sound": "Sunet",
+    "Start_balance": "Sold inițial",
+    "stop": "Stop",
+    "thank_you_for_playing": "Îți mulțumim pentru că ai jucat",
+    "This_functionality_is_disabled": "Această funcționalitate este dezactivată",
+    "total": "Total",
+    "WAITING_FOR_NEXT_ROUND": "AȘTEAPTĂ URMĂTOAREA RUNDĂ",
+    "waiting_for_next_round": "Așteaptă următoarea rundă",
+    "watch": "Urmărește",
+    "what_is_provably_fair": "Ce este Provably Fair",
+    "win": "Câștig",
+    "Connection...": "Conexiune...",
+    "modals": {
+      "free-bets-management": {
+        "title": "ADMINISTRARE PARIURI GRATUITE",
+        "play with cash": "Joacă cu bani",
+        "active free bets": "PARIURI GRATUITE ACTIVE",
+        "quantity": "Cantitate",
+        "granted": "Acordat:",
+        "min cashout coefficient": "Multiplicator minim la încasare:",
+        "expires": "Expiră:",
+        "no active free bets": "Nu ai pariuri gratuite active. Deocamdată!",
+        "nothing yet": "Nimic deocamdată"
+      },
+      "fairness": {
+        "server seed": "Sursă server:",
+        "server tip": "Generat din partea noastră",
+        "client seed": "Sursă client:",
+        "client tip": "Generat din partea jucătorului",
+        "player": "Jucător N{{value}}:",
+        "seed": "Sursă:",
+        "not enough": "Nu există suficienți jucători",
+        "hash": "Hash SHA512 combinat:",
+        "hash tip": "Seed-urile de mai sus combinate și convertite în SHA512 Hash. Acesta este rezultatul jocului tău",
+        "hex": "Hex:",
+        "decimal": "Zecimal:",
+        "result": "Rezultat:",
+        "help": "Pentru instrucțiuni consultă"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Acest joc utilizează tehnologia Provably Fair pentru a determina rezultatul final. Acest sistem îți oferă posibilitatea de a schimba sursa proprie și de a verifica corectitudinea jocului."
+        },
+        "seed-change": {
+          "change seed": "SCHIMBĂ SURSĂ",
+          "enter new seed": "Introdu noua sursă:"
+        },
+        "alert": "Nu poți schimba sursa cât timp pariul este activ",
+        "client-part": {
+          "title": "Sursă client (tu):",
+          "text": "Rezultatul rundei este determinat de combinația dintre sursa serverului și primele 3 pariuri ale rundei.",
+          "random": "Aleatoriu la fiecare joc nou",
+          "current": "Actual:",
+          "manual": "Introdu manual"
+        },
+        "server seed": "Sursă server SHA256:",
+        "bottom": "Poți verifica corectitudinea fiecărui pariu din istoric"
+      },
+      "game-avatar": {
+        "title": "SCHIMBĂ AVATARUL"
+      },
+      "Change Room": {
+        "title": "SCHIMBĂ CAMERA",
+        "text": "Schimbarea camerei va reporni jocul. Dorești să continui?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator este un joc de noroc online din noua generație. Poți câștiga un multiplu al pariului în doar câteva secunde! Aviator are la bază sistemul Provably Fair, care reprezintă în prezent singura garanție reală de corectitudine din industria jocurilor de noroc.",
+          "main-text-neutral": "Acest joc este o nouă generație de divertisment iGaming. Poți câștiga de multe ori mai mult, în câteva secunde! Jocul are la bază un sistem Provably Fair, care reprezintă în prezent singura garanție reală de corectitudine din industria jocurilor de noroc.",
+          "link": "Citește mai multe despre sistemul Provably Fair",
+          "steps": {
+            "title": "Aviator este la fel de ușor de jucat ca 1-2-3:",
+            "title-neutral": "Jocul este la fel de simplu de jucat ca număratul 1-2-3:",
+            "first-step": " înainte de decolare",
+            "second-step": " pe măsură ce avionul norocos decolează și câștigurile tale cresc.",
+            "third-step": "înainte ca avionul să dispară și câștigi un multiplu al pariului!",
+            "text": "Dar nu uita, dacă nu ai avut timp să încasezi înainte ca Lucky Plane să zboare, pariul tău va fi pierdut. Aviator este pură emoție! Riscă și câștigă. Totul este în mâinile tale!",
+            "text-neutral": "Însă reține, dacă nu ai avut timp să încasezi înainte ca avionul norocos să zboare, pariul tău se va pierde. Jocul este distracție pură! Riscă și câștigă. Totul este în mâinile tale!"
+          },
+          "details": {
+            "title": "Mai multe detalii",
+            "point1": "Multiplicatorul de câștig începe la 1x și crește din ce în ce mai mult pe măsură ce avionul norocos decolează.",
+            "point2": "Câștigurile tale reprezintă multiplicatorul la care ai făcut o încasare înmulțit cu pariul tău.",
+            "point3": "Înainte de startul fiecărei runde, generatorul nostru de numere aleatorii în sistem provably fair generează multiplicatorul la care Lucky Plane va zbura. Poți verifica onestitatea acestei generări făcând clic pe pictograma {{icon}} din fila Top.",
+            "multiplierFormula": "Viteza de creștere a multiplicatorului variază și poate fi determinată folosind formula: multiplicator = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "FUNCȚII JOC",
+            "bet-cashout": {
+              "title": "Pariu & Încasare",
+              "point1": "Selectează valoarea și apasă pe butonul “Pariu” pentru a face un pariu.",
+              "point2": "Poți face două pariuri simultan, adăugând un al doilea panou de pariere. Pentru a adăuga un al doilea panou de pariere, apasă pe pictograma plus, aflată în colțul din dreapta sus al primului panou de pariere.",
+              "point3": "Apasă pe butonul “Încasare” pentru a încasa câștigurile. Câștigul tău va fi pariul multiplicat cu coeficientul de încasare.",
+              "point4": "Pariul tău este pierdut dacă nu ai făcut o încasare înainte ca avionul să decoleze.",
+              "point4-example-1": "De exemplu:",
+              "point4-example-2": "Dacă avionul se prăbușește cu un multiplicator de 1,25x, înseamnă că multiplicatorul a ajuns la 1,24x și apoi s-a prăbușit.",
+              "point4-example-3": "1,25x este considerat multiplicatorul de prăbușire. Dacă setezi încasarea automată la 1,25x, pariul tău va fi pierdut deoarece avionul s-a prăbușit chiar înainte de a ajunge la punctul de încasare automată.",
+              "point4-example-4": "Asigură-te întotdeauna că încasezi înainte de multiplicatorul de prăbușire pentru a-ți asigura câștigurile!",
+              "point5": "Poți anula pariul prin apăsarea butonului \"Anulează\" dacă runda nu a început încă.",
+              "point6": "Ajustează mărimea pariului folosind butoanele \"+\" și \"-\" pentru a modifica valoarea pariului. Alternativ, poți selecta mărimea pariului folosind valorile prestabilite sau poți introduce o valoare manuală."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Joc automat & Încasare automată",
+              "point1": "Jocul automat se activează din fila „Automat” din panoul de pariere, prin apăsarea butonului „Joc automat”.",
+              "point2": "În panoul de joc automat, opțiunea „Stop dacă valoarea soldului scade cu” oprește jocul automat, dacă soldul scade cu valoarea selectată.",
+              "point3": "În panoul de joc automat, opțiunea “Oprește-te dacă numerarul crește cu” oprește jocul automat, dacă soldul crește cu valoarea selectată.",
+              "point4": "În panoul de joc automat, opțiunea „Oprește-te dacă un singur câștig depășește” oprește jocul automat, în cazul în care câștigul unic depășește valoarea selectată.",
+              "point5": "Încasarea automată este disponibilă în fila „Automat” din panoul de pariere. După activare, pariul tău va fi încasat automat, atunci când se atinge multiplicatorul introdus.",
+              "point6": "Jocul automat se activează în fila „Automat” din panoul de pariere, prin bifarea casetei „Pariu automat”. După activare, pariurile vor fi plasate automat, însă pentru încasare va trebui să apeși butonul „încasare” la fiecare rundă. Dacă dorești ca pariul să fie încasat automat, trebuie să folosești opțiunea „Încasare automată”",
+              "point5-detailed": "Încasarea automată este disponibilă din fila „Automat” din panoul de pariere. După activare, pariul tău va fi încasat automat când atinge multiplicatorul introdus. Dacă avionul decolează exact în momentul în care multiplicatorul se potrivește cu cel pe care l-ai ales pentru încasare automată, runda este considerată o pierdere. De exemplu, dacă multiplicatorul automat de încasare este setat la 1,5x și avionul decolează cu același multiplicator de 1,5x, runda este pierdută.",
+              "point7": "Înainte de a începe jocul automat, selectează mărimea pariului cu care dorești să joci. Cum se face acest lucru este descris în secțiunea Pariuri și încasări.",
+              "point8": "Atunci când configurezi jocul automat, alegi numărul de runde din opțiunile oferite și una sau mai multe condiții de oprire, cum ar fi \"Oprire dacă soldul scade cu\", \"Oprire dacă soldul crește cu\", \"Oprire dacă un singur câștig depășește\".",
+              "point9": "Poți opri jocul automat prin apăsarea butonului Stop.",
+              "point10": "Când configurezi Redarea automată, alege numărul de runde din opțiunile disponibile, după care Redarea automată se va opri automat.",
+              "point11": "De asemenea, poți schimba suma pariului, care va fi plasat automat pentru numărul selectat de runde."
+            },
+            "live-bets-statistics": {
+              "title": "Pariuri & statistici în direct",
+              "point1": "În partea stângă a interfeței jocului (sau sub panoul de pariere pe mobil) este localizat panoul de pariuri în direct. Aici poți vedea toate pariurile plasate în runda curentă.",
+              "point2": "Poți împărtăși rezultatele rundei făcând click pe {{icon}} și lipind în chat.",
+              "point3": "În panoul “Top” sunt localizate statisticile jocului. Poți parcurge câștigurile în funcție de valoare sau de multiplicatorul de încasare și poți vedea cei mai mari multiplicatori ai rundei."
+            },
+            "in-game-chat": {
+              "title": "Chat în joc",
+              "point1": "În partea dreaptă a interfeței jocului (sau după apăsarea pictogramei de chat, în colțul din dreapta sus al interfeței de mobil) este localizat panoul de chat. Pe chat poți comunica cu alți jucători. De asemenea, informațiile despre câștigurile imense sunt postate pe chat în mod automat."
+            },
+            "free-bets": {
+              "point1": "Poți verifica starea pariurilor gratuite din Meniul de joc > Pariuri gratuite. Pariurile gratuite sunt oferite de către operator sau prin funcția Cadou."
+            },
+            "rain-feature": {
+              "title": "Funcția cadou",
+              "point1": "Operatorul poate plasa pariuri gratuite în chat prin funcția Cadou. Pentru a revendica aceste pariuri gratuite, trebuie doar să apeși butonul „Revendică” atunci când apar în chat.",
+              "point2": "Jucătorii pot face cadou pariuri gratuite pentru alții folosind panoul „Cadou”. Pentru a partaja pariuri gratuite, apasă butonul „Cadou” din partea de jos a chat-ului. Alți jucători le pot prinde apăsând butonul „Revendică”."
+            },
+            "randomization": {
+              "title": "Generare aleatorie",
+              "point1": "Fiecare multiplicator al rundei este generat cu algoritmul „Provably Fair” și este complet transparent și 100% corect. ",
+              "point2": "Poți verifica și modifica setările Provably Fair din Meniul jocului > Setări Provably Fair.",
+              "point3": "Poți verifica corectitudinea fiecărei runde apăsând pe pictograma {{icon}}, opus rezultatelor în tab-urile “Pariurile Mele” sau în tab-ul “Superior”."
+            },
+            "minimum_bet_value": {
+              "title": "Valoare minimă pariu",
+              "point1": "Valoarea minimă a pariului pentru acest joc este {{minBankValue}} {{currency}} (pariul minim multiplicat cu 1,01)."
+            },
+            "return-to-player": {
+              "title": "Rata de returnare",
+              "point1": "Randamentul teoretic general pentru jucător este de {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Meniul jocului",
+              "point1": "Accesează meniul jocului atingând butonul de meniu din colțul din dreapta sus al ecranului.",
+              "point2": "Comută butonul \"Sunet\" pentru a activa sau dezactiva sunetele jocului.",
+              "point3": "Comută butonul \"Muzică\" pentru a activa sau dezactiva muzica de fundal.",
+              "point4": "Comută butonul \"Animație\" pentru a activa sau dezactiva animația avionului.",
+              "point5": "Apasă butonul \"Limite\" pentru a vedea limitele pentru pariurile minime și maxime, precum și limita maximă de câștig.",
+              "point6": "Apasă butonul \"Istoricul pariurilor mele\" pentru a vizualiza istoricul pariurilor tale",
+              "point7": "Deschide \"Reguli de joc\" pentru a citi regulile detaliate ale jocului"
+            },
+            "multi-rooms": {
+              "title": "Camere Multi",
+              "point1": "La începutul fiecărei sesiuni de joc, jucătorii sunt repartizați aleatoriu în una dintre camerele disponibile și rămân în acea cameră până la sfârșitul sesiunii. Jucătorul poate schimba camera de joc selectând una dintre opțiunile disponibile în secțiunea „Cameră joc” din meniul jocului.",
+              "point2": "Fiecare cameră generează rezultatele rundelor în mod independent, folosind setări unice pentru Seed server și Seed jucători pentru a garanta rezultate Provably Fair."
+            },
+            "other": {
+              "title": "Altele",
+              "point1": "Dacă conexiunea la internet este întreruptă când pariul este activ, jocul va face încasarea automată cu coeficientul actual, iar valoarea câștigului va fi adăugată la soldul tău.",
+              "point1Version2": "Dacă conexiunea la internet este întreruptă în timp ce pariul este activ, pariul va fi pierdut, cu excepția cazului în care s-a realizat cash out sau s-a atins valoarea maximă de câștig.",
+              "point2": "În cazul unei defecțiuni a părții hardware/software a jocului, toate pariurile și plățile afectate vor fi anulate și toate pariurile afectate vor fi rambursate.",
+              "unfinished game": "Jocul neterminat va fi încasat automat.",
+              "max_win": "Jocul va încasa câștigurile în mod automat dacă acestea ating {{maxWin}} {{currency}} sau mai mult.",
+              "inactivityTime": "Dacă jucătorii rămân inactivi mai mult de {{min}} minute, sistemul va închide automat sesiunea jucătorului inactiv."
+            },
+            "version": "Versiune"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "JOC 100% CORECT",
+        "top text": "„Aviator” se bazează pe tehnologia criptografică numită „Provably Fair”. Această tehnologie garantează corectitudinea 100% a rezultatului jocului. Cu această tehnologie, este imposibil ca orice terță parte să intervină în procesul de joc.",
+        "top text-neutral": "Acest joc se bazează pe tehnologia criptografică numită „Provably Fair”. Această tehnologie garantează corectitudinea 100% a rezultatului jocului. Cu această tehnologie, este imposibil ca orice terță parte să intervină în procesul de joc.",
+        "How does it work": "Cum funcționează",
+        "Simple": "Explicație rapidă:",
+        "text1": "Rezultatul fiecărei runde (coeficientul de „Zbor” al jocului) nu este generat pe serverele noastre. Este generat cu ajutorul jucătorilor din rundă și este complet transparent. Astfel este imposibil ca cineva să manipuleze rezultatul jocului. De asemenea, oricine poate verifica și confirma corectitudinea jocului",
+        "more": "Mai multe informații:",
+        "text2-1": "Rezultatul rundei este generat de patru participanți independenți ai rundei: operatorul jocului și primii 3 pariori din rundă. Operatorul generează sursa serverului (16 simboluri aleatorii). Versiunea codificată hash a acestei surse a serverului este disponibilă public înainte de începerea rundei",
+        "text2-2": "(În meniul utilizatorului, verifică \"Setări Provably Fair\" și apoi \"Următorul server seed SHA256\")",
+        "text2-3": "Sursa client este generată de către fiecare jucător, iar când începe runda primii 3 pariori participă la generarea rezultatului rundei. ",
+        "text2-4": "Când începe runda, jocul combină sursa serverului cu cele 3 surse client. Din simbolurile combinate se generează un cod hash SHA512, iar din acest cod - rezultatul jocului.",
+        "video title": "Cum se face verificarea",
+        "stats-1": "Puteți verifica corectitudinea fiecărei runde din istoricul jocului, făcând click pe pictograma verde.",
+        "stats-2": "În fereastra care se deschide veți vedea sursa serverului, 3 perechi de surse generate de jucători, un cod hash combinat și rezultatul rundei.",
+        "settings-1": "Versiunea hash a server seed pentru următoarele runde este disponibilă public în fereastra de setări (În meniul utilizatorului, verifică „Setări Provably Fair” și apoi „Următorul server seed SHA256”).",
+        "settings-2": "De asemenea, aici puteți schimba sursa client a dumneavoastră.",
+        "settings-3": "Dacă doriți să participați la generarea rezultatelor rundei, asigurați-vă că sunteți printre primii 3 jucători care pariază în runda respectivă."
+      },
+      "quick-help": {
+        "step1": "Plasați un pariu sau chiar două în același timp și așteptați să înceapă runda.",
+        "step2": "Urmăriți avionul norocos. Câștigul dumneavoastră este pariul înmulțit cu coeficientul avionului norocos.",
+        "step3": "Încasați înainte ca avionul să zboare și banii sunt ai dumneavoastră!",
+        "details": "reguli detaliate"
+      },
+      "game-limits": {
+        "min-bet": "Pariu minim",
+        "max-bet": "Pariu maxim",
+        "max-win-one-bet": "Câștig maxim pentru un pariu",
+        "Maximum Multiplier, X:": "Multiplicator maxim, X:"
+      },
+      "other_settings": {
+        "title": "ALTE SETĂRI",
+        "Hide_My_Activity": "Ascunde Activitatea Mea",
+        "Hide_Live_Bets_and_Statistics": "Ascunde Pariuri Live și Statistici"
+      },
+      "notification": {
+        "account_history": "Istoric cont",
+        "alderney_message": "Acest joc este testat de un laborator certificat, licențiat de UKGC, MGA și alte autorități.\nJocurile nu sunt reglementate sau monitorizate de către Comisia Alderney de control a jocurilor de noroc, iar AGCC nu este obligată să acționeze în urma vreunei plângeri."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Se încearcă conectarea...",
+        "slow connection": "Conexiune lentă"
+      },
+      "disconnect-message": {
+        "text": "Ați fost deconectați. Verificați conexiunea și reîncărcați browserul sau reveniți la pagina principală",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Pentru regiunea ta, jocul poate fi jucat numai cu monedă(e) {{allowedCurrencies}}",
+        "Sorry, the game is not available in your region": "Ne pare rău, jocul nu este disponibil în regiunea dumneavoastră.",
+        "Session ended. The game was opened in another browser window.": "Sesiunea s-a încheiat. Jocul a fost deschis într-o altă fereastră de browser."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Acțiune refuzată pentru activitate suspectă",
+          "New seed not saved!": "Noua sursă nu a fost salvată!",
+          "New seed saved!": "Noua sursă a fost salvată!",
+          "This bet has already been added": "Acest pariu a fost deja plasat",
+          "Not enough balance": "Sold insuficient",
+          "Bad request": "Solicitare greșită",
+          "Bet exists": "Pariul există",
+          "Free bet is not ready to cash out": "Pariul gratuit nu este pregătit pentru încasare",
+          "Bet is already cashed out": "Pariul este deja încasat",
+          "Free bet is not found": "Pariul gratuit nu a fost găsit",
+          "No free bets left": "Nu au mai rămas pariuri gratuite",
+          "Stage time out": "Perioada etapei s-a scurs",
+          "Something went wrong": "Ceva nu a funcționat bine",
+          "You have cashed out!": "Ați încasat!",
+          "Bet {{betId}} has been cashed out!": "Pariul {{betId}} a fost încasat!",
+          "Low balance": "Sold redus",
+          "chat-low-balance": "Pentru a utiliza chat-ul, soldul dumneavoastră nu trebuie să fie 0",
+          "Free bet has expired": "Pariul gratuit a expirat",
+          "No free bets remaining": "Nu au mai rămas pariuri gratuite",
+          "Rain can't be claimed": "Cadoul nu poate fi revendicat",
+          "Rain place not found": "Loc de cadou nu a fost găsit",
+          "Anti spam delay time has not expired": "Timpul de întârziere anti spam nu a expirat",
+          "copied": "Copiat!",
+          "copied-for-chat": "Copiat pentru chat!",
+          "rain-has-been-dropped": "🌧 Cadourile au fost oferite. Obțineți rapid partea dumneavoastră! →",
+          "Please, set number of rounds": "Vă rugăm, setați numărul de runde",
+          "Can't set 0.00 as stop point": "Nu se poate seta 0.00 ca punct de oprire",
+          "Please, specify decrease or exceed stop point": "Vă rugăm să specificați dacă punctul de oprire scade sau crește",
+          "Loss limit has been reached": "Limita de pierderi a fost atinsă",
+          "Daily loss limit has been reached": "Limita pierderilor zilnice a fost atinsă",
+          "Weekly loss limit has been reached": "Limita pierderilor săptămânale a fost atinsă",
+          "Monthly loss limit has been reached": "Limita pierderilor lunare a fost atinsă",
+          "Yearly loss limit has been reached": "Limita pierderilor anuale a fost atinsă",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Pariul minim în ultimele {{duration}} min. ar trebui să fie {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Nu ai fonduri suficiente. Soldul minim {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Pariul tău gratuit a fost anulat de către administrator.",
+          "Your freebet was claimed by the administrator": "Pariul tău gratuit a fost revendicat de către administrator.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Nu ai mai fost activ de ceva vreme. Plasează un pariu pentru a evita o deconectare.",
+          "You can claim up to {amount} freebets within the promo": "Puteți solicita până la {{amount}} pariuri gratuite în cadrul promoției",
+          "You can claim up to {amount} freebets within {duration} days": "Puteți solicita până la {{amount}} pariuri gratuite în {{duration}} zile",
+          "You can claim up to {amount} freebets within {duration} hours": "Puteți solicita până la {{amount}} pariuri gratuite în {{duration}} ore",
+          "You can claim up to {amount} freebets within {duration} minutes": "Puteți solicita până la {{amount}} pariuri gratuite în {{duration}} minute",
+          "You already have a ticket for this challenge": "Ai deja un bilet pentru această provocare",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Ultima șansă de a plasa un pariu. Sesiunea ta se va încheia din cauza inactivității.",
+          "You've got a Free Bet!": "Ai un pariu gratuit!",
+          "You have reached the Maximum Win amount!": "Ai atins suma maximă de câștig!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Pentru a revendica pariul gratuit, pariul minim din ultimele {{duration}} minute trebuie să fie de cel puțin {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Pentru a revendica pariul gratuit, soldul tău minim trebuie să fie cel puțin {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Mesaj blocat din cauza conținutului interzis sau a detectării de spam.",
+          "The selected room is unavailable. You have been connected to another room.": "Camera selectată este indisponibilă. Ai fost conectat la o altă caameră.",
+          "Too many requests": "Prea multe cereri",
+          "Round details are not available for this round": "Detaliile rundei nu sunt disponibile pentru această rundă"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Pariuri gratuite disponibile:",
+        "All free bets spent!": "Toate pariurile gratuite au fost consumate!",
+        "Minimum cashout multiplier:": "Încasare minimă:",
+        "Manage": "Administrare"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Ian",
+        "Feb": "Feb",
+        "Mar": "Mar",
+        "Apr": "Apr",
+        "May": "Mai",
+        "Jun": "Iun",
+        "Jul": "Iul",
+        "Aug": "Aug",
+        "Sep": "Sep",
+        "Oct": "Oct",
+        "Nov": "Noi",
+        "Dec": "Dec"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Pariu {{betId}}",
+    "Cash Out": "Încasare"
+  },
+  "challenges": {
+    "Active": "Activ",
+    "Archive": "Arhivă",
+    "Guaranteed": "Garantat",
+    "How to play": "Cum se joacă?",
+    "Tasks": "Sarcini",
+    "Tickets": "Bilete",
+    "Start:": "Start:",
+    "End:": "Sfârșit:",
+    "Players": "Jucători",
+    "Scored": "Punctat",
+    "By joining the event, you are agreeing to the:": "Prin participarea la eveniment, ești de acord cu:",
+    "Leaderboard": "Clasament",
+    "No players yet :(": "Încă nu sunt jucători :(",
+    "You can be one of the first!": "Poți fi printre primii!",
+    "Total Players": "Total jucători",
+    "Total Prizes": "Total premii",
+    "Detailed rules": "Reguli detaliate",
+    "Other Information": "Alte informații",
+    "Min. Bet:": "Pariu min:",
+    "Prizes": "Premii",
+    "Left": "Rămase",
+    "Points scored": "Puncte acumulate",
+    "About Points": "Despre puncte",
+    "Points Mult.": "Multiplicator puncte",
+    "Yes": "Da",
+    "Position": "Poziție",
+    "Place": "Loc",
+    "Prize pool": "Fond de premii",
+    "Show all": "Afișează tot",
+    "No Active Tickets. Yet!": "Nu există bilete active. Încă!",
+    "No Archive Tickets. Yet!": "Nu există bilete arhivate. Încă!",
+    "Joining the Challenge requires Ticket": "Pentru a participa la provocare este necesar un bilet",
+    "CASH PRIZE": "PREMIU ÎN NUMERAR",
+    "Cash Prize": "Premiu în numerar",
+    "Tournament": "Turneu",
+    "Mission": "Misiune",
+    "action": {
+      "Back to top": "Înapoi sus",
+      "Take my Prize": "Ridică-mi premiul",
+      "Join": "Alătură-te"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 V-ați alăturat cu succes misiunii. Așteptați startul.",
+        "You've already claimed your prize! See you at the next challenge": "Ți-ai revendicat deja premiul! Ne vedem la următoarea provocare 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Oops! Misiunea este în pauză. Va fi\nreluată în scurt timp 😕",
+        "xMission is over! See you at the next challenge": "Misiunea s-a terminat! Ne vedem la următoarea provocare 😊",
+        "xMission is over! Try harder next time!": "Misiunea s-a terminat! 😕\nÎncearcă mai tare data viitoare!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Pariul tău este sub minimul de {{amount}} {{currency}} pentru Misiune! Progresul este în pauză."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Te-ai alăturat cu succes la turneu. Așteaptă startul.",
+        "You've already claimed your prize! See you at the next challenge": "Ți-ai revendicat deja premiul! Ne vedem la următoarea provocare 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Hopa! Turneul este în pauză. Va fi\nreluat în scurt timp 😕",
+        "xTournament is over! See you at the next challenge": "Turneul s-a terminat! Ne vedem la următoarea provocare 😊",
+        "xTournament is over! Try harder next time!": "Turneul s-a terminat! 😕\nÎncearcă mai tare data viitoare!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Pariul tău este sub minimul de {{amount}} {{currency}} pentru Turneu! Progresul este în pauză."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Cum se joacă?",
+        "Welcome": "Bun venit la Misiune! Pregătește-te să pornești în provocări palpitante și să câștigi recompense uimitoare.",
+        "Here’s how it works:": "Iată cum funcționează:",
+        "joinTheChallenge": {
+          "title": "Alătură-te Misiunii",
+          "text": "Când este anunțată o Misiune, apasă pur și simplu butonul „Alătură-te” pentru a-ți confirma participarea. Asigură-te că nu o ratezi!"
+        },
+        "taskProgress": {
+          "title": "Progresul sarcinilor",
+          "text": "Odată ce începe Misiunea, vei vedea o bară de progres care îți urmărește îndeplinirea sarcinilor. Joacă jocul și execută sarcinile specifice atribuite Misiunii."
+        },
+        "fightForYourPrize": {
+          "title": "Luptă pentru premiul tău",
+          "text": "Grăbește-te! Timpul este limitat, așa că trebuie să finalizezi Misiunea la timp ca să obții premiul.",
+          "textPrizeFundLimited": "Grăbește-te! Fondul de premii pentru Misiune este limitat, așadar, cu cât termini mai repede toate sarcinile, cu atât ai mai multe șanse să îți revendici recompensele."
+        },
+        "challengeCompletion": {
+          "title": "Finalizarea misiunii",
+          "text": "După ce ai finalizat cu succes toate sarcinile Misiunii, vei fi eligibil să primești premiile. Interesant, nu-i așa?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Alătură-te Misiunii, joacă la cel mai bun nivel și încearcă să fii printre câștigători. Mult noroc în Misiunea ta!",
+        "Detailed rules": "Reguli detaliate"
+      },
+      "xTournament": {
+        "title": "Cum se joacă?",
+        "Welcome": "Bun venit la Turneu! Pregătește-te să pornești în provocări palpitante și să câștigi recompense uimitoare.",
+        "Here’s how it works:": "Iată cum funcționează:",
+        "joinTheChallenge": {
+          "title": "Alătură-te Turneului",
+          "text": "Când este anunțat un Turneu, apasă pur și simplu butonul „Alătură-te” pentru a-ți confirma participarea. Asigură-te că nu îl ratezi!"
+        },
+        "taskProgress": {
+          "title": "Progresul sarcinilor",
+          "text": "Odată ce începe Turneul, vei vedea o bară de scor care îți urmărește punctele. Joacă jocul și execută sarcinile specifice atribuite Turneului."
+        },
+        "fightForYourPrize": {
+          "title": "Luptă pentru premiul tău",
+          "text": "Grăbește-te! Fondul de premii al Turneului este împărțit între locurile de clasare, așa că, cu cât aduni mai multe puncte, cu atât ai șanse mai mari să câștigi premiul."
+        },
+        "challengeCompletion": {
+          "title": "Finalizarea turneului",
+          "text": "După ce Turneul s-a încheiat și locurile de clasare au fost stabilite, poți fi eligibil să primești premiile. Interesant, nu-i așa?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Alătură-te Turneului, joacă la cel mai bun nivel și încearcă să fii printre câștigători. Mult noroc în Turneul tău!",
+        "Detailed rules": "Reguli detaliate"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Regulile misiunii",
+        "stepInto": "Intră în lumea Misiunilor Spribe, unde te așteaptă provocări și sarcini palpitante. Finalizează-le la timp pentru a-ți câștiga recompensele. Este cursa ta personală contra timpului, cu premii atrăgătoare puse în joc. Alătură-te acum, îndeplinește-ți misiunea și revendică-ți recompensa!",
+        "rules": {
+          "title": "Reguli",
+          "point1": "Pentru a participa la Misiune, apasă butonul „Alătură-te” și așteaptă începerea misiunii.",
+          "point2": "Pentru a finaliza misiunea, îndeplinește toate sarcinile la timp.",
+          "point3": "Participă la sarcinile Misiunii, asigurându-te că toate acțiunile și pariurile respectă regulile misiunii și intervalele de timp active.",
+          "point4": "Doar pariurile plasate în moneda selectată vor fi luate în calcul pentru Misiune.",
+          "point5": "Dacă o acțiune îndeplinește cerințele mai multor sarcini, contribuie la îndeplinirea tuturor acelor sarcini.",
+          "point6": "Poți folosi Pariuri gratuite în plus față de pariurile de bază atunci când participi la misiuni.",
+          "point7": "Dacă operatorul anulează misiunea înainte de finalizare, aceasta este considerată încheiată la momentul anulării, iar premiile vor fi acordate tuturor jucătorilor care au îndeplinit condițiile misiunii.",
+          "point8": "Misiunea poate fi pusă în pauză din cauza unor probleme tehnice sau a altor circumstanțe neprevăzute.",
+          "point9": "Cât timp este în pauză, progresul va fi suspendat, iar acțiunile nu vor fi luate în calcul pentru finalizare.",
+          "point10": "Operatorul își rezervă dreptul de a anula Misiunea din cauza unor probleme tehnice sau a altor circumstanțe neprevăzute.",
+          "point11": "Operatorul poate alege să distribuie manual unele sau toate premiile, la discreția operatorului și în conformitate cu termenii și condițiile platformei.",
+          "betTypes": {
+            "noneAllowed": "Nu poți folosi Bani bonus sau Pariuri gratuite în plus față de pariurile de bază atunci când participi la misiuni.",
+            "bonusMoneyAllowed": "Poți folosi Bani bonus în plus față de pariurile de bază atunci când participi la misiuni.",
+            "bonusMoneyNotAllowed": "Banii bonus nu pot fi folosiți în plus față de pariurile de bază atunci când participi la misiuni.",
+            "freeBetsNotAllowed": "Pariurile gratuite nu pot fi folosite în plus față de pariurile de bază atunci când participi la misiuni.",
+            "allAllowed": "Poți folosi Bani bonus și Pariuri gratuite în plus față de pariurile de bază atunci când participi la misiuni."
+          }
+        },
+        "tasks": {
+          "title": "Sarcini",
+          "beforeYouBegin": "Înainte de a începe, consultă cerințele Misiunii:",
+          "WIN_MONEY_IN_TOTAL": "Pentru a finaliza această sarcină, jucătorul trebuie să ajungă la un total al câștigurilor plătite de {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Pentru a finaliza această sarcină, trebuie să obții un singur câștig cu un multiplicator de cel puțin {{targetMinMultiplier}}x într-o rundă.",
+          "BET_IN_TOTAL": "Pentru a finaliza această sarcină, jucătorul trebuie să ajungă la o sumă totală pariată de {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Pentru a finaliza această sarcină, jucătorul trebuie să ajungă la un total cumulat de {{goal}}x din toți multiplicatorii câștigători.",
+          "NET_PROFIT_IN_TOTAL": "Pentru a finaliza această sarcină, jucătorul trebuie să ajungă la un profit net total de {{goal}} {{currency}} (suma totală câștigată minus suma totală pariată).",
+          "PLACE_BETS": "Pentru a finaliza această sarcină, jucătorul trebuie să plaseze un total de {{goal}} pariuri individuale.",
+          "The bet should be at least minBet currency.": "Pariul trebuie să fie de cel puțin {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Premii",
+          "point1": "Pentru a revendica un premiu, finalizează Misiunea înainte să se încheie.",
+          "point2": "După ce finalizezi cu succes toate sarcinile Misiunii în intervalul de timp stabilit, îți poți revendica premiul făcând clic pe butonul „Ridică-mi premiul”.",
+          "point2-1": "Progresul provocării este actualizat doar cât timp provocarea este activă. De îndată ce fondul de premii este epuizat sau timpul expiră, progresul nu se mai actualizează.",
+          "point3": "Dacă ai câștigat un premiu, dar nu îl revendici, acesta va fi adăugat automat în contul tău după încheierea Misiunii.",
+          "point3-1": "Momentul primirii Premiului Special poate varia în funcție de operator. Te rugăm să contactezi furnizorul cazinoului pentru mai multe informații.",
+          "point4": "Dacă operatorul anulează Misiunea înainte de finalizare, aceasta va fi considerată încheiată la momentul anulării, iar premiile vor fi acordate tuturor jucătorilor care au îndeplinit condițiile Misiunii."
+        },
+        "pleaseNote": "Te rugăm să ții cont de miza minimă necesară pentru participarea la Misiune. Asigură-te că pariul tău atinge sau depășește acest prag specificat pentru a te califica."
+      },
+      "xTournament": {
+        "title": "Regulile turneului",
+        "stepInto": "Intră în lumea Turneelor Spribe, unde vei înfrunta provocări și sarcini palpitante. Adună cât mai multe puncte și domină clasamentul. Este o cursă contra timpului și a altor jucători, cu premii interesante puse în joc. Alătură-te acum și demonstrează-ți abilitățile!",
+        "rules": {
+          "title": "Reguli",
+          "point1": "Pentru a participa la Turneu, apasă butonul „Alătură-te” și așteaptă începerea provocării.",
+          "point2": "Pentru a câștiga Turneul, strânge puncte completând sarcini și urcă în clasament pentru a obține cel mai bun premiu.",
+          "point3": "Doar pariurile plasate în moneda selectată vor fi luate în calcul pentru Turneu.",
+          "point4": "Poți folosi Pariuri gratuite în plus față de pariurile de bază atunci când participi la Turneu.",
+          "point5": "Turneul poate fi pus în pauză din cauza unor probleme tehnice sau a altor circumstanțe neprevăzute.",
+          "point6": "Cât timp este în pauză, progresul va fi suspendat, iar acțiunile nu vor fi luate în calcul pentru finalizare.",
+          "point7": "Operatorul își rezervă dreptul de a anula Turneul din cauza unor probleme tehnice sau a altor circumstanțe neprevăzute.",
+          "point8": "Operatorul poate alege să distribuie manual unele sau toate premiile, la discreția operatorului și în conformitate cu termenii și condițiile platformei.",
+          "betTypes": {
+            "noneAllowed": "Nu poți folosi Bani bonus sau Pariuri gratuite în plus față de pariurile de bază atunci când participi la Turneu.",
+            "bonusMoneyAllowed": "Poți folosi Bani bonus în plus față de pariurile de bază atunci când participi la Turneu.",
+            "bonusMoneyNotAllowed": "Banii bonus nu pot fi folosiți în plus față de pariurile de bază atunci când participi la Turneu.",
+            "freeBetsNotAllowed": "Pariurile gratuite nu pot fi folosite în plus față de pariurile de bază atunci când participi la Turneu.",
+            "allAllowed": "Poți folosi Bani bonus și Pariuri gratuite în plus față de pariurile de bază atunci când participi la Turneu."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Multiplicator de puncte",
+          "description": "Cu cât pariul tău este mai mare, cu atât bonusul e mai mare! Pariurile mai mari deblochează multiplicatori mai mari pentru puncte. Verifică intervalele de pariere de mai jos pentru a vedea multiplicatorul tău actual.",
+          "From": "De la",
+          "To": "Până la",
+          "Points Mult.": "Mult. puncte",
+          "Max Bet": "Pariu maxim"
+        },
+        "tasks": {
+          "title": "Sarcini",
+          "beforeYouBegin": "Înainte de a începe, consultă cerințele Turneului:",
+          "WIN_MONEY_IN_TOTAL": "Câștigătorul este jucătorul cu cea mai mare sumă totală de bani câștigată. Cashout-urile trebuie să fie de cel puțin {{pointsConversionFactor}} {{currency}} = 1 punct.",
+          "BET_IN_TOTAL": "Câștigătorul este jucătorul cu cea mai mare sumă totală de pariuri plasate. {{pointsConversionFactor}} {{currency}} = 1 punct.",
+          "PLACE_BETS": "Câștigătorul este jucătorul care plasează cel mai mare număr total de pariuri individuale. {{pointsConversionFactor}} = 1 punct.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Câștigătorul este jucătorul cu cea mai mare sumă cumulată a tuturor multiplicatorilor câștigători. {{pointsConversionFactor}}x = 1 punct.",
+          "CATCH_HIGHEST_MULTIPLIER": "Câștigătorul este jucătorul care prinde cel mai mare multiplicator unic din turneu. {{pointsConversionFactor}}x = 1 punct.",
+          "NET_PROFIT_IN_TOTAL": "Câștigătorul este jucătorul cu cel mai mare profit net total (suma totală câștigată minus suma totală pariată). {{pointsConversionFactor}} {{currency}} = 1 punct."
+        },
+        "prizes": {
+          "title": "Premii",
+          "point1": "Pentru a revendica un premiu, concurează în Turneu până când acesta se încheie.",
+          "point2": "Fiecare câștigător va primi un premiu în funcție de poziția de clasare.",
+          "point2-1": "Progresul provocării este actualizat doar cât timp provocarea este activă. De îndată ce fondul de premii este epuizat sau timpul expiră, progresul nu se mai actualizează.",
+          "point3": "Dacă există un premiu asociat locului de clasare, acesta va fi adăugat automat în contul tău după încheierea Turneului.",
+          "point3-1": "Momentul primirii Premiului Special poate varia în funcție de operator. Te rugăm să contactezi furnizorul cazinoului pentru mai multe informații.",
+          "point4": "Poți vedea lista participanților în fereastra modală Clasament."
+        },
+        "pleaseNote": "Te rugăm să ții cont de miza minimă necesară pentru participarea la Turneu. Asigură-te că pariul tău atinge sau depășește acest prag specificat pentru a te califica."
+      },
+      "shared": {
+        "point1": "Doar pariurile plasate cu soldul de bani reali sunt luate în considerare pentru progresul provocării. Pariurile plasate folosind fonduri bonus nu contribuie la această provocare."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Prinde un multiplicator de {{targetMinMultiplier}}x sau mai mare",
+      "WIN_MONEY_IN_TOTAL": "Câștigă în total {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Pariază în total {{goal}} {{currency}}",
+      "PLACE_BETS": "Plasează un total de {{goal}} pariuri individuale",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Adună în total {{goal}}x în multiplicatori",
+      "NET_PROFIT_IN_TOTAL": "Atinge {{goal}} {{currency}} profit net",
+      "Min. bet": "Pariu min. - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Colectează câștiguri",
+          "description": "Câștigătorul este jucătorul cu cea mai mare sumă totală de bani câștigată. {{pointsConversionFactor}} {{currency}} = 1 punct."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Plasează pariuri",
+          "description": "Câștigătorul este jucătorul cu cea mai mare sumă totală de pariuri plasate. {{pointsConversionFactor}} {{currency}} = 1 punct."
+        },
+        "PLACE_BETS": {
+          "name": "Plasează pariuri individuale",
+          "description": "Câștigătorul este jucătorul care plasează cel mai mare număr total de pariuri individuale. {{pointsConversionFactor}} = 1 punct."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Adună multiplicatori",
+          "description": "Câștigătorul este jucătorul cu cea mai mare sumă cumulată a tuturor multiplicatorilor câștigători. {{pointsConversionFactor}}x = 1 punct."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Prinde cel mai mare multiplicator",
+          "description": "Câștigătorul este jucătorul care prinde cel mai mare multiplicator unic din turneu. {{pointsConversionFactor}}x = 1 punct."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Cu cel mai mare profit NET",
+          "description": "Câștigătorul este jucătorul cu cel mai mare profit net total (suma totală câștigată minus suma totală pariată). {{pointsConversionFactor}} {{currency}} = 1 punct."
+        },
+        "Min. bet": "Pariu min. - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Sarcină finalizată:",
+        "Challenge completed. Take your prize!": "Misiune finalizată. Ia-ți premiul!",
+        "Prize has been paid. Congratulations!": "Premiul a fost plătit. Felicitări!",
+        "Challenge ended: all prizes have been won": "Misiunea s-a încheiat: toate premiile au fost câștigate",
+        "Challenge has been paused": "Misiunea a fost pusă în pauză",
+        "Challenge has been resumed": "Misiunea a fost reluată",
+        "You have been removed from the Challenge by the Administrator": "Ai fost eliminat din Misiune de către Administrator",
+        "Challenge was canceled": "Misiunea a fost anulată",
+        "Challenge is over! See you at the next challenge!": "Misiunea s-a încheiat! Ne vedem la următoarea provocare!",
+        "Challenge has started! Good luck!": "Misiunea a început! Mult noroc!"
+      },
+      "Tournament": {
+        "Task completed:": "Sarcină finalizată:",
+        "Challenge completed. Take your prize!": "Turneu finalizat. Ia-ți premiul!",
+        "Prize has been paid. Congratulations!": "Premiul a fost plătit. Felicitări!",
+        "Challenge ended: all prizes have been won": "Turneul s-a încheiat: toate premiile au fost câștigate",
+        "Challenge has been paused": "Turneul a fost pus în pauză",
+        "Challenge has been resumed": "Turneul a fost reluat",
+        "You have been removed from the Challenge by the Administrator": "Ai fost eliminat din Turneu de către Administrator",
+        "Challenge was canceled": "Turneul a fost anulat",
+        "Challenge is over! See you at the next challenge!": "Turneul s-a încheiat! Ne vedem la următoarea provocare!",
+        "Challenge has started! Good luck!": "Turneul a început! Mult noroc!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Online:",
+    "Pinned Messages": "Mesaje fixate",
+    "New messages": "Mesaje noi",
+    "Send Rain": "Trimite Rain",
+    "Your message...": "Mesajul tău...",
+    "Total amount": "Suma totală",
+    "Total:": "Total:",
+    "Rain": "Cadou",
+    "Quantity:": "Cantitate:",
+    "Claim": "Revendică",
+    "Claimed": "Revendicat",
+    "Distributed": "Distribuit",
+    "Expired": "Expirat",
+    "Tickets Giveaway": "Giveaway de bilete",
+    "Tickets": "Bilete",
+    "Spam Filter...": "Filtru spam...",
+    "Search emoji..": "Caută emoji..",
+    "Number of players": "Număr de jucători",
+    "Amount per player": "Sumă per jucător",
+    "This feature will give selected amount to random users in chat.": "Această funcție va oferi suma selectată unor utilizatori aleatorii de pe chat.",
+    "chat-message": {
+      "Good job! 😮": "Bravo! 😮",
+      "Wow! 😮": "Uau! 😮",
+      "Awesome! 🌟": "Fantastic! 🌟",
+      "Cool! 😎": "Super! 😎",
+      "That's huge! 🛩": "E uriaș! 🛩",
+      "Congratulations 👏": "Felicitări 👏",
+      "Best in this round with HUGE WIN! 👏": "Cel mai bun în această rundă cu CÂȘTIG IMENS! 👏",
+      "chat-message-ban": {
+        "you": " Tu",
+        "have been": " ai fost",
+        "has been": " a fost",
+        "banned-other": " blocat",
+        "banned-me": " blocat",
+        "from chat": " de pe chat",
+        "from chat for": " de pe chat pentru",
+        "from chat until": " de pe chat până în",
+        "from chat permanently": " de pe chat permanent",
+        "day": " z",
+        "hour": " h",
+        "min": " m",
+        "sec": " s",
+        "reason": ". Motiv: ",
+        "Reason:": "Motiv:",
+        "strong language": "Limbaj nepotrivit",
+        "spam": "Spam",
+        "players": " jucători"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Accesul la chat este restricționat pentru jucătorii cu sold sub {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Accesul la chat este restricționat pentru jucătorii cu suma pariată în ultimele {{duration}} zi(le) sub {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Accesul la chat este restricționat pentru jucătorii al căror cont a fost activ de mai puțin de {{duration}} zi(le).",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Mesaj blocat pentru încălcarea regulilor de chat. Încălcările ulterioare pot duce la blocare.",
+        "You have been banned from chat. Reason: {reason}.": "Ai fost blocat pe chat. Motiv: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Ai fost interzis din chat până în {{date}}. Motiv: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Filtru spam...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Favorite",
+          "people": "Oameni",
+          "nature": "Natură",
+          "objects": "Obiecte",
+          "places": "Locuri",
+          "symbols": "Simboluri"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Se stabilește o conexiune de chat",
+      "Chat has been disconnected.": "Chatul a fost deconectat.",
+      "Under maintenance": "În mentenanță"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "REGULI CHAT",
+        "point1": "Nu trimite spam și nu folosi prea multe litere majuscule atunci când discuți.",
+        "point2": "Fii respectuos; nu hărțui și nu fii ofensator față de alți jucători.",
+        "point3": "Nu împărtăși informații personale ale tale sau ale altor jucători.",
+        "point4": "Nu cerși și nu cere împrumuturi, rain-uri sau ponturi.",
+        "point5": "Evită comportamentul care poate fi văzut ca o potențială înșelătorie.",
+        "point6": "Nu te angaja în nicio formă de publicitate, tranzacționare, vânzare, cumpărare sau oferire de servicii.",
+        "point7": "Accesul la chat este restricționat pentru jucătorii cu sold sub {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Accesul la chat este restricționat pentru jucătorii cu suma pariată în ultimele {{minWagerPeriodInDays}} zile sub {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Accesul la chat este restricționat pentru jucătorii al căror cont a fost activ de mai puțin de {{minLifetimePeriodInDays}} zi(le)."
+      }
+    }
+  }
+}

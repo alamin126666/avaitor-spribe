@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "飛び去りました！"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "オートベット",
+        "auto cashout": "自動キャッシュアウト",
+        "Auto Play": "オートプレイ"
+      },
+      "auto-play": {
+        "Auto play options": "自動再生オプション",
+        "Number of Rounds:": "ラウンド数：",
+        "Stop if cash decreases by": "現金が減ったら止める",
+        "Stop if cash increases by": "現金が減ったら止める",
+        "Stop if single win exceeds": "単一の勝利が超えたら停止する",
+        "Reset": "リセット",
+        "Start": "開始",
+        "Bet amount": "ベット額",
+        "Autoplay total amount:": "オートプレイ合計金額:",
+        "Start Auto": "オート開始"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "すべてのベット",
+      "Previous": "前回",
+      "Round Result": "ラウンドの結果",
+      "Bet": "ベット",
+      "Bets": "ベット",
+      "Top": "上",
+      "Total win": "合計配当額",
+      "date": "日付",
+      "Player": "プレイヤー",
+      "fairness": "公平さ",
+      "Win": "勝利",
+      "Result": "結果",
+      "Round max.": "ラウンド最大",
+      "top": {
+        "Date & Time": "日時",
+        "X": "X",
+        "Win": "勝利",
+        "Rounds": "ラウンド",
+        "Day": "日",
+        "Month": "月",
+        "Year": "年"
+      }
+    },
+    "chat-widget": {
+      "Rules": "規則",
+      "New messages": "新しいメッセージ",
+      "Total:": "合計:",
+      "Rain": "雨",
+      "Claim": "回収する",
+      "Claimed": "回収済み",
+      "Expired": "期限切れ",
+      "Number of players": "プレイヤー数",
+      "Amount per player": "プレーヤーあたりの金額,",
+      "chat-message": {
+        "Good job! 😮": "よくやった! 😮",
+        "Wow! 😮": "ワオ! 😮",
+        "Awesome! 🌟": "驚くばかり! 🌟",
+        "Cool! 😎": "かっこいい! 😎",
+        "That's huge! 🛩": "すごい! 🛩",
+        "Congratulations 👏": "おめでとう 👏",
+        "Best in this round with HUGE WIN! 👏": "大きな勝利はこのラウンドで最高！👏",
+        " made a rain! 🌧😊": " 雨が降った! 🌧😊",
+        "Free bets for everyone! 😊": "皆のための無料の賭け! 😊",
+        "chat-message-ban": {
+          "you": " 君は",
+          "have been": " なっている",
+          "has been": " されています",
+          "banned-other": " 禁止された",
+          "banned-me": " 禁止された",
+          "from chat for": " チャットから",
+          "day": " 日",
+          "hour": " ハ",
+          "min": " 分",
+          "sec": " サ",
+          "reason": ". 理由: ",
+          "strong language": "強い言葉",
+          "spam": "スパム"
+        }
+      },
+      "chat-input": {
+        "please wait": "スパムフィルター...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "絵文字を検索...",
+            "favorites": "お気に入り",
+            "people": "人",
+            "nature": "自然",
+            "objects": "オブジェクト",
+            "places": "場所",
+            "symbols": "シンボル"
+          },
+          "chat-input-tool-rain": {
+            "description": "この機能は、チャットでランダムなユーザーに選択した金額を提供します。",
+            "amount per player": "プレーヤーあたりの金額,",
+            "number of players": "プレイヤー数"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "感謝",
+    "animation": "アニメーション",
+    "archive": "アーカイブ",
+    "auto": "自動",
+    "avatar": "アバター",
+    "back": "戻る",
+    "bet": "ベット",
+    "cancel": "キャンセル",
+    "cash_out": "キャッシュアウト",
+    "cashed_out": "キャッシュアウト",
+    "Challenge Tickets": "チャレンジチケット",
+    "change": "変化する",
+    "CHANGE": "変更",
+    "claim": "苦情",
+    "CLAIM": "苦情",
+    "close": "閉じる",
+    "Game Room: Room #": "ゲームルーム: ルーム #{{value}}",
+    "Room #": "ルーム #{{value}}",
+    "multiplier": "係数",
+    "continue": "続ける",
+    "emoji": "絵文字",
+    "End balance": "残高",
+    "free_bets": "無料ベット",
+    "game_limits": "ゲームの制限",
+    "game_rules": "ゲームのルール",
+    "home": "ホーム",
+    "how_to_play": "遊び方？",
+    "load_more": "もっと読み込む",
+    "music": "音楽",
+    "my_bet_history": "ベット履歴",
+    "notification": "通知",
+    "Other_Settings": "その他の設定",
+    "provably_fair_settings": "Provably Fair な設定",
+    "rain": "雨",
+    "random": "ランダム",
+    "reply": "応答",
+    "round": "円形",
+    "round_history": "ラウンド履歴",
+    "save": "保存する",
+    "Settings": "設定",
+    "sound": "音",
+    "Start_balance": "開始残高",
+    "stop": "やめる",
+    "thank_you_for_playing": "遊んでくださりありがとうございます",
+    "This_functionality_is_disabled": "この機能は無効になっています",
+    "total": "トータル",
+    "WAITING_FOR_NEXT_ROUND": "次のラウンドを待っています",
+    "waiting_for_next_round": "次のラウンドを待っています",
+    "watch": "見る",
+    "what_is_provably_fair": "Provably Fairとは",
+    "win": "当たり",
+    "Connection...": "接続...",
+    "modals": {
+      "free-bets-management": {
+        "title": "無料のベット管理",
+        "play with cash": "現金で遊ぶ",
+        "active free bets": "アクティブフリーベット",
+        "quantity": "数量",
+        "granted": "付与された:",
+        "min cashout coefficient": "最小 キャッシュアウト係数:",
+        "expires": "期限切れ:",
+        "no active free bets": "アクティブなフリーベットは、まだありません！",
+        "nothing yet": "まだ何もありません"
+      },
+      "fairness": {
+        "server seed": "サーバーシード:",
+        "server tip": "私たちの側で生成されました",
+        "client seed": "クライアントシード:",
+        "client tip": "プレーヤー側で生成",
+        "player": "プレーヤー{{value}}:",
+        "seed": "シード:",
+        "not enough": "プレイヤーが足りません",
+        "hash": "結合された512ハッシュ:",
+        "hash tip": "上記のシードは結合され、512ハッシュに変換されます。 これはあなたのゲーム結果です",
+        "hex": "ヘックス:",
+        "decimal": "小数:",
+        "result": "結果:",
+        "help": "手順を確認するには"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "このゲームはProvably Fairテクノロジーを使用してゲームの結果を決定します。 このツールを使用すると、シードを変更してゲームの公平性を確認できます。"
+        },
+        "seed-change": {
+          "change seed": "種を変える",
+          "enter new seed": "新しい種子を入力してください:"
+        },
+        "alert": "ベットがアクティブな間はシードを変更できません",
+        "client-part": {
+          "title": "クライアント（お客様）シード:",
+          "text": "ラウンドの結果は、サーバーシードとラウンドの最初の3ベットの組み合わせから決定されます。",
+          "random": "すべての新しいゲームでランダム",
+          "current": "電流:",
+          "manual": "手動で入力します"
+        },
+        "server seed": "サーバーシードSHA256:",
+        "bottom": "ベット履歴から各ベットの公平性を確認できます"
+      },
+      "game-avatar": {
+        "title": "アバターを変更する"
+      },
+      "Change Room": {
+        "title": "ルーム変更",
+        "text": "ルームを変更するとゲームが再起動します。続けますか？"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviatorーは新世代のギャンブルエンターテイメントです。 秒で何倍も勝ちます！ Aviatorーは、ギャンブル業界での正直さの現在の唯一の真の保証である、Provably Fairシステムに基づいて構築されています。",
+          "main-text-neutral": "このゲームは新世代のiGamingエンターテインメントです。数秒で何倍もの勝利が狙えます！このゲームはProvably Fairシステムに基づいて構築されており、現時点でギャンブル業界における誠実さを保証する唯一の真の保証です。",
+          "link": "Provably Fairシステムについてもっと読む",
+          "steps": {
+            "title": "Aviatorは1-2-3のように簡単にプレイできます：",
+            "title-neutral": "このゲームは1-2-3のように簡単にプレイできます:",
+            "first-step": "離陸前.",
+            "second-step": " ラッキープレーンが離陸し、賞金が増えるにつれて。",
+            "third-step": "飛行機が消える前にX倍以上勝つ!",
+            "text": "ただし、ラッキープレーンが飛び去る前にキャッシュアウトする時間がなかった場合、ベットは失われます。Aviatorは純粋な興奮です！リスクを取って勝ちましょう。すべてはあなたの手の中にあります！",
+            "text-neutral": "ただし、ラッキープレーンが飛び去る前にキャッシュアウトする時間がなかった場合、ベットは失われます。このゲームは純粋な興奮です！リスクを取って勝ちましょう。すべてはあなた次第です！"
+          },
+          "details": {
+            "title": "もっと詳しく",
+            "point1": "勝利乗数は1倍から始まり、ラッキープレーンが離陸するにつれて次第に大きくなります。",
+            "point2": "あなたの賞金は、あなたがベットを掛けた、キャッシュアウトした乗数です。",
+            "point3": "各ラウンドの開始前に、provably fair乱数ジェネレーターが、Lucky Planeが飛び去る倍率を生成します。Topタブで{{icon}}アイコンをクリックすると、この生成の誠実さを確認できます。",
+            "multiplierFormula": "マルチプライヤーの上昇スピードは以下の式に従い変化します：マルチプライヤー = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "ゲーム機能",
+            "bet-cashout": {
+              "title": "ベット＆キャッシュアウト",
+              "point1": "金額を選択し、「ベット」ボタンを押してベットします。",
+              "point2": "2番目のベットパネルを追加することで、2つのベットを同時に行うことができます。 2番目のベットパネルを追加するには、最初のベットパネルの右上隅にあるプラスアイコンを押します。",
+              "point3": "「キャッシュアウト」ボタンを押して賞金を引き出します。 あなたの勝利には、キャッシュアウト係数が掛けられます。",
+              "point4": "飛行機が飛び立つ前にキャッシュアウトしなかった場合、賭けは失われます。",
+              "point4-example-1": "例えば：",
+              "point4-example-2": "飛行機が1.25xの倍率でクラッシュした場合、倍率が1.24xに達し、その後クラッシュしたことを意味します。",
+              "point4-example-3": "クラッシュ倍率は1.25xとなります。オートキャッシュアウトが1.25xに設定されている場合、飛行機がオートキャッシュアウトのポイントに達する直前にクラッシュしたため、賭け金は失われます。",
+              "point4-example-4": "クラッシュ倍率の到達前にキャッシュアウトして、配当をゲットしましょう！",
+              "point5": "ラウンドがまだ開始してない場合、「キャンセル」ボタンを押すとベットをキャンセルできます。",
+              "point6": "「+」「-」ボタンを使用してベットサイズを調整し、ベット額を変更します。 あるいは、プリセット値を使用してベットサイズの選択、または手動で値を入力することができます。"
+            },
+            "auto-play-auto-cashout": {
+              "title": "自動再生と自動キャッシュアウト",
+              "point1": "自動再生はベットパネルの「自動」タブから「自動再生」ボタンを押すことで有効になります。",
+              "point2": "自動再生パネルの「現金が減ったら停止する」オプションは、残高が選択した金額だけ減った場合に自動再生を停止します。",
+              "point3": "自動再生パネルの「現金が増えたら停止」オプションは、残高が選択した金額だけ増加した場合に自動再生を停止します。",
+              "point4": "自動再生パネルで、[シングルウィンが超えた場合に停止] オプションは、シングルウィンが選択した金額を超えた場合に自動再生を停止します。",
+              "point5": "自動キャッシュアウトはベットパネルの「自動」タブから利用できます。 有効化した後、入力した係数に達すると、ベットは自動的にキャッシュアウトされます。",
+              "point6": "自動再生はベットパネルの「自動」タブから「自動ベット」チェックボックスをチェックすることで有効になります。 アクティベート後、ベットは自動的に行われますが、キャッシュアウトの場合は、各ラウンドで「キャッシュアウト」ボタンを押す必要があります。 自動的に引き出しをしたい場合は、「自動引き出し」オプションを使用してください。",
+              "point5-detailed": "自動キャッシュアウトは、ベットパネルの「自動」タブから利用可能です。有効にすると、ベットが入力された倍率に達すると自動的にキャッシュアウトされます。飛行機が選択した自動キャッシュアウト倍率に達するのと同時に離陸した場合、そのラウンドは負けとカウントされます。例えば、自動キャッシュアウト倍率が1.5xに設定され、飛行機が同じ1.5xの倍率で離陸した場合、そのラウンドは負けとなります。",
+              "point7": "オートプレイを開始する前に、プレイしたいベットサイズを選択します。これを行う方法は、「ベットとキャッシュアウト」セクションで説明されています。",
+              "point8": "オートプレイを設定する場合、提供されるオプションから、ご希望のラウンド数、および「残高の減少額」、「残高の増加額」、「1度の賞金額」などの停止条件から最低1つを選択します。",
+              "point9": "停止ボタンを押してオートプレイを停止できます。",
+              "point10": "オートプレイを設定する際は、提示されたオプションから、オートプレイが自動的に停止するまでのラウンド数を選択してください。",
+              "point11": "また、ベット額も変更できます。選択したラウンド数の間、自動的にそのベットが行われます。 "
+            },
+            "live-bets-statistics": {
+              "title": "ライブベットと統計",
+              "point1": "ゲームインターフェースの左側（またはモバイルのベットパネルの下）には、ライブベットパネルがあります。 ここでは、現在のラウンドで行われているすべてのベットを確認できます。",
+              "point2": "{{icon}}をクリックして、結果をチャットに貼り付けてラウンド結果を共有できます。",
+              "point3": "「トップ」パネルにはゲームの統計が表示されます。 賞金を金額またはキャッシュアウト係数で参照し、最大の丸め係数を確認できます。"
+            },
+            "in-game-chat": {
+              "title": "ゲーム内チャット",
+              "point1": "ゲームインターフェイスの右側（またはチャットアイコンを押した後、モバイルインターフェイスの右上隅）に、チャットパネルがあります。 チャットでは、他のプレイヤーと通信できます。 また、大当たりに関する情報は自動的にチャットで投稿されます。"
+            },
+            "free-bets": {
+              "point1": "フリーベットのステータスは、ゲームメニュー>フリーベットから確認できます。 フリーベットは、オペレーターまたは雨の特徴から授与されます。"
+            },
+            "rain-feature": {
+              "title": "雨の特徴",
+              "point1": "オペレーターは、レイン機能を通じてチャットにフリーベットを提供することがあります。フリーベットを獲得するには、チャットに表示されたら「Claim」ボタンを押してください。",
+              "point2": "プレイヤーは「レイン」パネルを使って他のプレイヤーにフリーベットを提供できます。フリーベットをシェアするには、チャットの下にある「Rain」ボタンを押してください。他のプレイヤーは、「Claim」ボタンを押してフリーベットを獲得できます。"
+            },
+            "randomization": {
+              "title": "ランダム化",
+              "point1": "各ラウンドの倍率は「Provably Fair」アルゴリズムによって生成され、完全に透明で、100%フェアです。 ",
+              "point2": "Provably Fair設定は、ゲームメニュー > Provably Fair設定から確認および変更できます。",
+              "point3": "「マイベッツ」または「トップ」タブの結果に対して、{{icon}}アイコンを押すことで、各ラウンドの公正さを確認できます。"
+            },
+            "minimum_bet_value": {
+              "title": "最低ベット額",
+              "point1": "このゲームの最低ベット額は{{minBankValue}} {{currency}}（最小ベットx1.01）です。"
+            },
+            "return-to-player": {
+              "title": "プレーヤーに戻る",
+              "point1": "全体的な理論上のプレイヤー還元率は{{returnToPlayer}}%です。"
+            },
+            "game-menu": {
+              "title": "ゲームメニュー",
+              "point1": "画面の右上隅にあるメニューボタンをタップして、ゲームメニューにアクセスします。",
+              "point2": "「サウンド」スイッチを切り替えて、ゲーム音をオンまたはオフにします。",
+              "point3": "「音楽」スイッチを切り替えて、BGMをオンまたはオフにします。",
+              "point4": "「アニメーション」スイッチを切り替えて、飛行機のアニメーションをオンまたはオフにします。",
+              "point5": "「制限」ボタンを押して、最小および最大ベットの制限、および最大勝利額の制限を表示します。",
+              "point6": "「ベット履歴」ボタンを押して、ベット履歴を表示します。",
+              "point7": "「ゲームルール」を開いて、ゲームの詳細ルールを読みます"
+            },
+            "multi-rooms": {
+              "title": "マルチルーム",
+              "point1": "各ゲームセッションの開始時に、利用可能なルームがランダムにプレイヤーに割り当てられ、セッションが終了するまでそのルームにとどまります。プレイヤーは、ゲームメニューの「ゲームルーム」で、利用可能な選択肢の中からルームを選ぶことで、ゲームルームを変更できます。",
+              "point2": "各ルームは、固有のServerおよびPlayers Seed設定を使用してラウンド結果を独立して生成し、Provably Fairな結果を保証します。"
+            },
+            "other": {
+              "title": "その他",
+              "point1": "賭けがアクティブなときにインターネット接続が中断された場合、ゲームは現在の係数で自動キャッシュアウトし、勝ち金額が残高に追加されます。",
+              "point1Version2": "賭けがアクティブな間にインターネット接続が中断された場合、キャッシュアウトまたは最大勝利額に達していない限り、賭けは失われます。",
+              "point2": "ゲームのハードウェア/ソフトウェアが誤動作した場合、影響を受けるすべてのゲームの賭けと支払いは無効になり、影響を受けるすべての賭けは返金されます。",
+              "unfinished game": "終了していないゲームは自動的に現金化されます。",
+              "max_win": "当たりが{{maxWin}} {{currency}} 以上になると、ゲームは自動的に現金化されます。",
+              "inactivityTime": "プレーヤーが {{min}} 分以上不活性のままである場合、システムは不活性なプレーヤーのセッションを自動的に終了します。"
+            },
+            "version": "バージョン"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100％フェアゲーム",
+        "top text": "\"Aviator\"は、\"Provably Fair\"と呼ばれる暗号技術に基づいています。この技術は、ゲーム結果の100%の公平性を保証します。この技術により、第三者がゲームプロセスに干渉することは不可能です。",
+        "top text-neutral": "このゲームは、\"Provably Fair\"と呼ばれる暗号技術に基づいています。この技術は、ゲーム結果の100%の公平性を保証します。この技術により、第三者がゲームプロセスに干渉することは不可能です。",
+        "How does it work": "使い方",
+        "Simple": "簡単な説明:",
+        "text1": "各ラウンドの結果（ゲームの \"飛び去る\" 係数 ) サーバー上では生成されません。 ラウンドプレイヤーの助けを借りて生成され、完全に透過的です。 この方法では、誰もゲーム出力を操作することは不可能です。 また、誰でもゲームの公平性を確認できます",
+        "more": "詳しくは:",
+        "text2-1": "ラウンドの結果は、ラウンドの4人の独立した参加者から生成されます。 オペレーターがサーバーシードを生成しています（ランダムな16シンボル）。 このサーバーシードのハッシュバージョンは、ラウンドの開始前に公開されます",
+        "text2-2": "（ユーザーメニューで\"Provably Fair Settings\"を確認し、次に\"Next server seed SHA256\"を確認してください）",
+        "text2-3": "クライアントシードは各プレーヤーの側で生成され、ラウンドが開始すると、最初に3人の上位者がラウンド結果の生成に参加します。 ",
+        "text2-4": "ラウンドが始まると、ゲームはサーバーシードと3つのクライアントシードをマージします。 マージされたシンボルからSHA512ハッシュが生成され、このハッシュからゲームの結果が生成されます。",
+        "video title": "確認方法",
+        "stats-1": "緑色のアイコンをクリックすると、ゲームの履歴から各ラウンドの公平性を確認できます。",
+        "stats-2": "開いたウィンドウに、サーバーシード、3組のプレーヤーシード、ハッシュとラウンドの組み合わせの結果が表示されます。",
+        "settings-1": "次のラウンドのserver seedのハッシュ版は、設定ウィンドウで公開されています（ユーザーメニューで\"Provably Fair Settings\"を確認し、次に\"Next server seed SHA256\"を確認してください）。",
+        "settings-2": "ここでクライアントシードを変更することもできます。",
+        "settings-3": "ラウンド結果の生成に参加したい場合は、そのラウンドで賭けをする最初の3人のプレイヤーの間にいることを確認してください。"
+      },
+      "quick-help": {
+        "step1": "賭けをするか、同時に2つを賭けて、ラウンドが始まるのを待ちます。",
+        "step2": "幸運な飛行機の世話をします。 あなたの勝利は幸運な飛行機の係数で掛けられます。",
+        "step3": "飛行機が飛ぶ前のキャッシュアウトとお金はあなたのものです！",
+        "details": "詳細なルール"
+      },
+      "game-limits": {
+        "min-bet": "最小ベット",
+        "max-bet": "最大ベット",
+        "max-win-one-bet": "1ベットの最大勝利",
+        "Maximum Multiplier, X:": "最大倍率（X）:"
+      },
+      "other_settings": {
+        "title": "その他の設定",
+        "Hide_My_Activity": "アクティビティを非表示にする",
+        "Hide_Live_Bets_and_Statistics": "ライブベットと統計を非表示にする"
+      },
+      "notification": {
+        "account_history": "アカウント履歴",
+        "alderney_message": "このゲームは、UKGC、MGA、およびその他の権限によって認可された認定ラボによってテストされています。\nゲームは Alderney Gambling Control Commission によって規制または監視されておらず、AGCC は苦情に対応する義務を負いません。"
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "接続しようとしています...",
+        "slow connection": "低速回線"
+      },
+      "disconnect-message": {
+        "text": "切断されました。 接続を確認してブラウザを更新するか、ランディングページに戻ります",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "お住まいの地域では、このゲームは {{allowedCurrencies}} の通貨でのみプレイできます",
+        "Sorry, the game is not available in your region": "申し訳ありませんが、このゲームはあなたの地域では利用できません。",
+        "Session ended. The game was opened in another browser window.": "セッションが終了しました。ゲームが別のブラウザウィンドウで開かれました。"
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "不審な行動により、アクションは拒否されました",
+          "New seed not saved!": "新しいシードは保存されていません！",
+          "New seed saved!": "新しい種子が保存されました！",
+          "This bet has already been added": "このベットはすでに行われています",
+          "Not enough balance": "バランスが不十分",
+          "Bad request": "要求の形式が正しくありません",
+          "Bet exists": "ベットが存在します",
+          "Free bet is not ready to cash out": "フリーベットはキャッシュアウトできません",
+          "Bet is already cashed out": "ベットはすでにキャッシュアウトされました",
+          "Free bet is not found": "フリーベットが見つかりません",
+          "No free bets left": "フリーベットの残りはありません",
+          "Stage time out": "ステージタイムアウト",
+          "Something went wrong": "問題が発生しました",
+          "You have cashed out!": "キャッシュアウトしました！",
+          "Bet {{betId}} has been cashed out!": "ベット {{betId}} がキャッシュアウトされました！",
+          "Low balance": "低バランス",
+          "chat-low-balance": "チャットを使用するには、残高が0であってはなりません",
+          "Free bet has expired": "フリーベットの有効期限が切れました",
+          "No free bets remaining": "フリーベットの残りはありません",
+          "Rain can't be claimed": "雨は主張できません",
+          "Rain place not found": "レインの場所が見つかりません",
+          "Anti spam delay time has not expired": "スパム対策の遅延時間が経過していない",
+          "copied": "コピーしました!",
+          "copied-for-chat": "チャット用にコピーしました！",
+          "rain-has-been-dropped": "🌧雨が降りました。 早くパートを取得してください！ →",
+          "Please, set number of rounds": "ラウンド数を設定してください",
+          "Can't set 0.00 as stop point": "停止点として0.00を設定できません",
+          "Please, specify decrease or exceed stop point": "停止ポイントの減少または超過を指定してください",
+          "Loss limit has been reached": "損失限度額に達しました",
+          "Daily loss limit has been reached": "1日の損失限度額に達しました",
+          "Weekly loss limit has been reached": "週間損失額が上限に達しました",
+          "Monthly loss limit has been reached": "月間損失額が上限に達しました",
+          "Yearly loss limit has been reached": "年間損失額が上限に達しました",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "直近{{duration}}分間の最低賭け金です。 {{amount}} {{currency}}でなければなりません。",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "残高不足です。最低残高は{{minBalance}} {{currency}}です。",
+          "Your freebet was canceled by the administrator": "あなたのフリーベットは管理者により、キャンセルされました。",
+          "Your freebet was claimed by the administrator": "あなたのフリーベットは管理者により、受け取られました。",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "あなたはしばらく活動していませんでした。切断を避けるためベットしてください。",
+          "You can claim up to {amount} freebets within the promo": "プロモ内で最大{{amount}}のフリーベットを請求できます",
+          "You can claim up to {amount} freebets within {duration} days": "{{duration}}日以内に最大{{amount}}のフリーベットを請求できます",
+          "You can claim up to {amount} freebets within {duration} hours": "{{duration}}時間以内に最大{{amount}}のフリーベットを請求できます",
+          "You can claim up to {amount} freebets within {duration} minutes": "{{duration}}分以内に最大{{amount}}のフリーベットを請求できます",
+          "You already have a ticket for this challenge": "このチャレンジのためのチケットはすでにお持ちです",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "ベットする最後のチャンス。 活動していないため、セッションは終了します。",
+          "You've got a Free Bet!": "フリーベットを入手！",
+          "You have reached the Maximum Win amount!": "最大賞金額に到達しました！",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "フリーベットを請求するには、過去{{duration}} 分の賭け金の最低額が{{amount}} {{currency}} 以上である必要があります。",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "フリーベットを請求するには、最低残高が {{amount}} {{currency}} 以上である必要があります。",
+          "Message blocked due to prohibited content or spam detection.": "禁止されているコンテンツまたはスパムの検出により、メッセージがブロックされました。",
+          "The selected room is unavailable. You have been connected to another room.": "選択したルームは利用できません。別のルームに接続されています。",
+          "Too many requests": "リクエストが多すぎます",
+          "Round details are not available for this round": "このラウンドのラウンド詳細は利用できません"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "利用可能な無料ベット:",
+        "All free bets spent!": "費やされたすべての無料ベット！",
+        "Minimum cashout multiplier:": "最小 キャッシュアウト：",
+        "Manage": "管理する"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "1月",
+        "Feb": "2月",
+        "Mar": "3月",
+        "Apr": "4月",
+        "May": "5月",
+        "Jun": "6月",
+        "Jul": "7月",
+        "Aug": "8月",
+        "Sep": "9月",
+        "Oct": "10月",
+        "Nov": "11月",
+        "Dec": "12月"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "ベット {{betId}}",
+    "Cash Out": "キャッシュアウト"
+  },
+  "challenges": {
+    "Active": "開催中",
+    "Archive": "アーカイブ",
+    "Guaranteed": "保証あり",
+    "How to play": "遊び方は？",
+    "Tasks": "タスク",
+    "Tickets": "チケット",
+    "Start:": "開始：",
+    "End:": "終了：",
+    "Players": "プレイヤー",
+    "Scored": "獲得済み",
+    "By joining the event, you are agreeing to the:": "イベントに参加すると、以下に同意したものとみなされます：",
+    "Leaderboard": "ランキング",
+    "No players yet :(": "まだプレイヤーがいません :(",
+    "You can be one of the first!": "あなたが最初の一人になれます！",
+    "Total Players": "参加プレイヤー数",
+    "Total Prizes": "賞品総額",
+    "Detailed rules": "詳細なルール",
+    "Other Information": "その他の情報",
+    "Min. Bet:": "最小ベット：",
+    "Prizes": "賞品",
+    "Left": "残り",
+    "Points scored": "獲得ポイント",
+    "About Points": "ポイントについて",
+    "Points Mult.": "ポイント倍率",
+    "Yes": "はい",
+    "Position": "順位",
+    "Place": "順位",
+    "Prize pool": "賞金プール",
+    "Show all": "すべて表示",
+    "No Active Tickets. Yet!": "アクティブなチケットはまだありません！",
+    "No Archive Tickets. Yet!": "アーカイブのチケットはまだありません！",
+    "Joining the Challenge requires Ticket": "チャレンジへの参加にはチケットが必要です",
+    "CASH PRIZE": "現金賞品",
+    "Cash Prize": "現金賞品",
+    "Tournament": "トーナメント",
+    "Mission": "ミッション",
+    "action": {
+      "Back to top": "トップに戻る",
+      "Take my Prize": "賞品を受け取る",
+      "Join": "参加する"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 xMissionへの参加が完了しました。スタートを待っています。",
+        "You've already claimed your prize! See you at the next challenge": "すでに賞金を受け取っています！次のチャレンジでお会いしましょう 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "xMissionは一時中断しています。まもなく再開します 😕",
+        "xMission is over! See you at the next challenge": "xMissionは終了しました！次のチャレンジでお会いしましょう 😊",
+        "xMission is over! Try harder next time!": "xMissionは終了しました！ 😕\n次回も頑張りましょう！",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "あなたのベット額がMissionの最低額{{amount}} {{currency}}を下回っています！進行は一時停止されています。"
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 xTournamentへの参加が完了しました。スタートを待っています。",
+        "You've already claimed your prize! See you at the next challenge": "すでに賞金を受け取っています！次のチャレンジでお会いしましょう 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "xTournamentは一時中断しています。\nまもなく再開します 😕",
+        "xTournament is over! See you at the next challenge": "xTournamentは終了しました！次のチャレンジでお会いしましょう 😊",
+        "xTournament is over! Try harder next time!": "xTournamentは終了しました！ 😕\n次回も頑張りましょう！",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "あなたのベット額がTournamentの最低額{{amount}} {{currency}}を下回っています！進行は一時停止されています。"
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "遊び方は？",
+        "Welcome": "ミッションへようこそ！スリリングなチャレンジに挑戦して、素晴らしい報酬を獲得しましょう。",
+        "Here’s how it works:": "仕組みは次のとおりです：",
+        "joinTheChallenge": {
+          "title": "ミッションに参加する",
+          "text": "ミッションが告知されたら、「参加」ボタンをクリックして参加を確定します。お見逃しなく！"
+        },
+        "taskProgress": {
+          "title": "タスクの進行状況",
+          "text": "ミッションが始まると、タスクの達成状況を追跡する進行バーが表示されます。ゲームをプレイし、ミッションに割り当てられた特定のタスクを実行してください。"
+        },
+        "fightForYourPrize": {
+          "title": "賞品を勝ち取ろう",
+          "text": "急いで！時間は限られています。賞品を獲得するには、時間内にミッションを完了する必要があります。",
+          "textPrizeFundLimited": "急ぎましょう！Missionの賞金基金には限りがあるため、すべてのタスクを早く完了するほど、報酬を受け取れるチャンスが高くなります。"
+        },
+        "challengeCompletion": {
+          "title": "ミッション完了",
+          "text": "ミッションのすべてのタスクを無事に完了すると、賞品を受け取る資格が得られます。ワクワクしますね？"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "ミッションに参加してベストを尽くし、勝者の一人を目指しましょう。ミッションの幸運を祈ります！",
+        "Detailed rules": "詳細なルール"
+      },
+      "xTournament": {
+        "title": "遊び方は？",
+        "Welcome": "トーナメントへようこそ！スリリングなチャレンジに挑戦して、素晴らしい報酬を獲得しましょう。",
+        "Here’s how it works:": "仕組みは次のとおりです：",
+        "joinTheChallenge": {
+          "title": "トーナメントに参加する",
+          "text": "トーナメントが告知されたら、「参加」ボタンをクリックして参加を確定します。お見逃しなく！"
+        },
+        "taskProgress": {
+          "title": "タスクの進行状況",
+          "text": "トーナメントが始まると、ポイントを追跡するスコアバーが表示されます。ゲームをプレイし、トーナメントに割り当てられた特定のタスクを実行してください。"
+        },
+        "fightForYourPrize": {
+          "title": "賞品を勝ち取ろう",
+          "text": "急いで！トーナメントの賞金は順位に応じて分配されるため、より多くのポイントを獲得するほど賞品を獲得できる可能性が高まります。"
+        },
+        "challengeCompletion": {
+          "title": "トーナメント完了",
+          "text": "トーナメントが終了し順位が確定すると、賞品を受け取れる場合があります。ワクワクしますね？"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "トーナメントに参加してベストを尽くし、勝者の一人を目指しましょう。トーナメントの幸運を祈ります！",
+        "Detailed rules": "詳細なルール"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "ミッションルール",
+        "stepInto": "Spribeミッションの世界へようこそ。スリリングなチャレンジやタスクがあなたを待っています。時間内に完了して報酬を獲得しましょう。これはあなた個人の時間との勝負で、魅力的な賞品が待っています。今すぐ参加し、ミッションを達成して報酬を受け取りましょう！",
+        "rules": {
+          "title": "ルール",
+          "point1": "ミッションに参加するには、「参加」ボタンをクリックして、ミッションの開始をお待ちください。",
+          "point2": "ミッションを完了するには、期限内にすべてのタスクを達成してください。",
+          "point3": "ミッションのタスクに参加する際は、すべての行動およびベットがミッションルールと開催期間に準拠していることを確認してください。",
+          "point4": "選択した通貨で行われたベットのみがミッションの対象となります。",
+          "point5": "1つのアクションが複数のタスク要件を満たす場合、それらすべてのタスクの達成に貢献します。",
+          "point6": "ミッション参加時は、通常のベットに加えてフリーベットも使用できます。",
+          "point7": "運営者がミッション完了前にミッションをキャンセルした場合、キャンセル時点で終了したものとみなされ、ミッション条件を満たしたすべてのプレイヤーに賞品が付与されます。",
+          "point8": "技術的な問題やその他の予期せぬ状況により、ミッションが一時停止される場合があります。",
+          "point9": "一時停止中は進行が保留となり、行動は完了にカウントされません。",
+          "point10": "運営者は、技術的な問題やその他の予期せぬ状況によりミッションをキャンセルする権利を留保します。",
+          "point11": "運営者は、運営者の裁量により、またプラットフォームの利用規約に従って、賞品の一部または全部を手動で配布する場合があります。",
+          "betTypes": {
+            "noneAllowed": "ミッション参加時、通常のベットに加えてボーナスマネーやフリーベットは使用できません。",
+            "bonusMoneyAllowed": "ミッション参加時は、通常のベットに加えてボーナスマネーを使用できます。",
+            "bonusMoneyNotAllowed": "ミッション参加時、通常のベットに加えてボーナスマネーは使用できません。",
+            "freeBetsNotAllowed": "ミッション参加時、通常のベットに加えてフリーベットは使用できません。",
+            "allAllowed": "ミッション参加時は、通常のベットに加えてボーナスマネーとフリーベットを使用できます。"
+          }
+        },
+        "tasks": {
+          "title": "タスク",
+          "beforeYouBegin": "開始前に、ミッションの要件をご確認ください：",
+          "WIN_MONEY_IN_TOTAL": "このタスクを完了するには、プレイヤーは合計の勝利払い戻し額が {{goal}} {{currency}} に到達する必要があります。",
+          "CATCH_MULTIPLIERS": "このタスクを完了するには、1ラウンドで少なくとも {{targetMinMultiplier}}x の倍率で単発の勝利を獲得する必要があります。",
+          "BET_IN_TOTAL": "このタスクを完了するには、プレイヤーは合計ベット額が {{goal}} {{currency}} に到達する必要があります。",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "このタスクを完了するには、勝利時の倍率の合計が {{goal}}x に到達する必要があります。",
+          "NET_PROFIT_IN_TOTAL": "このタスクを完了するには、純利益の合計が {{goal}} {{currency}}（合計勝利額 − 合計ベット額）に到達する必要があります。",
+          "PLACE_BETS": "このタスクを完了するには、個別ベットを合計 {{goal}} 回行う必要があります。",
+          "The bet should be at least minBet currency.": "ベット額は {{minBet}} {{currency}} 以上である必要があります。"
+        },
+        "prizes": {
+          "title": "賞品",
+          "point1": "賞品を獲得するには、ミッションが終了する前にミッションを完了してください。",
+          "point2": "所定の期間内にミッションの全タスクを達成すると、「賞品を受け取る」ボタンをクリックして賞品を受け取れます。",
+          "point2-1": "チャレンジの進行状況は、チャレンジが開催中の間のみ更新されます。賞金プールがなくなるか時間切れになると、進行状況の更新は停止します。",
+          "point3": "賞品を獲得しても受け取らなかった場合、ミッション終了後に自動的にアカウントへ付与されます。",
+          "point3-1": "スペシャル賞品の受け取り時期は運営者により異なる場合があります。詳細はカジノ提供元へお問い合わせください。",
+          "point4": "運営者がミッション完了前にミッションをキャンセルした場合、キャンセル時点で終了したものとみなされ、ミッション条件を満たしたすべてのプレイヤーに賞品が付与されます。"
+        },
+        "pleaseNote": "ミッション参加に必要な最小ベット額にご注意ください。資格を得るには、ベット額がこの指定の閾値以上であることを確認してください。"
+      },
+      "xTournament": {
+        "title": "トーナメントルール",
+        "stepInto": "Spribeトーナメントの世界へようこそ。スリリングなチャレンジやタスクに挑戦できます。できるだけ多くのポイントを獲得してランキングを制覇しましょう。時間と他のプレイヤーとの競争で、魅力的な賞品が待っています。今すぐ参加して腕前を見せつけましょう！",
+        "rules": {
+          "title": "ルール",
+          "point1": "トーナメントに参加するには、「参加」ボタンをクリックして、チャレンジの開始をお待ちください。",
+          "point2": "トーナメントで勝つには、タスクを完了してポイントを集め、ランキングを上げて最高の賞品を獲得してください。",
+          "point3": "選択した通貨で行われたベットのみがトーナメントの対象となります。",
+          "point4": "トーナメント参加時は、通常のベットに加えてフリーベットも使用できます。",
+          "point5": "技術的な問題やその他の予期せぬ状況により、トーナメントが一時停止される場合があります。",
+          "point6": "一時停止中は進行が保留となり、行動は完了にカウントされません。",
+          "point7": "運営者は、技術的な問題やその他の予期せぬ状況によりトーナメントをキャンセルする権利を留保します。",
+          "point8": "運営者は、運営者の裁量により、またプラットフォームの利用規約に従って、賞品の一部または全部を手動で配布する場合があります。",
+          "betTypes": {
+            "noneAllowed": "トーナメント参加時、通常のベットに加えてボーナスマネーやフリーベットは使用できません。",
+            "bonusMoneyAllowed": "トーナメント参加時は、通常のベットに加えてボーナスマネーを使用できます。",
+            "bonusMoneyNotAllowed": "トーナメント参加時、通常のベットに加えてボーナスマネーは使用できません。",
+            "freeBetsNotAllowed": "トーナメント参加時、通常のベットに加えてフリーベットは使用できません。",
+            "allAllowed": "トーナメント参加時は、通常のベットに加えてボーナスマネーとフリーベットを使用できます。"
+          }
+        },
+        "pointsMultiplier": {
+          "title": "ポイント倍率",
+          "description": "ベット額が大きいほど、ブーストも大きくなります！高額ベットほど高いポイント倍率がアンロックされます。現在の倍率を確認するには、以下のベット範囲をご確認ください。",
+          "From": "開始",
+          "To": "終了",
+          "Points Mult.": "ポイント倍",
+          "Max Bet": "最大ベット"
+        },
+        "tasks": {
+          "title": "タスク",
+          "beforeYouBegin": "開始前に、トーナメントの要件をご確認ください：",
+          "WIN_MONEY_IN_TOTAL": "勝者は、合計獲得金額が最も多いプレイヤーです。キャッシュアウトは {{pointsConversionFactor}} {{currency}} = 1ポイント以上である必要があります。",
+          "BET_IN_TOTAL": "勝者は、合計ベット額が最も多いプレイヤーです。{{pointsConversionFactor}} {{currency}} = 1ポイント。",
+          "PLACE_BETS": "勝者は、個別ベット回数の合計が最も多いプレイヤーです。{{pointsConversionFactor}} = 1ポイント。",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "勝者は、勝利時の倍率の合計が最も高いプレイヤーです。{{pointsConversionFactor}}x = 1ポイント。",
+          "CATCH_HIGHEST_MULTIPLIER": "勝者は、トーナメントで単発の最高倍率を獲得したプレイヤーです。{{pointsConversionFactor}}x = 1ポイント。",
+          "NET_PROFIT_IN_TOTAL": "勝者は、純利益の合計（合計勝利額 − 合計ベット額）が最も高いプレイヤーです。{{pointsConversionFactor}} {{currency}} = 1ポイント。"
+        },
+        "prizes": {
+          "title": "賞品",
+          "point1": "賞品を獲得するには、トーナメントが終了するまで参加してください。",
+          "point2": "各勝者は、最終順位に応じた賞品を受け取ります。",
+          "point2-1": "チャレンジの進行状況は、チャレンジが開催中の間のみ更新されます。賞金プールがなくなるか時間切れになると、進行状況の更新は停止します。",
+          "point3": "最終順位に賞品が設定されている場合、トーナメント終了後に自動的にアカウントへ付与されます。",
+          "point3-1": "スペシャル賞品の受け取り時期は運営者により異なる場合があります。詳細はカジノ提供元へお問い合わせください。",
+          "point4": "参加者リストはランキングのモーダルウィンドウで確認できます。"
+        },
+        "pleaseNote": "トーナメント参加に必要な最小ベット額にご注意ください。資格を得るには、ベット額がこの指定の閾値以上であることを確認してください。"
+      },
+      "shared": {
+        "point1": "チャレンジの進行状況にカウントされるのは、現金残高で行ったベットのみです。ボーナス資金を使用したベットは、このチャレンジの進行状況に反映されません。"
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "倍率 {{targetMinMultiplier}}x 以上を獲得",
+      "WIN_MONEY_IN_TOTAL": "合計で {{goal}} {{currency}} 勝利する",
+      "BET_IN_TOTAL": "合計で {{goal}} {{currency}} ベットする",
+      "PLACE_BETS": "個別ベットを合計 {{goal}} 回行う",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "倍率合計 {{goal}}x を獲得",
+      "NET_PROFIT_IN_TOTAL": "純利益 {{goal}} {{currency}} に到達",
+      "Min. bet": "最小ベット - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "勝利金を獲得",
+          "description": "勝者は、合計獲得金額が最も多いプレイヤーです。{{pointsConversionFactor}} {{currency}} = 1ポイント。"
+        },
+        "BET_IN_TOTAL": {
+          "name": "ベットする",
+          "description": "勝者は、合計ベット額が最も多いプレイヤーです。{{pointsConversionFactor}} {{currency}} = 1ポイント。"
+        },
+        "PLACE_BETS": {
+          "name": "個別ベットを行う",
+          "description": "勝者は、個別ベット回数の合計が最も多いプレイヤーです。{{pointsConversionFactor}} = 1ポイント。"
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "倍率を集める",
+          "description": "勝者は、勝利時の倍率の合計が最も高いプレイヤーです。{{pointsConversionFactor}}x = 1ポイント。"
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "最高倍率を獲得",
+          "description": "勝者は、トーナメントで単発の最高倍率を獲得したプレイヤーです。{{pointsConversionFactor}}x = 1ポイント。"
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "最高の純利益",
+          "description": "勝者は、純利益の合計（合計勝利額 − 合計ベット額）が最も高いプレイヤーです。{{pointsConversionFactor}} {{currency}} = 1ポイント。"
+        },
+        "Min. bet": "最小ベット - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "タスク完了：",
+        "Challenge completed. Take your prize!": "ミッション完了。賞品を受け取ってください！",
+        "Prize has been paid. Congratulations!": "賞品が支払われました。おめでとうございます！",
+        "Challenge ended: all prizes have been won": "ミッション終了: すべての賞品が獲得されました",
+        "Challenge has been paused": "ミッションは一時停止されました",
+        "Challenge has been resumed": "ミッションが再開されました",
+        "You have been removed from the Challenge by the Administrator": "管理者によりミッションから削除されました",
+        "Challenge was canceled": "ミッションはキャンセルされました",
+        "Challenge is over! See you at the next challenge!": "ミッション終了！次のチャレンジでお会いしましょう！",
+        "Challenge has started! Good luck!": "ミッションが開始されました！幸運を祈ります！"
+      },
+      "Tournament": {
+        "Task completed:": "タスク完了：",
+        "Challenge completed. Take your prize!": "トーナメント完了。賞品を受け取ってください！",
+        "Prize has been paid. Congratulations!": "賞品が支払われました。おめでとうございます！",
+        "Challenge ended: all prizes have been won": "トーナメント終了: すべての賞品が獲得されました",
+        "Challenge has been paused": "トーナメントは一時停止されました",
+        "Challenge has been resumed": "トーナメントが再開されました",
+        "You have been removed from the Challenge by the Administrator": "管理者によりトーナメントから削除されました",
+        "Challenge was canceled": "トーナメントはキャンセルされました",
+        "Challenge is over! See you at the next challenge!": "トーナメント終了！次のチャレンジでお会いしましょう！",
+        "Challenge has started! Good luck!": "トーナメントが開始されました！幸運を祈ります！"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "オンライン：",
+    "Pinned Messages": "固定メッセージ",
+    "New messages": "新しいメッセージ",
+    "Send Rain": "レインを送る",
+    "Your message...": "メッセージを入力…",
+    "Total amount": "合計金額",
+    "Total:": "合計：",
+    "Rain": "レイン",
+    "Quantity:": "数量：",
+    "Claim": "受け取る",
+    "Claimed": "受け取り済み",
+    "Distributed": "配布済み",
+    "Expired": "期限切れ",
+    "Tickets Giveaway": "チケット配布",
+    "Tickets": "チケット",
+    "Spam Filter...": "スパムフィルター…",
+    "Search emoji..": "絵文字を検索。。",
+    "Number of players": "プレイヤー数",
+    "Amount per player": "プレイヤーあたりの金額",
+    "This feature will give selected amount to random users in chat.": "この機能は、チャット内のランダムなユーザーに選択した金額を付与します。",
+    "chat-message": {
+      "Good job! 😮": "よくやった！ 😮",
+      "Wow! 😮": "ワオ！ 😮",
+      "Awesome! 🌟": "最高！ 🌟",
+      "Cool! 😎": "かっこいい！ 😎",
+      "That's huge! 🛩": "でかい！ 🛩",
+      "Congratulations 👏": "おめでとう 👏",
+      "Best in this round with HUGE WIN! 👏": "このラウンド最高の大勝利！ 👏",
+      "chat-message-ban": {
+        "you": " あなたは",
+        "have been": " が",
+        "has been": " が",
+        "banned-other": " チャットからBANされました",
+        "banned-me": " チャットからBANされました",
+        "from chat": " チャットから",
+        "from chat for": " チャットから",
+        "from chat until": " チャットから次の日時まで:",
+        "from chat permanently": " チャットから永久に",
+        "day": " 日",
+        "hour": " 時間",
+        "min": " 分",
+        "sec": " 秒",
+        "reason": "。理由: ",
+        "Reason:": "理由：",
+        "strong language": "不適切な言葉遣い",
+        "spam": "スパム",
+        "players": " プレイヤー"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "残高が {{amount}} {{currency}} 未満のプレイヤーのチャット利用は制限されています",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "過去 {{duration}} 日間の賭け金が {{amount}} {{currency}} 未満のプレイヤーのチャット利用は制限されています",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "アカウントのアクティブ期間が {{duration}} 日未満のプレイヤーのチャット利用は制限されています。",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "チャットルール違反のためメッセージがブロックされました。さらに違反した場合、banされる可能性があります。",
+        "You have been banned from chat. Reason: {reason}.": "チャットからBANされました。理由: {{reason}}。",
+        "You have been banned from chat until {date}. Reason: {reason}.": "{{date}} までチャットをBANされています。理由: {{reason}}。"
+      }
+    },
+    "chat-input": {
+      "please wait": "スパムフィルター…",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "お気に入り",
+          "people": "人",
+          "nature": "自然",
+          "objects": "オブジェクト",
+          "places": "場所",
+          "symbols": "シンボル"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "チャット接続を確立中",
+      "Chat has been disconnected.": "チャットが切断されました。",
+      "Under maintenance": "メンテナンス中"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "チャットルール",
+        "point1": "チャット中にスパムを送信したり、過度に大文字を使用しないでください。",
+        "point2": "敬意を払いましょう。他のプレイヤーに嫌がらせをしたり、攻撃的な言動をしないでください。",
+        "point3": "自分自身や他のプレイヤーの個人情報を共有しないでください。",
+        "point4": "物乞いをしたり、借金、レイン、チップを要求しないでください。",
+        "point5": "詐欺とみなされる恐れのある行為を行わないでください。",
+        "point6": "いかなる形式の広告、取引、販売、購入、サービスの提供にも関わらないでください。",
+        "point7": "残高が {{minBalanceInPlayerCurrency}} {{currency}} 未満のプレイヤーのチャット利用は制限されています",
+        "point8": "過去 {{minWagerPeriodInDays}} 日間の賭け金が {{minWagerInPlayerCurrency}} {{currency}} 未満のプレイヤーのチャット利用は制限されています",
+        "point9": "アカウントのアクティブ期間が {{minLifetimePeriodInDays}} 日未満のプレイヤーのチャット利用は制限されています。"
+      }
+    }
+  }
+}

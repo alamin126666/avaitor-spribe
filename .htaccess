@@ -1,0 +1,19 @@
+# AVAAITOR frontend + PHP API routing for Render/Apache
+Options -Indexes
+RewriteEngine On
+
+# Block direct browser access to backend source/config/storage.
+# Internal rewrites from /api are allowed because THE_REQUEST remains /api.
+RewriteCond %{THE_REQUEST} \s/+backend(?:/|\s) [NC]
+RewriteRule ^backend(?:/|$) - [F,L]
+
+# Send API calls to the PHP front controller.
+RewriteRule ^api(?:/.*)?$ backend/public/index.php [QSA,L]
+
+# Serve existing frontend files directly.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Angular client-side routes.
+RewriteRule ^ index.html [L]

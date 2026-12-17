@@ -1,0 +1,29 @@
+2026-12-17 20:46:00 0 [Warning] failed to retrieve the MAC address
+2026-12-17 20:46:00 0 [Note] Starting MariaDB 13.1.2-MariaDB source revision 8d58226507635114bf4547ce4e10a61f3e578c00 server_uid unknown as process 16668
+2026-12-17 20:46:00 0 [Note] InnoDB: Compressed tables use zlib 1.4
+2026-12-17 20:46:00 0 [Note] InnoDB: Number of transaction pools: 1
+2026-12-17 20:46:00 0 [Note] InnoDB: Using ARMv8 crc32 + pmull instructions
+2026-12-17 20:46:00 0 [Note] InnoDB: innodb_buffer_pool_size_max=131077m, innodb_buffer_pool_size=128m
+2026-12-17 20:46:00 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-17 20:46:00 0 [Note] InnoDB: Buffered log writes (block size=512 bytes)
+2026-12-17 20:46:00 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=45653
+2026-12-17 20:46:01 0 [Note] InnoDB: End of log at LSN=12540633
+2026-12-17 20:46:01 0 [Note] InnoDB: To recover: 257 pages
+2026-12-17 20:46:02 0 [Note] InnoDB: Opened 3 undo tablespaces
+2026-12-17 20:46:02 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2026-12-17 20:46:02 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2026-12-17 20:46:02 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2026-12-17 20:46:02 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2026-12-17 20:46:02 0 [Note] InnoDB: log sequence number 12540633; transaction id 57680
+2026-12-17 20:46:02 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-17 20:46:02 0 [Note] InnoDB: Loading buffer pool(s) from /data/data/com.termux/files/usr/var/lib/mysql/ib_buffer_pool
+2026-12-17 20:46:02 0 [Note] InnoDB: Buffer pool(s) load completed at 261217 20:46:02
+2026-12-17 20:46:02 0 [Note] Recovering after a crash using tc.log
+2026-12-17 20:46:02 0 [Note] Starting table crash recovery...
+2026-12-17 20:46:02 0 [Note] Crash table recovery finished.
+2026-12-17 20:46:09 0 [Note] Server socket created on IP: '127.0.0.1', port: '3306'.
+2026-12-17 20:46:09 0 [Note] mariadbd: Event Scheduler: Loaded 0 events
+2026-12-17 20:46:09 0 [Note] /data/data/com.termux/files/usr/bin/mariadbd: ready for connections.
+Version: '13.1.2-MariaDB'  socket: '/data/data/com.termux/files/usr/var/run/mysqld.sock'  port: 3306  MariaDB Server
+2026-12-17 20:46:09 3 [Warning] Aborted connection 3 to db: 'unconnected' user: 'unauthenticated' host: 'localhost' (This connection closed normally without authentication)
+2026-12-17 20:46:19 7 [Warning] Aborted connection 7 to db: 'unconnected' user: 'unauthenticated' host: 'localhost' (This connection closed normally without authentication)

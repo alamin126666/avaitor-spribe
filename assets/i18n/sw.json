@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "PEPERUKA!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Dau Otomatiki",
+        "auto cashout": "Pesa otomatiki",
+        "Auto Play": "Cheza Kiotomatiki"
+      },
+      "auto-play": {
+        "Auto play options": "Chaguo za kucheza kiotomatiki",
+        "Number of Rounds:": "Idadi ya Raundi:",
+        "Stop if cash decreases by": "Acha ikiwa pesa zinapungua kwa",
+        "Stop if cash increases by": "Wacha ikiwa pesa zinazidi kwa",
+        "Stop if single win exceeds": "Wacha ikiwa ushindi mmoja unapita",
+        "Reset": "Anza tena",
+        "Start": "Anza",
+        "Bet amount": "Kiasi cha dau",
+        "Autoplay total amount:": "Jumla ya kiasi cha Kucheza Kiotomatiki:",
+        "Start Auto": "Anza Kiotomatiki"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Dau Zote",
+      "Previous": "Iliyotangulia",
+      "Round Result": "Matokeo ya Raundi",
+      "Bet": "Dau",
+      "Bets": "Dau",
+      "Top": "Juu",
+      "Total win": "Jumla ya ushindi",
+      "date": "Tarehe",
+      "Player": "Mchezaji",
+      "fairness": "Usawa",
+      "Win": "Ushindi",
+      "Result": "Matokeo",
+      "Round max.": "Raundi ya kiwango cha juu kabisa.",
+      "top": {
+        "Date & Time": "Tarehe na Saa",
+        "X": "X",
+        "Win": "Ushindi",
+        "Rounds": "Raundi",
+        "Day": "Siku",
+        "Month": "Mwezi",
+        "Year": "Mwaka"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Kanuni",
+      "New messages": "Ujumbe mpya",
+      "Total:": "Jumla:",
+      "Rain": "Mvua",
+      "Claim": "Dai",
+      "Claimed": "Imedaiwa",
+      "Expired": "Isha muda wake",
+      "Number of players": "Idadi ya wachezaji",
+      "Amount per player": "Kiasi kwa kila mchezaji",
+      "chat-message": {
+        "Good job! 😮": "Kazi nzuri! 😮",
+        "Wow! 😮": "Safi! 😮",
+        "Awesome! 🌟": "Kushangaza! 🌟",
+        "Cool! 😎": "Sawasawa! 😎",
+        "That's huge! 🛩": "Hilo ni kubwa! 🛩",
+        "Congratulations 👏": "Hongera 👏",
+        "Best in this round with HUGE WIN! 👏": "Bora katika raundi hii kwa USHINDI MKUBWA! 👏",
+        " made a rain! 🌧😊": " imenyesha mvua 🌧😊",
+        "Free bets for everyone! 😊": "Dau za bure kwa kila mtu! 😊",
+        "chat-message-ban": {
+          "you": " Wewe",
+          "have been": " umepigwa",
+          "has been": " amepigwa",
+          "banned-other": " marufuku kutoka kwa",
+          "banned-me": " marufuku kutoka kwa",
+          "from chat for": " gumzo kwa",
+          "day": " siku",
+          "hour": " saa",
+          "min": " dakika",
+          "sec": " sekunde",
+          "reason": "Kwa sababu: ",
+          "strong language": "Lugha kali",
+          "spam": "Barua taka"
+        }
+      },
+      "chat-input": {
+        "please wait": "Kichujio cha barua taka...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Tafuta emoji...",
+            "favorites": "Mapendeleo",
+            "people": "Watu",
+            "nature": "Asili",
+            "objects": "Vitu",
+            "places": "Mahali",
+            "symbols": "Vielekezo"
+          },
+          "chat-input-tool-rain": {
+            "description": "Kipengee hiki kitatoa viwango vilivyochaguliwa kwa watumiaji kwa nasibu katika gumzo.",
+            "amount per player": "Kiasi kwa kila mchezaji,",
+            "number of players": "Idadi ya wachezaji"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Kubali",
+    "animation": "Katuni za video",
+    "archive": "Hifadhi",
+    "auto": "Otomatiki",
+    "avatar": "Avatar",
+    "back": "Nyuma",
+    "bet": "Weka dau",
+    "cancel": "Ghairi",
+    "cash_out": "Kutoa pesa",
+    "cashed_out": "Zimetolewa",
+    "Challenge Tickets": "Tiketi za Changamoto",
+    "change": "Badili",
+    "CHANGE": "BADILISHA",
+    "claim": "Dai",
+    "CLAIM": "DAI",
+    "close": "Funga",
+    "Game Room: Room #": "Chumba cha Mchezo: Chumba #{{value}}",
+    "Room #": "Chumba #{{value}}",
+    "multiplier": "Kizidishi",
+    "continue": "Endelea",
+    "emoji": "Emoji",
+    "End balance": "Salio la mwisho",
+    "free_bets": "Dau za bure",
+    "game_limits": "Mipaka ya mchezo",
+    "game_rules": "Masharti ya mchezo",
+    "home": "Nyumbani",
+    "how_to_play": "Namna ya kucheza",
+    "load_more": "Pakia zaidi",
+    "music": "Muziki",
+    "my_bet_history": "Historia yangu ya dau",
+    "notification": "Arifa",
+    "Other_Settings": "Mipangilio mingine",
+    "provably_fair_settings": "Mipangilio ya Provably Fair",
+    "rain": "Mvua",
+    "random": "Nasibu",
+    "reply": "Jibu",
+    "round": "Raundi",
+    "round_history": "Historia ya raundi",
+    "save": "Hifadhi",
+    "Settings": "Mipangilio",
+    "sound": "Mlio",
+    "Start_balance": "Salio la kuanza",
+    "stop": "Acha",
+    "thank_you_for_playing": "Asante kwa kucheza",
+    "This_functionality_is_disabled": "Utendakazi huu umezimwa",
+    "total": "Jumla",
+    "WAITING_FOR_NEXT_ROUND": "KUSUBIRI RAUNDI INAYOFUATA",
+    "waiting_for_next_round": "Kusubiri raundi inayofuata",
+    "watch": "Tazama",
+    "what_is_provably_fair": "Je, Provably Fair ni nini",
+    "win": "Shinda",
+    "Connection...": "Muunganisho...",
+    "modals": {
+      "free-bets-management": {
+        "title": "UDHIBITI WA DAU ZA BURE",
+        "play with cash": "Cheza kwa pesa taslimu",
+        "active free bets": "DAU ZA BURE ZINAZOENDELEA",
+        "quantity": "Idadi",
+        "granted": "Imepewa:",
+        "min cashout coefficient": "Kizidishi cha chini cha pesa kutolewa:",
+        "expires": "Isha muda wake:",
+        "no active free bets": "Hakuna Dau za Bure Zilizopo. Bado!",
+        "nothing yet": "Hakuna kitu bado"
+      },
+      "fairness": {
+        "server seed": "Kipakuo cha Seva:",
+        "server tip": "Kimetengenezwa kutoka upande wetu",
+        "client seed": "Kipakuo cha Mteja:",
+        "client tip": "Kimetengenezwa kutoka upande wa mchezaji",
+        "player": "Mchezaji N{{value}}:",
+        "seed": "Kipakuo:",
+        "not enough": "Hakuna wachezaji wa kutosha",
+        "hash": "Muunganisho wa Heshi SHA512:",
+        "hash tip": "Vipakuo hivi vimeunganishwa na vikageuzwa kua Heshi ya SHA512. Haya ndio matokeo ya mchezo wako",
+        "hex": "Hexi:",
+        "decimal": "Nukta:",
+        "result": "Matokeo:",
+        "help": "Kwa maelekezo angalia"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Huu mchezo unatumia teknologia ya Provably Fair kufanya matokeo ya mchezo. Hiki chombo kinakusaidia kubadili kipakuo chako na kuangalia usawa wa mchezo."
+        },
+        "seed-change": {
+          "change seed": "BADILI PAKUO",
+          "enter new seed": "Weka pakuo mpya:"
+        },
+        "alert": "Huwezi badili pakuo wakati dau linaendelea",
+        "client-part": {
+          "title": "Mteja (chako) kipakuo:",
+          "text": "Matokeo ya raundi yataamuliwa na muungano wa vipakuo vya seva na vile vya dau za kwanza 3.",
+          "random": "Nasibu kwa kila mchezo",
+          "current": "Sasa hivi:",
+          "manual": "Jaza kwa mikono"
+        },
+        "server seed": "Kipakuo cha Seva SHA256:",
+        "bottom": "Unaweza kuangalia usawa wa kila dau kutoka kwa historia ya dau"
+      },
+      "game-avatar": {
+        "title": "BADILISHA PICHA"
+      },
+      "Change Room": {
+        "title": "BADILISHA CHUMBA",
+        "text": "Kubadilisha nyumba kutaanzisha tena mchezo. Je, ungependa kuendelea?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Mchezo wa Aviator ni mpya katika kitengo hiki cha michezo ya mtandaoni ya burudani. Unaweza kupata ushindi, kwa sekunde! Mchezo wa Aviator unatumia mfumo wa Provably fair ambao ndio wa kuaminika pekee katika sekta ya bahati nasibu.",
+          "main-text-neutral": "Mchezo huu ni wa kizazi kipya cha burudani ya iGaming. Unaweza kushinda mara nyingi zaidi, kwa sekunde! Mchezo umejengwa juu ya mfumo wa Provably Fair, ambao kwa sasa ndio dhamana pekee halisi ya uaminifu katika sekta ya kamari.",
+          "link": "Soma zaidi kuhusu mfumo wa provably fair",
+          "steps": {
+            "title": "Aviator ni rahisi kucheza kama 1-2-3:",
+            "title-neutral": "Mchezo ni rahisi kucheza kama 1-2-3:",
+            "first-step": " kabla ya kuondoka",
+            "second-step": " Lucky Plane yako inapoondoka na ushindi wako kuongezeka.",
+            "third-step": "kabla ya ndege kupotea na kushinda mara X na zaidi!",
+            "text": "Lakini kumbuka, ikiwa hukupata muda wa Kutoa Pesa kabla ya Lucky Plane kupaa, dau lako litapotea. Aviator ni msisimko mtupu! Hatarisha na ushinde. Yote yako mikononi mwako!",
+            "text-neutral": "Lakini, kumbuka ikiwa hukuwa na wakati wa Kutoa Pesa kabla ya kupaa kwa Lucky Plane, dau lako litapotea. Mchezo ni wa msisimuko sana! Jaribu na ushinde. Yote yako mikononi mwako!"
+          },
+          "details": {
+            "title": "Maelezo zaidi",
+            "point1": "Kizidishi cha ushindi kinaanza 1x na kuongezeka zaidi kwa umbali Ndege ya Lucky Plane itakapopaa.",
+            "point2": "Ushindi wako unahesabiwa kulingana na kizidishi cha wakati Uliotoa Pesa kwa kuzidisha kwa dau lako.",
+            "point3": "Kabla ya kuanza kwa kila raundi, jenereta yetu ya nambari nasibu ya provably fair hutengeneza kizidishi ambacho Ndege ya Bahati itaruka na kuondoka. Unaweza kukagua uaminifu wa utengenezaji huu kwa kubofya ikoni ya {{icon}} kwenye kichupo cha Top.",
+            "multiplierFormula": "Kasi ya kuongeza kizidishi hutofautiana na inaweza kubainishwa kwa kutumia fomula: kizidishi = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "VIPENGELE VYA MCHEZO",
+            "bet-cashout": {
+              "title": "Weka Dau na Utoe Pesa",
+              "point1": "Chagua kiwango na ubonyeze kitufe cha \"Dau\" ili kuweka dau.",
+              "point2": "Kuna uwezekano wa kuweka dau mbili kwa wakati mmoja, kwa kufungua paneli nyingine ya dau. Kuongeza paneli ya dau la pili, bonyeza ikoni ya (+), iliyo upande wa kulia wa juu wa paneli ya dau la kwanza.",
+              "point3": "Bonyeza kitufe cha \"Toa Pesa\" ili kutoa pesa ulizoshinda. Ushindi wako ni dau lako linalozidishwa na kizidishi cha Kutoa Pesa.",
+              "point4": "Dau lako limepotea, ikiwa hukutoa pesa kabla ya ndege kupaa na kwenda.",
+              "point4-example-1": "Kwa mfano:",
+              "point4-example-2": "Ikiwa ndege inaanguka kwa kizidishi cha 1.25x, inamaanisha kuwa kizidishi hicho kimefikia 1.24x na kisha kuanguka.",
+              "point4-example-3": "1.25x inachukuliwa kama kizidishi cha kuanguka. Ikiwa utaweka malipo ya kiotomatiki kwa 1.25x, dau lako litapotea kwa sababu ndege ilianguka kabla ya kufikia hatua ya malipo ya kiotomatiki.",
+              "point4-example-4": "Daima hakikisha kuwa umetoa pesa kabla ya kizidishi cha kuanguka ili kupata ushindi wako!",
+              "point5": "Unaweza kughairi beti kwa kubofya kitufe cha \"Ghairi\" ikiwa raundi bado haijaanza.",
+              "point6": "Rekebisha saizi ya beti ukitumia vitufe vya \"+\" na \"-\" ili kubadilisha kiasi cha beti. Njia badala, unaweza kuchagua ukubwa wa beti ukitumia thamani zilizowekwa awali au uweke thamani wewe mwenyewe."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Cheza Kiotomatiki na Toa Pesa Otomatiki",
+              "point1": "Kucheza Kiotomatiki kumewashwa kutoka kwa kichupo cha \"Otomatiki\" kwenye Paneli ya Dau, kwa kubonyeza kitufe cha \"Cheza Kiotomatiki\".",
+              "point2": "Katika Paneli ya Kucheza Kiotomatiki, chaguo la \"Acha ikiwa pesa hupungua\" huacha Uchezaji wa Kiotomatiki, ikiwa salio limepungua kwa kiasi kilichochaguliwa.",
+              "point3": "Katika Paneli ya Kucheza Kiotomatiki, chaguo la \"Simamisha ikiwa pesa huongezeka\" husimamisha Uchezaji Kiotomatiki, ikiwa salio linaongezwa kwa kiasi kilichochaguliwa.",
+              "point4": "Katika Paneli ya Kucheza Kiotomatiki, chaguo la \"Simamisha ikiwa ushindi mmoja unazidi\" husimamisha Uchezaji Kiotomatiki, ikiwa ushindi mmoja utazidi kiwango kilichochaguliwa.",
+              "point5": "Kutoa Pesa Kiotomatiki inapatikana kutoka kwa kichupo cha \"Otomatiki\" kwenye paneli ya Dau. Baada ya kuwezesha, dau lako litatolewa kiotomatiki likifikia kizidishi kilichowekwa.",
+              "point6": "Kucheza Kiotomatiki kumewashwa kutoka kwa kichupo cha \"Otomatiki\" katika Paneli ya Dau, kwa kuteua kisanduku cha alama cha \"Kuweka Dau Kiotomatiki\". Baada ya kuwezesha, dau zitawekwa kiotomatiki, lakini kwa Kutoa Pesa, unapaswa kubonyeza kitufe cha \"Kutoa Pesa\" katika kila raundi. Ikiwa ungependa dau litokee pesa kiotomatiki, basi tumia chaguo la \"Kutoa Pesa Kiotomatiki\".",
+              "point5-detailed": "Kutoa Pesa Kiotomatiki kunapatikana kutoka kwa kichupo cha 'Otomatiki' kwenye paneli ya Beti. Baada ya kuwezesha, beti lako litatolewa kiotomatiki likifikia kizidishi kilichowekwa. Ikiwa ndege itapaa haswa wakati kizidishi kinalingana na kile ulichochagua kwa kutoa malipo ya kiotomatiki, raundi hiyo inahesabiwa kama hasara. Kwa mfano, ikiwa kizidishi cha kutoa pesa kiotomatiki kimewekwa kwa 1.5x na ndege kupaa kwa kizidishi hicho cha 1.5x, raundi hiyo imepotezwa.",
+              "point7": "Kabla ya kuanza Cheza Kiotomatiki, chagua saizi ya beti unayotaka kucheza nayo. Jinsi ya kufanya hivi imefafanuliwa katika sehemu ya Beti na kutoa pesa.",
+              "point8": "Wakati wa kusanidi Uchezaji Kiotomatiki, chagua idadi ya raundi kutoka kwa chaguo zilizotolewa, na hali moja au zaidi ya kuacha kama vile \"Simamisha ikiwa salio litapungua kwa\", \"Simamisha ikiwa salio litaongezeka kwa\", \"Simamisha ikiwa ushindi mmoja unazidi\".",
+              "point9": "Unaweza kusimamisha Kucheza Kiotomatiki kwa kubonyeza kitufe cha Acha.",
+              "point10": "Unaposanidi Kucheza Kiotomatiki, chagua idadi ya raundi kutoka kwenye chaguo zilizotolewa ambazo baada yake Kucheza Kiotomatiki kitasimama kiotomatiki.",
+              "point11": "Unaweza pia kubadilisha kiasi cha dau, ambacho kitawekwa kiotomatiki kwa idadi ya raundi iliyochaguliwa."
+            },
+            "live-bets-statistics": {
+              "title": "Dau za Moja kwa Moja na Takwimu",
+              "point1": "Upande wa kushoto wa kiolesura cha mchezo (au chini ya Paneli ya Dau kwenye simu ya mkononi), kuna paneli ya Madau ya Moja kwa Moja. Hapa unaweza kuona dau zote zinazofanywa katika raundi ya sasa.",
+              "point2": "Shiriki matokeo ya raundi kwa kubofya {{icon}} na kupaste kwenye gumzo.",
+              "point3": "Katika paneli ya \"Juu\", takwimu za mchezo ziko. Unaweza kuvinjari ushindi kwa kiasi, au kizidishi cha Kutoa Pesa, na uone vizidishi vikubwa zaidi vya duru."
+            },
+            "in-game-chat": {
+              "title": "Gumzo Ndani ya Mchezo",
+              "point1": "Kwenye upande wa kulia wa kiolesura cha mchezo (au baada ya kubofya ikoni ya Gumzo, kwenye kona ya juu ya kulia ya kiolesura cha rununu), Paneli ya Gumzo inapatikana. Katika Gumzo, unaweza kuwasiliana na wachezaji wengine. Pia, habari kuhusu ushindi mkubwa hutumwa kwenye Gumzo kiotomatiki."
+            },
+            "free-bets": {
+              "point1": "Unaweza kuangalia hali ya Dau Bila Malipo, kutoka Menyu ya Mchezo > Madau Bila Malipo. Madau Bila Malipo hutolewa na opereta, au na Kipengele cha Mvua."
+            },
+            "rain-feature": {
+              "title": "Kipengele cha Mvua",
+              "point1": "Opareta anaweza kudodosha Beti Bila Malipo kwenye gumzo kupitia kipengele cha Rain. Ili kudai Beti hizi Bila Malipo, bonyeza tu kitufe cha \"Dai\" zinapotokea kwenye gumzo.",
+              "point2": "Wachezaji wanaweza kudodosha Beti Bila Malipo kwa wengine kwa kutumia paneli ya \"Rain\". Ili kusambaza Beti Bila Malipo, bonyeza kitufe cha \"Rain\" kilichoko chini ya gumzo. Wachezaji wengine wanaweza kuzinyakua kwa kubonyeza kitufe cha \"Dai\"."
+            },
+            "randomization": {
+              "title": "Kubahatisha / Mfumo wa nasibu",
+              "point1": "Kizidishi kwa kila duru kinatolewa na algorithm ya \"Provably Fair\" na ni wazi kabisa, na 100% ya haki. ",
+              "point2": "Unaweza kuangalia na kurekebisha mipangilio ya Provably Fair kutoka kwa menyu ya Mchezo > Mipangilio ya Provably Fair.",
+              "point3": "Unaweza kuangalia uaminifu wa kila raundi kwa kubofya {{icon}} icon, kinyume na matokeo katika \"Bet zangu\" au ndani ya \"Juu\" tabs."
+            },
+            "minimum_bet_value": {
+              "title": "Thamani ya chini ya dau",
+              "point1": "Thamani ya chini ya dau kwa mchezo huu ni {{minBankValue}} {{currency}} (dau la chini kabisa likizidishwa na 1.01)."
+            },
+            "return-to-player": {
+              "title": "Rudi kwa Mchezaji",
+              "point1": "Kiwango cha jumla cha kurejesha kwa mchezaji kinachokadiriwa kinadharia ni {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Menyu ya mchezo",
+              "point1": "Fikia menyu ya mchezo kwa kubofya kitufe cha menyu kwenye kona ya juu kulia ya skrini.",
+              "point2": "Geuza swichi ya \"Sauti\" ili kuwasha au kuzima sauti za mchezo.",
+              "point3": "Geuza swichi ya \"Muziki\" ili kuwasha au kuzima muziki wa kichinichini.",
+              "point4": "Geuza swichi ya \"Uhuishaji\" ili kuwasha au kuzima uhuishaji wa ndege.",
+              "point5": "Bonyeza kitufe cha \"Mipaka\" ili kutazama mipaka ya beti za chini kabisa na za juu zaidi, pamoja na kikomo cha juu zaidi cha kushinda.",
+              "point6": "Bonyeza kitufe cha \"Historia Yangu ya Beti\" ili kutazama historia ya beti zako",
+              "point7": "Fungua \"Kanuni za Mchezo\" ili kusoma sheria za kina za mchezo"
+            },
+            "multi-rooms": {
+              "title": "Vyumba Vingi",
+              "point1": "Mwanzoni mwa kila kipindi cha mchezo, wachezaji huwekwa bila mpangilio kwenye mojawapo ya vyumba vinavyopatikana na kubaki katika chumba hicho hadi kipindi kitakapomalizika. Mchezaji anaweza kubadilisha chumba cha mchezo kwa kuchagua kimoja kutoka kwa chaguo zinazopatikana katika sehemu ya \"Chumba cha Mchezo\" ya menyu ya mchezo.",
+              "point2": "Kila chumba hutengeneza matokeo ya raundi kwa kujitegemea, kwa kutumia mipangilio ya kipekee ya Server na Players Seed ili kuhakikisha matokeo ya Provably Fair."
+            },
+            "other": {
+              "title": "Nyingine",
+              "point1": "Ikiwa muunganisho wa mtandao unapotea wakati dau linaendelea, mchezo utatoa pesa kiotomatiki kwa kizidishi cha sasa, na kiasi cha kushinda kitaongezwa kwenye salio lako.",
+              "point1Version2": "Ikiwa muunganisho wa mtandao utakatika wakati dau linaendelea, dau litapotea, isipokuwa pesa zimetolewa au kiasi cha ushindi wa juu zaidi kimefikiwa.",
+              "point2": "Katika tukio la hitilafu ya maunzi/programu ya michezo ya kubahatisha, dau na malipo yote ya mchezo yaliyoathiriwa yatabatilika na dau zote zilizoathiriwa zinarejeshwa.",
+              "unfinished game": "Mchezo ambao haujakamilika utamalizwa kwa kutoa pesa kiotomatiki.",
+              "max_win": "Mchezo utatoa pesa kiotomatiki ikiwa ushindi wako utafikia {{maxWin}} {{currency}}.",
+              "inactivityTime": "Ikiwa wachezaji wataendelea kutocheza kwa zaidi ya dakika {{min}}, mfumo utasitisha kiotomatiki kipindi cha mchezaji asiyecheza."
+            },
+            "version": "Toleo"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "MCHEZO WA HAKI 100%",
+        "top text": "\"Aviator\" yatumia teknologia ya \"Provably Fair\". Hii teknologia inahakikisha umepata haki kwa asilimia 100%. Kwa teknolojia hii, haiwezekani kwa wahusika wengine kuingilia mchakato wa mchezo.",
+        "top text-neutral": "Mchezo huu yatumia teknologia ya \"Provably Fair\". Hii teknologia inahakikisha umepata haki kwa asilimia 100%. Kwa teknolojia hii, haiwezekani kwa wahusika wengine kuingilia mchakato wa mchezo.",
+        "How does it work": "Vile inafanya kazi",
+        "Simple": "Maelezo ya haraka:",
+        "text1": "Matokeo ya kila raundi (kizidishi cha mchazo kupeperuka) hayafanyiki kwa tarakilishi zetu. Matokeo yanatoka kwa wachezaji wa raundi na ni yakuaminika kabisa. Kupitia mipango hii, ni ngumu sana kwa mtu yeyote kufanya maneno ya kuhatharisha mchezo wako. Zaidi ya haya, mtu yeyote anaweza kuangalia na kuthibitisha usawa wa mchezo huu",
+        "more": "Maelezo zaidi:",
+        "text2-1": "Matokeo ya raundi yanatolewa kutoka kwa washiriki wanne huru wa raundi: mwendeshaji na wachezaji 3 wa kwanza bora wa raundi. Opereta anazalisha mbegu za seva (alama 16 za nasibu). Toleo la Hashi la mbegu hii ya seva linapatikana kwa umma kabla ya raundi kuanza",
+        "text2-2": "(Katika menyu ya mtumiaji, angalia \"Mipangilio ya Provably Fair\" kisha \"Kipakuo cha seva kinachofuata SHA256\")",
+        "text2-3": "Ujumbe wa upakuzi unatengenezwa kutoka upande wa kila mchezaji na raundi inapoanza, raundi za kwanza 3 zinatumika kukupa matokeo. ",
+        "text2-4": "Wakati raundi inapoanza, mchezo huunganisha pakuo za seva na mbegu tatu za mteja. Kutoka kwa alama zilizounganishwa hutolewa heshi ya SHA512, na kutoka kwa matokeo ya hashi hii - ya mchezo.",
+        "video title": "Jinsi ya kuangalia",
+        "stats-1": "Waweza angalia uhalali wa kila raundi kutoka kwa historia ya mchezo, kwa kubonyeza kidude cha kijani kibichi.",
+        "stats-2": "Katika dirisha llilofuguliwa, utaona vipakuo vya seva, jozi 3 za mchezaji, muunganisho wa heshi na matokeo ya raundi zako.",
+        "settings-1": "Toleo la heshi la kipakuo cha seva cha raundi zinazofuata linapatikana kwa umma kwenye dirisha la mipangilio (katika menyu ya mtumiaji, angalia \"Mipangilio ya Provably Fair\" kisha \"Kipakuo cha seva kinachofuata SHA256\").",
+        "settings-2": "Pia unaweza kubadilisha Kipakuo cha mteja.",
+        "settings-3": "Kama unataka kushiriki katika matokeo ya raundi ya kuleta matokeo, fanya hima uwe mmoja wa wachezaji 3 kufanya dau katika raundi."
+      },
+      "quick-help": {
+        "step1": "Fanya dau moja au mbili kwa pamoja na usubiri raundi ianze.",
+        "step2": "Tafuta ndege ya bahati. Ushindi wako ni dau lililozidishiwa kwa mgawo wa ndege ya bahati.",
+        "step3": "Toa pesa kabla ya ndege kupaa na upate pesa zako!",
+        "details": "masharti kwa kina"
+      },
+      "game-limits": {
+        "min-bet": "Dau la chini zaidi",
+        "max-bet": "Dau za Juu zaidi",
+        "max-win-one-bet": "Ushindi wa juu zaidi kwa dau moja",
+        "Maximum Multiplier, X:": "Kizidishi cha juu zaidi, X:"
+      },
+      "other_settings": {
+        "title": "MIPANGILIO MINGINE",
+        "Hide_My_Activity": "Ficha shughuli yangu",
+        "Hide_Live_Bets_and_Statistics": "Ficha dau za moja kwa moja na takwimu"
+      },
+      "notification": {
+        "account_history": "Historia ya akaunti",
+        "alderney_message": "Huu mchezo unakaguliwa na maabara iliyoidhinishwa na kupewa leseni na UKGC, MGA na mashirika mengine.\nMchezo huu hauko katika usimaizi wa Alderney Gambling Control Commission, na haina idhini ya kutatua malalamiko yoyote."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Inajaribu kukuunganisha...",
+        "slow connection": "Mtandao uko polepole"
+      },
+      "disconnect-message": {
+        "text": "Umekatishwa kwenye mtandao. Angalia mtandao na ufanye upya kivinjari chako au rudi kwenye ukurasa wa kutua",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Kwa eneo lako, mchezo unaweza kuchezwa kwa sarafu za {{allowedCurrencies}} pekee",
+        "Sorry, the game is not available in your region": "Samahani, mchezo haupatikani katika eneo lako",
+        "Session ended. The game was opened in another browser window.": "Kipindi kimeisha. Mchezo umefunguliwa kwenye dirisha jingine la kivinjari."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Kitendo kilikataliwa kupitia shughuli za kutiliwa shaka",
+          "New seed not saved!": "Ingizo jipya halijahifadhiwa!",
+          "New seed saved!": "Ingizo jipya limehifadhiwa!",
+          "This bet has already been added": "Dau hili lishawekwa",
+          "Not enough balance": "Hauna baki la kutosha",
+          "Bad request": "Ombi mbaya",
+          "Bet exists": "Dau lililopo",
+          "Free bet is not ready to cash out": "Dau bila malipo halipo tayari kutoa pesa",
+          "Bet is already cashed out": "Dau tayari imetolewa",
+          "Free bet is not found": "Dau la bure halipo",
+          "No free bets left": "Hakuna dau zisizolipishwa zilizosalia",
+          "Stage time out": "Mda umeisha",
+          "Something went wrong": "Kuna hitilafu",
+          "You have cashed out!": "Umetoa pesa!",
+          "Bet {{betId}} has been cashed out!": "Dau {{betId}} imetolewa!",
+          "Low balance": "Baki la Chini",
+          "chat-low-balance": "Ili kutumia gumzo, baki lako halifai kuwa 0",
+          "Free bet has expired": "Muda wa beti za bure umekwisha",
+          "No free bets remaining": "Hakuna beti za bure zilizobaki",
+          "Rain can't be claimed": "Mvua haiwezi kudaiwa",
+          "Rain place not found": "Mahali pa mvua hapapatikani",
+          "Anti spam delay time has not expired": "Mfumo wa kupambana na barua taka muda wake haujaisha",
+          "copied": "Imenakiliwa!",
+          "copied-for-chat": "Imenakiliwa kwa ajili ya gumzo!",
+          "rain-has-been-dropped": "🌧Mvua imeachishwa. Pata sehemu yako haraka! →",
+          "Please, set number of rounds": "Tafathali weka idadi ya raundi",
+          "Can't set 0.00 as stop point": "Huwezi weka 0.00 kama mahali pa kusimamia",
+          "Please, specify decrease or exceed stop point": "Tafathali, bainisha mahali pa kusimamia pa kupunguza ama kuongeza",
+          "Loss limit has been reached": "Kiwango cha mwisho cha hasara kimefikiwa",
+          "Daily loss limit has been reached": "Kiwango cha mwisho cha hasara ya kila siku kimefikiwa",
+          "Weekly loss limit has been reached": "Kiwango cha mwisho cha hasara kwa wiki kimefikiwa",
+          "Monthly loss limit has been reached": "Kiwango cha mwisho cha hasara cha mwezi kimefikiwa",
+          "Yearly loss limit has been reached": "Kiwango cha mwisho cha hasara cha mwaka kimefikiwa",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Wager ya kiwango kidogo kabisa katika {{duration}} wa mwisho inapaswa kuwa {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Hakuna salio la kutosha. Salio la kiwango kidogo {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Beti yako ya bure ilighairiwa na msimamizi.",
+          "Your freebet was claimed by the administrator": "Beti yako ya bure ilidaiwa na msimamizi.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Hujashiriki kwa muda. Weka beti ili kuepuka kukatwa kuunganishwa.",
+          "You can claim up to {amount} freebets within the promo": "Unaweza kudai hadi {{amount}} bets za bure ndani ya promosheni",
+          "You can claim up to {amount} freebets within {duration} days": "Unaweza kudai hadi {{amount}} bets za bure ndani ya {{duration}} siku",
+          "You can claim up to {amount} freebets within {duration} hours": "Unaweza kudai hadi {{amount}} bets za bure ndani ya {{duration}} saa",
+          "You can claim up to {amount} freebets within {duration} minutes": "Unaweza kudai hadi {{amount}} bets za bure ndani ya {{duration}} dakika",
+          "You already have a ticket for this challenge": "Tayari una tiketi kwa changamoto hii",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Nafasi ya mwisho ya kuweka beti. Kipindi chako kitakatizwa kwa sababu ya kutokuwa na shughuli.",
+          "You've got a Free Bet!": "Unayo Dau ya Bure!",
+          "You have reached the Maximum Win amount!": "Umefikia Kiwango cha Juu zaidi cha Ushindi!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Ili kudai dau la bure dau lako la chini kabisa kutoka dakika {{duration}} zilizopita lazima liwe angalau {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Ili kudai dau la bure salio lako la chini kabisa lazima liwe angalau {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Ujumbe umezuiliwa kwa sababu ya maudhui yaliyopigwa marufuku au utambuzi wa taka.",
+          "The selected room is unavailable. You have been connected to another room.": "Chumba kilichochaguliwa hakipatikani. Umeunganishwa kwa chumba kingine.",
+          "Too many requests": "Maombi mengi sana",
+          "Round details are not available for this round": "Maelezo ya raundi hayapatikani kwa raundi hii"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Dau za bure zinapatikana:",
+        "All free bets spent!": "Dau zote za bure zimetumika!",
+        "Minimum cashout multiplier:": "Pesa kidogo kutolewa:",
+        "Manage": "Dhibiti"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Januari",
+        "Feb": "Februari",
+        "Mar": "Machi",
+        "Apr": "Aprili",
+        "May": "Mei",
+        "Jun": "Juni",
+        "Jul": "Julai",
+        "Aug": "Agosti",
+        "Sep": "Septemba",
+        "Oct": "Oktoba",
+        "Nov": "Novemba",
+        "Dec": "Disemba"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Dau {{betId}}",
+    "Cash Out": "Toa Pesa"
+  },
+  "challenges": {
+    "Active": "Inatumika",
+    "Archive": "Hifadhi",
+    "Guaranteed": "Iliyohakikishwa",
+    "How to play": "Jinsi ya kucheza?",
+    "Tasks": "Majukumu",
+    "Tickets": "Tiketi",
+    "Start:": "Anza:",
+    "End:": "Mwisho:",
+    "Players": "Wachezaji",
+    "Scored": "Alama",
+    "By joining the event, you are agreeing to the:": "Kwa kujiunga na tukio, unakubali:",
+    "Leaderboard": "Jedwali la Viongozi",
+    "No players yet :(": "Bado hakuna wachezaji :(",
+    "You can be one of the first!": "Unaweza kuwa miongoni mwa wa kwanza!",
+    "Total Players": "Jumla ya Wachezaji",
+    "Total Prizes": "Jumla ya Zawadi",
+    "Detailed rules": "Masharti kwa kina",
+    "Other Information": "Taarifa Nyingine",
+    "Min. Bet:": "Dau la chini kabisa:",
+    "Prizes": "Zawadi",
+    "Left": "Zimesalia",
+    "Points scored": "Alama Zilizopatikana",
+    "About Points": "Kuhusu Pointi",
+    "Points Mult.": "Kizidishi cha Pointi",
+    "Yes": "Ndiyo",
+    "Position": "Nafasi",
+    "Place": "Mahali",
+    "Prize pool": "Hazina ya zawadi",
+    "Show all": "Onyesha zote",
+    "No Active Tickets. Yet!": "Hakuna Tiketi Zinazotumika. Bado!",
+    "No Archive Tickets. Yet!": "Hakuna Tiketi za Kumbukumbu. Bado!",
+    "Joining the Challenge requires Ticket": "Kujiunga na Changamoto kunahitaji Tiketi",
+    "CASH PRIZE": "ZAWADI YA PESA TASLIMU",
+    "Cash Prize": "Zawadi ya Pesa Taslimu",
+    "Tournament": "Mashindano",
+    "Mission": "Lengo",
+    "action": {
+      "Back to top": "Rudi juu",
+      "Take my Prize": "Chukua Zawadi yangu",
+      "Join": "Jiunge"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Umefanikiwa kujiunga na Misheni. Subiri ianze.",
+        "You've already claimed your prize! See you at the next challenge": "Tayari umechukua zawadi yako! Tukutane kwenye mchuano unaofuata 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Lo! Misheni imesitishwa. Itaendelea hivi punde 😕",
+        "xMission is over! See you at the next challenge": "Misheni imekwisha! Tukutane kwenye changamoto inayofuata 😊",
+        "xMission is over! Try harder next time!": "Misheni imekwisha! 😕\nJaribu zaidi wakati ujao!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Dau lako liko chini ya kiwango cha chini cha {{amount}} {{currency}} kwa ajili ya Misheni! Maendeleo yamesitishwa."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Umefanikiwa kujiunga na Mashindano. Subiri yaanze.",
+        "You've already claimed your prize! See you at the next challenge": "Tayari umechukua zawadi yako! Tukutane kwenye mchuano unaofuata 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Lo! Mashindano yamesitishwa. Yataendelea hivi punde 😕",
+        "xTournament is over! See you at the next challenge": "Mashindano yamekwisha! Tukutane kwenye mchuano unaofuata 😊",
+        "xTournament is over! Try harder next time!": "Mashindano yamekwisha! 😕\nJaribu kwa bidii wakati ujao!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Dau lako liko chini ya kiwango cha chini cha {{amount}} {{currency}} kwa ajili ya Mashindano! Maendeleo yamesitishwa."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Jinsi ya kucheza?",
+        "Welcome": "Karibu kwenye Misheni! Jitayarishe kukabiliana na changamoto za kusisimua na kupata zawadi za ajabu.",
+        "Here’s how it works:": "Hivi ndivyo inavyofanya kazi:",
+        "joinTheChallenge": {
+          "title": "Jiunge na Misheni",
+          "text": "Misheni inapotangazwa, bofya tu kitufe cha “Jiunge” ili kuthibitisha ushiriki wako. Hakikisha hukosi!"
+        },
+        "taskProgress": {
+          "title": "Maendeleo ya Majukumu",
+          "text": "Mara tu Misheni inapoanza, utaona upau wa maendeleo unaofuatilia ukamilishaji wa majukumu yako. Cheza mchezo na tekeleza majukumu mahususi yaliyotolewa kwa Misheni."
+        },
+        "fightForYourPrize": {
+          "title": "Pambana kwa ajili ya Zawadi yako",
+          "text": "Harakisha! Muda una kikomo, hivyo unahitaji kukamilisha Misheni kwa wakati ili kupata zawadi.",
+          "textPrizeFundLimited": "Harakisha! Hazina ya zawadi ya Mission ni chache, kwa hivyo kadiri unavyokamilisha kazi zote kwa haraka, ndivyo unavyopata nafasi nzuri ya kuchukua zawadi zako."
+        },
+        "challengeCompletion": {
+          "title": "Ukamilishaji wa Misheni",
+          "text": "Ukimaliza kwa mafanikio majukumu yote ya Misheni, utastahiki kupokea zawadi zako. Inasisimua, sivyo?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Jiunge na Misheni, cheza kadri unavyoweza, na lengo liwe kuwa mmoja wa washindi. Bahati njema kwenye Misheni yako!",
+        "Detailed rules": "Masharti kwa kina"
+      },
+      "xTournament": {
+        "title": "Jinsi ya kucheza?",
+        "Welcome": "Karibu kwenye Mashindano! Jitayarishe kukabiliana na changamoto za kusisimua na kupata zawadi za ajabu.",
+        "Here’s how it works:": "Hivi ndivyo inavyofanya kazi:",
+        "joinTheChallenge": {
+          "title": "Jiunge na Mashindano",
+          "text": "Mashindano yanapotangazwa, bofya tu kitufe cha \"Jiunge\" ili kuthibitisha ushiriki wako. Hakikisha hukosi!"
+        },
+        "taskProgress": {
+          "title": "Maendeleo ya Majukumu",
+          "text": "Mara tu Mashindano yanapoanza, utaona upau wa alama unaofuatilia pointi zako. Cheza mchezo na tekeleza majukumu mahususi yaliyotolewa kwa Mashindano."
+        },
+        "fightForYourPrize": {
+          "title": "Pambana kwa ajili ya Zawadi yako",
+          "text": "Harakisha! Hazina ya zawadi ya Mashindano inagawanywa kwa nafasi za mwisho, hivyo kadri unavyopata pointi nyingi, ndivyo unavyoongeza nafasi ya kushinda zawadi."
+        },
+        "challengeCompletion": {
+          "title": "Ukamilishaji wa Mashindano",
+          "text": "Mashindano yakishaisha na nafasi za mwisho kuamuliwa, huenda ukastahiki kupokea zawadi zako. Inasisimua, sivyo?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Jiunge na Mashindano, cheza kadri unavyoweza, na lengo liwe kuwa mmoja wa washindi. Bahati njema kwenye Mashindano yako!",
+        "Detailed rules": "Masharti kwa kina"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Kanuni za Misheni",
+        "stepInto": "Ingia kwenye ulimwengu wa Misheni za Spribe, ambapo changamoto na majukumu ya kusisimua yanakungoja. Yakamilishe kwa wakati ili kupata zawadi zako. Ni mbio zako binafsi dhidi ya muda zikiwa na zawadi zinazovutia za kushinda. Jiunge sasa, timiza misheni yako, na dai zawadi yako!",
+        "rules": {
+          "title": "Kanuni",
+          "point1": "Ili kushiriki kwenye Misheni, bofya kitufe cha \"Jiunge\" na usubiri misheni ianze.",
+          "point2": "Ili kukamilisha misheni, timiza majukumu yote kwa wakati.",
+          "point3": "Shiriki kwenye majukumu ya Misheni, ukihakikisha vitendo vyote na dau vinazingatia kanuni za misheni na muda wa uendeshaji.",
+          "point4": "Ni dau zilizowekwa kwa sarafu uliyochagua pekee ndizo zitahesabiwa kwenye Misheni.",
+          "point5": "Ikiwa kitendo kinatimiza mahitaji ya majukumu mengi, kinachangia mafanikio ya majukumu hayo yote.",
+          "point6": "Unaweza kutumia Dau za Bure pamoja na dau za msingi unaposhiriki kwenye misheni.",
+          "point7": "Ikiwa mwendeshaji ataghairi misheni kabla haijakamilika, itachukuliwa kuwa imekamilika wakati wa kughairiwa, na zawadi zitatolewa kwa wachezaji wote waliotimiza masharti ya misheni.",
+          "point8": "Misheni inaweza kusitishwa kwa muda kutokana na matatizo ya kiufundi au hali nyingine zisizotarajiwa.",
+          "point9": "Ikiwa imesitishwa, maendeleo yatakuwa yameshikiliwa, na vitendo havitahesabiwa kuelekea ukamilishaji.",
+          "point10": "Mwendeshaji ana haki ya kughairi Misheni kutokana na matatizo ya kiufundi au hali nyingine zisizotarajiwa.",
+          "point11": "Mwendeshaji anaweza kuamua kugawa baadhi au zawadi zote kwa mkono, kwa uamuzi wa mwendeshaji na kulingana na masharti na vigezo vya jukwaa.",
+          "betTypes": {
+            "noneAllowed": "Huwezi kutumia Pesa ya Bonasi au Dau za Bure pamoja na dau za msingi unaposhiriki kwenye misheni.",
+            "bonusMoneyAllowed": "Unaweza kutumia Pesa ya Bonasi pamoja na dau za msingi unaposhiriki kwenye misheni.",
+            "bonusMoneyNotAllowed": "Pesa ya Bonasi haiwezi kutumiwa pamoja na dau za msingi unaposhiriki kwenye misheni.",
+            "freeBetsNotAllowed": "Dau za Bure haziwezi kutumiwa pamoja na dau za msingi unaposhiriki kwenye misheni.",
+            "allAllowed": "Unaweza kutumia Pesa ya Bonasi na Dau za Bure pamoja na dau za msingi unaposhiriki kwenye misheni."
+          }
+        },
+        "tasks": {
+          "title": "Majukumu",
+          "beforeYouBegin": "Kabla hujaanza, kagua mahitaji ya Misheni:",
+          "WIN_MONEY_IN_TOTAL": "Ili kukamilisha jukumu hili, mchezaji anapaswa kufikia jumla ya malipo ya ushindi ya {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Ili kukamilisha jukumu hili, lazima upate ushindi mmoja wenye kizidishi cha angalau {{targetMinMultiplier}}x katika raundi moja.",
+          "BET_IN_TOTAL": "Ili kukamilisha jukumu hili, mchezaji anapaswa kufikia jumla ya kiasi cha dau cha {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Ili kukamilisha jukumu hili, mchezaji anapaswa kufikia jumla iliyojumlishwa ya {{goal}}x kutoka kwa vizidishi vyote vya ushindi.",
+          "NET_PROFIT_IN_TOTAL": "Ili kukamilisha jukumu hili, mchezaji anapaswa kufikia jumla ya faida halisi ya {{goal}} {{currency}} (jumla ya ushindi ukiondoa jumla ya dau).",
+          "PLACE_BETS": "Ili kukamilisha jukumu hili, mchezaji anapaswa kuweka jumla ya dau binafsi {{goal}}.",
+          "The bet should be at least minBet currency.": "Dau linapaswa kuwa angalau {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Zawadi",
+          "point1": "Ili kudai zawadi, kamilisha Misheni kabla haijaisha.",
+          "point2": "Baada ya kukamilisha kwa mafanikio majukumu yote ya Misheni ndani ya muda uliotolewa, unaweza kudai zawadi yako kwa kubofya kitufe cha \"Chukua zawadi yangu\".",
+          "point2-1": "Maendeleo ya changamoto husasishwa tu changamoto inapokuwa inatumika. Mara tu hazina ya zawadi inapokwisha au muda unapoisha, maendeleo huacha kusasishwa.",
+          "point3": "Ukishinda zawadi lakini usiidae, itaongezwa kwenye akaunti yako kiotomatiki baada ya Misheni kuisha.",
+          "point3-1": "Muda wa kupokea Zawadi Maalum unaweza kutofautiana kulingana na mwendeshaji. Tafadhali wasiliana na mtoa huduma wa kasino yako kwa maelezo zaidi.",
+          "point4": "Ikiwa mwendeshaji ataghairi Misheni kabla haijakamilika, itachukuliwa kuwa imekamilika wakati wa kughairiwa, na zawadi zitatolewa kwa wachezaji wote waliotimiza masharti ya Misheni."
+        },
+        "pleaseNote": "Tafadhali zingatia ukubwa wa dau la chini kabisa unaohitajika kushiriki kwenye Misheni. Hakikisha dau lako linafikia au linazidi kiwango hiki kilichobainishwa ili kustahiki."
+      },
+      "xTournament": {
+        "title": "Kanuni za Mashindano",
+        "stepInto": "Ingia kwenye ulimwengu wa Mashindano ya Spribe, ambapo utakabiliana na changamoto na majukumu ya kusisimua. Pata pointi nyingi kadri uwezavyo na utawale jedwali la viongozi. Ni mbio dhidi ya muda na wachezaji wengine, zikiwa na zawadi za kusisimua zinazoweza kushindwa. Jiunge sasa na uonyeshe ujuzi wako!",
+        "rules": {
+          "title": "Kanuni",
+          "point1": "Ili kushiriki kwenye Mashindano, bofya kitufe cha \"Jiunge\" na usubiri changamoto ianze.",
+          "point2": "Ili kushinda Mashindano, kusanya pointi kwa kukamilisha majukumu na panda juu kwenye jedwali la viongozi ili kupata zawadi bora zaidi.",
+          "point3": "Ni dau zilizowekwa kwa sarafu uliyochagua pekee ndizo zitahesabiwa kwenye Mashindano.",
+          "point4": "Unaweza kutumia Dau za Bure pamoja na dau za msingi unaposhiriki kwenye Mashindano.",
+          "point5": "Mashindano yanaweza kusitishwa kwa muda kutokana na matatizo ya kiufundi au hali nyingine zisizotarajiwa.",
+          "point6": "Ikiwa yamesitishwa, maendeleo yatakuwa yameshikiliwa, na vitendo havitahesabiwa kuelekea ukamilishaji.",
+          "point7": "Mwendeshaji ana haki ya kughairi Mashindano kutokana na matatizo ya kiufundi au hali nyingine zisizotarajiwa.",
+          "point8": "Mwendeshaji anaweza kuamua kugawa baadhi au zawadi zote kwa mkono, kwa uamuzi wa mwendeshaji na kulingana na masharti na vigezo vya jukwaa.",
+          "betTypes": {
+            "noneAllowed": "Huwezi kutumia Pesa ya Bonasi au Dau za Bure pamoja na dau za msingi unaposhiriki kwenye Mashindano.",
+            "bonusMoneyAllowed": "Unaweza kutumia Pesa ya Bonasi pamoja na dau za msingi unaposhiriki kwenye Mashindano.",
+            "bonusMoneyNotAllowed": "Pesa ya Bonasi haiwezi kutumiwa pamoja na dau za msingi unaposhiriki kwenye Mashindano.",
+            "freeBetsNotAllowed": "Dau za Bure haziwezi kutumiwa pamoja na dau za msingi unaposhiriki kwenye Mashindano.",
+            "allAllowed": "Unaweza kutumia Pesa ya Bonasi na Dau za Bure pamoja na dau za msingi unaposhiriki kwenye Mashindano."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Kizidishi cha Pointi",
+          "description": "Kadri beti yako inavyokuwa kubwa, ndivyo boost yako inavyokuwa kubwa zaidi! Beti za juu hufungua vizidishi vya pointi vya juu zaidi. Angalia viwango vya beti hapa chini ili kuona kizidishi chako cha sasa.",
+          "From": "Kuanzia",
+          "To": "Hadi",
+          "Points Mult.": "Kizidishi cha Pointi",
+          "Max Bet": "Kiwango cha juu zaidi cha beti"
+        },
+        "tasks": {
+          "title": "Majukumu",
+          "beforeYouBegin": "Kabla hujaanza, kagua mahitaji ya Mashindano:",
+          "WIN_MONEY_IN_TOTAL": "Mshindi ni mchezaji aliye na jumla kubwa zaidi ya fedha alizoshinda. Cashout lazima iwe angalau {{pointsConversionFactor}} {{currency}} = Pointi 1.",
+          "BET_IN_TOTAL": "Mshindi ni mchezaji aliye na jumla kubwa zaidi ya dau zilizowekwa. {{pointsConversionFactor}} {{currency}} = Pointi 1.",
+          "PLACE_BETS": "Mshindi ni mchezaji anayejumlisha idadi kubwa zaidi ya dau binafsi. {{pointsConversionFactor}} = Pointi 1.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Mshindi ni mchezaji aliye na jumla kubwa zaidi iliyojumlishwa ya vizidishi vyote vya ushindi {{pointsConversionFactor}}x = Pointi 1.",
+          "CATCH_HIGHEST_MULTIPLIER": "Mshindi ni mchezaji anayepata kizidishi kimoja cha juu zaidi kwenye mashindano. {{pointsConversionFactor}}x = Pointi 1.",
+          "NET_PROFIT_IN_TOTAL": "Mshindi ni mchezaji aliye na jumla kubwa zaidi ya faida halisi (jumla ya ushindi ukiondoa jumla ya dau). {{pointsConversionFactor}} {{currency}} = Pointi 1."
+        },
+        "prizes": {
+          "title": "Zawadi",
+          "point1": "Ili kudai zawadi, shindana kwenye Mashindano hadi yaishe.",
+          "point2": "Kila mshindi atapokea zawadi kulingana na nafasi yake ya mwisho.",
+          "point2-1": "Maendeleo ya changamoto husasishwa tu changamoto inapokuwa inatumika. Mara tu hazina ya zawadi inapokwisha au muda unapoisha, maendeleo huacha kusasishwa.",
+          "point3": "Ikiwa kuna zawadi inayohusishwa na nafasi ya mwisho, itaongezwa kwenye akaunti yako kiotomatiki baada ya Mashindano kuisha.",
+          "point3-1": "Muda wa kupokea Zawadi Maalum unaweza kutofautiana kulingana na mwendeshaji. Tafadhali wasiliana na mtoa huduma wa kasino yako kwa maelezo zaidi.",
+          "point4": "Unaweza kuona orodha ya washiriki kwenye dirisha la modal la Jedwali la Viongozi."
+        },
+        "pleaseNote": "Tafadhali zingatia ukubwa wa dau la chini kabisa unaohitajika kushiriki kwenye Mashindano. Hakikisha dau lako linafikia au linazidi kiwango hiki kilichobainishwa ili kustahiki."
+      },
+      "shared": {
+        "point1": "Ni dau zilizowekwa kwa kutumia salio la pesa halisi pekee ndizo zinazohesabiwa kuelekea maendeleo ya changamoto. Dau zilizowekwa kwa kutumia fedha za bonasi hazichangii kwenye changamoto hii."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Pata kizidishi {{targetMinMultiplier}}x au zaidi",
+      "WIN_MONEY_IN_TOTAL": "Shinda jumla ya {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Weka dau jumla ya {{goal}} {{currency}}",
+      "PLACE_BETS": "Weka jumla ya dau binafsi {{goal}}",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Kusanya jumla ya {{goal}}x ya vizidishi",
+      "NET_PROFIT_IN_TOTAL": "Fikia {{goal}} {{currency}} ya faida halisi",
+      "Min. bet": "Dau la chini kabisa - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Kusanya Ushindi",
+          "description": "Mshindi ni mchezaji aliye na jumla kubwa zaidi ya fedha alizoshinda. {{pointsConversionFactor}} {{currency}} = Pointi 1."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Weka Dau",
+          "description": "Mshindi ni mchezaji aliye na jumla kubwa zaidi ya kiasi cha dau zilizowekwa. {{pointsConversionFactor}} {{currency}} = Pointi 1."
+        },
+        "PLACE_BETS": {
+          "name": "Weka dau binafsi",
+          "description": "Mshindi ni mchezaji anayejumlisha idadi kubwa zaidi ya dau binafsi. {{pointsConversionFactor}} = Pointi 1."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Kusanya vizidishi",
+          "description": "Mshindi ni mchezaji aliye na jumla kubwa zaidi iliyojumlishwa ya vizidishi vyote vya ushindi {{pointsConversionFactor}}x = Pointi 1."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Pata Kizidishi cha Juu Zaidi",
+          "description": "Mshindi ni mchezaji anayepata kizidishi kimoja cha juu zaidi kwenye mashindano. {{pointsConversionFactor}}x = Pointi 1."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Kwa faida halisi ya NET iliyo juu zaidi",
+          "description": "Mshindi ni mchezaji aliye na jumla kubwa zaidi ya faida halisi (jumla ya ushindi ukiondoa jumla ya dau). {{pointsConversionFactor}} {{currency}} = Pointi 1."
+        },
+        "Min. bet": "Dau la chini kabisa - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Jukumu limekamilika:",
+        "Challenge completed. Take your prize!": "Misheni imekamilika. Chukua zawadi yako!",
+        "Prize has been paid. Congratulations!": "Zawadi imelipwa. Hongera!",
+        "Challenge ended: all prizes have been won": "Misheni imeisha: zawadi zote zimeshinda",
+        "Challenge has been paused": "Misheni imesitishwa kwa muda",
+        "Challenge has been resumed": "Misheni imeendelea",
+        "You have been removed from the Challenge by the Administrator": "Umeondolewa kwenye Misheni na Msimamizi",
+        "Challenge was canceled": "Misheni ilighairiwa",
+        "Challenge is over! See you at the next challenge!": "Misheni imeisha! Tutaonana kwenye changamoto inayofuata!",
+        "Challenge has started! Good luck!": "Misheni imeanza! Bahati njema!"
+      },
+      "Tournament": {
+        "Task completed:": "Jukumu limekamilika:",
+        "Challenge completed. Take your prize!": "Mashindano yamekamilika. Chukua zawadi yako!",
+        "Prize has been paid. Congratulations!": "Zawadi imelipwa. Hongera!",
+        "Challenge ended: all prizes have been won": "Mashindano yameisha: zawadi zote zimeshinda",
+        "Challenge has been paused": "Mashindano yamesitishwa kwa muda",
+        "Challenge has been resumed": "Mashindano yameendelea",
+        "You have been removed from the Challenge by the Administrator": "Umeondolewa kwenye Mashindano na Msimamizi",
+        "Challenge was canceled": "Mashindano yalighairiwa",
+        "Challenge is over! See you at the next challenge!": "Mashindano yameisha! Tutaonana kwenye changamoto inayofuata!",
+        "Challenge has started! Good luck!": "Mashindano yameanza! Bahati njema!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Mtandaoni:",
+    "Pinned Messages": "Ujumbe Uliobandikwa",
+    "New messages": "Ujumbe mpya",
+    "Send Rain": "Tuma Rain",
+    "Your message...": "Ujumbe wako...",
+    "Total amount": "Jumla ya kiasi",
+    "Total:": "Jumla:",
+    "Rain": "Mvua",
+    "Quantity:": "Idadi:",
+    "Claim": "Dai",
+    "Claimed": "Imedaiwa",
+    "Distributed": "Imesambazwa",
+    "Expired": "Muda umeisha",
+    "Tickets Giveaway": "Ugawaji wa Tiketi",
+    "Tickets": "Tiketi",
+    "Spam Filter...": "Kichujio cha barua taka...",
+    "Search emoji..": "Tafuta emoji..",
+    "Number of players": "Idadi ya wachezaji",
+    "Amount per player": "Kiasi kwa kila mchezaji",
+    "This feature will give selected amount to random users in chat.": "Kipengele hiki kitatoa kiasi kilichochaguliwa kwa watumiaji wa nasibu kwenye gumzo.",
+    "chat-message": {
+      "Good job! 😮": "Kazi nzuri! 😮",
+      "Wow! 😮": "Safi! 😮",
+      "Awesome! 🌟": "Inashangaza! 🌟",
+      "Cool! 😎": "Sawasawa! 😎",
+      "That's huge! 🛩": "Hilo ni kubwa! 🛩",
+      "Congratulations 👏": "Hongera 👏",
+      "Best in this round with HUGE WIN! 👏": "Bora katika raundi hii kwa USHINDI MKUBWA! 👏",
+      "chat-message-ban": {
+        "you": " Wewe",
+        "have been": " umekuwa",
+        "has been": " amekuwa",
+        "banned-other": " amepigwa marufuku",
+        "banned-me": " umepigwa marufuku",
+        "from chat": " kutoka kwa gumzo",
+        "from chat for": " kutoka kwa gumzo kwa",
+        "from chat until": " kutoka kwa gumzo hadi",
+        "from chat permanently": " kutoka kwa gumzo daima",
+        "day": " siku",
+        "hour": " saa",
+        "min": " dakika",
+        "sec": " sekunde",
+        "reason": ". Sababu: ",
+        "Reason:": "Sababu:",
+        "strong language": "Lugha kali",
+        "spam": "Barua taka",
+        "players": " wachezaji"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Ufikiaji wa gumzo umewekwa vikwazo kwa wachezaji walio na salio la chini ya {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Ufikiaji wa gumzo umewekewa vikwazo kwa wachezaji ambao kiasi chao cha dau katika siku {{duration}} zilizopita kiko chini ya {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Ufikiaji wa gumzo umewekewa vikwazo kwa wachezaji ambao akaunti yao imekuwa hai kwa chini ya siku {{duration}}.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Ujumbe umezuiwa kwa kuvunja sheria za gumzo. Ukiukaji zaidi unaweza kusababisha kupigwa marufuku.",
+        "You have been banned from chat. Reason: {reason}.": "Umepigwa marufuku kutoka kwa gumzo. Sababu: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Umepigwa marufuku kutoka kwa gumzo hadi {{date}}. Sababu: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Kichujio cha barua taka...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Vipendwa",
+          "people": "Watu",
+          "nature": "Asili",
+          "objects": "Vitu",
+          "places": "Mahali",
+          "symbols": "Alama"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Inaanzisha muunganisho wa gumzo",
+      "Chat has been disconnected.": "Gumzo limekatishwa.",
+      "Under maintenance": "Inafanyiwa matengenezo"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "KANUNI ZA GUMZO",
+        "point1": "Usitume barua taka au kutumia herufi kubwa kupita kiasi unapopiga gumzo.",
+        "point2": "Kuwa na heshima; usisumbue au kuwakera wachezaji wengine.",
+        "point3": "Usishiriki maelezo yako ya kibinafsi au ya wachezaji wengine.",
+        "point4": "Usiombe au kuomba mikopo, rain, au vidokezo.",
+        "point5": "Epuka tabia ambayo inaweza kuonekana kama ulaghai unaowezekana.",
+        "point6": "Usijihusishe na aina yoyote ya utangazaji, biashara, kuuza, kununua au kutoa huduma.",
+        "point7": "Ufikiaji wa gumzo umewekwa vikwazo kwa wachezaji walio na salio la chini ya {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Ufikiaji wa gumzo umewekwa vikwazo kwa wachezaji walio na kiasi cha dau katika siku {{minWagerPeriodInDays}} zilizopita chini ya {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Ufikiaji wa gumzo umewekewa vikwazo kwa wachezaji ambao akaunti yao imekuwa hai kwa chini ya siku {{minLifetimePeriodInDays}}."
+      }
+    }
+  }
+}

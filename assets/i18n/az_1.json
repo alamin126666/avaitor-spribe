@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "Uçub getdi!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Avtomatik mərc",
+        "auto cashout": "Avto məxaric",
+        "Auto Play": "Avtomatik oynama"
+      },
+      "auto-play": {
+        "Auto play options": "Avto oyun seçimləri",
+        "Number of Rounds:": "Turların sayı:",
+        "Stop if cash decreases by": "Nağd pul azaldıqda, dayan",
+        "Stop if cash increases by": "Nağd pul artdıqda, dayan",
+        "Stop if single win exceeds": "Tək bir uduşda dayan",
+        "Reset": "Sıfırla",
+        "Start": "Başla",
+        "Bet amount": "Mərc məbləği",
+        "Autoplay total amount:": "Avtooyun ümumi məbləğ:",
+        "Start Auto": "Avtooyunu başlat"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Bütün mərclər",
+      "Previous": "Əvvəlki",
+      "Round Result": "Raundun nəticəsi",
+      "Bet": "Mərc",
+      "Bets": "Mərclər",
+      "Top": "Ən yaxşı",
+      "Total win": "Ümumi qələbə",
+      "date": "Tarix",
+      "Player": "Oyunçu",
+      "fairness": "Ədalətlilik",
+      "Win": "Qələbə",
+      "Result": "Nəticə",
+      "Round max.": "Maksimum X raund.",
+      "top": {
+        "Date & Time": "Tarix və vaxt",
+        "X": "X",
+        "Win": "Qələbə",
+        "Rounds": "Raundlar",
+        "Day": "Gün",
+        "Month": "Ay",
+        "Year": "İl"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Qaydalar",
+      "New messages": "Yeni mesajlar",
+      "Total:": "Ümumi:",
+      "Rain": "Yağış",
+      "Claim": "Tələb et",
+      "Claimed": "Tələb edilmiş",
+      "Expired": "Müddəti bitmişdir",
+      "Number of players": "Oyunçuların sayı",
+      "Amount per player": "Oyunçu başına məbləğ",
+      "chat-message": {
+        "Good job! 😮": "Əla! 😮",
+        "Wow! 😮": "oho! 😮",
+        "Awesome! 🌟": "Heyrətamiz! 🌟",
+        "Cool! 😎": "Əla! 😎",
+        "That's huge! 🛩": "Bu əladır! 🛩",
+        "Congratulations 👏": "Təbrik edirik! 👏",
+        "Best in this round with HUGE WIN! 👏": "Bu turun NƏHƏNG uduşu ilə ən yaxşısı! 👏",
+        " made a rain! 🌧😊": " yağış yarat! 🌧😊",
+        "Free bets for everyone! 😊": "Hamıya pulsuz mərc! 😊",
+        "chat-message-ban": {
+          "you": " Sən",
+          "have been": " olub",
+          "has been": " qadağan",
+          "banned-other": " qadağan olunub- digər",
+          "banned-me": " qadağan olunub-mənə",
+          "from chat for": " çatda",
+          "day": " gün",
+          "hour": " saat",
+          "min": " dəq",
+          "sec": " san",
+          "reason": ". Səbəb: ",
+          "strong language": "Sərt dil",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Spam filtri...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "emoji axtar...",
+            "favorites": "Sevimlilər",
+            "people": "İnsanlar",
+            "nature": "Təbiət",
+            "objects": "Obyektlər",
+            "places": "Yerlər",
+            "symbols": "Simvollar"
+          },
+          "chat-input-tool-rain": {
+            "description": "Bu funksiya seçilmiş məbləği çatda təsadüfi istifadiçələrə verəcək.",
+            "amount per player": "Oyunçu başına məbləğ,",
+            "number of players": "Oyunçuların sayı"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Təsdiq",
+    "animation": "Animasiya",
+    "archive": "Arxiv",
+    "auto": "Avtomatik",
+    "avatar": "Avatar",
+    "back": "Geri",
+    "bet": "Mərc",
+    "cancel": "Ləğv et",
+    "cash_out": "Nağdlaşdırma",
+    "cashed_out": "Nağdlaşdı",
+    "Challenge Tickets": "Müsabiqə Biletleri",
+    "change": "Dəyiş",
+    "CHANGE": "DƏYİŞDİR",
+    "claim": "Tələb et",
+    "CLAIM": "TƏLƏB ET",
+    "close": "Bağla",
+    "Game Room: Room #": "Oyun otağı: Otaq #{{value}}",
+    "Room #": "Otaq #{{value}}",
+    "multiplier": "Çarpan",
+    "continue": "Davam et",
+    "emoji": "Emoji",
+    "End balance": "Son balans",
+    "free_bets": "Pulsuz mərclər",
+    "game_limits": "Oyun limiti",
+    "game_rules": "Oyun qaydaları",
+    "home": "Ev",
+    "how_to_play": "Necə oynamaq olar",
+    "load_more": "Çox yüklə",
+    "music": "Musiqi",
+    "my_bet_history": "Mərc tarixçəm",
+    "notification": "Bildiriş",
+    "Other_Settings": "Digər Parametrlər",
+    "provably_fair_settings": "Provably Fair parametrləri",
+    "rain": "Rain",
+    "random": "Təsadüfi",
+    "reply": "Cavab",
+    "round": "Dövrə",
+    "round_history": "Raund tarixçəsi",
+    "save": "Yaddaş",
+    "Settings": "Parametrlər",
+    "sound": "Səs",
+    "Start_balance": "Başlanğıc balansı",
+    "stop": "Dayan",
+    "thank_you_for_playing": "Oynadığın üçün təşəkkür edirik",
+    "This_functionality_is_disabled": "Bu funksiya söndürülüb",
+    "total": "Ümumi",
+    "WAITING_FOR_NEXT_ROUND": "NÖVBƏTI TURU GÖZLƏYƏK",
+    "waiting_for_next_round": "Növbəti turu gözləyək",
+    "watch": "İzlə",
+    "what_is_provably_fair": "Provably Fair nədir",
+    "win": "Qələbə",
+    "Connection...": "Əlaqə yaradılır...",
+    "modals": {
+      "free-bets-management": {
+        "title": "PULSUZ MƏRC İDARƏETMƏ",
+        "play with cash": "Nağdla oyna",
+        "active free bets": "AKTİV PULSUZ MƏRCLƏR",
+        "quantity": "Say",
+        "granted": "İcazə verildi:",
+        "min cashout coefficient": "Min. nağd çarpanı:",
+        "expires": "Müddəti bitir:",
+        "no active free bets": "Hələki, aktiv pulsuz mərc yoxdur!",
+        "nothing yet": "Hələ heç nə"
+      },
+      "fairness": {
+        "server seed": "Server sid:",
+        "server tip": "Serverin növü",
+        "client seed": "Müştəri sid:",
+        "client tip": "Müştəri növü",
+        "player": "Oyunçu N{{value}}:",
+        "seed": "Sid:",
+        "not enough": "Oyunçu bəs etmir",
+        "hash": "Ortaq SHA512 xeş:",
+        "hash tip": "Yuxarıdakı sidlər SHA512 xeşdə birləşdirilib və konvertasiya edilib. Bu turun nəticəsidir",
+        "hex": "Onaltılıq:",
+        "decimal": "Onluq:",
+        "result": "Nəticə:",
+        "help": "Təlimata bax"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Bu oyun nəticəni təyin etmək üçün Provably Fair texnologiyasını işlədir. Bununla müştəri qaynağını dəyişə və oyunun ədalətliliyini yoxlaya bilərsən."
+        },
+        "seed-change": {
+          "change seed": "SİDİN DƏYİŞDİRİLMƏSİ",
+          "enter new seed": "Yeni sid daxil et:"
+        },
+        "alert": "Mərc aktivkən qaynağı dəyişdirə bilməzsən",
+        "client-part": {
+          "title": "Müştərinin (sizin) təsadüfi mətni:",
+          "text": "Turun nəticəsi server sidlərinin birləşdirilməsi və turun ilk 3 mərcindən müəyyən olunur.",
+          "random": "Təsadüfi hər yeni oyunda",
+          "current": "Cari:",
+          "manual": "Əllə daxil et"
+        },
+        "server seed": "Serverin təsadüfi mətni SHA256:",
+        "bottom": "Hər bir mərcin ədalətini mərc tarixcəsindən yoxla"
+      },
+      "game-avatar": {
+        "title": "AVATAR DEYİŞDİR"
+      },
+      "Change Room": {
+        "title": "OTAĞI DƏYİŞDİRİN",
+        "text": "Otağın dəyişdirilməsi ilə oyun yenidən başlanacaq. Davam etmək istəyirsiniz?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator - bu yeni nəslin qumar əyləncəsidir. Saniyələr ərzində dəfələrlə çox qazan! Aviator provably fair sistemində qurulub, hansı ki, hal-hazırda oyun industriyasındakı həqiqi yeganə ədalət qarantiyasıdır.",
+          "main-text-neutral": "Bu oyun iGaming əyləncəsinin yeni nəslidir. Saniyələr ərzində dəfələrlə çox qazana bilərsiniz! Oyun provably fair sistemi əsasında qurulub və bu, hazırda qumar sənayesində dürüstlüyün yeganə real zəmanətidir.",
+          "link": "Provably fair sistemi haqda daha çox",
+          "steps": {
+            "title": "Aviator-u oynamaq 1-2-3 qədər asandır:",
+            "title-neutral": "Oyunu oynamaq 1-2-3 qədər asandır:",
+            "first-step": " uçuşdan əvvəl",
+            "second-step": " lucky Plane uçduqca, sənin uduşun artır.",
+            "third-step": "təyyarə yoxa çıxmadan və X dəfə çox udmadan əvvəl!",
+            "text": "Amma unutmayın, Lucky Plane uçub getməzdən əvvəl Cash Out etməyə vaxtınız çatmasa, mərciniz uduzulacaq. Aviator saf həyəcan deməkdir! Risk edin və qazanın. Hər şey sizin əlinizdədir!",
+            "text-neutral": "Ancaq unutmayın ki, Lucky Plane uçub getməzdən əvvəl Cash Out etməyə vaxtınız olmazsa, mərciniz itəcək. Oyun saf həyəcandır! Risk edin və qazanın. Hər şey öz əlinizdədir!"
+          },
+          "details": {
+            "title": "Ətraflı",
+            "point1": "Uduş çarpanı 1-dən başlayır və Lucky Plane qalxdıqca daha da çoxalır.",
+            "point2": "Uduşların, mərcinə vurularaq nağdlaşdırdığın çarpanla hesablanır.",
+            "point3": "Hər raund başlamazdan əvvəl, provably fair təsadüfi say generatorumuz Lucky Plane-in uçub getdiyi əmsalı yaradır. Top tabında {{icon}} ikonuna klikləməklə bu generasiyanın dürüstlüyünü yoxlaya bilərsiniz.",
+            "multiplierFormula": "Çoxaldıcının artan sürəti fərqlənir və aşağıdakı formul vasitəsilə müəyyən edilə bilər: çoxaldıcı = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "OYUN FUNKSİYASI",
+            "bet-cashout": {
+              "title": "Mərc və Nağd çıxarış",
+              "point1": "Mərc qoymaq üçün məbləği seç və \"Mərc\" düyməsinə kliklə.",
+              "point2": "İkinci mərc panelini əlavə edərək, paralel iki mərc edə bilərsən. İkinci mərc panelini əlavə etmək üçün ilk mərc panelinin yuxarı sağ küncündəki yerləşdirilmiş plyus işarəsinə bas.",
+              "point3": "Uduşu çıxarmaq üçün, Nağdlaşdır düyməsinə basın. Uduşunuz - mərcinizin nağdlaşdırmanızın koeffisientinə vurulmuasıdır.",
+              "point4": "Əgər təyyarə uçub getməmişdən əvvəl nağdlaşdırmanı etməsəniz, mərci itirəcəksiniz.",
+              "point4-example-1": "Məsələn:",
+              "point4-example-2": "Təyyarə 1,25 dəfə artırıcı ilə düşərsə, bu o deməkdir ki, artıcı 1,24x-dəfəyə çatmış və düşmüşdür.",
+              "point4-example-3": "1,25x qəza artırıcısı hesab edilir. Avtomatik nağdlaşdırmanı 1,25x olaraq qursanız, təyyarə avtomatik nağdlaşdırma nöqtəsinə çatmazdan əvvəl qəzaya uğradığı üçün mərciniz itəcək.",
+              "point4-example-4": "Uduşlarınızı təmin etmək üçün həmişə qəza artırıcısından öncə nağdlaşdırma etdiyinizdən əmin olun!",
+              "point5": "Raund hələ başlamayıbsa, \"Ləğv et\" düyməsinə basmaqla mərci ləğv edə bilərsiniz.",
+              "point6": "Mərcin məbləğini dəyişmək üçün \"-\" və \"+\" düymələri ilə mərcin həcmini tənzimləyin. Alternativ olaraq, əvvəlcədən qurulmuş dəyərlərdən istifadə edərək və ya dəyəri əl ilə daxil edərək mərcin həcmini seçə bilərsiniz."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Avto Oyun və Avto Nağdlaşdırma",
+              "point1": "Avto Oyun mərc panelindəki Avto panelindən Avto Oyun düyməsini basaraq aktiv olunur.",
+              "point2": "Avto Oyun panelindəki \"Nağd pul azaldıqda, dayan\" balans seçilmiş məbləğə düşdükdə avto oyunu dayandırır.",
+              "point3": "Avto Oyun panelindəki \"Nağd pul artdıqda, dayan\" balans seçilmiş məbləği keçdikdə avto oyunu dayandırır.",
+              "point4": "Avto Oyun panelindəki \"Tək bir uduşda dayan\" seçimi əgər bir uduş seçilmiş məbləği keçərsə, avto oyunu dayandırır.",
+              "point5": "Avto Nağdlaşdırma mərclər panelindəki Avto menyusundadır. Aktivasiyadan sonra mərcin daxil edilmiş əmsala çatdıqda avtomatik çıxarılacaqdır.",
+              "point6": "Avto Oyun mərc panelindəki Avto-dan 'Avtomatik mərc' xəttinə quş qoyaraq aktiv edilir. Aktivasiyadan sonra mərc avtomatik ediləcəkdir, lakin vəsaiti çıxarmaq üçün, hər turda «Nağdlaşdır» düyməsinə klikləməli olacaqsan. Mərcin avtomatik çıxmasını istəyirsənsə, onda «Avto nağdlaşdırma»-dan istifadə et.",
+              "point5-detailed": "\"Avtomatik nağdlaşdırma\" seçimi Mərc panelindəki \"Avtomatik\" tab-pəncərəsində mövcuddur. Aktivləşdirdikdən sonra mərciniz daxil edilmiş multiplikatora çatdıqda hesabınız avtomatik nağdlaşdırılacaq. Multiplikator avtomatik nağdlaşma üçün seçdiyiniz əmsala çatdığı anda təyyarə yerdən qalxarsa, raundu uduzmuş olursunuz. Məsələn, avtomatik nağdlaşmanın multiplikatoru 1,5 kimi qurulmuş olduqda və təyyarə həmin 1,5 multiplikatorunda havaya qalxdıqda, raundu uduzmuş olursunuz.",
+              "point7": "Avtomatik oynamaya başlamazdan öncə oynamaq istədiyiniz mərcin həcmini seçin. Bunu etmək qaydası \"Mərc et və nağd çıxar\" bölməsində təsvir edilmişdir.",
+              "point8": "Avtomatik oynamanı konfiqurasiya edən zaman verilən seçimlərlə raundların sayını seçin, həmçinin \"Balans X qədər azaldıqda dayan\", \"Balans X qədər çoxaldıqda dayan\", \"Tək uduş X məbləğini aşdıqda dayan\" kimi bir və ya daha çox dayandırma seçimi seçin.",
+              "point9": "Dayan düyməsinə baxmaqla Avtomatik oynamanı dayandıra bilərsiniz.",
+              "point10": "Avtooyunu konfiqurasiya edərkən, Avtooyunun avtomatik dayanacağı raundların sayını təqdim olunan seçimlərdən seçin.",
+              "point11": "Həmçinin, seçilmiş raund sayı üçün avtomatik olaraq qoyulacaq mərc məbləğini də dəyişə bilərsiniz. "
+            },
+            "live-bets-statistics": {
+              "title": "Canlı Mərclər və Statistika",
+              "point1": "Oyun interfeysinin sol tərəfində (mobil telefonda mərclər panelinin altında) Canlı Mərclər paneli yerləşdirilmişdir. Burada cari turda etdiyin bütün mərcləri görə bilərsən.",
+              "point2": "Dövr nəticələrini paylaşmaq üçün {{icon}} ə basın və çatda yapışdırın.",
+              "point3": "«Zirvə» -də oyun statistikası var. Uduşlara məbləğə və ya nağdlaşdırma dərəcəsinə görə baxa və turun ən böyük çarpanlarını görə bilərsən."
+            },
+            "in-game-chat": {
+              "title": "Oyudaxili çat",
+              "point1": "Oyun interfeysinin sağ tərəfində (və ya mobil interfeysin sağ yuxarı küncündəki çat işarəsinə basaraq) çat paneli mövcuddur. Çatda digər oyunçularla söhbətləşə bilərsiniz. Çatda həm də avtomatik olaraq böyük qazanclar haqqında məlumatlar da yayımlanır."
+            },
+            "free-bets": {
+              "point1": "Pulsuz mərcləri «Oyunlar»> «Pulsuz mərclər» menyusunda görə bilərsən. Pulsuz mərclər operator və ya Yağış Funksiyası tərəfindən verilir."
+            },
+            "rain-feature": {
+              "title": "Yağış Funksiyası",
+              "point1": "Operator \"Rain\" funksiyası vasitəsilə söhbətə Pulsuz mərclər ata bilər. Bu Pulsuz mərcləri tələb etmək üçün onlar söhbətə düşən kimi sadəcə \"Tələb et\" düyməsinə basın.",
+              "point2": "Oyunçular \"Rain\" paneli vasitəsilə başqaları üçün Pulsuz mərclər ata bilər. Pulsuz mərcləri paylaşmaq üçün söhbətin aşağısındakı \"Rain\" düyməsinə basın. Başqa oyunçular \"Tələb et\" düyməsinə basaraq onları əldə edə bilər."
+            },
+            "randomization": {
+              "title": "Randomizasiya",
+              "point1": "Hər turun çarpanı “Provably Fair” alqoritmindən alınır, tamamilə şəffafdır və 100% ədalətlidir. ",
+              "point2": "Provably Fair parametrlərini Oyun menyusu > Provably Fair parametrlər bölməsindən yoxlaya və dəyişə bilərsiniz.",
+              "point3": "Hər dövrün ədalətini yoxlamaq üçün nəticələrin “Mənim Bahislərim” və ya “Top” sekmesinin qarşısında {{icon}} ikonasına basın."
+            },
+            "minimum_bet_value": {
+              "title": "Minimal mərc dəyəri",
+              "point1": "Bu oyun üçün minimal mərc dəyəri: {{minBankValue}} {{currency}} (minimal mərc artırıcı: 1,01)."
+            },
+            "return-to-player": {
+              "title": "Oyunçuya qayıt",
+              "point1": "Oyunçunun ümumi nəzəri geri dönüş faizi {{returnToPlayer}}%-dir."
+            },
+            "game-menu": {
+              "title": "Oyun menyusu",
+              "point1": "Ekranın yuxarı sağ küncündə menyu düyməsinə basmaqla oyun menyusuna çıxa bilərsiniz.",
+              "point2": "Oyunun səsini yandırmaq və ya söndürmək üçün \"Səs\" düyməsini keçirin.",
+              "point3": "Fon musiqini yandırmaq və ya söndürmək üçün \"Musiqi\" düyməsini keçirin.",
+              "point4": "Təyyarə animasiyasını yandırmaq və ya söndürmək üçün \"Animasiya\" düyməsini keçirin.",
+              "point5": "Minimal və maksimal mərc limitlərinə, həmçinin maksimal uduş limitinə baxmaq üçün \"Limitlər\" düyməsinə basın.",
+              "point6": "Mərclərinizin tarixçəsinə baxmaq üçün \"Mənim mərc tarixçəm\" düyməsinə basın",
+              "point7": "Oyunun qaydalarının təfərrüatlarını oxumaq üçün \"Oyun qaydaları\" menyusunu açın"
+            },
+            "multi-rooms": {
+              "title": "Çoxsaylı otaqlar",
+              "point1": "Hər oyun sessiyasının əvvəlində oyunçular təsadüfi seçim əsasında mövcud otaqlardan birinə təyin edilir və sessiya bitənə qədər həmin otaqda qalır. Oyunçu oyun menyusunun “Oyun otağı” bölməsində mövcud seçimlərdən birini seçməklə oyun otağını dəyişə bilər.",
+              "point2": "Hər otaq Provably Fair nəticələrinə zəmanət vermək üçün unikal Server və Players Seed parametrlərindən istifadə edərək raund nəticələrini müstəqil şəkildə yaradır."
+            },
+            "other": {
+              "title": "Digər",
+              "point1": "Əgər aktiv mərc zamanı internet kəsilərsə, oyun avtomatik olaraq mərci hazırkı əmsalla nağdlaşdıracaq, uduş məbləğ isə balansınıza əlavə olunacaqdır.",
+              "point1Version2": "Əgər mərc aktiv olduğu zaman internet bağlantısı kəsilərsə, cash out və ya maksimum uduş miqdarı həyata keçmədiyi təqdirdə mərc itəcəkdir.",
+              "point2": "Oyun avadanlığının nasazlığı halında / proqram təminatından təsirlənmiş bütün oyun mərcləri və ödəmələr sıfırlanır, bütün təsirlənmiş mərclər isə qaytarılır.",
+              "unfinished game": "Yarımçıq oyun avtomatik olaraq nağdlaşdırılacaq.",
+              "max_win": "Qazancınız {{maxWin}} {{currency}} və ya daha çox olarsa, oyun avtomatik olaraq nağdlaşdırılacaq.",
+              "inactivityTime": "Oyunçular {{min}} dəqiqədən çox qeyri-fəal olursa, sistem avtomatik olaraq qeyri-fəal oyunçuların sessiyasını dayandırır."
+            },
+            "version": "Versiya"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100% ƏDALƏTLİ OYUN",
+        "top text": "\"Aviator\" \"Provably Fair\" adlı kriptoqrafik texnologiyaya əsaslanır. Bu texnologiya oyun nəticəsinin 100% ədalətli olmasına zəmanət verir. Bu texnologiya ilə hər hansı üçüncü tərəfin oyun prosesinə müdaxilə etməsi mümkün deyil.",
+        "top text-neutral": "Bu oyun \"Provably Fair\" adlı kriptoqrafik texnologiyaya əsaslanır. Bu texnologiya oyun nəticəsinin 100% ədalətli olmasına zəmanət verir. Bu texnologiya ilə hər hansı üçüncü tərəfin oyun prosesinə müdaxilə etməsi mümkün deyil.",
+        "How does it work": "Bu necə işləyir?",
+        "Simple": "Qısa açıqlama:",
+        "text1": "Hər turun nəticəsi (\"Uçub getdi!\" oyun çarpanı) serverlərimizdə yaradılmır. Bu oyunda iştirak edən oyunçuların köməyilə baş verir və tam şəffafdır. Heç kim oyunun nəticəsini manipulyasiya edə bilməz. Belə ki, hər kəs oyunun ədalətliliyini yoxlaya və təsdiq edə bilər",
+        "more": "Ətraflı İzahat:",
+        "text2-1": "Turun nəticəsi dörd müstəqil tur iştirakçısı tərəfindən formalaşır: oyun operatoru və mərc edən ilk 3 oyunçu. Operator server qaynağı yaradır (təsadüfi 16 simvol).  Bu server qaynağının şifrələnmiş versiyası tur başlamazdan əvvəl hamı üçün əlçatandır.",
+        "text2-2": "(İstifadəçi menyusunda \"Provably Fair Settings\" seçin, sonra \"Next server seed SHA256\")",
+        "text2-3": "Müştəri qaynağı hər oyunçu yönündə yaradılır və tur başlayanda, mərc edən ilk 3 oyunçu turun nəticəsinin formalaşmasında iştirak edir. ",
+        "text2-4": "Tur başlayanda oyun server və 3 müştəri qaynaqlarını birləşdirir. Birləşdirilmiş simvollardan SHA512 xeş, bu xeşlə də oyunun nəticəsi yaranır.",
+        "video title": "Necə yoxlamalı",
+        "stats-1": "Oyun tarixcəsindən yaşıl simvola basaraq istənilən turun ədalətliliyini yoxlaya bilərsən.",
+        "stats-2": "Pəncərədə server sid, 3 oyunçu sidi, birləşdirilmiş xeş və tur nəticəsini görə bilərsən.",
+        "settings-1": "Növbəti raundların server seed-inin heşlənmiş versiyası parametrlər pəncərəsində hamı üçün açıqdır (İstifadəçi menyusunda \"Provably Fair Settings\" seçin, sonra \"Next server seed SHA256\").",
+        "settings-2": "Burada öz müştəri sidini dəyişə bilərsən.",
+        "settings-3": "Turun nəticəsinin formalaşmasında iştirak etmək istəyirsənsə, bu turda mərc qoyan ilk 3 oyunçudan biri ol."
+      },
+      "quick-help": {
+        "step1": "Mərc et hətta, dərhal iki mərc et və raundun başlamasını gözlə.",
+        "step2": "Təyyarəni izlə, udduğun mərc lucky plane əmsalı ilə vurulur.",
+        "step3": "Təyyarə uçub gedənədək nağdlaşdır və pullar sənindir!",
+        "details": "ətraflı"
+      },
+      "game-limits": {
+        "min-bet": "Minimum mərc",
+        "max-bet": "Maksimum mərc",
+        "max-win-one-bet": "Bir mərcdəki maksimum uduş",
+        "Maximum Multiplier, X:": "Maksimum əmsal, X:"
+      },
+      "other_settings": {
+        "title": "DİGƏR PARAMETRLƏR",
+        "Hide_My_Activity": "Fəaliyyətimi gizlət",
+        "Hide_Live_Bets_and_Statistics": "Canlı Mərclər və Statistikanı gizlət"
+      },
+      "notification": {
+        "account_history": "Hesab tarixçəsi",
+        "alderney_message": "Bu oyun UKGC, MGA və digər orqanlar tərəfindən lisenziyalaşdırılmış sertifikatlı laboratoriya tərəfindən sınaqdan keçirilmişdir.\nOyun Alderney Qumar Oyunlarına Nəzarət Komissiyası tərəfindən tənzimlənmir və ya nəzarət edilmir və AGCC hər hansı şikayətə görə cavabdehlik daşımır."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Bağlanma cəhdi ...",
+        "slow connection": "Yavaş bağlantı"
+      },
+      "disconnect-message": {
+        "text": "Serverlə əlaqə kəsildi. Əlaqəni yoxla və brauzeri yenilə və ya əsas səhifəyə qayıt",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Sizin bölgənizdə oyun yalnız {{allowedCurrencies}} valyutası ilə oynıla bilər",
+        "Sorry, the game is not available in your region": "Bağışlayın, oyun sizin bölgənizdə mövcud deyil.",
+        "Session ended. The game was opened in another browser window.": "Sessiya başa çatdı. Oyun başqa brauzer pəncərəsində açılıb."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Şübhəli fəaliyyət səbəbindən əməliyyat rədd edildi",
+          "New seed not saved!": "Yeni qaynaq saxlanılmadı!",
+          "New seed saved!": "Yeni qaynaq saxlanıldı!",
+          "This bet has already been added": "Bu mərc artıq əlavə olunub",
+          "Not enough balance": "Balans kifayət deyil",
+          "Bad request": "Səhv sorğu",
+          "Bet exists": "Mərc mövcuddur",
+          "Free bet is not ready to cash out": "Pulsuz mərc üçün nağd ödəniş hazır deyil",
+          "Bet is already cashed out": "Mərc üçün artıq nağd ödəniş edilib",
+          "Free bet is not found": "Pulsuz mərc tapılmadı",
+          "No free bets left": "Pulsuz mərc qalmayıb",
+          "Stage time out": "Mərhələ vaxtı bitdi",
+          "Something went wrong": "Nəsə düz getmədi",
+          "You have cashed out!": "Nağdlaşdıra bildin!",
+          "Bet {{betId}} has been cashed out!": "{{betId}} nömrəli mərc üçün nağd vəsait çıxarıldı!",
+          "Low balance": "Az balans",
+          "chat-low-balance": "Çatdan istifadə üçün, balansını artır",
+          "Free bet has expired": "Pulsuz mərcin vaxtı bitdi",
+          "No free bets remaining": "Heç bir pulsuz mərc qalmayıb",
+          "Rain can't be claimed": "Yağışı götürmək olmaz",
+          "Rain place not found": "Rain-in yeri tapılmadı",
+          "Anti spam delay time has not expired": "Antispamın vaxtı həllə bitməyib.",
+          "copied": "Kopyalanıb!",
+          "copied-for-chat": "Çat üçün kopyalanmışdır!",
+          "rain-has-been-dropped": "🌧Çatda yağış yağır! Öz hissəni al! →",
+          "Please, set number of rounds": "Lütfən, tur sayını seç",
+          "Can't set 0.00 as stop point": "0.00-ı stop olaraq seçilmir",
+          "Please, specify decrease or exceed stop point": "Lütfən, stop nöqtəsini göstər",
+          "Loss limit has been reached": "İtirmə limitinə çatmısınız",
+          "Daily loss limit has been reached": "Gündəlik itirmə limitinə çatmısınız",
+          "Weekly loss limit has been reached": "Həftəlik itirmə limitinə çatmısınız",
+          "Monthly loss limit has been reached": "Aylıq itirmə limitinə çatmısınız",
+          "Yearly loss limit has been reached": "İllik itirmə limitinə çatmısınız",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Son {{duration}} dəqiqə ərzində minimal mərc məbləği {{amount}} {{currency}} olmalıdır",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Balans kifayət deyil. Minimal balans {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Pulsuz mərciniz inzibatçı tərəfindən ləğv edildi.",
+          "Your freebet was claimed by the administrator": "Pulsuz mərciniz inzibatçı tərəfindən götürüldü.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Siz bir müddət ki, fəal deyilsiniz. Bağlantının kəsilməməsi üçün mərc yerləşdirin.",
+          "You can claim up to {amount} freebets within the promo": "Promo zamanı {{amount}} pulsuz mərcləri tələb edə bilərsiniz",
+          "You can claim up to {amount} freebets within {duration} days": "{{duration}} gün ərzində {{amount}} pulsuz mərcləri tələb edə bilərsiniz",
+          "You can claim up to {amount} freebets within {duration} hours": "{{duration}} saat ərzində {{amount}} pulsuz mərcləri tələb edə bilərsiniz",
+          "You can claim up to {amount} freebets within {duration} minutes": "{{duration}} dəqiqə ərzində {{amount}} pulsuz mərcləri tələb edə bilərsiniz",
+          "You already have a ticket for this challenge": "Bu çağırış üçün artıq bir biletiniz var",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Mərc yerləşdirmək üçün son şans. Sessiyanız qeyri-fəallıq səbəbindən dayandırılacaq.",
+          "You've got a Free Bet!": "Siz Pulsuz Mərc imkanı qazandınız!",
+          "You have reached the Maximum Win amount!": "Siz Maksimal Qələbə məbləğinə çatdınız!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Pulsuz mərci imkanından yararlanmaq üçün son {{duration}} dəqiqə ərzindəki minimal qazancınız ən azı {{amount}} {{currency}} olmalıdır.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Pulsuz mərci imkanından yararlanmaq üçün minimal balansınız ən azı {{amount}} {{currency}} olmalıdır.",
+          "Message blocked due to prohibited content or spam detection.": "Qadağan edilmiş məzmun və ya spam aşkarlaması səbəbindən mesaj bloklanıb.",
+          "The selected room is unavailable. You have been connected to another room.": "Seçilən otaq əlçatan deyil. Siz başqa otağa qoşulmusunuz.",
+          "Too many requests": "Çoxlu sayda sorğu.",
+          "Round details are not available for this round": "Bu raund üçün raund detalları mövcud deyil"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Pulsuz mərclərin sayı:",
+        "All free bets spent!": "Pulsuz mərc bitib!",
+        "Minimum cashout multiplier:": "Min. nağdlaşdırma:",
+        "Manage": "İdarə etmə"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Yan",
+        "Feb": "Fev",
+        "Mar": "Mart",
+        "Apr": "Aprel",
+        "May": "May",
+        "Jun": "İyn",
+        "Jul": "İyl",
+        "Aug": "Avq",
+        "Sep": "Sen",
+        "Oct": "Okt",
+        "Nov": "Noy",
+        "Dec": "Dek"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "{{betId}} nömrəli mərc",
+    "Cash Out": "Nağdlaşdırma"
+  },
+  "challenges": {
+    "Active": "Aktiv",
+    "Archive": "Arxiv",
+    "Guaranteed": "Zəmanətli",
+    "How to play": "Necə oynamaq?",
+    "Tasks": "Tapşırıqlar",
+    "Tickets": "Biletlər",
+    "Start:": "Başlanğıc:",
+    "End:": "Bitmə:",
+    "Players": "Oyunçular",
+    "Scored": "Xal toplandı",
+    "By joining the event, you are agreeing to the:": "Tədbirə qoşulmaqla siz aşağıdakıları qəbul edirsiniz:",
+    "Leaderboard": "Liderlər cədvəli",
+    "No players yet :(": "Hələ oyunçu yoxdur :(",
+    "You can be one of the first!": "İlk qoşulanlardan biri siz ola bilərsiniz!",
+    "Total Players": "Ümumi oyunçu sayı",
+    "Total Prizes": "Ümumi mükafatlar",
+    "Detailed rules": "Ətraflı qaydalar",
+    "Other Information": "Digər məlumatlar",
+    "Min. Bet:": "Min. mərc:",
+    "Prizes": "Mükafatlar",
+    "Left": "Qalıb",
+    "Points scored": "Toplanmış xallar",
+    "About Points": "Xallar haqqında",
+    "Points Mult.": "Xal vurğusu",
+    "Yes": "Bəli",
+    "Position": "Mövqe",
+    "Place": "Yer",
+    "Prize pool": "Mükafat fondu",
+    "Show all": "Hamısını göstər",
+    "No Active Tickets. Yet!": "Hələ aktiv bilet yoxdur!",
+    "No Archive Tickets. Yet!": "Hələ arxiv bileti yoxdur!",
+    "Joining the Challenge requires Ticket": "Çağırışa qoşulmaq üçün bilet tələb olunur",
+    "CASH PRIZE": "PUL MÜKAFATI",
+    "Cash Prize": "Pul mükafatı",
+    "Tournament": "Turnir",
+    "Mission": "Missiya",
+    "action": {
+      "Back to top": "Yuxarı qayıt",
+      "Take my Prize": "Mükafatımı götür",
+      "Join": "Qoşul"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳Siz uğurla Mission-a qoşuldunuz. Başlamasını gözləyin.",
+        "You've already claimed your prize! See you at the next challenge": "Siz artıq prizinizi almısınız! Növbəti çağırışda görüşərik 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Təəssüf! Mission-a fasilə verildi. O, qısa müddət sonra bərpa olunacaq 😕",
+        "xMission is over! See you at the next challenge": "Mission bitdi! Növbəti çağırışda görüşərik 😊",
+        "xMission is over! Try harder next time!": "Mission bitdi! 😕\nNövbəti dəfə daha yaxşı cəhd edin!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Mərciniz Mission üçün minimum {{amount}} {{currency}} məbləğindən aşağıdır! İrəliləyiş dayandırılıb."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Siz uğurla Tournament-ə qoşuldunuz. Başlamasını gözləyin.",
+        "You've already claimed your prize! See you at the next challenge": "Siz artıq prizinizi almısınız! Növbəti çağırışda görüşərik 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Təəssüf! Tournament-ə fasilə verildi. O, qısa müddət sonra bərpa olunacaq 😕",
+        "xTournament is over! See you at the next challenge": "Tournament bitdi! Növbəti çağırışda görüşərik 😊",
+        "xTournament is over! Try harder next time!": "Tournament bitdi! 😕\nNövbəti dəfə daha yaxşı cəhd edin!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Mərciniz Tournament üçün minimum {{amount}} {{currency}} məbləğindən aşağıdır! İrəliləyiş dayandırılıb."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Necə oynamaq?",
+        "Welcome": "Missiyaya xoş gəlmisiniz! Həyəcanlı çağırışlara başlamağa və möhtəşəm mükafatlar qazanmağa hazır olun.",
+        "Here’s how it works:": "Bu belə işləyir:",
+        "joinTheChallenge": {
+          "title": "Missiyaya qoşulun",
+          "text": "Missiya elan olunanda iştirakınızı təsdiqləmək üçün sadəcə “Qoşul” düyməsinə klikləyin. Fürsəti qaçırmayın!"
+        },
+        "taskProgress": {
+          "title": "Tapşırıq irəliləyişi",
+          "text": "Missiya başlayan kimi, tapşırıqların yerinə yetirilməsini izləyən irəliləyiş zolağını görəcəksiniz. Oyunu oynayın və Missiyaya təyin edilmiş xüsusi tapşırıqları yerinə yetirin."
+        },
+        "fightForYourPrize": {
+          "title": "Mükafatınız uğrunda mübarizə aparın",
+          "text": "Tələsin! Vaxt məhduddur, buna görə mükafatı əldə etmək üçün Missiyanı vaxtında tamamlamalısınız.",
+          "textPrizeFundLimited": "Tələsin! Missiya üçün priz fondu məhduddur, odur ki, bütün tapşırıqları nə qədər tez yerinə yetirsəniz, mükafatlarınızı almaq şansınız bir o qədər çox olacaq."
+        },
+        "challengeCompletion": {
+          "title": "Missiyanın tamamlanması",
+          "text": "Missiya üçün bütün tapşırıqları uğurla tamamladıqdan sonra mükafatlarınızı əldə etmək hüququ qazanacaqsınız. Həyəcanlıdır, elə deyil?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Missiyaya qoşulun, bacardığınız ən yaxşısını göstərin və qaliblərdən biri olmağı hədəfləyin. Missiyanızda uğurlar!",
+        "Detailed rules": "Ətraflı qaydalar"
+      },
+      "xTournament": {
+        "title": "Necə oynamaq?",
+        "Welcome": "Turnirə xoş gəlmisiniz! Həyəcanlı çağırışlara başlamağa və möhtəşəm mükafatlar qazanmağa hazır olun.",
+        "Here’s how it works:": "Bu belə işləyir:",
+        "joinTheChallenge": {
+          "title": "Turnirə qoşulun",
+          "text": "Turnir elan olunanda iştirakınızı təsdiqləmək üçün sadəcə \"Qoşul\" düyməsinə klikləyin. Fürsəti qaçırmayın!"
+        },
+        "taskProgress": {
+          "title": "Tapşırıq irəliləyişi",
+          "text": "Turnir başlayan kimi, xallarınızı izləyən xal zolağını görəcəksiniz. Oyunu oynayın və Turnirə təyin edilmiş xüsusi tapşırıqları yerinə yetirin."
+        },
+        "fightForYourPrize": {
+          "title": "Mükafatınız uğrunda mübarizə aparın",
+          "text": "Tələsin! Turnirin mükafat fondu yerlər üzrə bölüşdürülür, ona görə də nə qədər çox xal toplasanız, mükafatı qazanmaq şansınız bir o qədər yüksək olar."
+        },
+        "challengeCompletion": {
+          "title": "Turnirin tamamlanması",
+          "text": "Turnir başa çatdıqdan və yerlər müəyyən edildikdən sonra mükafatlarınızı əldə etmək hüququ qazana bilərsiniz. Həyəcanlıdır, elə deyil?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Turnirə qoşulun, bacardığınız ən yaxşısını göstərin və qaliblərdən biri olmağı hədəfləyin. Turnirinizdə uğurlar!",
+        "Detailed rules": "Ətraflı qaydalar"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Missiya qaydaları",
+        "stepInto": "Spribe Missiyaları dünyasına daxil olun; burada sizi həyəcanlı çağırışlar və tapşırıqlar gözləyir. Mükafatlarınızı qazanmaq üçün onları vaxtında tamamlayın. Bu, cəlbedici mükafatlar uğrunda zamanla şəxsi yarışınızdır. Elə indi qoşulun, missiyanızı yerinə yetirin və mükafatınızı götürün!",
+        "rules": {
+          "title": "Qaydalar",
+          "point1": "Missiyada iştirak etmək üçün \"Qoşul\" düyməsinə klikləyin və missiyanın başlamasını gözləyin.",
+          "point2": "Missiyanı tamamlamaq üçün bütün tapşırıqları vaxtında yerinə yetirin.",
+          "point3": "Missiya tapşırıqlarında iştirak edin və bütün hərəkətlərin və mərcələrin missiya qaydalarına və aktiv vaxt aralığına uyğun olduğuna əmin olun.",
+          "point4": "Yalnız seçilmiş valyutada edilən mərclər Missiya üzrə nəzərə alınacaq.",
+          "point5": "Əgər bir hərəkət bir neçə tapşırığın tələblərini ödəyirsə, həmin hərəkət bu tapşırıqların hamısının tamamlanmasına töhfə verir.",
+          "point6": "Missiyalarda iştirak edərkən əsas mərclərə əlavə olaraq Pulsuz Mərcdən də istifadə edə bilərsiniz.",
+          "point7": "Əgər operator missiyanı tamamlanmadan əvvəl ləğv edərsə, o, ləğv edildiyi anda başa çatmış hesab olunur və missiya şərtlərini yerinə yetirmiş bütün oyunçulara mükafatlar veriləcək.",
+          "point8": "Missiya texniki problemlər və ya digər gözlənilməz hallar səbəbindən dayandırıla bilər.",
+          "point9": "Dayandırıldığı müddətdə irəliləyiş saxlanılacaq və hərəkətlər tamamlanma üçün nəzərə alınmayacaq.",
+          "point10": "Operator texniki problemlər və ya digər gözlənilməz hallar səbəbindən Missiyanı ləğv etmək hüququnu özündə saxlayır.",
+          "point11": "Operator platformanın şərt və qaydalarına uyğun olaraq və öz mülahizəsinə əsasən, mükafatların bir qismini və ya hamısını əl ilə paylamağı seçə bilər.",
+          "betTypes": {
+            "noneAllowed": "Missiyalarda iştirak edərkən əsas mərclərə əlavə olaraq Bonus Puldan və ya Pulsuz Mərcdən istifadə edə bilməzsiniz.",
+            "bonusMoneyAllowed": "Missiyalarda iştirak edərkən əsas mərclərə əlavə olaraq Bonus Puldan istifadə edə bilərsiniz.",
+            "bonusMoneyNotAllowed": "Missiyalarda iştirak edərkən əsas mərclərə əlavə olaraq Bonus Puldan istifadə etmək olmaz.",
+            "freeBetsNotAllowed": "Missiyalarda iştirak edərkən əsas mərclərə əlavə olaraq Pulsuz Mərcdən istifadə etmək olmaz.",
+            "allAllowed": "Missiyalarda iştirak edərkən əsas mərclərə əlavə olaraq Bonus Puldan və Pulsuz Mərcdən istifadə edə bilərsiniz."
+          }
+        },
+        "tasks": {
+          "title": "Tapşırıqlar",
+          "beforeYouBegin": "Başlamazdan əvvəl Missiya tələbləri ilə tanış olun:",
+          "WIN_MONEY_IN_TOTAL": "Bu tapşırığı tamamlamaq üçün oyunçu ümumilikdə {{goal}} {{currency}} uduş ödənişinə çatmalıdır.",
+          "CATCH_MULTIPLIERS": "Bu tapşırığı tamamlamaq üçün bir raundda ən azı {{targetMinMultiplier}}x əmsalı ilə bir dəfə uduş etməlisiniz.",
+          "BET_IN_TOTAL": "Bu tapşırığı tamamlamaq üçün oyunçu ümumi mərc məbləğini {{goal}} {{currency}}-ə çatdırmalıdır.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Bu tapşırığı tamamlamaq üçün oyunçu bütün uduş əmsallarının cəmi üzrə ümumilikdə {{goal}}x-ə çatmalıdır.",
+          "NET_PROFIT_IN_TOTAL": "Bu tapşırığı tamamlamaq üçün oyunçu ümumi xalis mənfəəti {{goal}} {{currency}}-ə çatdırmalıdır (ümumi uduş məbləği minus ümumi mərc məbləği).",
+          "PLACE_BETS": "Bu tapşırığı tamamlamaq üçün oyunçu ümumilikdə {{goal}} ədəd fərdi mərc etməlidir.",
+          "The bet should be at least minBet currency.": "Mərc ən azı {{minBet}} {{currency}} olmalıdır."
+        },
+        "prizes": {
+          "title": "Mükafatlar",
+          "point1": "Mükafatı əldə etmək üçün Missiyanı bitməzdən əvvəl tamamlayın.",
+          "point2": "Göstərilən vaxt ərzində Missiyanın bütün tapşırıqlarını uğurla tamamladıqdan sonra \"Mükafatımı götür\" düyməsinə klikləyərək mükafatınızı əldə edə bilərsiniz.",
+          "point2-1": "Çağırışın irəliləyişi yalnız çağırış aktiv olduğu müddətdə yenilənir. Mükafat fondu tükənən kimi və ya vaxt bitən kimi irəliləyiş yenilənməsi dayanır.",
+          "point3": "Əgər mükafat qazansanız, amma onu götürməsəniz, Missiya bitdikdən sonra o, avtomatik olaraq hesabınıza əlavə ediləcək.",
+          "point3-1": "Xüsusi Mükafatın alınma vaxtı operatordan asılı olaraq dəyişə bilər. Ətraflı məlumat üçün kazino provayderinizlə əlaqə saxlayın.",
+          "point4": "Əgər operator Missiyanı tamamlanmadan əvvəl ləğv edərsə, o, ləğv edildiyi anda başa çatmış hesab olunur və Missiya şərtlərini yerinə yetirmiş bütün oyunçulara mükafatlar veriləcək."
+        },
+        "pleaseNote": "Missiyada iştirak üçün tələb olunan minimum mərc məbləğini nəzərə alın. Uyğun olmaq üçün mərcinizin bu həddi ödədiyinə və ya aşdığına əmin olun."
+      },
+      "xTournament": {
+        "title": "Turnir qaydaları",
+        "stepInto": "Spribe Turnirləri dünyasına daxil olun; burada sizi həyəcanlı çağırışlar və tapşırıqlar gözləyir. Bacardığınız qədər çox xal toplayın və liderlər cədvəlinə hökmranlıq edin. Bu, zamanla və digər oyunçularla yarışdır, üstəlik qazanılacaq maraqlı mükafatlar var. Elə indi qoşulun və bacarıqlarınızı göstərin!",
+        "rules": {
+          "title": "Qaydalar",
+          "point1": "Turnirdə iştirak etmək üçün \"Qoşul\" düyməsinə klikləyin və çağırışın başlamasını gözləyin.",
+          "point2": "Turnirdə qalib gəlmək üçün tapşırıqları yerinə yetirərək xal toplayın və ən yaxşı mükafatı qazanmaq üçün liderlər cədvəlində yuxarı qalxın.",
+          "point3": "Yalnız seçilmiş valyutada edilən mərclər Turnir üzrə nəzərə alınacaq.",
+          "point4": "Turnirdə iştirak edərkən əsas mərclərə əlavə olaraq Pulsuz Mərcdən də istifadə edə bilərsiniz.",
+          "point5": "Turnir texniki problemlər və ya digər gözlənilməz hallar səbəbindən dayandırıla bilər.",
+          "point6": "Dayandırıldığı müddətdə irəliləyiş saxlanılacaq və hərəkətlər tamamlanma üçün nəzərə alınmayacaq.",
+          "point7": "Operator texniki problemlər və ya digər gözlənilməz hallar səbəbindən Turniri ləğv etmək hüququnu özündə saxlayır.",
+          "point8": "Operator platformanın şərt və qaydalarına uyğun olaraq və öz mülahizəsinə əsasən, mükafatların bir qismini və ya hamısını əl ilə paylamağı seçə bilər.",
+          "betTypes": {
+            "noneAllowed": "Turnirdə iştirak edərkən əsas mərclərə əlavə olaraq Bonus Puldan və ya Pulsuz Mərcdən istifadə edə bilməzsiniz.",
+            "bonusMoneyAllowed": "Turnirdə iştirak edərkən əsas mərclərə əlavə olaraq Bonus Puldan istifadə edə bilərsiniz.",
+            "bonusMoneyNotAllowed": "Turnirdə iştirak edərkən əsas mərclərə əlavə olaraq Bonus Puldan istifadə etmək olmaz.",
+            "freeBetsNotAllowed": "Turnirdə iştirak edərkən əsas mərclərə əlavə olaraq Pulsuz Mərcdən istifadə etmək olmaz.",
+            "allAllowed": "Turnirdə iştirak edərkən əsas mərclərə əlavə olaraq Bonus Puldan və Pulsuz Mərcdən istifadə edə bilərsiniz."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Xal Əmsalı",
+          "description": "Mərciniz nə qədər böyükdürsə, bonusunuz da bir o qədər böyükdür! Daha yüksək mərc daha yüksək xal əmsallarını açır. Cari əmsalınızı görmək üçün aşağıdakı mərc aralıqlarını yoxlayın.",
+          "From": "Bu məbləğdən",
+          "To": "Bu məbləğə qədər",
+          "Points Mult.": "Xal əms.",
+          "Max Bet": "Maks. mərc"
+        },
+        "tasks": {
+          "title": "Tapşırıqlar",
+          "beforeYouBegin": "Başlamazdan əvvəl Turnir tələbləri ilə tanış olun:",
+          "WIN_MONEY_IN_TOTAL": "Qalib ümumi uduş məbləği ən yüksək olan oyunçudur. Cashout ən azı {{pointsConversionFactor}} {{currency}} = 1 Xal olmalıdır.",
+          "BET_IN_TOTAL": "Qalib ümumi mərc məbləği ən yüksək olan oyunçudur. {{pointsConversionFactor}} {{currency}} = 1 Xal.",
+          "PLACE_BETS": "Qalib ümumi fərdi mərc sayı ən yüksək olan oyunçudur. {{pointsConversionFactor}} = 1 Xal.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Qalib bütün uduş əmsallarının birləşmiş cəmi ən yüksək olan oyunçudur. {{pointsConversionFactor}}x = 1 Xal.",
+          "CATCH_HIGHEST_MULTIPLIER": "Qalib turnirdə tək ən yüksək əmsalı tutan oyunçudur. {{pointsConversionFactor}}x = 1 Xal.",
+          "NET_PROFIT_IN_TOTAL": "Qalib ümumi xalis mənfəəti ən yüksək olan oyunçudur (ümumi uduş məbləği minus ümumi mərc məbləği). {{pointsConversionFactor}} {{currency}} = 1 Xal."
+        },
+        "prizes": {
+          "title": "Mükafatlar",
+          "point1": "Mükafatı əldə etmək üçün Turnirdə bitənədək yarışın.",
+          "point2": "Hər qalib yekun yerinə uyğun mükafat alacaq.",
+          "point2-1": "Çağırışın irəliləyişi yalnız çağırış aktiv olduğu müddətdə yenilənir. Mükafat fondu tükənən kimi və ya vaxt bitən kimi irəliləyiş yenilənməsi dayanır.",
+          "point3": "Yekun yer ilə əlaqəli mükafat varsa, Turnir bitdikdən sonra o, avtomatik olaraq hesabınıza əlavə ediləcək.",
+          "point3-1": "Xüsusi Mükafatın alınma vaxtı operatordan asılı olaraq dəyişə bilər. Ətraflı məlumat üçün kazino provayderinizlə əlaqə saxlayın.",
+          "point4": "İştirakçıların siyahısını Liderlər cədvəli modal pəncərəsində görə bilərsiniz."
+        },
+        "pleaseNote": "Turnirdə iştirak üçün tələb olunan minimum mərc məbləğini nəzərə alın. Uyğun olmaq üçün mərcinizin bu həddi ödədiyinə və ya aşdığına əmin olun."
+      },
+      "shared": {
+        "point1": "Yalnız real pul balansı ilə yerləşdirilən mərc(lər) tapşırıq irəliləyişinə hesablanır. Bonus vəsaitlə yerləşdirilən mərc(lər) bu tapşırığa daxil edilmir."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "{{targetMinMultiplier}}x və ya daha çox əmsal tutun",
+      "WIN_MONEY_IN_TOTAL": "Ümumilikdə {{goal}} {{currency}} udun",
+      "BET_IN_TOTAL": "Ümumilikdə {{goal}} {{currency}} mərc edin",
+      "PLACE_BETS": "Ümumilikdə {{goal}} ədəd fərdi mərc edin",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Əmsallar üzrə ümumilikdə {{goal}}x toplayın",
+      "NET_PROFIT_IN_TOTAL": "Xalis mənfəətdə {{goal}} {{currency}}-ə çatın",
+      "Min. bet": "Min. mərc - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Uduşları toplayın",
+          "description": "Qalib ümumi uduş məbləği ən yüksək olan oyunçudur. {{pointsConversionFactor}} {{currency}} = 1 Xal."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Mərc edin",
+          "description": "Qalib qoyulmuş mərcələrin ümumi məbləği ən yüksək olan oyunçudur. {{pointsConversionFactor}} {{currency}} = 1 Xal."
+        },
+        "PLACE_BETS": {
+          "name": "Fərdi mərc edin",
+          "description": "Qalib ümumi fərdi mərc sayı ən yüksək olan oyunçudur. {{pointsConversionFactor}} = 1 Xal."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Əmsalları toplayın",
+          "description": "Qalib bütün uduş əmsallarının birləşmiş cəmi ən yüksək olan oyunçudur. {{pointsConversionFactor}}x = 1 Xal."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Ən yüksək əmsalı tutun",
+          "description": "Qalib turnirdə tək ən yüksək əmsalı tutan oyunçudur. {{pointsConversionFactor}}x = 1 Xal."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Ən yüksək xalis mənfəətlə",
+          "description": "Qalib ümumi xalis mənfəəti ən yüksək olan oyunçudur (ümumi uduş məbləği minus ümumi mərc məbləği). {{pointsConversionFactor}} {{currency}} = 1 Xal."
+        },
+        "Min. bet": "Min. mərc - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Tapşırıq tamamlandı:",
+        "Challenge completed. Take your prize!": "Missiya tamamlandı. Mükafatınızı götürün!",
+        "Prize has been paid. Congratulations!": "Mükafat ödənildi. Təbriklər!",
+        "Challenge ended: all prizes have been won": "Missiya bitdi: bütün mükafatlar qazanıldı",
+        "Challenge has been paused": "Missiya dayandırılıb",
+        "Challenge has been resumed": "Missiya bərpa olundu",
+        "You have been removed from the Challenge by the Administrator": "Administrator tərəfindən Missiyadan çıxarıldınız",
+        "Challenge was canceled": "Missiya ləğv edildi",
+        "Challenge is over! See you at the next challenge!": "Missiya bitdi! Növbəti çağırışda görüşərik!",
+        "Challenge has started! Good luck!": "Missiya başladı! Uğurlar!"
+      },
+      "Tournament": {
+        "Task completed:": "Tapşırıq tamamlandı:",
+        "Challenge completed. Take your prize!": "Turnir tamamlandı. Mükafatınızı götürün!",
+        "Prize has been paid. Congratulations!": "Mükafat ödənildi. Təbriklər!",
+        "Challenge ended: all prizes have been won": "Turnir bitdi: bütün mükafatlar qazanıldı",
+        "Challenge has been paused": "Turnir dayandırılıb",
+        "Challenge has been resumed": "Turnir bərpa olundu",
+        "You have been removed from the Challenge by the Administrator": "Administrator tərəfindən Turnirdən çıxarıldınız",
+        "Challenge was canceled": "Turnir ləğv edildi",
+        "Challenge is over! See you at the next challenge!": "Turnir bitdi! Növbəti çağırışda görüşərik!",
+        "Challenge has started! Good luck!": "Turnir başladı! Uğurlar!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Onlayn:",
+    "Pinned Messages": "Bərkidilmiş mesajlar",
+    "New messages": "Yeni mesajlar",
+    "Send Rain": "Rain göndər",
+    "Your message...": "Mesajınız...",
+    "Total amount": "Ümumi məbləğ",
+    "Total:": "Ümumi:",
+    "Rain": "Yağış",
+    "Quantity:": "Sayı:",
+    "Claim": "Tələb et",
+    "Claimed": "Tələb edilib",
+    "Distributed": "Paylanıb",
+    "Expired": "Müddəti bitib",
+    "Tickets Giveaway": "Bilet hədiyyə paylanması",
+    "Tickets": "Biletlər",
+    "Spam Filter...": "Spam filtri...",
+    "Search emoji..": "Emoji axtar..",
+    "Number of players": "Oyunçuların sayı",
+    "Amount per player": "Oyunçu başına məbləğ",
+    "This feature will give selected amount to random users in chat.": "Bu funksiya seçilmiş məbləği çatda təsadüfi istifadəçilərə verəcək.",
+    "chat-message": {
+      "Good job! 😮": "Əla! 😮",
+      "Wow! 😮": "Oho! 😮",
+      "Awesome! 🌟": "Möhtəşəm! 🌟",
+      "Cool! 😎": "Əla! 😎",
+      "That's huge! 🛩": "Bu, böyükdür! 🛩",
+      "Congratulations 👏": "Təbrik edirik! 👏",
+      "Best in this round with HUGE WIN! 👏": "Bu raundun NƏHƏNG UDUŞLA ən yaxşısı! 👏",
+      "chat-message-ban": {
+        "you": " Sən",
+        "have been": " olmusan",
+        "has been": " olub",
+        "banned-other": " qadağan edilib",
+        "banned-me": " qadağan edilib",
+        "from chat": " çatdan",
+        "from chat for": " müddətinə çatdan",
+        "from chat until": " çatdan bu tarixədək:",
+        "from chat permanently": " çatdan həmişəlik",
+        "day": " gün",
+        "hour": " saat",
+        "min": " dəq",
+        "sec": " san",
+        "reason": ". Səbəb: ",
+        "Reason:": "Səbəb:",
+        "strong language": "Sərt dil",
+        "spam": "Spam",
+        "players": " oyunçular"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Balansı {{amount}} {{currency}} məbləğindən az olan oyunçular üçün söhbətə çıxış məhdudlaşdırılıb",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Son {{duration}} gün ərzində mərc məbləği {{amount}} {{currency}} dəyərindən aşağı olan oyunçular üçün söhbətə giriş məhdudlaşdırılıb",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Hesabı {{duration}} gündən az müddətdir aktiv olan oyunçular üçün söhbətə giriş məhdudlaşdırılıb.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Söhbət qaydaları pozulduğundan mesaj bloklanıb. Növbəti pozuntular qadağa ilə nəticələnə bilər.",
+        "You have been banned from chat. Reason: {reason}.": "Siz çatdan qadağan edilmisiniz. Səbəb: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Siz {{date}} tarixinədək çatdan qadağan edilmisiniz. Səbəb: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Spam filtri...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Sevimlilər",
+          "people": "İnsanlar",
+          "nature": "Təbiət",
+          "objects": "Obyektlər",
+          "places": "Yerlər",
+          "symbols": "Simvollar"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Çat bağlantısı qurulur",
+      "Chat has been disconnected.": "Çat bağlantısı kəsildi.",
+      "Under maintenance": "Texniki xidmət gedir"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "SÖHBƏT QAYDALARI",
+        "point1": "Söhbət zamanı spam etməyin və ya həddən artıq böyük hərflərdən istifadə etməyin.",
+        "point2": "Hörmətli olun; başqa oyunçuları narahat etməyin və ya təhqir etməyin.",
+        "point3": "Özünüzün və ya başqa oyunçuların şəxsi məlumatlarını paylaşmayın.",
+        "point4": "Yalvarmayın və borc, rain və ya bəxşiş istəməyin.",
+        "point5": "Potensial fırıldaq kimi görünə biləcək davranışlardan çəkinin.",
+        "point6": "Heç bir reklam, ticarət, satış, alış və ya xidmət təklifi ilə məşğul olmayın.",
+        "point7": "Balansı {{minBalanceInPlayerCurrency}} {{currency}} məbləğindən az olan oyunçular üçün söhbətə çıxış məhdudlaşdırılıb",
+        "point8": "Mərc məbləği son {{minWagerPeriodInDays}} gün ərzində {{minWagerInPlayerCurrency}} {{currency}} məbləğindən az olan oyunçular üçün söhbətə çıxış məhdudlaşdırılıb",
+        "point9": "Hesabı {{minLifetimePeriodInDays}} gündən az müddətdir aktiv olan oyunçular üçün söhbətə giriş məhdudlaşdırılıb."
+      }
+    }
+  }
+}

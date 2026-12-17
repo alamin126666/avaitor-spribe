@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "NAKALIPAD NA!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Auto bet",
+        "auto cashout": "Auto Cash Out",
+        "Auto Play": "Auto play"
+      },
+      "auto-play": {
+        "Auto play options": "Mga pagpipilian sa auto play",
+        "Number of Rounds:": "Bilang ng mga Round:",
+        "Stop if cash decreases by": "Huminto kung bumababa ang mas ng",
+        "Stop if cash increases by": "Huminto kung tumataas ang cash ng",
+        "Stop if single win exceeds": "Huminto kung lumampas ang isang panalo",
+        "Reset": "I-reset",
+        "Start": "Magsimula",
+        "Bet amount": "Halaga ng taya",
+        "Autoplay total amount:": "Kabuuang halaga ng Auto Play:",
+        "Start Auto": "Simulan ang Auto"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Lahat ng Taya",
+      "Previous": "Nakaraan",
+      "Round Result": "Resulta ng Round",
+      "Bet": "Taya",
+      "Bets": "Mga Taya",
+      "Top": "Pinakamahusay",
+      "Total win": "Kabuuang panalo",
+      "date": "Petsa",
+      "Player": "Manlalaro",
+      "fairness": "Katarungan",
+      "Win": "Panalo",
+      "Result": "Resulta",
+      "Round max.": "Round max.",
+      "top": {
+        "Date & Time": "Petsa at Oras",
+        "X": "X",
+        "Win": "Panalo",
+        "Rounds": "Mga Round",
+        "Day": "Araw",
+        "Month": "Buwan",
+        "Year": "Taon"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Mga Panuntunan",
+      "New messages": "Mga bagong mensahe",
+      "Total:": "Kabuuan:",
+      "Rain": "Ulan",
+      "Claim": "Kunin",
+      "Claimed": "Nakuhan",
+      "Expired": "Mapapaso",
+      "Number of players": "Bilang ng mga manlalaro",
+      "Amount per player": "Halaga ng bawat manlalaro",
+      "chat-message": {
+        "Good job! 😮": "Magaling! 😮",
+        "Wow! 😮": "Wow! 😮",
+        "Awesome! 🌟": "Galing! 🌟",
+        "Cool! 😎": "Cool! 😎",
+        "That's huge! 🛩": "Ang laki niyan! 🛩",
+        "Congratulations 👏": "Pagbati👏",
+        "Best in this round with HUGE WIN! 👏": "Pinakamagaling sa round na ito na may MALAKING PANALO! 👏",
+        " made a rain! 🌧😊": " gumawa ng ulan! 🌧😊",
+        "Free bets for everyone! 😊": "Libreng mga taya sa lahat! 😊",
+        "chat-message-ban": {
+          "you": " Ikaw",
+          "have been": " ay",
+          "has been": " ay",
+          "banned-other": " pinagbawal",
+          "banned-me": " pinagbawal",
+          "from chat for": " mula sa chat sa loob ng",
+          "day": " a",
+          "hour": " o",
+          "min": " m",
+          "sec": " s",
+          "reason": ". Dahilan: ",
+          "strong language": "Pagmumura",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Filter ng spam...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Hanapin ang emoji...",
+            "favorites": "Mga paborito",
+            "people": "Mga tao",
+            "nature": "Kalikasan",
+            "objects": "Mga bagay",
+            "places": "Mga lugar",
+            "symbols": "Mga simbolo"
+          },
+          "chat-input-tool-rain": {
+            "description": "Ang tampok na ito ay magbibigay ng napiling halaga sa mga sapalarang mga gumagamit sa chat.",
+            "amount per player": "Halaga ng bawat manlalaro,",
+            "number of players": "Bilang ng mga manlalaro"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Kilalanin",
+    "animation": "Animasyon",
+    "archive": "Archive",
+    "auto": "Auto",
+    "avatar": "Avatar",
+    "back": "Balik",
+    "bet": "Taya",
+    "cancel": "Kanselahin",
+    "cash_out": "Mag-cash out",
+    "cashed_out": "Na-cash out",
+    "Challenge Tickets": "Mga Tiket sa Hamon",
+    "change": "Baguhin",
+    "CHANGE": "PALITAN",
+    "claim": "Kunin",
+    "CLAIM": "KUNIN",
+    "close": "Isara",
+    "Game Room: Room #": "Silid Laruan: Silid #{{value}}",
+    "Room #": "Silid #{{value}}",
+    "multiplier": "Multiplier",
+    "continue": "Magpatuloy",
+    "emoji": "Emoji",
+    "End balance": "Huling balanse",
+    "free_bets": "Mga libreng taya",
+    "game_limits": "Mga limitasyon ng laro",
+    "game_rules": "Mga panuntunan ng laro",
+    "home": "Home",
+    "how_to_play": "Paano maglaro",
+    "load_more": "Mag-load nang higit pa",
+    "music": "Musika",
+    "my_bet_history": "Ang kasaysayan ng taya ko",
+    "notification": "Abiso",
+    "Other_Settings": "Iba pang Mga Setting",
+    "provably_fair_settings": "Mga setting ng Provably Fair",
+    "rain": "Ulan",
+    "random": "Sapalaran",
+    "reply": "Sumagot",
+    "round": "Round",
+    "round_history": "Kasaysayan ng Round",
+    "save": "I-save",
+    "Settings": "Mga Setting",
+    "sound": "Tunog",
+    "Start_balance": "Panimulang balanse",
+    "stop": "Huminto",
+    "thank_you_for_playing": "Salamat sa paglalaro",
+    "This_functionality_is_disabled": "Naka-disable ang functionality na ito",
+    "total": "Kabuuan",
+    "WAITING_FOR_NEXT_ROUND": "NAGHINTAY SA SUSUNOD NA ROUND",
+    "waiting_for_next_round": "Naghintay sa susunod na round",
+    "watch": "Manood",
+    "what_is_provably_fair": "Ano ang Provably Fair",
+    "win": "Manalo",
+    "Connection...": "Koneksyon...",
+    "modals": {
+      "free-bets-management": {
+        "title": "PAMAMAHALA NG MGA LIBRENG TAYA",
+        "play with cash": "Maglaro gamit ang cash",
+        "active free bets": "MGA AKTIBONG LIBRENG TAYA",
+        "quantity": "Dami",
+        "granted": "Ipinagkaloob:",
+        "min cashout coefficient": "Min. na cash out multiplier:",
+        "expires": "Mapapaso:",
+        "no active free bets": "Wala Pang Aktibong Libreng Taya!",
+        "nothing yet": "Wala pa"
+      },
+      "fairness": {
+        "server seed": "Seed ng Server:",
+        "server tip": "Nabuo sa panig namin",
+        "client seed": "Seed ng Kliyente:",
+        "client tip": "Nabuo sa panig ng manlalaro",
+        "player": "Manlalaro N{{value}}:",
+        "seed": "Seed:",
+        "not enough": "Kulang ang mga manlalaro",
+        "hash": "Pinagsamang SHA512 Hash:",
+        "hash tip": "Pinagsama ang mga seed na nasa itaas at ginawang SHA512 Hash. Ito ang resulta ng iyong laro",
+        "hex": "Hex:",
+        "decimal": "Decimal:",
+        "result": "Resulta:",
+        "help": "Para sa mga tagubilin tingnan ang"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Gumagamit ang larong ito ng teknolohiya ng Provably Fair para matukoy ang resulta ng laro. Ang gamit na ito ay binibigyan ka ng kakahayang baguhin ang iyong seed at siguraduhin ang pagiging patas ng laro."
+        },
+        "seed-change": {
+          "change seed": "BAGUHIN ANG SEED",
+          "enter new seed": "Ilagay ang bagong seed:"
+        },
+        "alert": "Hindi mo mababago ang seed habang aktibo ang taya",
+        "client-part": {
+          "title": "Kliyente ng (iyong) seed:",
+          "text": "Ang resulta ng round ay mula sa kombinasyon seed ng server at ng unang 3 taya ng round.",
+          "random": "Sapalaran sa bawat bagong laro",
+          "current": "Kasalukuyan:",
+          "manual": "Manu-manong ilagay"
+        },
+        "server seed": "Server ng seed SHA256:",
+        "bottom": "Masusuri mo ang pagkapatas ng bawat taya mula sa kasaysayan ng taya"
+      },
+      "game-avatar": {
+        "title": "PALITAN ANG AVATAR"
+      },
+      "Change Room": {
+        "title": "PALITAN ANG SILID",
+        "text": "Ang pagpapalit ng silid ay magreresulta sa muling pagsisimula ng laro. Nais mo bang magpatuloy?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Ang Aviator ay isang bagong henerasyon ng iGaming na paglilibang. Puwede kang manalo nang maraming beses nang higit pa, sa ilang segundo! Ang Aviator ay binuo sa isang provably fair system, na sa kasalukuyan ay ang tanging tunay na garantiya ng katapatan sa industriya ng pagsusugal.",
+          "main-text-neutral": "Ang larong ito ay isang bagong henerasyon ng iGaming na paglilibang. Puwede kang manalo nang maraming beses nang higit pa, sa ilang segundo! Ang laro ay binuo sa isang provably fair system, na sa kasalukuyan ay ang tanging tunay na garantiya ng katapatan sa industriya ng pagsusugal.",
+          "link": "Magbasa nang higit pa tungkol sa provably fair system",
+          "steps": {
+            "title": "Ang Aviator ay kasing dali ng paglalaro ng 1-2-3:",
+            "title-neutral": "Ang laro ay kasing dali ng paglalaro ng 1-2-3:",
+            "first-step": " bago lumipad",
+            "second-step": " habang papalipad ang iyong Lucky Plane at tumaas ang iyong mga panalo.",
+            "third-step": "bago mawala ang eroplano at nanalo ng X beses pa!",
+            "text": "Ngunit tandaan, kung wala kang panahong mag-Cash Out bago lumipad ang Lucky Plane, mawawala ang iyong taya. Ang Aviator ay purong pananabik! Sumugal at manalo. Nakasalalay ito sa iyong mga kamay!",
+            "text-neutral": "Ngunit tandaan, kung wala kang panahong mag-Cash Out bago lumipad ang Masuwerteng Eroplano, mawawala ang iyong taya. Ang laro ay purong pananabik! Sumugal at manalo. Nakasalalay ito sa iyong mga kamay!"
+          },
+          "details": {
+            "title": "Higit pang mga detalye",
+            "point1": "Ang multiplier ng panalo ay nagsisimula sa 1x at papalaki ng papalaki habang ang Lucky Plane ay papalipad.",
+            "point2": "Ang iyong mga panalo ay kinakalkula sa multiplier kung saan ka gumawa ng Cash Out, minultiply sa iyong taya.",
+            "point3": "Bago magsimula ang bawat round, ang aming provably fair random number generator ay bumubuo ng multiplier kung saan lilipad ang Maswerteng Eroplano. Puwede mong suriin ang katapatan ng henerasyong ito sa pamamagitan ng pag-klik sa icon na {{icon}} sa tab na Top.",
+            "multiplierFormula": "Ang bilis ng pagtaas ng multiplier ay nag-iiba at maaaring matukoy gamit ang pormula: multiplier = {{multiplierFormula}}."
+          },
+          "game-functions": {
+            "title": "MGA KAKAYANAN NG GAME",
+            "bet-cashout": {
+              "title": "Taya at Cash Out",
+              "point1": "Pumili ng isang halaga at pindutin ang \"Taya\" na pindutan para makagawa ng taya.",
+              "point2": "Puwede kang gumawa ng dalawang taya nang sabay-sabay, sa pamamagitan ng pagdaragdag ng pangalawang panel ng taya. Para magdagdag ng pangalawang panel ng taya, pindutin ang plus icon, na matatagpuan sa kanang sulok sa itaas ng unang panel ng taya.",
+              "point3": "Pindutin ang \"Cash Out\" na pindutan para i-cash out ang iyong mga panalo. Ang iyong panalo ay ang iyong taya na pinarami ng cash out multiplier.",
+              "point4": "Nawala ang iyong taya, kung hindi ka nag-cash out bago lumipad ang eroplano.",
+              "point4-example-1": "Halimbawa:",
+              "point4-example-2": "Kung ang eroplano ay bumagsak sa multiplier na 1.25x, nangangahulugan ito na ang multiplier ay umabot sa 1.24x at pagkatapos ay bumagsak.",
+              "point4-example-3": "Ang 1.25x ay itinuturing na multiplier ng pagbagsak ng eroplano. Kung itinakda mo ang auto cashout sa 1.25x, ang iyong taya ay talo dahil bumagsak ang eroplano bago makarating sa auto cashout point.",
+              "point4-example-4": "Siguraduhin na laging mag-cash out bago ang crash multiplier upang makuha ang iyong mga panalo!",
+              "point5": "Puwede mong kanselahin ang pusta sa pamamagitan ng pag-press sa button na \"Kanselahin\" kung hindi pa nagsisimula ang round.",
+              "point6": "Baguhin ang laki ng pusta gamit ang mga button na \"+\" at \"-\" para baguhin ang halaga ng pusta. Puwede ring pumili ng laki ng pusta gamit ang mga nakatakda na halaga o mano-manong maglagay ng halaga."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Auto-Play at Auto Cash Out",
+              "point1": "Ang Auto Play ay isina-aktibo mula sa tab na \"Auto\" sa panel ng taya, sa pamamagitan ng pagpindot sa \"Auto Play\" na pindutan.",
+              "point2": "Sa Auto Play na Panel, ang pagpipiliang \"Ihinto kung bumababa ang cash nang\" ay ihihinto ang Auto Play, kung ang balanse ay nabawasan ng napiling halaga.",
+              "point3": "Sa Auto Play na Panel, ang pagpipiliang \"Ihinto kung bumababa ang cash nang\" ay ihihinto ang Auto Play, kung ang balanse ay itinaas ng napiling halaga.",
+              "point4": "Sa Auto Play Papel, ang pagpipiliang \"Ihinto kung lumampas ang isang panalo\" ay ihihinto ang Auto Play, kung ang isang panalo ay nalampasan ang napiling halaga.",
+              "point5": "Ang Auto Cash Out ay makukuha mula sa tab na \"Auto\" sa panel ng Taya. Pagkatapos paganahin, ang iyong taya ay awtomatikong maka-cash out kapag naabot nito ang inilagay na multiplier.",
+              "point6": "Ang Auto Play ay isina-aktibo mula sa tab na \"Auto\" sa panel ng Taya, sa pamamagitan ng  pag-check sa checkbox na \"Auto Bet\". Pagkatapos paganahin, awtomatikong ilalagay ang mga taya, ngunit para sa Cash out, dapat mong pindutin ang \"Cash Out\" na pindutan sa bawat round. Kung gusto mong awtomatikong ma-cash out ang taya, gamitin mo ang pagpipiliang \"Auto Cash Out\"",
+              "point5-detailed": "Available ang Auto Cash Out mula sa tab na 'Auto' sa panel ng Taya. Pagkatapos ng pag-activate, ang iyong taya ay awtomatikong mai-cash out kapag naabot nito ang multiplier na ipinasok. Kung eksaktong aalis ang eroplano kapag tumugma ang multiplier sa napili mo para sa awtomatikong pag-cashout, ang pag-ikot ay mabibilang bilang isang pagkatalo. Halimbawa, kung ang awtomatikong cashout multiplier ay nakatakda sa 1.5x at ang eroplano ay lumipad sa parehong 1.5x multiplier, ang laban ay mawawala.",
+              "point7": "Bago simulan ang Auto Play, pumili ng laki ng pusta na gusto mong gamitin sa laro. Inilarawan sa seksyong Pusta at pag-cash out kung paano ito gawin.",
+              "point8": "Sa pag-configure ng Auto Play, pumili ng bilang ng mga round mula sa mga ibinigay na opsyon, at isa o higit pang kondisyon ng pagtigil gaya ng \"Itigil kung bumaba ang balanse nang\", \"Itigil kung tumaas ang balanse nang\", \"Itigil kung lumampas ang iisang panalo sa\".",
+              "point9": "Puwede mong itigil ang Auto Play sa pamamagitan ng pag-press sa button na Itigil.",
+              "point10": "Kapag kino-configure ang Auto Play, piliin ang bilang ng mga round mula sa mga ibinigay na opsyon kung pagkatapos nito ay awtomatikong hihinto ang Auto Play.",
+              "point11": "Maaari mo ring baguhin ang halaga ng taya, na awtomatikong ilalagay para sa napiling bilang ng mga round. "
+            },
+            "live-bets-statistics": {
+              "title": "Mga Live na Taya at Istatistika",
+              "point1": "Sa kaliwang bahagi ng interface ng laro (o sa ilalim ng Panel ng Taya sa mobile), ay matatagpuan ang Panel ng mga Tayang Live. Makikita mo rito ang lahat ng mga taya na inilalagay sa kasalukuyang round.",
+              "point2": "Ibahagi ang mga resulta ng round sa pamamagitan ng pag-klik sa {{icon}} at pagdikit sa chat.",
+              "point3": "Sa \"Itaas\" na panel, matatagpuan ang mga istatistika ng laro. Puwede kang tumingin ng mga panalo ayon sa halaga, o Cash Out multiplier, at makita ang mga pinakamalalaking multiplier sa mga round."
+            },
+            "in-game-chat": {
+              "title": "Chat sa Laro",
+              "point1": "Sa kanang bahagi ng interface ng laro (o pagkatapos ng pagpindot sa icon ng Chat, sa kanang sulok sa itaas ng mobile interface), matatagpuan ang Chat Panel. Sa Chat, puwede kang makipag-usap sa iba pang mga manlalaro. Gayundin, ang impormasyon tungkol sa malaking panalo ay awtomatikong nai-popost sa Chat."
+            },
+            "free-bets": {
+              "point1": "Puwede mong suriin ang katayuan ng mga Libreng Taya, mula sa Menu ng Laro > Mga Libreng Taya. Ang mga Libreng Taya ay iginagawad ng operator, o ng Tampok na Ulan."
+            },
+            "rain-feature": {
+              "title": "Tampok na Ulan",
+              "point1": "Ang operator ay maaaring maglagay ng Free Bets sa chat sa pamamagitan ng Rain feature. Upang makuha ang mga Free Bets na ito, pindutin lamang ang button na “Claim” kapag lumabas ang mga ito sa chat.",
+              "point2": "Maaaring magbigay ng Free Bets ang mga manlalaro para sa iba, gamit ang panel ng \"Rain\". Upang ibahagi ang Free Bets, pindutin ang button na“Rain” sa ibaba ng chat. Maaaring kunin ng ibang manlalaro ang mga ito sa pamamagitan ng pagpindot sa button na \"Claim\"."
+            },
+            "randomization": {
+              "title": "Pagsasapalaran",
+              "point1": "Ang multiplier para sa bawat round ay nabuo sa pamamagitan ng \"Provably Fair\" na algorithm at ganap na maliwanag, at 100% na patas. ",
+              "point2": "Puwede mong suriin at baguhin ang mga setting ng Provably Fair mula sa menu ng Laro > Mga setting ng Provably Fair.",
+              "point3": "Maaari mong suriin ang pagiging patas ng bawat round sa pamamagitan ng pagpindot sa {{icon}} icon, sa tapat ng mga resulta sa \"Aking Mga Pusta\" o sa loob ng mga \"Nasa Itaas\" na tab."
+            },
+            "minimum_bet_value": {
+              "title": "Pinakamababang halaga ng taya",
+              "point1": "Ang pinakamababang halaga ng taya para sa larong ito ay {{minBankValue}} {{currency}} (pinakamababang taya multiplied sa 1.01)."
+            },
+            "return-to-player": {
+              "title": "Bumalik sa Manlalaro",
+              "point1": "Ang kabuuang teoretikal na balik sa manlalaro ay {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Menu ng Laro",
+              "point1": "I-access ang menu ng laro sa pamamagitan ng pag-tap sa button ng menu sa kanang sulok sa itaas ng screen.",
+              "point2": "I-toggle ang switch ng \"Tunog\" para i-on o i-off ang mga tunog ng laro.",
+              "point3": "I-toggle ang switch ng \"Musika\" para i-on o i-off ang background na musika ng laro.",
+              "point4": "I-toggle ang switch ng \"Animation\" para i-on o i-off ang animation ng eroplano.",
+              "point5": "I-press ang button ng \"Mga Limitasyon\" para tingnan ang mga limitasyon para sa mga minimum at maximum na pusta, pati na rin ang maximum na limitasyon ng panalo.",
+              "point6": "I-press ang button na \"History ng Aking Mga Pusta\" para makita ang history ng mga nakaraang pusta mo",
+              "point7": "Buksan ang \"Mga Panuntunan ng Laro\" para basahin ang mga detalyadong panuntunan ng laro"
+            },
+            "multi-rooms": {
+              "title": "Maramihang Silid",
+              "point1": "Sa simula ng bawat sesyon ng laro, ang mga manlalaro ay random na itinatalaga sa maaring silid at mananatili sa silid na iyon hanggang matapos ang sesyon. Ang manlalaro ay maaring magpalit ng silid laruan sa pamamagitan ng pagpili sa mga maaring opsyon sa \"Silid Laruan\" na seksyon ng game menu.",
+              "point2": "Ang bawat server ay malayang gumagawa ng resulta ng round, gamit ang natatanging Server at Players Seed na setting upang matiyak ang Provably Fair na resulta."
+            },
+            "other": {
+              "title": "Iba pa",
+              "point1": "Kung ang koneksyon sa internet ay nagambala kapag aktibo ang taya, ang laro ay auto cash out sa kasalukuyang multiplier, at ang panalong halaga ay idadagdag sa iyong balanse.",
+              "point1Version2": "Kung ang koneksyon sa internet ay nagambala habang aktibo ang taya, ang taya ay mawawala, maliban kung nakapag-cash out na o narating na ang pinakamataas na panalo.",
+              "point2": "Sakaling may di paggana sa gaming hardware/software, ang lahat ng mga apektadong taya ng laro at payout ay naging walang bisa at ang lahat ng mga apektadong taya ay nai-refund.",
+              "unfinished game": "Ang hindi natapos na laro ay awtomatikong na-cash out.",
+              "max_win": "Ang laro ay awtomatikong maka-cash out kung ang iyong panalo ay aabot ng {{maxWin}} {{currency}} o higit pa.",
+              "inactivityTime": "Kung nanatiling di aktibo ang mga player nang higit sa {{min}} minuto, awtomatikong tatapusin ng system ang session ng di aktibong player."
+            },
+            "version": "Bersiyon"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100% na FAIR GAME",
+        "top text": "Ang \" Aviator \"ay batay sa teknolohiyang cryptographic na tinatawag na \"Provably Fair\". Ginagarantiyahan ng teknolohiyang ito ang 100% na pagiging patas ng resulta ng laro. Sa teknolohiyang ito, imposible para sa anumang ikatlong partido na manghimasok sa proseso ng laro.",
+        "top text-neutral": "Ang larong ito ay batay sa teknolohiyang cryptographic na tinatawag na \"Provably Fair\". Ginagarantiyahan ng teknolohiyang ito ang 100% na pagiging patas ng resulta ng laro. Sa teknolohiyang ito, imposible para sa anumang ikatlong partido na manghimasok sa proseso ng laro.",
+        "How does it work": "Paano ito gumagana",
+        "Simple": "Mabilis na paliwanag:",
+        "text1": "Ang resulta ng bawat round (Ang \"Fly away\" multiplier ng Laro ) ay hindi nabuo sa aming mga server. Ito ay nabuo sa tulong ng mga round player at ganap na transparent. Sa ganitong paraan, imposible para sa sinuman na manipulahin ang output ng laro. Gayundin, kahit sino ay puwedeng suriin at kumpirmahin ang pagiging patas ng laro",
+        "more": "Higit pang impormasyon:",
+        "text2-1": "Ang resulta ng round ay nabuo mula sa apat na nagsasariling kalahok ng round: ang operator ng laro at unang 3 na manunugal ng round. Ang Operator ay bumubuo ng server seed (sapalarang 16 na simbolo). Ang May publikong hashed na bersyon ng server seed bago magsimula ang round",
+        "text2-2": "(Sa menu ng user, suriin ang \"Provably Fair Settings \" at pagkatapos ay \"Next server seed SHA256\")",
+        "text2-3": "Ang client seed ay nabuo sa gilid ng bawat manlalaro at kapag nagsimula ang round, ang unang 3 mga manunugal ay nakikilahok sa pagbuo ng resulta ng round. ",
+        "text2-4": "Kapag nagsimula ang round, pinagsasama ng laro ang server seed na may tatlong client seeds. Mula sa pinagsamang mga simbolo ay nabuo ang SHA512 hash, at mula sa resulta ng hash - resulta ng laro.",
+        "video title": "Paano suriin",
+        "stats-1": "Puwede mong suriin ang pagiging patas ng bawat round mula sa kasaysayan ng laro, sa pamamagitan ng pag-click sa berdeng icon.",
+        "stats-2": "Sa nakabukas na window, makikita mo ang server seed, 3 pares ng mga player seed, pinagsamang hash at resulta ng round.",
+        "settings-1": "May publikong hashed na bersyon ng server seed sa mga susunod na round sa window ng mga setting (sa menu ng user, suriin ang \"Provably Fair Settings\" at pagkatapos ay \"Next server seed SHA256\").",
+        "settings-2": "Puwede mo ring baguhin ang iyong client seed dito.",
+        "settings-3": "Kung nais mong lumahok sa pagbuo ng resulta ng round, tiyaking nasa pagitan ka ng unang 3 mga manlalaro na tumaya sa round na iyon."
+      },
+      "quick-help": {
+        "step1": "Tumaya, o kahit dalawa nang sabay at hintaying magsimula ang round.",
+        "step2": "Hanapin ang maswerteng eroplano. Ang iyong panalo ay taya na pinarami ng isang coefficient ng maswerteng eroplano.",
+        "step3": "Mag-cash out bago lumipad ang eroplano at ang pera ay sa iyo na!",
+        "details": "mga detalyadong panuntunan"
+      },
+      "game-limits": {
+        "min-bet": "Minimum na taya",
+        "max-bet": "Pinakamalaking taya",
+        "max-win-one-bet": "Pinakamalaking panalo para sa isang taya",
+        "Maximum Multiplier, X:": "Pinakamataas na Multiplier, X:"
+      },
+      "other_settings": {
+        "title": "IBA PANG MGA SETTING",
+        "Hide_My_Activity": "Itago ang Aktibidad Ko",
+        "Hide_Live_Bets_and_Statistics": "Itago ang Mga Live na Taya at Istatistika"
+      },
+      "notification": {
+        "account_history": "Kasaysayan ng Account",
+        "alderney_message": "Ang larong ito ay nasubok sa pamamagitan ng sertipikadong laboratoryo, lisensyado ng UKGC, MGA at iba pang mga awtoridad. Ang laro ay hindi kinokontrol o sinusubaybayan ng Alderney Gambling Control Commission, at ang AGCC ay hindi obligadong aksyonan ang anumang mga reklamo."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Sinusubukang kumonekta...",
+        "slow connection": "Mabagal na koneksyon"
+      },
+      "disconnect-message": {
+        "text": "Ikaw ay nasagot. Suriin ang koneksyon at i-refresh ang iyong browser, o bumalik sa landing page",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Para sa iyong rehiyon, ang laro ay maaari lamang laruin gamit ang {{allowedCurrencies}} na (mga) pera",
+        "Sorry, the game is not available in your region": "Paumanhin, ang laro ay hindi magagamit sa iyong rehiyon",
+        "Session ended. The game was opened in another browser window.": "Natapos ang session. Binuksan ang laro sa isa pang window ng browser."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Tinanggihan ang aksiyon dahil sa kahina-hinalang aktibidad",
+          "New seed not saved!": "Hindi nai-save ang bagong seed!",
+          "New seed saved!": "Nai-save ang bagong seed!",
+          "This bet has already been added": "Inilagay na ang tayang ito",
+          "Not enough balance": "Hindi sapat na balanse",
+          "Bad request": "Masamang kahilingan",
+          "Bet exists": "Mayroong taya",
+          "Free bet is not ready to cash out": "Hindi pa puwedeng makuha ang pera sa libreng taya",
+          "Bet is already cashed out": "Nakuha na ang pera sa taya",
+          "Free bet is not found": "Hindi mahanap ang libreng taya",
+          "No free bets left": "Walang natira na libreng taya",
+          "Stage time out": "Wala ng oras",
+          "Something went wrong": "May nangyaring mali",
+          "You have cashed out!": "Nakapag-cash out ka!",
+          "Bet {{betId}} has been cashed out!": "Ang pustang {{betId}} ay na-cash out na!",
+          "Low balance": "Mababang Balanse",
+          "chat-low-balance": "Para magamit ang chat, ang iyong balanse ay hindi dapat 0",
+          "Free bet has expired": "Nag-expire na ang libreng bet",
+          "No free bets remaining": "Wala nang natitirang libreng bet",
+          "Rain can't be claimed": "Hindi makuha ang Ulan",
+          "Rain place not found": "Hindi nahanap ang rain place",
+          "Anti spam delay time has not expired": "Ang oras ng anti spam delay ay hindi napapaso",
+          "copied": "Nakopya!",
+          "copied-for-chat": "Kinopya para sa chat!",
+          "rain-has-been-dropped": "🌧Pumatak ang ulan. Kunin ang iyong bahagi nang mabilis! →",
+          "Please, set number of rounds": "Pakiusap, itakda ang bilang ng mga round",
+          "Can't set 0.00 as stop point": "Hindi puwedeng itakda ang 0.00 bilang stop point",
+          "Please, specify decrease or exceed stop point": "Pakiusap, itakda ang pagbaba o lumampas sa stop point",
+          "Loss limit has been reached": "Naabot na ang limitasyon ng pagkalugi",
+          "Daily loss limit has been reached": "Naabot na ang pang-araw-araw na limitasyon ng pagkalugi",
+          "Weekly loss limit has been reached": "Naabot na ang lingguhang limitasyon ng pagkalugi",
+          "Monthly loss limit has been reached": "Naabot na ang buwanang limitasyon ng pagkalugi",
+          "Yearly loss limit has been reached": "Naabot na ang taunang limitasyon ng pagkalugi",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Ang pinakamababang taya sa {{duration}} minuto ay dapat na {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Hindi sapat ang balanse. Ang pinakamababang balanse ay {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Kinansela ng administrator ang iyong libreng pusta.",
+          "Your freebet was claimed by the administrator": "Na-claim ng administrator ang iyong libreng pusta.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Kung matagal kang di naging aktibo, maglagay ng bet para maiwasan ang disconnection.",
+          "You can claim up to {amount} freebets within the promo": "Maaari kang kumuha ng hanggang {{amount}} mga freebet sa loob ng promo",
+          "You can claim up to {amount} freebets within {duration} days": "Maaari kang kumuha ng hanggang {{amount}} mga freebet sa loob ng {{duration}} araw",
+          "You can claim up to {amount} freebets within {duration} hours": "Maaari kang kumuha ng hanggang {{amount}} mga freebet sa loob ng {{duration}} oras",
+          "You can claim up to {amount} freebets within {duration} minutes": "Maaari kang kumuha ng hanggang {{amount}} mga freebet sa loob ng {{duration}} minuto",
+          "You already have a ticket for this challenge": "May hawak ka nang ticket para sa hamong ito",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Huling pagkakataon para maglagay ng best. Tatapusin ang session mo dahil di ka na aktibo.",
+          "You've got a Free Bet!": "Nakakuha ka ng Libreng Taya!",
+          "You have reached the Maximum Win amount!": "Naabot mo na ang halaga ng Maximum na Panalo!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Para i-claim ang libreng taya, ang iyong minimum na pusta mula sa huling {{duration}} (na) minuto ay hindi dapat bababa sa {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Para i-claim ang libreng taya, ang iyong minimum na balance ay hindi dapat bababa sa {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Na-block ang mensahe dahil sa ipinagbabawal na content o sa pag-detect ng spam.",
+          "The selected room is unavailable. You have been connected to another room.": "Ang napiling silid ay hindi maari. Ikaw ay ikinonekta sa ibang silid.",
+          "Too many requests": "Napakaraming mga kahilingan",
+          "Round details are not available for this round": "Hindi available ang mga detalye ng round para sa round na ito"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "May mga Libreng taya:",
+        "All free bets spent!": "Ginamit ang libreng taya!",
+        "Minimum cashout multiplier:": "Min. na cash out:",
+        "Manage": "Pangasiwaan"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Ene",
+        "Feb": "Peb",
+        "Mar": "Mar",
+        "Apr": "Abr",
+        "May": "Mayo",
+        "Jun": "Hun",
+        "Jul": "Hul",
+        "Aug": "Ago",
+        "Sep": "Set",
+        "Oct": "Okt",
+        "Nov": "Nob",
+        "Dec": "Dis"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Pusta {{betId}}",
+    "Cash Out": "Mag-cash out"
+  },
+  "challenges": {
+    "Active": "Aktibo",
+    "Archive": "Archive",
+    "Guaranteed": "Garantiya",
+    "How to play": "Paano maglaro?",
+    "Tasks": "Mga Gawain",
+    "Tickets": "Mga Ticket",
+    "Start:": "Simula:",
+    "End:": "Wakas:",
+    "Players": "Mga Manlalaro",
+    "Scored": "Naiskor",
+    "By joining the event, you are agreeing to the:": "Sa pagsali sa event, sumasang-ayon ka sa:",
+    "Leaderboard": "Leaderboard",
+    "No players yet :(": "Wala pang mga manlalaro :(",
+    "You can be one of the first!": "Maaari kang maging isa sa mga nauna!",
+    "Total Players": "Kabuuang Mga Manlalaro",
+    "Total Prizes": "Kabuuang Mga Premyo",
+    "Detailed rules": "Mga detalyadong panuntunan",
+    "Other Information": "Iba pang Impormasyon",
+    "Min. Bet:": "Min. Taya:",
+    "Prizes": "Mga Premyo",
+    "Left": "Natitira",
+    "Points scored": "Mga Puntos na Naiskor",
+    "About Points": "Tungkol sa Mga Puntos",
+    "Points Mult.": "Mult. ng Puntos",
+    "Yes": "Oo",
+    "Position": "Posisyon",
+    "Place": "Pwesto",
+    "Prize pool": "Pondo ng premyo",
+    "Show all": "Ipakita lahat",
+    "No Active Tickets. Yet!": "Wala pang Aktibong Mga Ticket!",
+    "No Archive Tickets. Yet!": "Wala pang Mga Ticket sa Archive!",
+    "Joining the Challenge requires Ticket": "Kailangan ng Ticket para makasali sa Hamon",
+    "CASH PRIZE": "PREMYONG CASH",
+    "Cash Prize": "Premyong Cash",
+    "Tournament": "Paligsahan",
+    "Mission": "Misyon",
+    "action": {
+      "Back to top": "Bumalik sa itaas",
+      "Take my Prize": "Kunin ang Premyo ko",
+      "Join": "Sumali"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Matagumpay kang nakasali sa Mission. Maghintay para sa simula.",
+        "You've already claimed your prize! See you at the next challenge": "Nakuha mo na ang iyong premyo! Magkita tayo sa susunod na hamon 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Oops! Ang Mission ay naka-pause. Magpapatuloy ito sa ilang sandali 😕",
+        "xMission is over! See you at the next challenge": "Tapos na ang Mission! Magkita tayo sa susunod na hamon 😊",
+        "xMission is over! Try harder next time!": "Tapos na ang Mission! 😕\nGalingan mo sa susunod!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Mas mababa sa minimum na {{amount}} {{currency}} para sa Mission ang taya mo! Naka-pause ang progreso."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Matagumpay kang sumali sa Tournament. Maghintay para sa simula.",
+        "You've already claimed your prize! See you at the next challenge": "Nakuha mo na ang iyong premyo! Magkita tayo sa susunod na hamon 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Oops! Ang Tournament ay naka-pause. Magpapatuloy ito sa ilang sandali 😕",
+        "xTournament is over! See you at the next challenge": "Tapos na ang Tournament! Magkita tayo sa susunod na hamon 😊",
+        "xTournament is over! Try harder next time!": "Tapos na ang Tournament! 😕\nGalingan mo sa susunod!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Mas mababa sa minimum na {{amount}} {{currency}} para sa Tournament ang taya mo! Naka-pause ang progreso."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Paano maglaro?",
+        "Welcome": "Maligayang pagdating sa Mission! Humanda para sa mga kapanapanabik na hamon at kumita ng kamangha-manghang mga gantimpala.",
+        "Here’s how it works:": "Ganito ito gumagana:",
+        "joinTheChallenge": {
+          "title": "Sumali sa Mission",
+          "text": "Kapag inanunsyo ang isang Mission, i-click lang ang button na “Sumali” para kumpirmahin ang iyong paglahok. Huwag palampasin!"
+        },
+        "taskProgress": {
+          "title": "Progreso ng Gawain",
+          "text": "Kapag nagsimula ang Mission, makikita mo ang progress bar na sumusubaybay sa pagkumpleto mo ng mga gawain. Laruin ang laro at isagawa ang mga partikular na gawain na nakatalaga sa Mission."
+        },
+        "fightForYourPrize": {
+          "title": "Ipaglaban ang iyong Premyo",
+          "text": "Bilisan mo! Limitado ang oras, kaya kailangan mong makumpleto ang Mission sa tamang oras para makuha ang premyo.",
+          "textPrizeFundLimited": "Bilis! Ang pondo ng premyo para sa Mission ay limitado, kaya kung mas mabilis mong makumpleto ang lahat ng mga gawain, mas malaki ang pagkakataong makuha mo ang iyong mga gantimpala."
+        },
+        "challengeCompletion": {
+          "title": "Pagkumpleto ng Mission",
+          "text": "Kapag matagumpay mong natapos ang lahat ng gawain para sa Mission, magiging kwalipikado kang matanggap ang mga premyo mo. Nakaka-excite, ’di ba?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Sumali sa Mission, galingan mo, at sikaping maging isa sa mga mananalo. Good luck sa Mission mo!",
+        "Detailed rules": "Mga detalyadong panuntunan"
+      },
+      "xTournament": {
+        "title": "Paano maglaro?",
+        "Welcome": "Maligayang pagdating sa Tournament! Humanda para sa mga kapanapanabik na hamon at kumita ng kamangha-manghang mga gantimpala.",
+        "Here’s how it works:": "Ganito ito gumagana:",
+        "joinTheChallenge": {
+          "title": "Sumali sa Tournament",
+          "text": "Kapag inanunsyo ang isang Tournament, i-click lang ang button na \"Sumali\" para kumpirmahin ang iyong paglahok. Huwag palampasin!"
+        },
+        "taskProgress": {
+          "title": "Progreso ng Gawain",
+          "text": "Kapag nagsimula ang Tournament, makikita mo ang score bar na sumusubaybay sa iyong mga puntos. Laruin ang laro at isagawa ang mga partikular na gawain na nakatalaga sa Tournament."
+        },
+        "fightForYourPrize": {
+          "title": "Ipaglaban ang iyong Premyo",
+          "text": "Bilisan mo! Hinahati ang pondo ng premyo para sa Tournament ayon sa mga pwesto sa pagtatapos, kaya habang mas marami kang puntos, mas malaki ang tsansa mong manalo ng premyo."
+        },
+        "challengeCompletion": {
+          "title": "Pagkumpleto ng Tournament",
+          "text": "Kapag natapos na ang Tournament at napagpasyahan na ang mga pwesto sa pagtatapos, maaari kang maging kwalipikadong matanggap ang mga premyo mo. Nakaka-excite, ’di ba?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Sumali sa Tournament, galingan mo, at sikaping maging isa sa mga mananalo. Good luck sa Tournament mo!",
+        "Detailed rules": "Mga detalyadong panuntunan"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Mga Panuntunan ng Mission",
+        "stepInto": "Pumasok sa mundo ng Spribe Missions, kung saan naghihintay sa’yo ang mga kapanapanabik na hamon at gawain. Tapusin ang mga ito sa tamang oras para makuha ang mga gantimpala mo. Isa itong personal mong karera laban sa oras na may kaakit-akit na mga premyong mapapanalunan. Sumali na, tapusin ang mission mo, at kunin ang gantimpala!",
+        "rules": {
+          "title": "Mga Panuntunan",
+          "point1": "Para makasali sa Mission, i-click ang button na \"Sumali\" at maghintay na magsimula ang mission.",
+          "point2": "Para makumpleto ang mission, tuparin ang lahat ng gawain sa tamang oras.",
+          "point3": "Makilahok sa mga gawain sa Mission, at tiyaking ang lahat ng aksyon at taya ay sumusunod sa mga panuntunan ng mission at sa mga aktibong oras.",
+          "point4": "Ang mga taya lang na ginawa gamit ang napiling currency ang bibilang para sa Mission.",
+          "point5": "Kung natutugunan ng isang aksyon ang mga kinakailangan ng maraming gawain, makakatulong ito sa pagkumpleto ng lahat ng iyon.",
+          "point6": "Maaari kang gumamit ng Free Bets bukod sa mga karaniwang taya kapag sumasali sa mga mission.",
+          "point7": "Kung kanselahin ng operator ang mission bago ito makumpleto, ituturing itong natapos sa oras ng pagkansela, at ibibigay ang mga premyo sa lahat ng manlalarong nakatugon sa mga kondisyon ng mission.",
+          "point8": "Maaaring i-pause ang Mission dahil sa mga teknikal na isyu o iba pang hindi inaasahang pangyayari.",
+          "point9": "Habang naka-pause, titigil ang progreso, at hindi bibilang ang mga aksyon para sa pagkumpleto.",
+          "point10": "Inilalaan ng operator ang karapatang kanselahin ang Mission dahil sa mga teknikal na isyu o iba pang hindi inaasahang pangyayari.",
+          "point11": "Maaaring piliin ng operator na ipamahagi ang ilan o lahat ng premyo nang manu-mano, ayon sa pagpapasya ng operator at alinsunod sa mga tuntunin at kundisyon ng platform.",
+          "betTypes": {
+            "noneAllowed": "Hindi ka puwedeng gumamit ng Bonus Money o Free Bets bukod sa mga karaniwang taya kapag sumasali sa mga mission.",
+            "bonusMoneyAllowed": "Maaari kang gumamit ng Bonus Money bukod sa mga karaniwang taya kapag sumasali sa mga mission.",
+            "bonusMoneyNotAllowed": "Hindi puwedeng gamitin ang Bonus Money bukod sa mga karaniwang taya kapag sumasali sa mga mission.",
+            "freeBetsNotAllowed": "Hindi puwedeng gamitin ang Free Bets bukod sa mga karaniwang taya kapag sumasali sa mga mission.",
+            "allAllowed": "Maaari kang gumamit ng Bonus Money at Free Bets bukod sa mga karaniwang taya kapag sumasali sa mga mission."
+          }
+        },
+        "tasks": {
+          "title": "Mga Gawain",
+          "beforeYouBegin": "Bago ka magsimula, suriin ang mga kinakailangan ng Mission:",
+          "WIN_MONEY_IN_TOTAL": "Para makumpleto ang gawaing ito, dapat maabot ng manlalaro ang kabuuang payout ng panalo na {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Para makumpleto ang gawaing ito, dapat makakuha ka ng isang panalo na may multiplier na hindi bababa sa {{targetMinMultiplier}}x sa isang round.",
+          "BET_IN_TOTAL": "Para makumpleto ang gawaing ito, dapat maabot ng manlalaro ang kabuuang halagang tinaya na {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Para makumpleto ang gawaing ito, dapat maabot ng manlalaro ang pinagsamang kabuuang {{goal}}x mula sa lahat ng kanilang mga winning multiplier.",
+          "NET_PROFIT_IN_TOTAL": "Para makumpleto ang gawaing ito, dapat maabot ng manlalaro ang kabuuang netong tubo na {{goal}} {{currency}} (kabuuang panalo minus kabuuang taya).",
+          "PLACE_BETS": "Para makumpleto ang gawaing ito, dapat maglagay ang manlalaro ng kabuuang {{goal}} na indibidwal na taya.",
+          "The bet should be at least minBet currency.": "Dapat hindi bababa sa {{minBet}} {{currency}} ang taya."
+        },
+        "prizes": {
+          "title": "Mga Premyo",
+          "point1": "Para makuha ang premyo, tapusin ang Mission bago ito magtapos.",
+          "point2": "Pagkatapos mong matagumpay na makumpleto ang lahat ng gawain sa Mission sa loob ng itinakdang panahon, maaari mong kunin ang premyo mo sa pag-click ng button na \"Kunin ang premyo ko\".",
+          "point2-1": "Ina-update ang progreso ng hamon habang aktibo lamang ang hamon. Kapag naubos ang prize pool o nag-expire ang oras, titigil ang pag-update ng progreso.",
+          "point3": "Kung nanalo ka ng premyo pero hindi mo ito kinukuha, awtomatiko itong idaragdag sa account mo pagkatapos magtapos ang Mission.",
+          "point3-1": "Maaaring mag-iba ang oras ng pagtanggap ng Special Prize depende sa operator. Makipag-ugnayan sa provider ng casino mo para sa karagdagang impormasyon.",
+          "point4": "Kung kanselahin ng operator ang Mission bago ito makumpleto, ituturing itong natapos sa oras ng pagkansela, at ibibigay ang mga premyo sa lahat ng manlalarong nakatugon sa mga kondisyon ng Mission."
+        },
+        "pleaseNote": "Pakitandaan ang minimum na laki ng taya na kailangan para makasali sa Mission. Tiyaking ang taya mo ay tumutugon o mas mataas sa itinakdang minimum para maging kwalipikado."
+      },
+      "xTournament": {
+        "title": "Mga Panuntunan ng Tournament",
+        "stepInto": "Pumasok sa mundo ng Spribe Tournaments, kung saan haharapin mo ang mga kapanapanabik na hamon at gawain. Umiskor ng pinakamaraming puntos na kaya mo at manguna sa leaderboard. Isa itong karera laban sa oras at sa ibang manlalaro, na may masasayang premyong mapapanalunan. Sumali na at ipakita ang galing mo!",
+        "rules": {
+          "title": "Mga Panuntunan",
+          "point1": "Para makasali sa Tournament, i-click ang button na \"Sumali\" at maghintay na magsimula ang hamon.",
+          "point2": "Para manalo sa Tournament, mangolekta ng puntos sa pamamagitan ng pagkumpleto ng mga gawain at umakyat sa leaderboard para makuha ang pinakamagandang premyo.",
+          "point3": "Ang mga taya lang na ginawa gamit ang napiling currency ang bibilang para sa Tournament.",
+          "point4": "Maaari kang gumamit ng Free Bets bukod sa mga karaniwang taya kapag sumasali sa Tournament.",
+          "point5": "Maaaring i-pause ang Tournament dahil sa mga teknikal na isyu o iba pang hindi inaasahang pangyayari.",
+          "point6": "Habang naka-pause, titigil ang progreso, at hindi bibilang ang mga aksyon para sa pagkumpleto.",
+          "point7": "Inilalaan ng operator ang karapatang kanselahin ang Tournament dahil sa mga teknikal na isyu o iba pang hindi inaasahang pangyayari.",
+          "point8": "Maaaring piliin ng operator na ipamahagi ang ilan o lahat ng premyo nang manu-mano, ayon sa pagpapasya ng operator at alinsunod sa mga tuntunin at kundisyon ng platform.",
+          "betTypes": {
+            "noneAllowed": "Hindi ka puwedeng gumamit ng Bonus Money o Free Bets bukod sa mga karaniwang taya kapag sumasali sa Tournament.",
+            "bonusMoneyAllowed": "Maaari kang gumamit ng Bonus Money bukod sa mga karaniwang taya kapag sumasali sa Tournament.",
+            "bonusMoneyNotAllowed": "Hindi puwedeng gamitin ang Bonus Money bukod sa mga karaniwang taya kapag sumasali sa Tournament.",
+            "freeBetsNotAllowed": "Hindi puwedeng gamitin ang Free Bets bukod sa mga karaniwang taya kapag sumasali sa Tournament.",
+            "allAllowed": "Maaari kang gumamit ng Bonus Money at Free Bets bukod sa mga karaniwang taya kapag sumasali sa Tournament."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Multiplier ng Puntos",
+          "description": "Mas malaki ang taya mo, mas malaki ang boost mo! Mas matataas na taya ang nagbubukas ng mas matataas na multiplier ng puntos. Tingnan ang mga saklaw ng taya sa ibaba para makita ang kasalukuyan mong multiplier.",
+          "From": "Mula",
+          "To": "Hanggang",
+          "Points Mult.": "Mult. ng Puntos",
+          "Max Bet": "Max. Taya"
+        },
+        "tasks": {
+          "title": "Mga Gawain",
+          "beforeYouBegin": "Bago ka magsimula, suriin ang mga kinakailangan ng Tournament:",
+          "WIN_MONEY_IN_TOTAL": "Ang mananalo ay ang manlalarong may pinakamataas na kabuuang halagang napanalunan. Dapat hindi bababa sa {{pointsConversionFactor}} {{currency}} ang cashout = 1 Puntos.",
+          "BET_IN_TOTAL": "Ang mananalo ay ang manlalarong may pinakamataas na kabuuang halaga ng mga tinayang pusta. {{pointsConversionFactor}} {{currency}} = 1 Puntos.",
+          "PLACE_BETS": "Ang mananalo ay ang manlalarong may pinakamataas na kabuuang bilang ng mga indibidwal na taya. {{pointsConversionFactor}} = 1 Puntos.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Ang mananalo ay ang manlalarong may pinakamataas na pinagsamang kabuuan ng lahat ng kanilang mga winning multiplier. {{pointsConversionFactor}}x = 1 Puntos.",
+          "CATCH_HIGHEST_MULTIPLIER": "Ang mananalo ay ang manlalarong nakakuha ng pinakamataas na iisang multiplier sa tournament. {{pointsConversionFactor}}x = 1 Puntos.",
+          "NET_PROFIT_IN_TOTAL": "Ang mananalo ay ang manlalarong may pinakamataas na kabuuang netong tubo (kabuuang panalo minus kabuuang taya). {{pointsConversionFactor}} {{currency}} = 1 Puntos."
+        },
+        "prizes": {
+          "title": "Mga Premyo",
+          "point1": "Para makuha ang premyo, makipagkumpetensya sa Tournament hanggang sa magtapos ito.",
+          "point2": "Bawat mananalo ay makakatanggap ng premyo ayon sa kanilang pwesto sa pagtatapos.",
+          "point2-1": "Ina-update ang progreso ng hamon habang aktibo lamang ang hamon. Kapag naubos ang prize pool o nag-expire ang oras, titigil ang pag-update ng progreso.",
+          "point3": "Kung may premyo na kaugnay ng pwesto sa pagtatapos, awtomatiko itong idaragdag sa account mo pagkatapos magtapos ang Tournament.",
+          "point3-1": "Maaaring mag-iba ang oras ng pagtanggap ng Special Prize depende sa operator. Makipag-ugnayan sa provider ng casino mo para sa karagdagang impormasyon.",
+          "point4": "Maaari mong tingnan ang listahan ng mga kalahok sa modal window ng Leaderboard."
+        },
+        "pleaseNote": "Pakitandaan ang minimum na laki ng taya na kailangan para makasali sa Tournament. Tiyaking ang taya mo ay tumutugon o mas mataas sa itinakdang minimum para maging kwalipikado."
+      },
+      "shared": {
+        "point1": "Tanging mga taya na inilagay gamit ang balanse ng totoong pera ang binibilang para sa progreso ng hamon. Ang mga tayang inilagay gamit ang bonus na pondo ay hindi binibilang sa hamong ito."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Makakuha ng multiplier na {{targetMinMultiplier}}x o higit pa",
+      "WIN_MONEY_IN_TOTAL": "Manalo ng kabuuang {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Tumaya ng kabuuang {{goal}} {{currency}}",
+      "PLACE_BETS": "Maglagay ng kabuuang {{goal}} na indibidwal na taya",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Mangolekta ng kabuuang {{goal}}x sa mga multiplier",
+      "NET_PROFIT_IN_TOTAL": "Maabot ang {{goal}} {{currency}} sa netong tubo",
+      "Min. bet": "Min. taya - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Kolektahin ang mga Panalo",
+          "description": "Ang mananalo ay ang manlalarong may pinakamataas na kabuuang halagang napanalunan. {{pointsConversionFactor}} {{currency}} = 1 Puntos."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Maglagay ng mga Taya",
+          "description": "Ang mananalo ay ang manlalarong may pinakamataas na kabuuang halagang tinaya. {{pointsConversionFactor}} {{currency}} = 1 Puntos."
+        },
+        "PLACE_BETS": {
+          "name": "Maglagay ng mga indibidwal na taya",
+          "description": "Ang mananalo ay ang manlalarong may pinakamataas na kabuuang bilang ng mga indibidwal na taya. {{pointsConversionFactor}} = 1 Puntos."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Mangolekta ng mga multiplier",
+          "description": "Ang mananalo ay ang manlalarong may pinakamataas na pinagsamang kabuuan ng lahat ng kanilang mga winning multiplier. {{pointsConversionFactor}}x = 1 Puntos."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Makakuha ng Pinakamataas na Multiplier",
+          "description": "Ang mananalo ay ang manlalarong nakakuha ng pinakamataas na iisang multiplier sa tournament. {{pointsConversionFactor}}x = 1 Puntos."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "May pinakamataas na NET na tubo",
+          "description": "Ang mananalo ay ang manlalarong may pinakamataas na kabuuang netong tubo (kabuuang panalo minus kabuuang taya). {{pointsConversionFactor}} {{currency}} = 1 Puntos."
+        },
+        "Min. bet": "Min. taya - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Nakumpleto ang gawain:",
+        "Challenge completed. Take your prize!": "Nakumpleto ang Mission. Kunin ang premyo mo!",
+        "Prize has been paid. Congratulations!": "Nabayaran na ang premyo. Congratulations!",
+        "Challenge ended: all prizes have been won": "Natapos ang Mission: napanalunan na ang lahat ng premyo",
+        "Challenge has been paused": "Na-pause ang Mission",
+        "Challenge has been resumed": "Ipinagpatuloy ang Mission",
+        "You have been removed from the Challenge by the Administrator": "Inalis ka sa Mission ng Administrator",
+        "Challenge was canceled": "Kinansela ang Mission",
+        "Challenge is over! See you at the next challenge!": "Tapos na ang Mission! Kita-kits sa susunod na hamon!",
+        "Challenge has started! Good luck!": "Nagsimula na ang Mission! Good luck!"
+      },
+      "Tournament": {
+        "Task completed:": "Nakumpleto ang gawain:",
+        "Challenge completed. Take your prize!": "Nakumpleto ang Tournament. Kunin ang premyo mo!",
+        "Prize has been paid. Congratulations!": "Nabayaran na ang premyo. Congratulations!",
+        "Challenge ended: all prizes have been won": "Natapos ang Tournament: napanalunan na ang lahat ng premyo",
+        "Challenge has been paused": "Na-pause ang Tournament",
+        "Challenge has been resumed": "Ipinagpatuloy ang Tournament",
+        "You have been removed from the Challenge by the Administrator": "Inalis ka sa Tournament ng Administrator",
+        "Challenge was canceled": "Kinansela ang Tournament",
+        "Challenge is over! See you at the next challenge!": "Tapos na ang Tournament! Kita-kits sa susunod na hamon!",
+        "Challenge has started! Good luck!": "Nagsimula na ang Tournament! Good luck!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Online:",
+    "Pinned Messages": "Mga Naka-pin na Mensahe",
+    "New messages": "Mga bagong mensahe",
+    "Send Rain": "Magpadala ng Rain",
+    "Your message...": "Ang mensahe mo...",
+    "Total amount": "Kabuuang halaga",
+    "Total:": "Kabuuan:",
+    "Rain": "Ulan",
+    "Quantity:": "Dami:",
+    "Claim": "Kunin",
+    "Claimed": "Nakuha na",
+    "Distributed": "Naipamahagi",
+    "Expired": "Nag-expire na",
+    "Tickets Giveaway": "Giveaway ng Mga Ticket",
+    "Tickets": "Mga Ticket",
+    "Spam Filter...": "Filter ng spam...",
+    "Search emoji..": "Hanapin ang emoji..",
+    "Number of players": "Bilang ng mga manlalaro",
+    "Amount per player": "Halaga ng bawat manlalaro",
+    "This feature will give selected amount to random users in chat.": "Ang tampok na ito ay magbibigay ng napiling halaga sa mga random na user sa chat.",
+    "chat-message": {
+      "Good job! 😮": "Magaling! 😮",
+      "Wow! 😮": "Wow! 😮",
+      "Awesome! 🌟": "Galing! 🌟",
+      "Cool! 😎": "Astig! 😎",
+      "That's huge! 🛩": "Ang laki niyan! 🛩",
+      "Congratulations 👏": "Pagbati 👏",
+      "Best in this round with HUGE WIN! 👏": "Pinakamagaling sa round na ito na may MALAKING PANALO! 👏",
+      "chat-message-ban": {
+        "you": " Ikaw",
+        "have been": " ay",
+        "has been": " ay",
+        "banned-other": " pinagbawal",
+        "banned-me": " pinagbawal",
+        "from chat": " mula sa chat",
+        "from chat for": " mula sa chat sa loob ng",
+        "from chat until": " mula sa chat hanggang",
+        "from chat permanently": " mula sa chat nang permanente",
+        "day": " a",
+        "hour": " o",
+        "min": " m",
+        "sec": " s",
+        "reason": ". Dahilan: ",
+        "Reason:": "Dahilan:",
+        "strong language": "Pagmumura",
+        "spam": "Spam",
+        "players": " mga manlalaro"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Ang pag-access sa chat ay pinaghihigpitan para sa mga manlalarong may balanseng mababa sa {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Ang access sa chat ay pinaghihigpitan para sa mga manlalarong may halagang itinaya sa nakalipas na {{duration}} araw na mas mababa sa {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Ang access sa chat ay pinaghihigpitan para sa mga manlalarong ang account ay naging aktibo nang mas mababa sa {{duration}} araw.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Na-block ang mensahe dahil sa paglabag sa mga panuntunan sa chat. Ang mga susunod pang paglabag ay maaaring magresulta sa pag-ban.",
+        "You have been banned from chat. Reason: {reason}.": "Na-ban ka sa chat. Dahilan: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Na-ban ka sa chat hanggang {{date}}. Dahilan: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Filter ng spam...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Mga paborito",
+          "people": "Mga tao",
+          "nature": "Kalikasan",
+          "objects": "Mga bagay",
+          "places": "Mga lugar",
+          "symbols": "Mga simbolo"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Nag-e-establish ng koneksyon sa chat",
+      "Chat has been disconnected.": "Nadiskonekta ang chat.",
+      "Under maintenance": "Nasa maintenance"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "MGA PANUNTUNAN SA CHAT",
+        "point1": "Huwag mag-spam o gumamit ng labis na malalaking titik kapag nakikipag-chat.",
+        "point2": "Maging magalang; huwag manggulo o maging nakakasakit sa ibang mga manlalaro.",
+        "point3": "Huwag magbahagi ng personal na impormasyon ng iyong sarili o iba pang mga manlalaro.",
+        "point4": "Huwag mamalimos o manghingi ng mga loan, rain, o tip.",
+        "point5": "Iwasan ang pag-uugali na maaaring makita bilang mga potensyal na scam.",
+        "point6": "Huwag makisali sa anumang anyo ng pag-advertise, kalakalan, pagbebenta, pagbili, o pag-aalok ng mga serbisyo.",
+        "point7": "Ang pag-access sa chat ay pinaghihigpitan para sa mga manlalarong may balanseng mababa sa {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Ang pag-access sa chat ay pinaghihigpitan para sa mga manlalarong may halaga ng taya sa mga nakalipas na {{minWagerPeriodInDays}} araw na mababa sa {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Ang access sa chat ay pinaghihigpitan para sa mga manlalarong ang account ay naging aktibo nang mas mababa sa {{minLifetimePeriodInDays}} araw."
+      }
+    }
+  }
+}

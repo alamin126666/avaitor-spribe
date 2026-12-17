@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "ELSZÁLLT!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Automatikus fogadás",
+        "auto cashout": "Automatikus kiszállás",
+        "Auto Play": "Automatikus játék"
+      },
+      "auto-play": {
+        "Auto play options": "Az automatikus játék beállításai",
+        "Number of Rounds:": "Fordulók száma:",
+        "Stop if cash decreases by": "Megáll, ha a pénz lecsökken ennyivel:",
+        "Stop if cash increases by": "Megáll, ha a pénz megnövekszik ennyivel:",
+        "Stop if single win exceeds": "Megáll, ha egy nyeremény meghaladja az összeget",
+        "Reset": "Visszaállítás",
+        "Start": "Start",
+        "Bet amount": "Tét összege",
+        "Autoplay total amount:": "Automatikus lejátszás teljes összege:",
+        "Start Auto": "Auto indítása"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Az összes tét",
+      "Previous": "Előző",
+      "Round Result": "A kör eredménye",
+      "Bet": "Fogadás",
+      "Bets": "Tétek",
+      "Top": "Top",
+      "Total win": "A nyeremény összege",
+      "date": "Dátum",
+      "Player": "Játékos",
+      "fairness": "Tisztességesség",
+      "Win": "Nyeremény",
+      "Result": "Eredmény",
+      "Round max.": "Kör maximuma.",
+      "top": {
+        "Date & Time": "Dátum és idő",
+        "X": "X",
+        "Win": "Nyeremény",
+        "Rounds": "Körök",
+        "Day": "Nap",
+        "Month": "Hónap",
+        "Year": "Év"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Szabályzat",
+      "New messages": "Új üzenetek",
+      "Total:": "Összesen:",
+      "Rain": "Eső",
+      "Claim": "Igénylés",
+      "Claimed": "Igényelve",
+      "Expired": "Lejárt",
+      "Number of players": "Játékosok száma",
+      "Amount per player": "Összeg játékosonként",
+      "chat-message": {
+        "Good job! 😮": "Szép volt! 😮",
+        "Wow! 😮": "Azta!😮",
+        "Awesome! 🌟": "Óriási! 🌟",
+        "Cool! 😎": "Menő! 😎",
+        "That's huge! 🛩": "Ez hatalmas! 🛩",
+        "Congratulations 👏": "Gratulálunk 👏",
+        "Best in this round with HUGE WIN! 👏": "A forduló legjobbja HATALMAS NYEREMÉNNYEL! 👏",
+        " made a rain! 🌧😊": " hadd essen! 🌧😊",
+        "Free bets for everyone! 😊": "Ingyen tétek mindenkinek!😊",
+        "chat-message-ban": {
+          "you": " Ki",
+          "have been": " lettél",
+          "has been": " kitiltásra",
+          "banned-other": " került",
+          "banned-me": " tiltva",
+          "from chat for": " a chatről ennyi időre:",
+          "day": " n",
+          "hour": " ó",
+          "min": " p",
+          "sec": " mp",
+          "reason": ". Ok: ",
+          "strong language": "Durva nyelvezet",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Spamszűrő...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Emoji keresése…",
+            "favorites": "Kedvencek",
+            "people": "Emberek",
+            "nature": "Természet",
+            "objects": "Tárgyak",
+            "places": "Helyek",
+            "symbols": "Szimbólumok"
+          },
+          "chat-input-tool-rain": {
+            "description": "Ez a funkció kiválasztott összeget ad véletlenszerű felhasználóknak a chatben.",
+            "amount per player": "ÖSSZEG JÁTÉKOSONKÉNT",
+            "number of players": "A JÁTÉKOSOK SZÁMA"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Nyugtázás",
+    "animation": "Animáció",
+    "archive": "Archív",
+    "auto": "Automatikus",
+    "avatar": "Avatár",
+    "back": "Vissza",
+    "bet": "Fogadás",
+    "cancel": "Mégse",
+    "cash_out": "Pénzkivétel",
+    "cashed_out": "Kifizetve",
+    "Challenge Tickets": "Kihívás Jegyek",
+    "change": "Módosít",
+    "CHANGE": "MÓDOSÍTÁS",
+    "claim": "Megszerzés",
+    "CLAIM": "MEGSZERZÉS",
+    "close": "Bezárás",
+    "Game Room: Room #": "Játékterem: Terem #{{value}}",
+    "Room #": "Terem #{{value}}",
+    "multiplier": "Szorzó",
+    "continue": "Folytatás",
+    "emoji": "Emoji",
+    "End balance": "Végső egyenleg",
+    "free_bets": "Ingyenes fogadás",
+    "game_limits": "Játék korlátok",
+    "game_rules": "Játékszabályok",
+    "home": "Kezdőoldal",
+    "how_to_play": "Hogyan játsszuk",
+    "load_more": "Több betöltése",
+    "music": "Zene",
+    "my_bet_history": "Fogadási előzményeim",
+    "notification": "Értesítés",
+    "Other_Settings": "Egyéb beállítások",
+    "provably_fair_settings": "Provably Fair beállítások",
+    "rain": "Eső",
+    "random": "Véletlen",
+    "reply": "Válasz",
+    "round": "Kör",
+    "round_history": "Kör előzmények",
+    "save": "Mentés",
+    "Settings": "Beállítások",
+    "sound": "Hang",
+    "Start_balance": "Kezdő egyenleg",
+    "stop": "Állj",
+    "thank_you_for_playing": "Köszönjük a játékot",
+    "This_functionality_is_disabled": "Ez a funkció le van tiltva",
+    "total": "Összesen",
+    "WAITING_FOR_NEXT_ROUND": "VÁRAKOZÁS A KÖVETKEZŐ KÖRRE",
+    "waiting_for_next_round": "Várakozás a következő körre",
+    "watch": "Nézd",
+    "what_is_provably_fair": "Mi az a Provably Fair",
+    "win": "Nyeremény",
+    "Connection...": "Kapcsolat...",
+    "modals": {
+      "free-bets-management": {
+        "title": "INGYENES TÉTEK KEZELÉSE",
+        "play with cash": "Pénzes játék",
+        "active free bets": "INGYEN TÉTEK AKTIVÁLÁSA",
+        "quantity": "Mennyiség",
+        "granted": "Garantált:",
+        "min cashout coefficient": "Minimális kiszállási nyereményszorzó:",
+        "expires": "Lejárat:",
+        "no active free bets": "Nincsenek aktív ingyenes tétek. Még!",
+        "nothing yet": "Még semmi"
+      },
+      "fairness": {
+        "server seed": "Szerver seed:",
+        "server tip": "Általunk generálva",
+        "client seed": "Kliens seed:",
+        "client tip": "A játékosok által generálva",
+        "player": "N{{value}}. játékos:",
+        "seed": "Seed:",
+        "not enough": "Nincs elég játékos",
+        "hash": "Kombinált SHA512 hash:",
+        "hash tip": "A fenti seedek kombinálásra és SHA512 hash-értékké alakításra kerültek. A játékod eredménye",
+        "hex": "Hexa:",
+        "decimal": "Decimális:",
+        "result": "Eredmény:",
+        "help": "A leírást itt találod:"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Ez a játék Provably Fair technológiát használja a játék kimenetelének meghatározáshoz. Ez az eszköz lehetővé teszi a seeded megváltoztatását és a játék tisztességes mivoltának ellenőrzését."
+        },
+        "seed-change": {
+          "change seed": "SEED MEGVÁLTOZTATÁSA",
+          "enter new seed": "Új seed megadása:"
+        },
+        "alert": "A seed nem változtatható meg aktív tét esetén",
+        "client-part": {
+          "title": "Ügyfél (a Te) seeded:",
+          "text": "A forduló eredménye a szerver seed és a fordulóban megtett első három tét kombinációja alapján kerül megállapításra.",
+          "random": "Véletlenszerű minden új játék során",
+          "current": "Aktuális:",
+          "manual": "Add meg manuálisan"
+        },
+        "server seed": "Kiszolgáló SHA256 seedje:",
+        "bottom": "A tisztességes játék minden tét esetében ellenőrizhető a tételőzményeknél"
+      },
+      "game-avatar": {
+        "title": "AVATÁR MÓDOSÍTÁSA"
+      },
+      "Change Room": {
+        "title": "TEREM MEGVÁLTOZTATÁSA",
+        "text": "A terem megváltoztatása újraindítja a játékot. Szeretnéd folytatni?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Az Aviator az iGaming szórakoztatás új generációja. Másodpercek alatt akár sokszorosát is megnyerheted! Az Aviator egy Provably Fair rendszeren alapul, amely jelenleg az egyetlen valódi garancia a szerencsejáték-iparban a tisztességre.",
+          "main-text-neutral": "Ez a játék az iGaming szórakoztatás új generációja. Másodpercek alatt akár sokszorosát is megnyerheted! A játék egy provably fair rendszeren alapul, amely jelenleg az egyetlen valódi garancia a szerencsejáték-iparban a tisztességre.",
+          "link": "Tudj meg többet a Provably Fair rendszerről",
+          "steps": {
+            "title": "Az Aviator játszása olyan egyszerű, mint az 1-2-3:",
+            "title-neutral": "A játék olyan egyszerű, mint az 1-2-3:",
+            "first-step": " felszállás előtt",
+            "second-step": " ahogy a Lucky Plane egyre magasabbra jut és a nyereményed egyre nagyobb lesz.",
+            "third-step": "mielőtt a gép elszállna és nyerj X-szer többet!",
+            "text": "De ne feledd: ha nem volt időd Cash Outolni, mielőtt a Lucky Plane elszáll, elveszíted a feltett téted. Az Aviator csupa izgalom! Kockáztass és nyerj! Minden a te döntéseden múlik!",
+            "text-neutral": "De ne feledd, ha nem volt időd Cash Outolni, mielőtt a Lucky Plane elszáll, a téted elvész. A játék tiszta izgalom! Kockáztass és nyerj. Minden a te kezedben van!"
+          },
+          "details": {
+            "title": "További részletek",
+            "point1": "A nyereményszorzó 1x értékről indul és egyre növekszik, ahogy a Lucky Plane feljebb és feljebb száll.",
+            "point2": "A nyereményed a Kifizetésed pillanatában érvényes nyereményszorzó és a téted szorzatából jön létre.",
+            "point3": "Minden forduló kezdete előtt a provably fair véletlenszám-generátorunk létrehozza azt a szorzót, amelynél a Lucky Plane elszáll. Ennek a generálásnak a tisztességét a Top fülön a {{icon}} ikonra kattintva ellenőrizheted.",
+            "multiplierFormula": "A szorzó növekedési sebessége változó, és a következő képlettel határozható meg: szorzó = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "JÁTÉKFUNKCIÓK",
+            "bet-cashout": {
+              "title": "Tét és kifizetés",
+              "point1": "Állítsd be az összeget és nyomd meg a \"Tét\" gombot a tét megtételéhez.",
+              "point2": "A második panel használatával egyszerre két tétet is feltehetsz. A második tétpanel megnyitásához nyomd meg az első panel jobb felső sarkában látható plusz ikont.",
+              "point3": "Nyomd meg a \"Kiszállás\" gombot, ha ki szeretnél szállni a nyereményeddel. A nyereményed a feltett téted és a kiszálláskor érvényes nyereményszorzó szorzata lesz.",
+              "point4": "Ha nem szállsz ki időben, a repülőgép elszáll és elveszíted a téted.",
+              "point4-example-1": "Például:",
+              "point4-example-2": "Ha a repülőgép 1,25x szorzóval lezuhan, az azt jelenti, hogy a szorzó elérte az 1,24x-et, majd lezuhant.",
+              "point4-example-3": "A 1,25x-es szorzót tekintjük a baleseti szorzónak. Ha az automatikus kifizetést 1,25x-re állítottad be, a tét elveszik, mert a repülőgép közvetlenül az automatikus kifizetési pont elérése előtt zuhant le.",
+              "point4-example-4": "Mindig ügyelj arra, hogy a nyereményeid biztosítása érdekében a baleseti szorzó előtt kérj kifizetést!",
+              "point5": "Amennyiben a kör még nem kezdődött meg, törölheti a tétet a „Mégse” gomb lenyomásával.",
+              "point6": "A tét összegének megváltoztatásához a \"+\" és \"-\" gombokkal állíthatod be a tét méretét. Továbbá kiválaszthatja a tét nagyságát az előre megadott értékek közül választva, vagy manuálisan is megadhatja az értéket."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Auto játék és automatikus kiszállás",
+              "point1": "Az automatikus játék a tétpanel \"Auto\" fülére váltva érhető el és az \"Auto Play\" gomb megnyomásával aktiválható.",
+              "point2": "Az Auto Play beállítópaneljén a \"Megáll, ha a pénz csökken ennyivel:\" opció akkor állítja meg az automatikus játékot, ha az egyenleged az itt megadott értékkel lecsökken.",
+              "point3": "Az Auto Play beállítópaneljén a \"Megáll, ha a pénz nő ennyivel:\" opció akkor állítja meg az automatikus játékot, ha az egyenleged az itt megadott értékkel megnő.",
+              "point4": "Az Auto Play beállítópaneljén a \"Megáll, ha egy nyeremény meghaladja az összeget\" opció akkor állítja meg az automatikus játékot, ha egy egyszeri nyeremény összege meghaladja az itt beállított értéket.",
+              "point5": "Az automatikus kiszállás a tétpanel \"Auto\" fülén állítható be. Amennyiben aktiválod, a játék automatikusan kiszáll a feltett téteddel, amint a nyereményszorzó elérte az itt beállított értéket.",
+              "point6": "Az automatikus játék a tétpanel \"Auto\" fülén az \"Auto tét\" jelölőnégyzet bejelölésével aktiválható. Aktiválását követően a funkció automatikusan elhelyezi a téteket, de a Kiszálláshoz minden fordulóban meg kell nyomni a \"Kiszállás\" gombot. Ha azt szeretnéd, hogy a téted automatikusan kiszálljon, használd az \"Automatikus kiszállás\" opciót.",
+              "point5-detailed": "Az automatikus kifizetés a fogadási panel \"Auto\" fülén érhető el. Aktiválás után a tét automatikusan kifizetésre kerül, ha eléri a megadott szorzót. Ha a gép pontosan akkor száll fel, amikor a szorzó megegyezik az automatikus kifizetéshez kiválasztott szorzóval, a kör vereségnek számít. Például, ha az automatikus kifizetés szorzója 1,5x-re van beállítva, és a repülőgép ugyanannál a 1,5x-es szorzónál száll fel, a kör elveszettnek számít.",
+              "point7": "Az Automatikus játék megkezdése előtt válassza ki azt a tétméretet, amivel játszani szeretne. Ennek a módjáról a Tét és kifizetés részben olvashat.",
+              "point8": "Az Automatikus játék konfigurálásakor válassza ki a megadott lehetőségek közül a körök számát, és egy vagy több megállítási feltételt, mint például: „Állj, ha az egyenleg csökken ennyivel:”, vagy „Állj, ha egy nyeremény meghaladja ezt az összeget:”.",
+              "point9": "Az Automatikus játékot a Stop gomb lenyomásával tudja leállítani.",
+              "point10": "Az automatikus lejátszás beállításakor válaszd ki a megadott lehetőségek közül, hány kör után álljon le automatikusan az automatikus lejátszás.",
+              "point11": "A tét összegét is módosíthatod, amelyet a rendszer automatikusan megtesz a kiválasztott számú körön keresztül."
+            },
+            "live-bets-statistics": {
+              "title": "Élő tétek és stat-ok",
+              "point1": "A játékfelület bal oldalán (mobilon a Tétpanel alatt) látható az Élő tétek panel. Itt látható az összes tét, amit az aktuális fordulóban a játékosok megtettek.",
+              "point2": "Oszd meg a forduló eredményeit a {{icon}} megnyomásával és a chatbe illesztésével.",
+              "point3": "A \"Top\" fülön található a játék statisztikája. A statisztikákban a legnagyobb nyereményeket, a legnagyobb sikeres kiszállások nyereményszorzóit és a legnagyobb nyereményszorzós fordulókat lehet böngészni."
+            },
+            "in-game-chat": {
+              "title": "Beépített chat",
+              "point1": "A játékfelület jobb oldalán található a chat panel (mobilon a jobb felső sarokban lévő chat iconnal lehet aktiválni). A chatben a többi játékossal tudsz kommunikálni. A chatben automatikus értesítések is megjelennek a hatalmas nyereményekről."
+            },
+            "free-bets": {
+              "point1": "A játék menüjében az \"Ingyen tétek\" menüpontban láthatod, elérhetők-e ingyen tétek. Ingyen téteket a játék üzemeltetője vagy az Eső funkció adhat."
+            },
+            "rain-feature": {
+              "title": "Eső funkció",
+              "point1": "Az operátor az Eső funkcióval a csevegés során ingyen fogadásokat dobhat be a csevegésbe. Az ingyenes fogadások igényléséhez csak nyomja meg a „Igénylés” gombot, amikor azok megjelennek a csevegésben.",
+              "point2": "A játékosok az „Eső” panelen keresztül ingyen fogadásokat dobhatnak másoknak. Az ingyenes fogadások megosztásához nyomja meg az „Eső” gombot a csevegés alján. Más játékosok az „Igénylés” gomb megnyomásával szerezhetik meg őket."
+            },
+            "randomization": {
+              "title": "Randomizáció",
+              "point1": "Az egyes játékkörök nyereményszorzóját egy teljesen transzparens és 100%-ban tisztességes módon működő \"Provably Fair\" algoritmus generálja. ",
+              "point2": "A Provably Fair beállításait a Játék menü > Provably Fair beállítások menüpontban ellenőrizheted és módosíthatod.",
+              "point3": "Egyes fordulók tisztességét a {{icon}} ikon megnyomásával ellenőrizheti, a 'Saját fogadások' illetve 'Top' lapokon látható eredmények mellett."
+            },
+            "minimum_bet_value": {
+              "title": "Minimum tét értéke",
+              "point1": "A játék minimum tét értéke {{minBankValue}}{{currency}} (minimum tét szorozva 1,01-gyel)."
+            },
+            "return-to-player": {
+              "title": "Visszafizetés a játékosnak",
+              "point1": "Az általános elméleti játékosi visszatérítés (RTP) {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Játékmenü",
+              "point1": "A játékmenühöz a képernyő jobb felső sarkában lévő menügombra koppintva lehet eljutni.",
+              "point2": "A „Hang” kapcsolóval lehet be- vagy kikapcsolni a játékhangokat.",
+              "point3": "A „Zene” kapcsolóval lehet be- vagy kikapcsolni a háttérzenét.",
+              "point4": "Az „Animáció” kapcsolóval lehet be- vagy kikapcsolni a repülőgép animációját.",
+              "point5": "Nyomja le a „Limitek” gombot, hogy megtekinthesse a minimum és maximum tétekre vonatkozó limiteket, valamint a maximális nyereményre vonatkozó limitet.",
+              "point6": "A tétjei előzményeinek megtekintéséhez nyomja le a „Tétjeim előzményei” gombot",
+              "point7": "A játék részletes szabályainak elolvasásához nyissa meg a „Játékszabályok” pontot"
+            },
+            "multi-rooms": {
+              "title": "Multi termek",
+              "point1": "A játékosokat minden játékkör kezdetén véletlenszerűen soroslják az elérhető termekbe, és ott is maradnak a játékkör végéig. A játékos módosíthatja a játéktermet a játékmenün belül a \"Játékterem\" rész alatt elérhető opciók valamelyikére kattintva.",
+              "point2": "Minden szoba egymástól függetlenül generálja a forduló eredményeit, egyedi Server és Players Seed beállítások használatával, hogy garantálja a Provably Fair eredményeket."
+            },
+            "other": {
+              "title": "Egyéb",
+              "point1": "Amennyiben aktív tét mellett megszakadna az internetkapcsolat,a játék automatikusan kiszáll a fordulóból az éppen aktuális nyereményszorzóval, a nyeremény pedig jóváírásra kerül az egyenlegeden.",
+              "point1Version2": "Ha az internetkapcsolat megszakad, míg a tét aktív, a tét elveszik, hacsak a kifizetés vagy a maximális nyeremény elérésre nem kerül.",
+              "point2": "A játék során bármilyen hardver- vagy szoftvermeghibásodás esetén az érintett tétek érvénytelenné válnak és visszafizetésre kerülnek.",
+              "unfinished game": "A befejezetlen játékok automatikusan kiszállnak.",
+              "max_win": "A játék automatikusan kiszáll, ha a játékos nyereményre eléri vagy meghaladja a maximális {{maxWin}} {{currency}} összeget.",
+              "inactivityTime": "Ha a játékos több mint {{min}} percig inaktívak marad, a rendszer automatikusan bezárja az inaktív játékos munkamenetét."
+            },
+            "version": "Verzió"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100%-BAN TISZTESSÉGES JÁTÉK",
+        "top text": "Az \"Aviator\" egy \"Provably Fair\" nevű kriptográfiai technológián alapul. Ez a technológia 100%-ban garantálja a játék eredményének tisztességességét. Ezzel a technológiával lehetetlen, hogy bármely harmadik fél beavatkozzon a játékfolyamatba.",
+        "top text-neutral": "Ez a játék egy \"Provably Fair\" nevű kriptográfiai technológián alapul. Ez a technológia 100%-ban garantálja a játék eredményének tisztességességét. Ezzel a technológiával lehetetlen, hogy bármely harmadik fél beavatkozzon a játékfolyamatba.",
+        "How does it work": "Hogyan működik",
+        "Simple": "Gyors magyarázat:",
+        "text1": "Az egyes fordulók eredményét (az \"elszálláskori\" nyereményszorzót) nem a saját szervereinken generáljuk,  hanem a fordulóban részt vevő játékosokkal együtt, teljesen transzparens módon. Ilyen módon biztosíthatjuk, hogy a játékot senki ne legyen képes manipulálni. A játék tisztességes mivolta bárki által ellenőrizhető.",
+        "more": "Bővebb információk:",
+        "text2-1": "A játék kimenete a forduló négy, egymástól független résztvevője - a játék üzemeltetője és a három első játékos - adatai alapján kerül legenerálásra. Az üzemeltető szerver seedet generál (16 véletlenszerű karakter). A szerver seedjének hash-értéke nyilvánosan elérhető mielőtt a forduló megkezdődne",
+        "text2-2": "(A felhasználói menüben jelöld be a \"Provably Fair Settings\" opciót, majd a \"Next server seed SHA256\"-t)",
+        "text2-3": "A felhasználói seedek a játékosok oldalán kerülnek előállításra, a forduló indulásakor az első három fogadó játékos seedje vesz részt a forduló kimenetelének meghatározásában. ",
+        "text2-4": "Amikor a forduló elindul, a szerver és a három játékos seedje összevonásra kerül. Az összevont szimbólumokból generált SHA512-es hash képezi a játék kimenetelének alapját.",
+        "video title": "Hogyan ellenőrizhető az eredmény",
+        "stats-1": "A játék előzményeiből minden forduló tisztességes kimenetele ellenőrizhető a zöld ikonra kattintva.",
+        "stats-2": "A megnyíló ablakban látható a szerver seed, a három játékostól származó seed, az egyesített hash-érték és a kerekített eredmény.",
+        "settings-1": "A következő fordulók server seedjének hash-elt verziója nyilvánosan elérhető a beállítások ablakban (a felhasználói menüben jelöld be a \"Provably Fair Settings\" opciót, majd a \"Next server seed SHA256\"-t).",
+        "settings-2": "Itt változtatható meg a kliens seed értéke is.",
+        "settings-3": "Ha szeretnéd, hogy a saját seeded is részt vegyen a forduló kimenetelének generálásában, siess, legyél az első három játékos között, aki tétet tesz az adott fordulóban."
+      },
+      "quick-help": {
+        "step1": "Tegyél fel egy tétet (vagy akár kettőt is egyszerre) és várj, hogy elinduljon a forduló.",
+        "step2": "Figyeld a Lucky Plane-t. A nyereményed a téted összegének és a Lucky Plane nyereményszorzójának szorzata.",
+        "step3": "Szállj ki a játékból, mielőtt a repülő elszáll és tiéd a pénz!",
+        "details": "részletes szabályok"
+      },
+      "game-limits": {
+        "min-bet": "Legkisebb tét",
+        "max-bet": "Legnagyobb tét",
+        "max-win-one-bet": "Maximális nyeremény egy téttel",
+        "Maximum Multiplier, X:": "Maximális szorzó, X:"
+      },
+      "other_settings": {
+        "title": "EGYÉB BEÁLLÍTÁSOK",
+        "Hide_My_Activity": "Tevékenységem elrejtése",
+        "Hide_Live_Bets_and_Statistics": "Élő fogadás és statisztikák elrejtése"
+      },
+      "notification": {
+        "account_history": "Fiókelőzmények",
+        "alderney_message": "A játékot akkreditál hitelesítő organizáció tesztelte, amely rendelkezik az UKGC, az MGA valamint egyéb hatóságok engedélyével.\nA játék nem tartozik az Alderney Gambling Control Commission szabályozása vagy felügyelete alá, az AGCC nem köteles a játékkal kapcsolatos panaszokra reagálni."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Próbálok csatlakozni...",
+        "slow connection": "Lassú kapcsolat"
+      },
+      "disconnect-message": {
+        "text": "Megszakadt a kapcsolat a játékkal. Ellenőrizd az internetkapcsolatot, frissítsd a böngészőt vagy lépj vissza a nyitóoldalra.",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Az Ön régiójában a játék csak {{allowedCurrencies}} pénznem(ek) ben játszható",
+        "Sorry, the game is not available in your region": "Sajnáljuk, a játék nem érhető el az Ön régiójában.",
+        "Session ended. The game was opened in another browser window.": "A munkamenet véget ért. A játék egy másik böngészőablakban lett megnyitva."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Gyanús tevékenység miatt megtagadott művelet",
+          "New seed not saved!": "Az új seed nem került elmentésre.",
+          "New seed saved!": "Az új seed elmentve.",
+          "This bet has already been added": "Ezt a téted már feltetted",
+          "Not enough balance": "Nincs elég pénzed",
+          "Bad request": "Hibás kérés",
+          "Bet exists": "A tét létezik",
+          "Free bet is not ready to cash out": "Az ingyenes fogadás nem áll készen a kifizetésre",
+          "Bet is already cashed out": "A fogadás már kifizetésre került",
+          "Free bet is not found": "Az ingyenes fogadás nem található",
+          "No free bets left": "Nincs több ingyenes fogadás",
+          "Stage time out": "Időtúllépés",
+          "Something went wrong": "Valami hiba történt",
+          "You have cashed out!": "Kiszálltál!",
+          "Bet {{betId}} has been cashed out!": "A(z) {{betId}} fogadás kifizetésre került!",
+          "Low balance": "Alacsony egyenleg",
+          "chat-low-balance": "Nem használhatod a chatet 0 egyenleggel",
+          "Free bet has expired": "Az ingyenes fogadás érvényessége lejárt",
+          "No free bets remaining": "Nem maradt több ingyenes fogadás",
+          "Rain can't be claimed": "Az eső nem igényelhető",
+          "Rain place not found": "A kijelölt hely nem található",
+          "Anti spam delay time has not expired": "Még nem járt le a hozzászólások közötti késleltetési idő",
+          "copied": "Másolva!",
+          "copied-for-chat": "Kimásolva chatre!",
+          "rain-has-been-dropped": "🌧Esik az eső! Gyorsan szerezz belőle te is! →",
+          "Please, set number of rounds": "Kérjük, add meg a fordulók számát",
+          "Can't set 0.00 as stop point": "A megállítási pont nem állítható 0,00 értékre",
+          "Please, specify decrease or exceed stop point": "Kérjük, adj meg értékeket a csökkenés és a túllépés esetére is",
+          "Loss limit has been reached": "Elérted a veszteség limitet",
+          "Daily loss limit has been reached": "Elérted a napi veszteség limitet",
+          "Weekly loss limit has been reached": "Elérted a heti veszteség limitet",
+          "Monthly loss limit has been reached": "Elérted a havi veszteség limitet",
+          "Yearly loss limit has been reached": "Elérted az éves veszteség limitet",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "A minimum tét az utolsó {{duration}} percben legalább {{amount}} {{currency}} legyen",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Nincs elegendő egyenleg. Minimális egyenleg {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Az ingyenes tétjét az adminisztrátor törölte.",
+          "Your freebet was claimed by the administrator": "Az ingyenes tétjét az adminisztrátor beváltotta.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Egy ideje nem volt aktív. Helyezzen tétet, hogy elkerülje a kapcsolat megszakadását.",
+          "You can claim up to {amount} freebets within the promo": "Akár {{amount}} ingyenes tippelést is igényelhet a promóció során",
+          "You can claim up to {amount} freebets within {duration} days": "Akár {{amount}} ingyenes tippelést is igényelhet {{duration}} napon belül",
+          "You can claim up to {amount} freebets within {duration} hours": "Akár {{amount}} ingyenes tippelést is igényelhet {{duration}} órán belül",
+          "You can claim up to {amount} freebets within {duration} minutes": "Akár {{amount}} ingyenes tippelést is igényelhet {{duration}} percen belül",
+          "You already have a ticket for this challenge": "Már van egy jegyed erre a kihívásra",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Utolsó esély a tétek elhelyezésére. A munkamenet inaktivitás miatt meg fog szűnni.",
+          "You've got a Free Bet!": "Kapott egy ingyenes fogadást!",
+          "You have reached the Maximum Win amount!": "Elérte a maximális nyeremény összegét!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Az ingyenes fogadás igénybevételéhez a minimális tétnek az elmúlt {{duration}} percben legalább {{amount}} {{currency}}-nak kell lennie.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Az ingyenes fogadás igénybevételéhez a minimum egyenlegnek legalább {{amount}}{{currency}}-nak kell lennie.",
+          "Message blocked due to prohibited content or spam detection.": "Tiltott tartalom vagy spam észlelése miatt blokkolt üzenet.",
+          "The selected room is unavailable. You have been connected to another room.": "A kiválasztott terem nem elérhető. Másik teremhez lettél csatlakoztatva.",
+          "Too many requests": "Túl sok kérés.",
+          "Round details are not available for this round": "A kör részletei nem érhetők el ennél a körnél"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Ingyen tétek elérhetők:",
+        "All free bets spent!": "Az összes ingyen tét elkelt!",
+        "Minimum cashout multiplier:": "Min. kiszállás:",
+        "Manage": "Kezelés"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Jan",
+        "Feb": "Feb",
+        "Mar": "Már",
+        "Apr": "Ápr",
+        "May": "Máj",
+        "Jun": "Jún",
+        "Jul": "Júl",
+        "Aug": "Aug",
+        "Sep": "Sze",
+        "Oct": "Okt",
+        "Nov": "Nov",
+        "Dec": "Dec"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "{{betId}} fogadás",
+    "Cash Out": "Kifizetés"
+  },
+  "challenges": {
+    "Active": "Aktív",
+    "Archive": "Archívum",
+    "Guaranteed": "Garantált",
+    "How to play": "Hogyan kell játszani?",
+    "Tasks": "Feladatok",
+    "Tickets": "Jegyek",
+    "Start:": "Kezdés:",
+    "End:": "Vége:",
+    "Players": "Játékosok",
+    "Scored": "Szerzett pontok",
+    "By joining the event, you are agreeing to the:": "Az eseményhez való csatlakozással elfogadod a következőket:",
+    "Leaderboard": "Ranglista",
+    "No players yet :(": "Még nincsenek játékosok :(",
+    "You can be one of the first!": "Lehetsz az elsők egyike!",
+    "Total Players": "Játékosok összesen",
+    "Total Prizes": "Nyeremények összesen",
+    "Detailed rules": "Részletes szabályok",
+    "Other Information": "Egyéb információk",
+    "Min. Bet:": "Min. tét:",
+    "Prizes": "Nyeremények",
+    "Left": "Hátralévő",
+    "Points scored": "Szerzett pontok",
+    "About Points": "Pontokról",
+    "Points Mult.": "Pontszorzó",
+    "Yes": "Igen",
+    "Position": "Pozíció",
+    "Place": "Helyezés",
+    "Prize pool": "Nyereményalap",
+    "Show all": "Összes megjelenítése",
+    "No Active Tickets. Yet!": "Még nincsenek aktív jegyek!",
+    "No Archive Tickets. Yet!": "Még nincsenek archív jegyek!",
+    "Joining the Challenge requires Ticket": "A kihíváshoz való csatlakozáshoz jegy szükséges",
+    "CASH PRIZE": "KÉSZPÉNZNYEREMÉNY",
+    "Cash Prize": "Készpénznyeremény",
+    "Tournament": "Verseny",
+    "Mission": "Küldetés",
+    "action": {
+      "Back to top": "Vissza a tetejére",
+      "Take my Prize": "Kérem a nyereményem",
+      "Join": "Csatlakozás"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Sikeresen csatlakoztál a küldetéshez. Várj a kezdésig.",
+        "You've already claimed your prize! See you at the next challenge": "Már megszerezted a jutalmadat. A következő kihívásnál újra találkozunk!😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Hoppá! A küldetés szünetel. Hamarosan\nújraindul.😕",
+        "xMission is over! See you at the next challenge": "A küldetés végetért. A következő kihívásnál újra találkozunk.😊",
+        "xMission is over! Try harder next time!": "A küldetés végetért. 😕\nLegközelebb igyekezz még jobban!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "A téted a küldetéshez megadott {{amount}} {{currency}} minimum alatt van! Az előrehaladás szünetel."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "Sikeresen csatlakoztál a bajnoksághoz. Várj a kezdésig.",
+        "You've already claimed your prize! See you at the next challenge": "Már megszerezted a jutalmadat. A következő kihívásnál újra találkozunk!😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Hoppá! A bajnokság szünetel. Hamarosan\nújraindul.😕",
+        "xTournament is over! See you at the next challenge": "A bajnokság véget ért. A következő kihívásnál újra találkozunk.😊",
+        "xTournament is over! Try harder next time!": "A bajnokság véget ért. 😕\nLegközelebb igyekezz még jobban!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "A téted a bajnoksághoz megadott {{amount}} {{currency}} minimum alatt van! Az előrehaladás szünetel."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Hogyan kell játszani?",
+        "Welcome": "Üdvözlünk a küldetésben! Készülj izgalmas kihívásokra, és szerezz fantasztikus jutalmakat.",
+        "Here’s how it works:": "Így működik:",
+        "joinTheChallenge": {
+          "title": "Csatlakozz a küldetéshez",
+          "text": "Amikor meghirdetik a küldetést, egyszerűen kattints a „Csatlakozás” gombra a részvétel megerősítéséhez. Ne maradj le!"
+        },
+        "taskProgress": {
+          "title": "Feladat előrehaladása",
+          "text": "Amint a küldetés elindul, egy folyamatjelző sávon követheted a feladatok teljesítését. Játssz, és hajtsd végre a küldetéshez rendelt konkrét feladatokat."
+        },
+        "fightForYourPrize": {
+          "title": "Küzdj a nyereményedért",
+          "text": "Siess! Az idő korlátozott, ezért időben teljesítened kell a küldetést, hogy megszerezd a nyereményt.",
+          "textPrizeFundLimited": "Siess! A küldetés díjalapja korlátozott, szóval minél gyorsabban teljesíted az összes feladatot, annál jobb esélyed van megszerezni a jutalmaidat."
+        },
+        "challengeCompletion": {
+          "title": "A küldetés teljesítése",
+          "text": "Miután sikeresen befejezted a küldetés összes feladatát, jogosult leszel a nyeremények átvételére. Izgalmas, ugye?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Csatlakozz a küldetéshez, játssz a legjobb tudásod szerint, és törekedj arra, hogy a nyertesek között legyél. Sok szerencsét a küldetéshez!",
+        "Detailed rules": "Részletes szabályok"
+      },
+      "xTournament": {
+        "title": "Hogyan kell játszani?",
+        "Welcome": "Üdvözlünk a tornán! Készülj izgalmas kihívásokra, és szerezz fantasztikus jutalmakat.",
+        "Here’s how it works:": "Így működik:",
+        "joinTheChallenge": {
+          "title": "Csatlakozz a tornához",
+          "text": "Amikor meghirdetik a tornát, egyszerűen kattints a „Csatlakozás” gombra a részvétel megerősítéséhez. Ne maradj le!"
+        },
+        "taskProgress": {
+          "title": "Feladat előrehaladása",
+          "text": "Amint a torna elindul, egy pontsávon követheted a pontjaidat. Játssz, és hajtsd végre a tornához rendelt konkrét feladatokat."
+        },
+        "fightForYourPrize": {
+          "title": "Küzdj a nyereményedért",
+          "text": "Siess! A torna nyereményalapja a helyezések között kerül felosztásra, ezért minél több pontot szerzel, annál nagyobb eséllyel nyerheted meg a díjat."
+        },
+        "challengeCompletion": {
+          "title": "A torna befejezése",
+          "text": "Miután a torna véget ér, és a helyezések eldőlnek, jogosult lehetsz a nyeremények átvételére. Izgalmas, ugye?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Csatlakozz a tornához, játssz a legjobb tudásod szerint, és törekedj arra, hogy a nyertesek között legyél. Sok szerencsét a tornán!",
+        "Detailed rules": "Részletes szabályok"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Küldetés szabályai",
+        "stepInto": "Lépj be a Spribe küldetések világába, ahol izgalmas kihívások és feladatok várnak. Teljesítsd őket időben, hogy megszerezd a jutalmaidat. Ez a te személyes versenyed az idővel, csábító nyereményekért. Csatlakozz most, teljesítsd a küldetésed, és igényeld a jutalmadat!",
+        "rules": {
+          "title": "Szabályzat",
+          "point1": "A küldetésben való részvételhez kattints a „Csatlakozás” gombra, és várd meg a küldetés kezdetét.",
+          "point2": "A küldetés teljesítéséhez teljesítsd az összes feladatot időben.",
+          "point3": "Vegyél részt a küldetés feladataiban úgy, hogy minden művelet és tét megfeleljen a küldetés szabályainak és az aktív időszakoknak.",
+          "point4": "A küldetésbe csak a kiválasztott pénznemmel tett tétek számítanak bele.",
+          "point5": "Ha egy művelet több feladat követelményeinek is megfelel, akkor mindegyik feladat teljesítéséhez hozzájárul.",
+          "point6": "A küldetésekben való részvétel során az alap tétek mellett ingyenes téteket is használhatsz.",
+          "point7": "Ha az üzemeltető a küldetést annak befejezése előtt törli, a törlés időpontjában befejezettnek minősül, és a nyereményeket minden olyan játékos megkapja, aki teljesítette a küldetés feltételeit.",
+          "point8": "A küldetés technikai problémák vagy egyéb előre nem látható körülmények miatt szünetelhet.",
+          "point9": "Szünet alatt az előrehaladás megáll, és a műveletek nem számítanak bele a teljesítésbe.",
+          "point10": "Az üzemeltető fenntartja a jogot, hogy technikai problémák vagy egyéb előre nem látható körülmények miatt törölje a küldetést.",
+          "point11": "Az üzemeltető saját belátása szerint, illetve a platform felhasználási feltételeinek megfelelően dönthet úgy, hogy a nyeremények egy részét vagy egészét manuálisan osztja ki.",
+          "betTypes": {
+            "noneAllowed": "A küldetésekben való részvétel során az alap tétek mellett nem használhatsz bónuszpénzt vagy ingyenes téteket.",
+            "bonusMoneyAllowed": "A küldetésekben való részvétel során az alap tétek mellett bónuszpénzt is használhatsz.",
+            "bonusMoneyNotAllowed": "A küldetésekben való részvétel során az alap tétek mellett nem használhatsz bónuszpénzt.",
+            "freeBetsNotAllowed": "A küldetésekben való részvétel során az alap tétek mellett nem használhatsz ingyenes téteket.",
+            "allAllowed": "A küldetésekben való részvétel során az alap tétek mellett bónuszpénzt és ingyenes téteket is használhatsz."
+          }
+        },
+        "tasks": {
+          "title": "Feladatok",
+          "beforeYouBegin": "Mielőtt elkezdenéd, tekintsd át a küldetés követelményeit:",
+          "WIN_MONEY_IN_TOTAL": "A feladat teljesítéséhez a játékosnak összesen {{goal}} {{currency}} kifizetett nyereményt kell elérnie.",
+          "CATCH_MULTIPLIERS": "A feladat teljesítéséhez egyetlen körben legalább {{targetMinMultiplier}}x szorzójú egyszeri nyereményt kell elérned.",
+          "BET_IN_TOTAL": "A feladat teljesítéséhez a játékosnak összesen {{goal}} {{currency}} tétösszeget kell elérnie.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "A feladat teljesítéséhez a játékosnak az összes nyerő szorzója alapján összesen {{goal}}x együttes értéket kell elérnie.",
+          "NET_PROFIT_IN_TOTAL": "A feladat teljesítéséhez a játékosnak összesen {{goal}} {{currency}} nettó nyereséget kell elérnie (összes nyeremény mínusz összes tét).",
+          "PLACE_BETS": "A feladat teljesítéséhez a játékosnak összesen {{goal}} darab egyedi tétet kell megtennie.",
+          "The bet should be at least minBet currency.": "A tétnek legalább {{minBet}} {{currency}} összegűnek kell lennie."
+        },
+        "prizes": {
+          "title": "Nyeremények",
+          "point1": "A nyeremény igényléséhez fejezd be a küldetést, mielőtt véget ér.",
+          "point2": "Miután a megadott időn belül sikeresen teljesítetted az összes küldetésfeladatot, a „Kérem a nyereményem” gombra kattintva igényelheted a nyereményedet.",
+          "point2-1": "A kihívás előrehaladása csak addig frissül, amíg a kihívás aktív. Amint a nyereményalap kimerül vagy lejár az idő, az előrehaladás frissítése leáll.",
+          "point3": "Ha nyersz egy nyereményt, de nem igényled, a küldetés vége után automatikusan hozzáadódik a fiókodhoz.",
+          "point3-1": "A Különdíj jóváírásának ideje üzemeltetőtől függően változhat. További információért vedd fel a kapcsolatot a kaszinószolgáltatóddal.",
+          "point4": "Ha az üzemeltető a küldetést annak befejezése előtt törli, a törlés időpontjában befejezettnek minősül, és a nyereményeket minden olyan játékos megkapja, aki teljesítette a küldetés feltételeit."
+        },
+        "pleaseNote": "Kérjük, vedd figyelembe a küldetésben való részvételhez szükséges minimális tétméretet. Győződj meg róla, hogy a téted eléri vagy meghaladja ezt a megadott küszöbértéket a jogosultsághoz."
+      },
+      "xTournament": {
+        "title": "Torna szabályai",
+        "stepInto": "Lépj be a Spribe tornák világába, ahol izgalmas kihívások és feladatok várnak. Szerezz annyi pontot, amennyit csak tudsz, és urald a ranglistát. Verseny az idővel és a többi játékossal, izgalmas nyereményekért. Csatlakozz most, és mutasd meg, mire vagy képes!",
+        "rules": {
+          "title": "Szabályzat",
+          "point1": "A tornán való részvételhez kattints a „Csatlakozás” gombra, és várd meg a kihívás kezdetét.",
+          "point2": "A torna megnyeréséhez gyűjts pontokat a feladatok teljesítésével, és lépj előre a ranglistán, hogy a legjobb nyereményt szerezhesd meg.",
+          "point3": "A tornába csak a kiválasztott pénznemmel tett tétek számítanak bele.",
+          "point4": "A tornán való részvétel során az alap tétek mellett ingyenes téteket is használhatsz.",
+          "point5": "A torna technikai problémák vagy egyéb előre nem látható körülmények miatt szünetelhet.",
+          "point6": "Szünet alatt az előrehaladás megáll, és a műveletek nem számítanak bele a teljesítésbe.",
+          "point7": "Az üzemeltető fenntartja a jogot, hogy technikai problémák vagy egyéb előre nem látható körülmények miatt törölje a tornát.",
+          "point8": "Az üzemeltető saját belátása szerint, illetve a platform felhasználási feltételeinek megfelelően dönthet úgy, hogy a nyeremények egy részét vagy egészét manuálisan osztja ki.",
+          "betTypes": {
+            "noneAllowed": "A tornán való részvétel során az alap tétek mellett nem használhatsz bónuszpénzt vagy ingyenes téteket.",
+            "bonusMoneyAllowed": "A tornán való részvétel során az alap tétek mellett bónuszpénzt is használhatsz.",
+            "bonusMoneyNotAllowed": "A tornán való részvétel során az alap tétek mellett nem használhatsz bónuszpénzt.",
+            "freeBetsNotAllowed": "A tornán való részvétel során az alap tétek mellett nem használhatsz ingyenes téteket.",
+            "allAllowed": "A tornán való részvétel során az alap tétek mellett bónuszpénzt és ingyenes téteket is használhatsz."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Pontszorzó",
+          "description": "Minél nagyobb a téted, annál nagyobb a bónuszod! A nagyobb tétek magasabb pontszorzókat oldanak fel. Nézd meg az alábbi tét-tartományokat, hogy lásd az aktuális szorzódat.",
+          "From": "Ettől",
+          "To": "Eddig",
+          "Points Mult.": "Pontszorzó",
+          "Max Bet": "Max tét"
+        },
+        "tasks": {
+          "title": "Feladatok",
+          "beforeYouBegin": "Mielőtt elkezdenéd, tekintsd át a torna követelményeit:",
+          "WIN_MONEY_IN_TOTAL": "A nyertes az a játékos, aki a legnagyobb összegű összes nyereményt éri el. A kifizetéseknek legalább {{pointsConversionFactor}} {{currency}} értékűnek kell lenniük = 1 pont.",
+          "BET_IN_TOTAL": "A nyertes az a játékos, aki a legnagyobb összegű összes feltett tétet éri el. {{pointsConversionFactor}} {{currency}} = 1 pont.",
+          "PLACE_BETS": "A nyertes az a játékos, aki a legnagyobb számú egyedi tétet teszi meg. {{pointsConversionFactor}} = 1 pont.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "A nyertes az a játékos, akinek az összes nyerő szorzójának együttes összege a legnagyobb. {{pointsConversionFactor}}x = 1 pont.",
+          "CATCH_HIGHEST_MULTIPLIER": "A nyertes az a játékos, aki a tornán a legmagasabb egyszeri szorzót éri el. {{pointsConversionFactor}}x = 1 pont.",
+          "NET_PROFIT_IN_TOTAL": "A nyertes az a játékos, aki a legnagyobb összes nettó nyereséget éri el (összes nyeremény mínusz összes tét). {{pointsConversionFactor}} {{currency}} = 1 pont."
+        },
+        "prizes": {
+          "title": "Nyeremények",
+          "point1": "A nyeremény igényléséhez versenyezz a tornán annak végéig.",
+          "point2": "Minden nyertes a helyezése alapján kap nyereményt.",
+          "point2-1": "A kihívás előrehaladása csak addig frissül, amíg a kihívás aktív. Amint a nyereményalap kimerül vagy lejár az idő, az előrehaladás frissítése leáll.",
+          "point3": "Ha a helyezéshez nyeremény tartozik, a torna vége után automatikusan hozzáadódik a fiókodhoz.",
+          "point3-1": "A Különdíj jóváírásának ideje üzemeltetőtől függően változhat. További információért vedd fel a kapcsolatot a kaszinószolgáltatóddal.",
+          "point4": "A résztvevők listáját a Ranglista modális ablakban tekintheted meg."
+        },
+        "pleaseNote": "Kérjük, vedd figyelembe a tornán való részvételhez szükséges minimális tétméretet. Győződj meg róla, hogy a téted eléri vagy meghaladja ezt a megadott küszöbértéket a jogosultsághoz."
+      },
+      "shared": {
+        "point1": "Csak a valódi pénzes egyenlegből megtett fogadások számítanak bele a kihívás előrehaladásába. A bónusz összegekből megtett fogadások nem számítanak bele ebbe a kihívásba."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Érj el {{targetMinMultiplier}}x vagy nagyobb szorzót",
+      "WIN_MONEY_IN_TOTAL": "Nyerj összesen {{goal}} {{currency}} összeget",
+      "BET_IN_TOTAL": "Tegyél meg összesen {{goal}} {{currency}} tétet",
+      "PLACE_BETS": "Tegyél meg összesen {{goal}} darab egyedi tétet",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Gyűjts össze összesen {{goal}}x szorzót",
+      "NET_PROFIT_IN_TOTAL": "Érj el {{goal}} {{currency}} nettó nyereséget",
+      "Min. bet": "Min. tét – {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Nyeremények begyűjtése",
+          "description": "A nyertes az a játékos, aki a legnagyobb összegű összes nyereményt éri el. {{pointsConversionFactor}} {{currency}} = 1 pont."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Tétek megtétele",
+          "description": "A nyertes az a játékos, aki a legnagyobb összegű összes megtett tétet éri el. {{pointsConversionFactor}} {{currency}} = 1 pont."
+        },
+        "PLACE_BETS": {
+          "name": "Egyedi tétek megtétele",
+          "description": "A nyertes az a játékos, aki a legnagyobb számú egyedi tétet teszi meg. {{pointsConversionFactor}} = 1 pont."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Szorzók gyűjtése",
+          "description": "A nyertes az a játékos, akinek az összes nyerő szorzójának együttes összege a legnagyobb. {{pointsConversionFactor}}x = 1 pont."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "A legmagasabb szorzó elérése",
+          "description": "A nyertes az a játékos, aki a tornán a legmagasabb egyszeri szorzót éri el. {{pointsConversionFactor}}x = 1 pont."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "A legmagasabb NETTÓ nyereséggel",
+          "description": "A nyertes az a játékos, aki a legnagyobb összes nettó nyereséget éri el (összes nyeremény mínusz összes tét). {{pointsConversionFactor}} {{currency}} = 1 pont."
+        },
+        "Min. bet": "Min. tét – {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Feladat teljesítve:",
+        "Challenge completed. Take your prize!": "Küldetés teljesítve. Vedd át a nyereményed!",
+        "Prize has been paid. Congratulations!": "A nyeremény kifizetve. Gratulálunk!",
+        "Challenge ended: all prizes have been won": "A küldetés véget ért: az összes nyereményt megnyerték",
+        "Challenge has been paused": "A küldetés szünetel",
+        "Challenge has been resumed": "A küldetés folytatódott",
+        "You have been removed from the Challenge by the Administrator": "Az adminisztrátor eltávolított a küldetésből",
+        "Challenge was canceled": "A küldetést törölték",
+        "Challenge is over! See you at the next challenge!": "A küldetés véget ért! Találkozunk a következő kihívásnál!",
+        "Challenge has started! Good luck!": "A küldetés elkezdődött! Sok szerencsét!"
+      },
+      "Tournament": {
+        "Task completed:": "Feladat teljesítve:",
+        "Challenge completed. Take your prize!": "A torna befejeződött. Vedd át a nyereményed!",
+        "Prize has been paid. Congratulations!": "A nyeremény kifizetve. Gratulálunk!",
+        "Challenge ended: all prizes have been won": "A torna véget ért: az összes nyereményt megnyerték",
+        "Challenge has been paused": "A torna szünetel",
+        "Challenge has been resumed": "A torna folytatódott",
+        "You have been removed from the Challenge by the Administrator": "Az adminisztrátor eltávolított a tornáról",
+        "Challenge was canceled": "A tornát törölték",
+        "Challenge is over! See you at the next challenge!": "A torna véget ért! Találkozunk a következő kihívásnál!",
+        "Challenge has started! Good luck!": "A torna elkezdődött! Sok szerencsét!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Online:",
+    "Pinned Messages": "Kitűzött üzenetek",
+    "New messages": "Új üzenetek",
+    "Send Rain": "Rain küldése",
+    "Your message...": "Üzeneted...",
+    "Total amount": "Teljes összeg",
+    "Total:": "Összesen:",
+    "Rain": "Eső",
+    "Quantity:": "Mennyiség:",
+    "Claim": "Igénylés",
+    "Claimed": "Igényelve",
+    "Distributed": "Kiosztva",
+    "Expired": "Lejárt",
+    "Tickets Giveaway": "Jegyosztás",
+    "Tickets": "Jegyek",
+    "Spam Filter...": "Spamszűrő...",
+    "Search emoji..": "Emoji keresése..",
+    "Number of players": "Játékosok száma",
+    "Amount per player": "Összeg játékosonként",
+    "This feature will give selected amount to random users in chat.": "Ez a funkció a kiválasztott összeget véletlenszerű felhasználóknak adja a chatben.",
+    "chat-message": {
+      "Good job! 😮": "Szép volt! 😮",
+      "Wow! 😮": "Azta! 😮",
+      "Awesome! 🌟": "Óriási! 🌟",
+      "Cool! 😎": "Menő! 😎",
+      "That's huge! 🛩": "Ez hatalmas! 🛩",
+      "Congratulations 👏": "Gratulálunk 👏",
+      "Best in this round with HUGE WIN! 👏": "A forduló legjobbja HATALMAS NYEREMÉNNYEL! 👏",
+      "chat-message-ban": {
+        "you": " Te",
+        "have been": " lettél",
+        "has been": " kitiltásra",
+        "banned-other": " került",
+        "banned-me": " került",
+        "from chat": " a chatről",
+        "from chat for": " a chatből ennyi időre",
+        "from chat until": " a chatből eddig",
+        "from chat permanently": " a chatről véglegesen",
+        "day": " n",
+        "hour": " ó",
+        "min": " p",
+        "sec": " mp",
+        "reason": ". Ok: ",
+        "Reason:": "Ok:",
+        "strong language": "Durva nyelvezet",
+        "spam": "Spam",
+        "players": " játékosok"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "A chat-hozzáférés korlátozva van a {{amount}} {{currency}} alatti egyenleggel rendelkező játékosok számára",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "A chat-hozzáférés korlátozva van azoknál a játékosoknál, akiknek az elmúlt {{duration}} nap tétösszege {{amount}} {{currency}} alatt van",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "A chat-hozzáférés korlátozva van azok számára, akiknek a fiókja kevesebb mint {{duration}} napja aktív.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Az üzenetet blokkoltuk a chat szabályainak megsértése miatt. További szabálysértések kitiltást vonhatnak maguk után.",
+        "You have been banned from chat. Reason: {reason}.": "Kitiltottak a chatről. Oka: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Kitiltottak a chatről eddig: {{date}}. Oka: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Spamszűrő...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Kedvencek",
+          "people": "Emberek",
+          "nature": "Természet",
+          "objects": "Tárgyak",
+          "places": "Helyek",
+          "symbols": "Szimbólumok"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Csevegési kapcsolat létrehozása",
+      "Chat has been disconnected.": "A csevegés megszakadt.",
+      "Under maintenance": "Karbantartás alatt"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "CHAT SZABÁLYZAT",
+        "point1": "Chatelés közben ne spamelj, és ne használj indokolatlan mennyiségű nagybetűt.",
+        "point2": "Légy tisztelettudó; más játékosokat ne zaklass és ne sértegess.",
+        "point3": "Ne ossz meg személyes információkat magadról vagy más játékosokról.",
+        "point4": "Ne kéregess, és ne kérj kölcsönt, raint vagy borravalót.",
+        "point5": "Kerüld az átverésnek látszó magatartásformákat.",
+        "point6": "Semmilyen formában ne vegyél részt reklámozásban, kereskedésben, eladásban, vásárlásban, vagy bármilyen szolgáltatás felajánlásában.",
+        "point7": "A chat-hozzáférés korlátozva van a {{minBalanceInPlayerCurrency}} {{currency}} alatti egyenleggel rendelkező játékosok számára",
+        "point8": "A chat-hozzáférés korlátozva van azon játékosok számára, akiknek az elmúlt {{minWagerPeriodInDays}} nap tétösszege {{minWagerInPlayerCurrency}} {{currency}} alatt van",
+        "point9": "A chat-hozzáférés korlátozva van azon játékosok számára, akiknek a fiókja kevesebb mint {{minLifetimePeriodInDays}} napja aktív."
+      }
+    }
+  }
+}

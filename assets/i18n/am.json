@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "በሯል!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "ራስ ሰር ውርርድ",
+        "auto cashout": "ራስ-ሰር ገንዘብ አውጪ",
+        "Auto Play": "ራስ ሰር አጫዋች"
+      },
+      "auto-play": {
+        "Auto play options": "የራስ-ሰር አጫዋች አማራጮች",
+        "Number of Rounds:": "የዙሮች ብዛት፡-",
+        "Stop if cash decreases by": "ገንዘብ በሚከተለው መጠን ከቀነሰ አቁም",
+        "Stop if cash increases by": "ገንዘብ በሚከተለው መጠን ከጨመረ አቁም",
+        "Stop if single win exceeds": "ነጠላ ድል ከሚከተለው ከበለጠ አቁም",
+        "Reset": "ዳግም አስጀምር",
+        "Start": "ጀምር",
+        "Bet amount": "የውርርድ መጠን",
+        "Autoplay total amount:": "የራስ-ሰር ጨዋታ ጠቅላላ መጠን៖",
+        "Start Auto": "ራስ-ሰርን ጀምር"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "ሁሉም ውርርዶች",
+      "Previous": "የበፊት",
+      "Round Result": "የዙሩ ውጤት",
+      "Bet": "ውርርድ",
+      "Bets": "ውርርዶች",
+      "Top": "ከፍተኛ",
+      "Total win": "አጠቃላይ ድል",
+      "date": "ቀን",
+      "Player": "ተጫዋች",
+      "fairness": "ፍትሐዊነት",
+      "Win": "ድል",
+      "Result": "ውጤት",
+      "Round max.": "ከፍተኛው ዙር።",
+      "top": {
+        "Date & Time": "ቀን እና ሰዓት",
+        "X": "X",
+        "Win": "ድል",
+        "Rounds": "ዙሮች",
+        "Day": "ቀን",
+        "Month": "ወር",
+        "Year": "ዓመት"
+      }
+    },
+    "chat-widget": {
+      "Rules": "ሕጎች",
+      "New messages": "አዳዲስ መልዕክቶች",
+      "Total:": "ጠቅላላ:",
+      "Rain": "ዝናብ",
+      "Claim": "ውሰድ",
+      "Claimed": "ተወስዷል",
+      "Expired": "ጊዜው የሚያበቃው፦",
+      "Number of players": "የተጫዋቾች ቁጥር",
+      "Amount per player": "መጠን በአንድ ተጫዋች፣",
+      "chat-message": {
+        "Good job! 😮": "አሪፍ ሥራ!😮",
+        "Wow! 😮": "ዋው!😮",
+        "Awesome! 🌟": "ግሩም! 🌟",
+        "Cool! 😎": "አሪፍ!😎",
+        "That's huge! 🛩": "በጣም ብዙ ነው! 🛩",
+        "Congratulations 👏": "እንኳን ደስ አልዎት 👏",
+        "Best in this round with HUGE WIN! 👏": "በትልቅ ድል ከዚህ ዙር አንደኛ! 👏",
+        " made a rain! 🌧😊": " አዝንበዉታል! 🌧😊",
+        "Free bets for everyone! 😊": "ነጻ ውርርዶች ለሁሉም! 😊",
+        "chat-message-ban": {
+          "you": " እርስዎ",
+          "have been": " ከውይይቱ",
+          "has been": " ከውይይቱ",
+          "banned-other": " ታግደዋል",
+          "banned-me": " ታግደዋል",
+          "from chat for": " ለ",
+          "day": " ቀ",
+          "hour": " ሰ",
+          "min": " ወ",
+          "sec": " ሴ",
+          "reason": ". ምክንያት:- ",
+          "strong language": "ሃይለ ቃል/ቃላት",
+          "spam": "አይፈለጌ መልዕክት"
+        }
+      },
+      "chat-input": {
+        "please wait": "የአይፈለጌ መልዕክት ማጣሪያ...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "ስሜት ገላጭ ምስል ይፈልጉ...",
+            "favorites": "ተወዳጆች",
+            "people": "ሰዎች",
+            "nature": "ተፈጥሮ",
+            "objects": "እቃዎች",
+            "places": "ቦታዎች",
+            "symbols": "ምልክቶች"
+          },
+          "chat-input-tool-rain": {
+            "description": "ይህ ባህሪ በውይይት ውስጥ ላሉ ለዘፈቀደ ተጠቃሚዎች የተመረጠ መጠን ይሰጣል።",
+            "amount per player": "መጠን በአንድ ተጫዋች፣",
+            "number of players": "የተጫዋቾች ቁጥር"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "እውቅና ይስጡ",
+    "animation": "እነማ",
+    "archive": "ማህደር",
+    "auto": "ራስ ሰር",
+    "avatar": "አምሳያ",
+    "back": "ተመለስ",
+    "bet": "ተወራረድ",
+    "cancel": "ይቅር",
+    "cash_out": "ገንዘብ ያውጡ",
+    "cashed_out": "የተመለሰ ገንዘብ",
+    "Challenge Tickets": "የተመለከተ ቲኬቶች",
+    "change": "ለውጥ",
+    "CHANGE": "ይለውጡ",
+    "claim": "ውሰድ",
+    "CLAIM": "ውሰድ",
+    "close": "ዝጋ",
+    "Game Room: Room #": "የጨዋታ ክፍል፦ ክፍል #{{value}}",
+    "Room #": "ክፍል #{{value}}",
+    "multiplier": "ብዜት",
+    "continue": "ቀጥል",
+    "emoji": "ስሜት ገላጭ ምስል",
+    "End balance": "የመጨረሻ ቀሪ ሂሳብ",
+    "free_bets": "ነጻ ውርርዶች",
+    "game_limits": "የጨዋታ ገደቦች",
+    "game_rules": "የጨዋታ ደንቦች",
+    "home": "መነሻ",
+    "how_to_play": "እንዴት እንደሚጫወቱ",
+    "load_more": "ተጨማሪ ጫን",
+    "music": "ሙዚቃ",
+    "my_bet_history": "የእኔ ውርርድ ታሪክ",
+    "notification": "ማሳወቂያ",
+    "Other_Settings": "ሌሎች ቅንብሮች",
+    "provably_fair_settings": "የProvably Fair ቅንብሮች",
+    "rain": "ዝናብ",
+    "random": "የዘፈቀደ",
+    "reply": "ምላሽ",
+    "round": "ዙር",
+    "round_history": "የዙር ታሪክ",
+    "save": "አስቀምጥ",
+    "Settings": "ቅንብሮች",
+    "sound": "ድምጽ",
+    "Start_balance": "ጀማሪ ቀሪ ሒሳብ",
+    "stop": "አቁም",
+    "thank_you_for_playing": "ስለተጫወቱ እናመሰግናለን",
+    "This_functionality_is_disabled": "ይህ ተግባራዊነት እንዳይሠራ ተደርጓል",
+    "total": "ድምር",
+    "WAITING_FOR_NEXT_ROUND": "ለቀጣይ ዙር በመጠበቅ ላይ",
+    "waiting_for_next_round": "ለቀጣይ ዙር በመጠበቅ ላይ",
+    "watch": "ይመልከቱ",
+    "what_is_provably_fair": "Provably Fair ምንድነው",
+    "win": "ድል",
+    "Connection...": "ግንኙነት...",
+    "modals": {
+      "free-bets-management": {
+        "title": "የነጻ ውርርዶች አስተዳዳሪ",
+        "play with cash": "በገንዘብ ይወራረዱ",
+        "active free bets": "ንቁ ነጻ ውርርዶች",
+        "quantity": "ብዛት",
+        "granted": "የተፈቀዱ፦",
+        "min cashout coefficient": "አነስተኛ የገንዘብ ማስወጫ አብዢ፦",
+        "expires": "ጊዜው የሚያበቃው፦",
+        "no active free bets": "ምንም ንቁ ነጻ ውርርዶች የሉም። እስካሁን!",
+        "nothing yet": "እስካሁን ምንም የለም"
+      },
+      "fairness": {
+        "server seed": "የአገልጋይ ዘር፦",
+        "server tip": "ከእኛ ወገን የሚመነጭ",
+        "client seed": "የደንበኛ ዘር፦",
+        "client tip": "ከተጫዋቾች ወገን የሚመነጭ",
+        "player": "የተጫዋች N{{value}}፦",
+        "seed": "ዘር፦",
+        "not enough": "በቂ ተጫዋቾች የሉም",
+        "hash": "ድምር SHA512 ሃሽ፦",
+        "hash tip": "የላየኞቹ ዘሮች ተደምረዋል እና ወደ SHA512 ሃሽ ተቀይረዋል። ይህ የእርስዎ ጨዋታ ውጤት ነው።",
+        "hex": "ሄክስ፦",
+        "decimal": "አስርዮሽ፦",
+        "result": "ውጤት፦",
+        "help": "ለመመሪያዎች ይመልከቱ"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "ይህ ጨዋታ የጨዋታውን ውጤት ለመወሰን Provably Fair ቴክኖሎጂን ይጠቀማል። ይህ መሣሪያ ዘርዎን የመቀየር እና የጨዋታውን ፍትሃዊነት የመቆጣጠር ችሎታ ይሰጥዎታል።"
+        },
+        "seed-change": {
+          "change seed": "ዘር ይቀይሩ",
+          "enter new seed": "አዲስ ዘር ያስገቡ፦"
+        },
+        "alert": "ውርርድ እየተካሄደ እያለ ዘር መቀየር አይችሉም",
+        "client-part": {
+          "title": "የደንበኛ (የእርስዎ) ዘር፦",
+          "text": "የዙር ውጤት የሚወሰነው በአገልጋይ ዘር እና በሲዱ የመጀመሪያ 3 ውርርድ ቅፅ ላይ ነው።",
+          "random": "በእያንዳንዱ አዲስ ጨዋታዎች ላይ የዘፈቀደ",
+          "current": "የአሁኑ፦",
+          "manual": "በእራስዎ ያስገቡ"
+        },
+        "server seed": "የአገልጋይ ዘር SHA256፦",
+        "bottom": "የእያንዳንዱን ውርርድ ትክክለኛነት በውርርዶች ታሪክ መመልከት ይችላሉ"
+      },
+      "game-avatar": {
+        "title": "አቫታር ይለውጡ"
+      },
+      "Change Room": {
+        "title": "ክፍል ይለውጡ",
+        "text": "ክፍሉን መለወጥ ጨዋታውን እንደገና ያስጀምረዋል። መቀጠል ይፈልጋሉ?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator የiGaming መዝናኛ አዲስ ትውልድ ነው። በሰከንዶች ውስጥ በብዙ እጥፍ ማሸነፍ ይችላሉ! Aviator በprovably fair ሥርዓት ላይ ተገንብቷል፣ ይህም በአሁኑ ጊዜ በቁማር ኢንደስትሪ ውስጥ ብቸኛው እውነተኛ የታማኝነት ዋስትና ነው።",
+          "main-text-neutral": "ይህ ጨዋታ የiGaming መዝናኛ አዲስ ትውልድ ነው። በሰከንዶች ውስጥ በብዙ እጥፍ ማሸነፍ ይችላሉ! ጨዋታው በprovably fair ሥርዓት ላይ ተገንብቷል፣ ይህም በአሁኑ ጊዜ በቁማር ኢንደስትሪ ውስጥ ብቸኛው እውነተኛ የታማኝነት ዋስትና ነው።",
+          "link": "ስለ provably fair ሥራዓት የበለጠ ያንብቡ",
+          "steps": {
+            "title": "Aviator መጫወት እንደ 1-2-3 መቁጠር ቀላል ነው፦",
+            "title-neutral": "ጨዋታው መጫወት እንደ 1-2-3 መቁጠር ቀላል ነው፦",
+            "first-step": " ከማለፉ በፊት ይወራረዱ",
+            "second-step": " የዕድልዎ አውሮፕላን ሲነሳ እና የድልዎ ብዛት ሲጨምር።",
+            "third-step": "አውሮፕላኑ ከመሄዱ በፊት እና X ጊዜ ከማሸነፉ በፊት!",
+            "text": "ነገር ግን ያስታውሱ፣ ዕድለኛው አውሮፕላን ከመብረሩ በፊት ገንዘብ ለማውጣት ጊዜ ከሌለዎት ውርርድዎ ይጠፋል። Aviator ንጹህ ደስታ ነው! ይመድቡና እና ያሸንፉ። ሁሉም በእጅዎ ነው!",
+            "text-neutral": "ነገር ግን ያስታውሱ፣ ዕድለኛው አውሮፕላን ከመብረሩ በፊት Cash Out ለማድረግ ጊዜ ካልነበረዎት ውርርድዎ ይጠፋል። ጨዋታው ንጹህ ደስታ ነው! አደጋ ይውሰዱ እና ያሸንፉ። ሁሉም በእጅዎ ነው!"
+          },
+          "details": {
+            "title": "ተጨማሪ ዝርዝሮች",
+            "point1": "የድል ብዜቱ በ1x ይጀምራል እና እድለኛው አውሮፕላን እየተነሳ ሲመጣ የበለጠ እየጨመረ ይመጣል።",
+            "point2": "ድሎችዎ የሚሰሉት ገንዘብ ወጪ ያደረጉብት አብዢ፣ በውርርድ መጠንዎ ተባዝቶ ነው።",
+            "point3": "ከእያንዳንዱ ዙር መጀመሪያ በፊት የእኛ provably fair የዘፈቀደ ቁጥር አመንጪ ዕድለኛ አውሮፕላን የሚበርርበትን አብዢ ያመነጫል። በTop ትር ውስጥ ያለውን የ{{icon}} አዶ በመጫን የዚህን አመንጪ ታማኝነት ማረጋገጥ ይችላሉ።",
+            "multiplierFormula": "የብዜቱ ፍጥነት ጭማሪ ይለያያል እና የሚከተለውን ቀመር በመጠቀም ሊታወቅ ይችላል፦ ብዜት = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "የጨዋታ ተግባራት",
+            "bet-cashout": {
+              "title": "ውርርድ እና ገንዘብ ወጪ ማድረግ",
+              "point1": "አንድ መጠን ይምረጡ እና ውርርድ ለመመደብ የ\"ውርርድ\" አዝራሩን ይጫኑ።",
+              "point2": "የሁለተኛ ውርርድ ፓነልን በማከል በአንድ ጊዜ ሁለት ውርርድ ማድረግ ይችላሉ። የሁለተኛ ውርርድ ፓነልን ለማከል በመጀመሪያው የውርርድ ፓነል ላይኛው ቀኝ ጥግ ላይ የሚገኘውን የመደመር አዶ ይጫኑ።",
+              "point3": "የድልዎችዎን ገንዘብ ለማውጣት “ገንዘብ አውጣ” የሚለውን አዝራር ይጫኑ። ድልዎ ውርርድዎ ወጪ በተደረገው ገንዘብ አብዢ ተባዝቶ ነው።",
+              "point4": "አውሮፕላኑ ከመብረሩ በፊት ገንዘብ ካላወጡ ውርርድዎ ይጠፋል።",
+              "point4-example-1": "ለምሳሌ፦",
+              "point4-example-2": "አውሮፕላኑ በ1.25x ብዜት ላይ እያለ ከተከሰከሰ፣ ብዜቱ 1.24x ላይ ደርሶ ከዚያ ተከስክሷል ማለት ነው።",
+              "point4-example-3": "1.25x የተከሰክሰበት ብዜት ተደርጎ ይቆጠራል። ራስ-ሰር ገንዘብ ማውጫን 1.25x ላይ ካቀናበሩ፣ አውሮፕላኑ ራስ-ሰር ገንዘብ ማውጫ ነጥቡ ላይ ሳይደርስ ስለወደቀ ውርርድዎን ይሸነፋሉ።",
+              "point4-example-4": "ድልዎን እንደተጠበቀ ለማቆየት ሁልጊዜ ከመከስከሻ ብዜቱ በፊት ገንዘብ ማውጣትዎን ያረጋግጡ!",
+              "point5": "ዙሩ ገና ካልተጀመረ \"ሰርዝ\" የሚለውን አዝራር በመጫን ውርርዱን መሰረዝ ይችላሉ።",
+              "point6": "የውርርድ መጠኑን ለመቀየር የ\"+\" እና \"-\" አዝራሮችን በመጠቀም ያስተካክሉ። በአማራጭ፣ የተቀመጡትን እሴቶች በመጠቀም የውርርድ መጠኑን መምረጥ ወይም እሴቱን እራስዎ ማስገባት ይችላሉ።"
+            },
+            "auto-play-auto-cashout": {
+              "title": "በራስ ሰር አጫውት እና በራስ ሰር ገንዘብ አውጣ",
+              "point1": "ራስ ሰር አጫውት በውርርድ ፓነል ላይ ካለው “ራስ-ሰር” ትር ላይ “ራስ ሰር አጫውት” የሚለውን አዝራርን በመጫን ይሠራል።",
+              "point2": "ቀሪ ሒሳቡ በተመረጠው መጠን ከተቀነሰ በራሰ ሰር አጫውት ፓነል ውስጥ፣ \"ገንዘብ በሚከተለው መጠን ከቀነሰ አቁም\" የሚለው አማራጭ ራሰ ሰር አጫውትን ያቆማል።",
+              "point3": "ቀሪ ሒሳቡ በተመረጠው መጠን ከጨመረ በራሰ ሰር አጫውት ፓነል ውስጥ፣ \"ገንዘብ ከሚከተለው ከበለጠ አቁም\" የሚለው አማራጭ ራሰ ሰር አጫውትን ያቆማል።",
+              "point4": "ነጠላ ድል ከተመረጠው መጠን ከበለጠ በራሰ ሰር አጫውት ፓነል ውስጥ፣ \"ነጠላ ድል ከሚከተለው መጠን ከበለጠ አቁም\" የሚለው አማራጭ ራሰ ሰር አጫውትን ያቆማል።",
+              "point5": "በራስ ሰር ገንዘብ አውጣ በውርርድ ፓነል ላይ ካለው “ራስ ሰር” ትር ይገኛል። ገቢር ከተደረገ በኋላ፣ ውርርድዎ የተመደበው አብዢ ላይ ሲደርስ በራስ-ሰር ገንዘብ ያወጣል.",
+              "point6": "ራስ ሰር አጫውት በውርርድ ፓነል ውስጥ ካለው “ራስ-ሰር” ትር፣ የ“ራስ ሰር ውርርድ” አመልካች ሳጥን በማብራት ገቢር ይሆናል። ገቢር ከተደረገ በኋላ ውርርዶች በራስ-ሰር ይቀመጣሉ፣ ነገር ግን ገንዘብ ለማውጣት፣ በእያንዳንዱ ዙር “ገንዘብ አውጣ” የሚለውን አዝራር መጫን አለብዎት። ውርርዱ በራስ-ሰር እንዲወጣ ከፈለጉ፣ “በራስ ሰር ገንዘብ አውጣ” የሚለውን አማራጭ ይጠቀሙ.",
+              "point5-detailed": "ራስ ሰር ገንዘብ አውጣ በውርርድ ፓነል ላይ ካለው 'ራስ ሰር' ትር ይገኛል። ገቢር ከተደረገ በኋላ፣ ውርርድዎ የገባው አብዢ ላይ ሲደርስ በራስ-ሰር ገንዘብ ያወጣል። ገንዘቡ እንዲወጣ የመደቡት አብዢ  እርስዎ በራስ ሰር ገንዘብ ለማውጣት ከመረጡት ጋር ሲመሳሰል አውሮፕላኑ የሚነሳ ከሆነ፣ ዙሩ እንደ ሽንፈት ይቆጠራል። ለምሳሌ፣ ራስ ሰር ገንዘብ አብዢው በ1.5x ከተቀናበረ እና አውሮፕላኑ በተመሳሳይ 1.5x አብዢ ቢነሳ ዙሩ ሽንፈት ይሆናል።",
+              "point7": "ራስ አጫውትን ከማስጀመርዎ በፊት መጫወት የሚፈልጉትን የውርርድ መጠን ይምረጡ። ይህንን እንዴት ማድረግ እንደሚቻል በውርርድ እና ገንዘብ ማውጣት ክፍል ውስጥ ተገልጿል።",
+              "point8": "ራስ ሰር አጫውትን ሲያዋቅሩ ከተሰጡት አማራጮች ውስጥ የዙሮች ብዛት ይምረጡ እና አንድ ወይም ከዚያ በላይ የማቆሚያ ሁኔታዎችን ለምሳሌ \"ቀሪ ሒሳብ በሚከተለው መጠን ከቀነሰ አቁም\"፣ \"ቀሪ ሂሳብ በሚከተለው መጠን ከጨመረ አቁም\"፣ \"ነጠላ ድል ከሚከተለው ከበለጠ አቁም\" የሚሉትን ይምረጡ።",
+              "point9": "አቁም የሚለውን አዝራር በመጫን ራስ ሰር አጫውትን ማቆም ይችላሉ።",
+              "point10": "ራስ-ሰር ጨዋታን ሲያቀናብሩ ከተሰጡ አማራጮች ውስጥ ራስ-ሰር ጨዋታ በራስ-ሰር የሚቆምበትን ዙሮች ብዛት ይምረጡ።",
+              "point11": "እንዲሁም የውርርድ መጠኑን መቀየር ይችላሉ፣ እሱም ለተመረጠው የዙሮች ብዛት በራስ-ሰር ይደረጋል። "
+            },
+            "live-bets-statistics": {
+              "title": "ቀጥታ ውርርዶች እና ስታትስቲክስ",
+              "point1": "በጨዋታ በይነገጽ በግራ በኩል (ወይም በሞባይል ላይ ባለው የውርርድ ፓነል ስር) የቀጥታ ውርርድ ፓነል ይገኛል። እዚህ አሁን ባለው ዙር እየተደረጉ ያሉትን ሁሉንም ውርርዶች ማየት ይችላሉ።",
+              "point2": "ውይይት ውስጥ ወቅታዊ ውሳኔዎች እንዲገኙ በ{{icon}} ቁልፍ ይጫኑ እና ወቅታዊ ውሳኔዎችን ወይም \"በላይ\" ቀጥሎ በአንዳች ከፍ ይጨማሚ።",
+              "point3": "በ\"ከፍተኛ\" ፓነል ውስጥ የጨዋታ ስታቲስቲክሶች ይገኛሉ። ድሎችን በመጠን፣ ወይም በተመላሽ ገንዘብ ብዜት ማሰስ እና ከፍተኛ የዙር አብዢዎችን መመልከት ይችላሉ።"
+            },
+            "in-game-chat": {
+              "title": "ውስጠ-ጨዋታ ውይይት",
+              "point1": "በጨዋታ በይነገጽ በቀኝ በኩል (ወይም የውይይት አዶን ከተጫኑ በኋላ በሞባይል በይነገጽ የላይኛው ቀኝ ጥግ ላይ) የውይይት ፓነል ይገኛል። በውይይት ውስጥ ከሌሎች ተጫዋቾች ጋር መገናኘት ይችላሉ። እንዲሁም ስለ ግዙፍ ድሎች መረጃ በውይይት ውስጥ ተለጥፎ መመልከት ይችላሉ።"
+            },
+            "free-bets": {
+              "point1": "የነጻ ውርርዶች ሁኔታን ከጨዋታ ምናሌው > ነጻ ውርርዶች ማረጋገጥ ይችላሉ። ነጻ ውርርዶች በኦፕሬተሩ ወይም በዝናብ ባህሪው ይሸለማሉ።"
+            },
+            "rain-feature": {
+              "title": "የዝናብ ባህሪ",
+              "point1": "ኦፕሬተሩ በዝናብ ባህሪ አማካኝነት ነጻ ውርርድ ወደ ውይይቱ መጣል ይችላል። እነዚህን ነጻ ውርርድ ለመውሰድ በውይይት ውስጥ በሚታዩበት ጊዜ የ“ውሰድ” አዝራርን ብቻ ይጫኑ።",
+              "point2": "ተጫዋቾች የ\"ዝናብ\" ፓነልን በመጠቀም ለሌሎች ነፃ ውርርድ መጣል ይችላሉ። ነፃ ውርርድን ለማጋራት፣ ከውይይቱ ግርጌ የሚገኘውን የ\"ዝናብ\" አዝራርን ይጫኑ። ሌሎች ተጫዋቾች \"ውሰድ\" አዝራርን በመጫን ሊይዟቸው ይችላሉ።"
+            },
+            "randomization": {
+              "title": "የዘፈቀደነት",
+              "point1": "ለእያንዳንዱ ዙር ብዜቱ የሚመነጨው በ“Provably Fair” ስልተ ቀመር ነው እና ሙሉ በሙሉ ግልጽ እና 100% ፍትሃዊ ነው። ",
+              "point2": "ከጨዋታ ሜናሌው > Provably Fair ቅንብሮች ውስጥ የProvably Fair ቅንብሮችን መፈተሽ እና ማስተካከል ይችላሉ።",
+              "point3": "እርስዎ እየመጡ ወቅታዊ ውሳኔዎችን በ{{icon}} ቁልፍ በምስል \"የተወሰነ ይስተዋ ክዋይ\" ወይም \"በላይ\" በሚመለከቱ ማረጋገጥ ይችላሉ።"
+            },
+            "minimum_bet_value": {
+              "title": "ዝቅተኛ የውርርድ ዋጋ",
+              "point1": "የዚህ ጨዋታ ዝቅተኛው የውርርድ ዋጋ {{minBankValue}} {{currency}} ነው (ዝቅተኛው ውርርድ በ1.01 ተባዝቶ)።"
+            },
+            "return-to-player": {
+              "title": "ወደ ተጫዋች ተመለስ",
+              "point1": "አጠቃላይ ቲዎሪያዊ ወደ ተጫዋች መመለሻ መጠን {{returnToPlayer}}% ነው።"
+            },
+            "game-menu": {
+              "title": "የጨዋታ ምናሌ",
+              "point1": "በማያ ገጹ በላይኛው ቀኝ ጥግ ላይ ያለውን የምናሌ አዝራርን መታ በማድረግ የጨዋታውን ምናሌ ይድረሱ።",
+              "point2": "የጨዋታውን ድምጾች ለማብራት ወይም ለማጥፋት የ\"ድምጽ\" ማብሪያ / ማጥፊያውን ይቀያይሩ።",
+              "point3": "የበስተጀርባ/ዳራ ሙዚቃን ለማብራት ወይም ለማጥፋት የ\"ሙዚቃ\" መለዋወጫን ይቀያይሩ።",
+              "point4": "የአውሮፕላኑን እነማ ለማብራት ወይም ለማጥፋት የ\"እነማ\" መለዋወጫን ይቀያይሩ።",
+              "point5": "ለዝቅተኛ እና ከፍተኛ ውርርዶች እንዲሁም ከፍተኛውን የድል ገደብ ለማየት የ\"ገደቦች\" አዝራርን ይጫኑ።",
+              "point6": "የውርርድዎን ታሪክ ለማየት \"የእኔ ውርርድ ታሪክ\" የሚለውን አዝራር ይጫኑ",
+              "point7": "የጨዋታውን ዝርዝር ደንቦች ለማንበብ \"የጨዋታ ደንቦች\" የሚለውን ይክፈቱ"
+            },
+            "multi-rooms": {
+              "title": "ብዙ ክፍሎች",
+              "point1": "በእያንዳንዱ የጨዋታ ክፍለ ጊዜ መጀመሪያ ላይ ተጫዋቾቹ በዘፈቀደ ወደ አንዱ የሚገኝ ክፍል ይመደባሉ እና ክፍለ ጊዜው እስኪያልቅ ድረስ በዚያ ክፍል ውስጥ ይቆያሉ። ተጫዋቹ በጨዋታ ምናሌው ውስጥ ባለው \"የጨዋታ ክፍል\" ውስጥ ካሉት አማራጮች ውስጥ አንዱን በመምረጥ የጨዋታውን ክፍል መለወጥ ይችላሉ።",
+              "point2": "Provably Fair ውጤቶችን ለማረጋገጥ ልዩ የአገልጋይ እና የተጫዋቾች መልሶ ማግኛ ሐረግ ቅንብሮችን በመጠቀም፣ እያንዳንዱ ክፍል በተናጥል ዙር ውጤቶችን ያመነጫል።"
+            },
+            "other": {
+              "title": "ሌላ",
+              "point1": "ውርርዱ እየተካሄደ ባለበት ጊዜ የበይነመረብ ግንኙነቱ ከተቋረጠ ጨዋታው አሁን ባለው ብዜት በራስ-ሰር ገንዘብዎን ያወጣል እና ያሸነፉት መጠን ወደ ቀሪ ሒሳብዎ ይጨመራል።",
+              "point1Version2": "ውርርድ እንደሚኖር በደረሰ ላይ ላይ ነጥበሩ ይቆላበታልና ይቆለሉም መጠን ወደ ዝርርብ ይጉኖታል።",
+              "point2": "የጨዋታ ሃርድዌር/ሶፍትዌር ብልሽት ከተፈጠረ፣ ሁሉም ተጸዕኖ ያደረባቸው የጨዋታ ውርርዶች እና ክፍያዎች ባዶ ይሆናሉ እና ሁሉም ተጸዕኖ ያደረባቸው ውርርዶች ተመላሽ ይደረጋሉ።",
+              "unfinished game": "ያላለቁ ጨዋታዎች በራስ ሰር ገንዘብ ተመላሽ ያደርጋሉ።",
+              "max_win": "የእርስዎ ጨዋታ ድል {{maxWin}} {{currency}} ከደረሰ ወይም ከእሱ ከበለጠ በራስ ሰር ገንዘብ ይመለሳል/ይወጣል።",
+              "inactivityTime": "ተጫዋቾች ከ {{min}} ደቂቃዎች በላይ ንቁ ካልሆኑ ሥርዓቱ በራስ-ሰር ንቁ ያልሆነውን ተጫዋች ክፍለ ጊዜ ያቋርጣል።"
+            },
+            "version": "ሥሪት"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100% ፍትሃዊ ጨዋታ",
+        "top text": "\"Aviator\" የተመሠረተው \"Provably Fair\" በተባለው ክሪፕቶግራፊክ ቴክኖሎጂ ላይ ነው። ይህ ቴክኖሎጂ 100% የጨዋታውን ውጤት ፍትሃዊነት ያረጋግጣል። በዚህ ቴክኖሎጂ፣ እንደ ሥስተኛ ወገን በጨዋታ ሂደት ውስጥ ጣልቃ መግባት አይቻልም።",
+        "top text-neutral": "ይህ ጨዋታ በ\"Provably Fair\" ተብሎ በሚጠራ ክሪፕቶግራፊክ ቴክኖሎጂ ላይ ተመስርቷል። ይህ ቴክኖሎጂ 100% የጨዋታውን ውጤት ፍትሃዊነት ያረጋግጣል። በዚህ ቴክኖሎጂ፣ እንደ ሥስተኛ ወገን በጨዋታ ሂደት ውስጥ ጣልቃ መግባት አይቻልም።",
+        "How does it work": "እንዴት እንደሚሠራ",
+        "Simple": "ፈጣን ማብራሪያ፦",
+        "text1": "የእያንዳንዱ ዙር ውጤት (የጨዋታው \"በራሪ\" ማባዣ) በእኛ አገልጋዮች ላይ አይመነጭም። ይህ ዙር ተጫዋቾች እርዳታ የመነጨ ነው እና ሙሉ በሙሉ ግልጽ ነው። በዚህ መንገድ ማንም ሰው የጨዋታውን ውፅዓት ማስተካከል አይችልም። በተጨማሪም ማንኛውም ሰው የጨዋታውን ፍትሃዊነት መፈተሽ እና ማረጋገጥ ይችላል",
+        "more": "ተጨማሪ መረጃ፦",
+        "text2-1": "የዙር ውጤቱ የሚመነጨው ከአራት ገለልተኛ የዙር ተሳታፊዎች ነው፦ የጨዋታ ኦፕሬተር እና የዙሩ የመጀመሪያዎቹ 3 ተወራራጂዎች። ኦፕሬተሩ የአገልጋይ ዘር (የዘፈቀደ 16 ምልክቶች) እያመነጨ ነው። የዚህ አገልጋይ ዘር ሃሽ የተሰራ ሥሪት ዙሩ ከመጀመሩ በፊት በይፋ ይገኛል",
+        "text2-2": "(በተጠቃሚው ምናሌ ውስጥ፣ \"የProvably Fair ቅንብሮች\" እና በመቀጠል \"ቀጣይ የአገልጋይ ዘር SHA256\" የሚለውን ይመልከቱ)",
+        "text2-3": "የደንበኛ ዘር በእያንዳንዱ ተጫዋች በኩል ይፈጠራል እና ዙሩ ሲጀመር የመጀመሪያዎቹ 3 ተጨዋቾች የዙር ውጤትን በማመንጨት ይሳተፋሉ። ",
+        "text2-4": "ዙሩ ሲጀመር ጨዋታው የአገልጋይ ዘርን ከሦስት የደንበኛ ዘሮች ጋር ያዋህዳል። ከተዋሃዱ ምልክቶች SHA512 ሃሽ ይፈጠራል፣ እና ከዚህ ሃሽ - የጨዋታ ውጤት።",
+        "video title": "እንዴት እንደፈትሹ",
+        "stats-1": "አረንጓዴ አዶን ጠቅ በማድረግ የእያንዳንዱን ዙር ፍትሃዊነት ከጨዋታ ታሪክ ማረጋገጥ ይችላሉ።",
+        "stats-2": "በተከፈተው መስኮት የአገልጋይ ዘር፣ 3 ጥንድ የተጫዋች ሲዶች፣ ጥምር ሃሽ እና የዙር ውጤት ያያሉ።",
+        "settings-1": "የቀጣይ ዙሮች የአገልጋይ ዘር ሃሽ እትም በቅንብሮች መስኮት ውስጥ በይፋ ይገኛል (በተጠቃሚ ምናሌ ውስጥ፣ \"Provably Fair ቅንብሮች\" እና በመቀጠል \"ቀጣይ የአገልጋይ ዘር SHA256\" የሚለውን ይመልከቱ)።",
+        "settings-2": "በተጨማሪም የደንበኛ ዘር እዚህ መቀየር ይችላሉ።",
+        "settings-3": "በዙሪያው ውጤት ማመንጨት ላይ ለመሳተፍ ከፈለጉ፣ በዚያ ዙር ውርርድ ከሚያደርጉት የመጀመሪያዎቹ 3 ተጫዋቾች መካከል መሆንዎን ያረጋግጡ።"
+      },
+      "quick-help": {
+        "step1": "ውርርድ ያድርጉ፣ ወይም ሁለት በተመሳሳይ ጊዜ ያድርጉ እና ዙሩ እስኪጀመር ይጠብቁ።",
+        "step2": "እድለኛ አውሮፕላኑን ይጠብቁ። ያሸነፉት ውርርድ በዕድለኛ አውሮፕላን ኮፊሸንት ተባዝቷል።",
+        "step3": "አውሮፕላኑ ከመብረሩ በፊት ገንዘቡን ያውጡ እና ገንዘቡ የእርስዎ ይሆናል!",
+        "details": "ዝርዝር ደንቦች"
+      },
+      "game-limits": {
+        "min-bet": "አነስተኛው ውርርድ",
+        "max-bet": "ከፍተኛው ውርርድ",
+        "max-win-one-bet": "ከአንድ ውርርድ ከፍተኛው ድል",
+        "Maximum Multiplier, X:": "ከፍተኛው አባዥ፣ X:"
+      },
+      "other_settings": {
+        "title": "ሌሎች ቅንብሮች",
+        "Hide_My_Activity": "እንቅስቃሴዬን ድብቅ",
+        "Hide_Live_Bets_and_Statistics": "የቀጥታ ውርርድ እና ስታቲስቲክስን ደብቅ"
+      },
+      "notification": {
+        "account_history": "የመለያ ታሪክ",
+        "alderney_message": "ይህ ጨዋታ በUKGC፣ MGA እና በሌሎች ባለስልጣናት ፈቃዱ በተረጋገጠ ቤተ ሙከራ ተፈትኗል።\nጨዋታው በAlderney ቁማር ቁጥጥር ኮሚሽን አይመራም ወይም ክትትል አይደረግበትም፣ እና AGCC በማንኛውም ቅሬታዎች ላይ እርምጃ ለመውሰድ አይገደድም።"
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "ለማገናኘት በመሞከር ላይ...",
+        "slow connection": "ዝግ ያለ ግንኙነት"
+      },
+      "disconnect-message": {
+        "text": "ግንኙነትዎ ተቋርጧል። ግንኙነትዎን ይፈትሹ እና አሳሽዎን ያድሱ ወይም ወደ ማረፊያ ገጹ ይመለሱ",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "ለእርስዎ ክልል፣ ጨዋታው በ{{allowedCurrencies}} ምንዛሬ(ዎች) ብቻ ነው ሊጫወት የሚችለው።",
+        "Sorry, the game is not available in your region": "እርግጡ እነ መንገድኩ ዋልቀ ጦር ቤተክ አይታደልበትም",
+        "Session ended. The game was opened in another browser window.": "ሴሽኑ ተጠናቋል። ጨዋታው በሌላ የአሳሽ መስኮት ውስጥ ተከፍቷል።"
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "አጠራጣሪ እንቅስቃሴ በማከናወን እርምጃው ተቀባይነት አላገኘም",
+          "New seed not saved!": "አዲሱ ዘር አልተቀመጠም!",
+          "New seed saved!": "አዲሱ ዘር ተቀምጧል!",
+          "This bet has already been added": "ይህ ውርርድ አስቀድሞ ተቀምጧል",
+          "Not enough balance": "በቂ ቀሪ ሒሳብ የለም",
+          "Bad request": "መጥፎ ጥያቄ",
+          "Bet exists": "ውርርድ አስቀድሞ ይገኛል",
+          "Free bet is not ready to cash out": "ነጻ ውርርድ ገንዘብ ለማውጣት ዝግጁ አይደለም",
+          "Bet is already cashed out": "የውርርድ ገንዘብ አስቀድሞ ወጥቷል",
+          "Free bet is not found": "ነጻ ውርርድ አልተገኘም",
+          "No free bets left": "ምንም ነጻ ውርርድ አይቀርም",
+          "Stage time out": "የመድረክ ጊዜ አብቅቷል",
+          "Something went wrong": "የሆነ ስህተት ተከስቷል",
+          "You have cashed out!": "ገንዘብዎን አውጥተዋል!",
+          "Bet {{betId}} has been cashed out!": "ከ{{betId}} ውርርድ ገንዘብ ውጥቷል!",
+          "Low balance": "ዝቅተኛ ቀሪ ሒሳብ",
+          "chat-low-balance": "ውይይት ለመጠቀም፣ ቀሪ ሒሳብዎ 0 መሆን የለበትም",
+          "Free bet has expired": "ነጻ ውርርድ ጊዜው አልፎበታል",
+          "No free bets remaining": "ምንም ነጻ ውርርዶች አይቀሩም",
+          "Rain can't be claimed": "ዘናብ መወሰድ አይችልም",
+          "Rain place not found": "የሬን ቦታ አልተገኘም",
+          "Anti spam delay time has not expired": "የፀረ አይፈለጌ መልዕክት መዘግየት ጊዜው አላበቃም",
+          "copied": "ተቀድቷል!",
+          "copied-for-chat": "ለውይይት ተቀድቷል!",
+          "rain-has-been-dropped": "🌧ዝናቡ ወርዷል። ድርሻዎን በፍጥነት ያግኙ! →",
+          "Please, set number of rounds": "እባክዎ የዙሮችን ቁጥር ያዋቅሩ",
+          "Can't set 0.00 as stop point": "0.00ን እንደ ማቆሚያ ነጥብ ማዋቀር አይቻልም",
+          "Please, specify decrease or exceed stop point": "እባክዎ የማቆሚያ ነጥብን ዝቅተኛ ወይም ከፍተኛ ቁጥር ይግለጹ",
+          "Loss limit has been reached": "የኪሳራ ገደብ ላይ ተደርሷል",
+          "Daily loss limit has been reached": "ዕለታዊ የኪሳራ ገደብ ላይ ተደርሷል",
+          "Weekly loss limit has been reached": "ሳምንታዊ የኪሳራ ገደብ ላይ ተደርሷል",
+          "Monthly loss limit has been reached": "ውርሃዊ የኪሳራ ገደብ ላይ ተደርሷል",
+          "Yearly loss limit has been reached": "ዓመታዊ የኪሳራ ገደብ ላይ ተደርሷል",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "በመጨረሻው {{duration}} ደቂቃ ላይ አነስተኛው ውርርድ {{amount}} {{currency}} መሆን አለበት",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "በቂ ቀሪ ሒሳብ የለም። ዝቅተኛው ቀሪ ሒሳብ {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "የእርስዎ ነጻ ውርርድ በአስተዳዳሪው ተሰርዟል።",
+          "Your freebet was claimed by the administrator": "የእርስዎ ነጻ ውርርድ በአስተዳዳሪው ተወስዷል።",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "ለተወሰነ ጊዜ ንቁ አልነበሩም። መቋረጥን ለማስቀረት ውርርድ ያስቀምጡ።",
+          "You can claim up to {amount} freebets within the promo": "ከፕሮሞት ውስጥ {{amount}} ነፃ ገንዘብ እንደ ተመለከተ ይቀበሉ",
+          "You can claim up to {amount} freebets within {duration} days": "ከ{{duration}} ቀን ውስጥ {{amount}} ነፃ ገንዘብ እንደ ተመለከተ ይቀበሉ",
+          "You can claim up to {amount} freebets within {duration} hours": "ከ{{duration}} ሰዓት ውስጥ {{amount}} ነፃ ገንዘብ እንደ ተመለከተ ይቀበሉ",
+          "You can claim up to {amount} freebets within {duration} minutes": "ከ{{duration}} ደቂቀ ሰዓት ውስጥ {{amount}} ነፃ ገንዘብ እንደ ተመለከተ ይቀበሉ",
+          "You already have a ticket for this challenge": "ለዚህ ፈተና አንድ ትኬት አለዎት።",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "ለውርርድ የመጨረሻ ዕድል። ክፍለ-ጊዜዎ በእንቅስቃሴ-አልባነት ምክንያት ይቋረጣል።",
+          "You've got a Free Bet!": "ነጻ ውርርድ አግኘተዋል!",
+          "You have reached the Maximum Win amount!": "ከፍተኛው የድል መጠን ላይ ደርሰዋል!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "የነጻውን ውርርድ ለመጠየቅ ካለፉት {{duration}} ደቂቃዎች የነበረው ዝቅተኛው ውርርድ ቢያንስ {{amount}} {{currency}} መሆን አለበት።",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "ነጻውን ውርርድ ለመጠየቅ ዝቅተኛው ሒሳብዎ ቢያንስ {{amount}} {{currency}} መሆን አለበት።",
+          "Message blocked due to prohibited content or spam detection.": "የተከለከለ ይዘት ወይም አይፈለጌ መልዕክት በመገኘቱ ምክንያት መልዕክቱ ታግዷል።",
+          "The selected room is unavailable. You have been connected to another room.": "የተመረጠው ክፍል አይገኝም። ከሌላ ክፍል ጋር ተገናኝተዋል።",
+          "Too many requests": "ጠንቅ ጥየቅ በዝቷል",
+          "Round details are not available for this round": "የዚህ ዙር ዙር ዝርዝሮች አይገኙም"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "ነጻ ውርርዶች ይገኛሉ፦",
+        "All free bets spent!": "ሁሉም ነጻ ውርርዶች አልቀዋል!",
+        "Minimum cashout multiplier:": "ዝቅተኛው ተመላሽ ገንዝብ፦",
+        "Manage": "ያስተዳድሩ"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "ጃንዋ",
+        "Feb": "ፌብሯ",
+        "Mar": "ማርች",
+        "Apr": "ኤፕሪ",
+        "May": "ሜይ",
+        "Jun": "ጁን",
+        "Jul": "ጁላይ",
+        "Aug": "ኦገስ",
+        "Sep": "ሴፕቴ",
+        "Oct": "ኦክቶ",
+        "Nov": "ኖቬም",
+        "Dec": "ዲሴም"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "ውርርድ {{betId}}",
+    "Cash Out": "ገንዘብ ያውጡ"
+  },
+  "challenges": {
+    "Active": "ንቁ",
+    "Archive": "ማህደር",
+    "Guaranteed": "የተረጋገጠ",
+    "How to play": "እንዴት እንደሚጫወቱ?",
+    "Tasks": "ተግባሮች",
+    "Tickets": "ቲኬቶች",
+    "Start:": "ጀምር:",
+    "End:": "መጨረሻ:",
+    "Players": "ተጫዋቾች",
+    "Scored": "ነጥብ አግኝቷል",
+    "By joining the event, you are agreeing to the:": "ክስተቱን በመቀላቀል የሚስማሙት፦",
+    "Leaderboard": "የደረጃ ሰሌዳ",
+    "No players yet :(": "እስካሁን ምንም ተጫዋቾች የሉም :(",
+    "You can be one of the first!": "ከመጀመሪያዎቹ መካከል አንዱ መሆን ትችላላችሁ!",
+    "Total Players": "ጠቅላላ ተጫዋቾች",
+    "Total Prizes": "ጠቅላላ ሽልማቶች",
+    "Detailed rules": "ዝርዝር ደንቦች",
+    "Other Information": "ሌላ መረጃ",
+    "Min. Bet:": "አነስተኛ ውርርድ:",
+    "Prizes": "ሽልማቶች",
+    "Left": "ቀሪ",
+    "Points scored": "የተሰበሰቡ ነጥቦች",
+    "About Points": "ስለ ነጥቦች",
+    "Points Mult.": "የነጥብ ባለብዛት",
+    "Yes": "አዎ",
+    "Position": "አቀማመጥ",
+    "Place": "ቦታ",
+    "Prize pool": "የሽልማት ፈንድ",
+    "Show all": "ሁሉንም አሳይ",
+    "No Active Tickets. Yet!": "እስካሁን ምንም ንቁ ቲኬቶች የሉም!",
+    "No Archive Tickets. Yet!": "እስካሁን ምንም የማህደር ቲኬቶች የሉም!",
+    "Joining the Challenge requires Ticket": "ተግዳሮቱን ለመቀላቀል ቲኬት ያስፈልጋል",
+    "CASH PRIZE": "የገንዘብ ሽልማት",
+    "Cash Prize": "የገንዘብ ሽልማት",
+    "Tournament": "ውድድር",
+    "Mission": "ተልእኮ",
+    "action": {
+      "Back to top": "ወደ ላይ ተመለስ",
+      "Take my Prize": "ሽልማቴን ውሰድ",
+      "Join": "ተቀላቀል"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 xMissionን በተሳካ ሁኔታ ተቀላቅለዋል። ለመጀመር ይጠብቁ።",
+        "You've already claimed your prize! See you at the next challenge": "አስቀድመው ሽልማትዎን ወስደዋል! በሚቀጥለው ግጥሚያ እንገናኝ 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "ውይ! xMission ባለበት ቆሟል። በአጭር ጊዜ ውስጥ\nከቆመበት ይቀጥላል 😕",
+        "xMission is over! See you at the next challenge": "xMission አልቋል! በሚቀጥለው ግጥሚያ እንገናኝ 😊",
+        "xMission is over! Try harder next time!": "xMission አልቋል! 😕\nበሚቀጥለው ጊዜ የበለጠ ይሞክሩ!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "ውርስዎ ለxMission ከ{{amount}} {{currency}} ዝቅተኛ የሆነው መጠን በታች ነው! እድገቱ ቆሟል።"
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 xTournamentን በተሳካ ሁኔታ ተቀላቅለዋል። ለመጀመር ይጠብቁ።",
+        "You've already claimed your prize! See you at the next challenge": "አስቀድመው ሽልማትዎን ወስደዋል! በሚቀጥለው ግጥሚያ እንገናኝ 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "ውይ! xTournament ባለበት ቆሟል። በአጭር ጊዜ ውስጥ\nከቆመበት ይቀጥላል 😕",
+        "xTournament is over! See you at the next challenge": "xTournament አልቋል! በሚቀጥለው ግጥሚያ እንገናኝ 😊",
+        "xTournament is over! Try harder next time!": "xTournament አልቋል! 😕\nበሚቀጥለው ጊዜ የበለጠ ይሞክሩ!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "ውርስዎ ለxTournament ከ{{amount}} {{currency}} ዝቅተኛ የሆነው መጠን በታች ነው! እድገቱ ቆሟል።"
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "እንዴት እንደሚጫወቱ?",
+        "Welcome": "ወደ ሚሽኑ እንኳን በደህና መጡ! አስደሳች ተግዳሮቶችን ለመጀመር ይዘጋጁ እና አስገራሚ ሽልማቶችን ያግኙ።",
+        "Here’s how it works:": "እንዴት እንደሚሠራ ይህ ነው፦",
+        "joinTheChallenge": {
+          "title": "ሚሽኑን ተቀላቀል",
+          "text": "ሚሽን ሲታወቅ በቀላሉ የ\"ተቀላቀል\" አዝራሩን ጠቅ በማድረግ ተሳትፎዎን ያረጋግጡ። እንዳያመልጥዎ!"
+        },
+        "taskProgress": {
+          "title": "የተግባር እድገት",
+          "text": "ሚሽኑ ከጀመረ በኋላ የተግባር አጠናቀቅዎን የሚከታተል የእድገት መስመር ያያሉ። ጨዋታውን ይጫወቱ እና ለሚሽኑ የተመደቡ የተወሰኑ ተግባሮችን ያከናውኑ።"
+        },
+        "fightForYourPrize": {
+          "title": "ለሽልማትዎ ይታገሉ",
+          "text": "ፈጥኑ! ጊዜው ውስን ነው፣ ስለዚህ ሽልማቱን ለማግኘት ሚሽኑን በሰዓቱ ውስጥ ማጠናቀቅ ይኖርቦታል።",
+          "textPrizeFundLimited": "ይፍጠኑ! የሚሽኑ የሽልማት ፈንድ የተገደበ ነው፣ ስለዚህ ሁሉንም ተግባራት በፍጥነት ባጠናቀቁ ቁጥር ሽልማቶችዎን የመጠየቅ እድልዎ ይጨምራል።"
+        },
+        "challengeCompletion": {
+          "title": "ሚሽኑን ማጠናቀቅ",
+          "text": "ለሚሽኑ የተደረጉትን ሁሉንም ተግባሮች በተሳካ ሁኔታ ካጠናቀቁ በኋላ ሽልማቶችዎን ለመቀበል ብቁ ይሆናሉ። አስደሳች አይደለም?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "ሚሽኑን ተቀላቀሉ፣ ከቻላችሁት ሁሉ በላይ ይጫወቱ፣ እና ከአሸናፊዎቹ መካከል አንዱ ለመሆን ይሞክሩ። በሚሽንዎ መልካም ዕድል!",
+        "Detailed rules": "ዝርዝር ደንቦች"
+      },
+      "xTournament": {
+        "title": "እንዴት እንደሚጫወቱ?",
+        "Welcome": "ወደ ቶርናመንቱ እንኳን በደህና መጡ! አስደሳች ተግዳሮቶችን ለመጀመር ይዘጋጁ እና አስገራሚ ሽልማቶችን ያግኙ።",
+        "Here’s how it works:": "እንዴት እንደሚሠራ ይህ ነው፦",
+        "joinTheChallenge": {
+          "title": "ቶርናመንቱን ተቀላቀል",
+          "text": "ቶርናመንት ሲታወቅ በቀላሉ የ\"ተቀላቀል\" አዝራሩን ጠቅ በማድረግ ተሳትፎዎን ያረጋግጡ። እንዳያመልጥዎ!"
+        },
+        "taskProgress": {
+          "title": "የተግባር እድገት",
+          "text": "ቶርናመንቱ ከጀመረ በኋላ ነጥብዎን የሚከታተል የነጥብ መስመር ያያሉ። ጨዋታውን ይጫወቱ እና ለቶርናመንቱ የተመደቡ የተወሰኑ ተግባሮችን ያከናውኑ።"
+        },
+        "fightForYourPrize": {
+          "title": "ለሽልማትዎ ይታገሉ",
+          "text": "ፈጥኑ! የቶርናመንቱ የሽልማት ፈንድ በመጨረሻ ቦታዎች መካከል ይከፈላል፣ ስለዚህ ነጥብ ብዙ በመሰብሰብ ሽልማቱን ለማሸነፍ ያላችሁ እድል ይበልጣል።"
+        },
+        "challengeCompletion": {
+          "title": "ቶርናመንቱን ማጠናቀቅ",
+          "text": "ቶርናመንቱ ከተጠናቀቀ በኋላ እና የመጨረሻ ቦታዎች ከተወሰኑ በኋላ ሽልማቶችዎን ለመቀበል ብቁ ሊሆኑ ይችላሉ። አስደሳች አይደለም?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "ቶርናመንቱን ተቀላቀሉ፣ ከቻላችሁት ሁሉ በላይ ይጫወቱ፣ እና ከአሸናፊዎቹ መካከል አንዱ ለመሆን ይሞክሩ። በቶርናመንትዎ መልካም ዕድል!",
+        "Detailed rules": "ዝርዝር ደንቦች"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "የሚሽን ደንቦች",
+        "stepInto": "ወደ Spribe ሚሽኖች ዓለም ግቡ፣ እዚያ አስደሳች ተግዳሮቶችና ተግባሮች ይጠብቋችኋል። ሽልማቶችዎን ለማግኘት በጊዜው ውስጥ ያጠናቅቋቸው። ይህ ከጊዜ ጋር የራስዎ ውድድር ነው፣ እና ማራኪ ሽልማቶች ተዘጋጅተዋል። አሁን ተቀላቀሉ፣ ሚሽንዎን ያከናውኑ እና ሽልማትዎን ይውሰዱ!",
+        "rules": {
+          "title": "ሕጎች",
+          "point1": "በሚሽኑ ለመሳተፍ \"ተቀላቀል\" አዝራሩን ጠቅ ያድርጉ እና ሚሽኑ እስኪጀምር ይጠብቁ።",
+          "point2": "ሚሽኑን ለማጠናቀቅ ሁሉንም ተግባሮች በጊዜው ውስጥ ያሟሉ።",
+          "point3": "የሚሽን ተግባሮችን ያከናውኑ፣ እና ሁሉም እርምጃዎችና ውርርዶች ከሚሽኑ ደንቦች እና ንቁ የጊዜ ገደቦች ጋር እንዲጣጣሙ ያረጋግጡ።",
+          "point4": "በተመረጠው ምንዛሬ የተደረጉ ውርርዶች ብቻ ለሚሽኑ ይቆጠራሉ።",
+          "point5": "አንድ እርምጃ የብዙ ተግባሮችን መስፈርት ካሟላ ለእነዚያ ሁሉ ተግባሮች ስኬት ይጨምራል።",
+          "point6": "በሚሽኖች ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ነፃ ውርርዶችን መጠቀም ይችላሉ።",
+          "point7": "ኦፕሬተሩ ሚሽኑን ከመጠናቀቁ በፊት ቢሰርዝ በሰረዘበት ጊዜ እንደተጠናቀቀ ይቆጠራል፣ እና የሚሽኑን ሁኔታዎች ያሟሉ ለሁሉም ተጫዋቾች ሽልማቶች ይሰጣሉ።",
+          "point8": "ሚሽኑ በቴክኒክ ችግኝ ወይም ሌሎች ያልተጠበቁ ሁኔታዎች ምክንያት ሊቋረጥ ይችላል።",
+          "point9": "በተቋረጠ ጊዜ እድገቱ ይቆያል፣ እና እርምጃዎች ለማጠናቀቅ አይቆጠሩም።",
+          "point10": "ኦፕሬተሩ በቴክኒክ ችግኝ ወይም ሌሎች ያልተጠበቁ ሁኔታዎች ምክንያት ሚሽኑን ለመሰረዝ መብቱን ይጠብቃል።",
+          "point11": "ኦፕሬተሩ ከፈቃዱ በመሠረት እና በመድረኩ ውሎችና ሁኔታዎች መሰረት አንዳንድ ወይም ሁሉንም ሽልማቶች በእጅ ሊያሰራጭ ይችላል።",
+          "betTypes": {
+            "noneAllowed": "በሚሽኖች ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ቦነስ ገንዘብ ወይም ነፃ ውርርዶችን መጠቀም አይችሉም።",
+            "bonusMoneyAllowed": "በሚሽኖች ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ቦነስ ገንዘብን መጠቀም ይችላሉ።",
+            "bonusMoneyNotAllowed": "በሚሽኖች ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ቦነስ ገንዘብን መጠቀም አይቻልም።",
+            "freeBetsNotAllowed": "በሚሽኖች ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ነፃ ውርርዶችን መጠቀም አይቻልም።",
+            "allAllowed": "በሚሽኖች ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ቦነስ ገንዘብን እና ነፃ ውርርዶችን መጠቀም ይችላሉ።"
+          }
+        },
+        "tasks": {
+          "title": "ተግባሮች",
+          "beforeYouBegin": "ከመጀመርዎ በፊት የሚሽኑን መስፈርቶች ይመልከቱ፦",
+          "WIN_MONEY_IN_TOTAL": "ይህን ተግባር ለማጠናቀቅ ተጫዋቹ የ{{goal}} {{currency}} ጠቅላላ የማሸነፍ ክፍያ መድረስ አለበት።",
+          "CATCH_MULTIPLIERS": "ይህን ተግባር ለማጠናቀቅ በአንድ ዙር ውስጥ ቢያንስ {{targetMinMultiplier}}x ባለ ተደራሽ የሆነ አንድ ድል ማግኘት አለብዎት።",
+          "BET_IN_TOTAL": "ይህን ተግባር ለማጠናቀቅ ተጫዋቹ የ{{goal}} {{currency}} ጠቅላላ የውርርድ መጠን መድረስ አለበት።",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "ይህን ተግባር ለማጠናቀቅ ተጫዋቹ ከሁሉም የማሸነፍ ተደራሾቹ የተዋሃደ ጠቅላላ {{goal}}x መድረስ አለበት።",
+          "NET_PROFIT_IN_TOTAL": "ይህን ተግባር ለማጠናቀቅ ተጫዋቹ የ{{goal}} {{currency}} ጠቅላላ የተጣራ ትርፍ መድረስ አለበት (ጠቅላላ የማሸነፍ መጠን ከጠቅላላ የውርርድ መጠን ተቀንሶ)።",
+          "PLACE_BETS": "ይህን ተግባር ለማጠናቀቅ ተጫዋቹ በጠቅላላ {{goal}} የተለያዩ ውርርዶችን ማድረግ አለበት።",
+          "The bet should be at least minBet currency.": "ውርርዱ ቢያንስ {{minBet}} {{currency}} መሆን አለበት።"
+        },
+        "prizes": {
+          "title": "ሽልማቶች",
+          "point1": "ሽልማት ለመውሰድ ሚሽኑ ከመጨረሻው በፊት ያጠናቅቁት።",
+          "point2": "በተሰጠው የጊዜ ገደብ ውስጥ ሁሉንም የሚሽን ተግባሮች በተሳካ ሁኔታ ካጠናቀቁ በኋላ \"ሽልማቴን ውሰድ\" አዝራሩን ጠቅ በማድረግ ሽልማትዎን መጠየቅ ይችላሉ።",
+          "point2-1": "የተግዳሮቱ እድገት የሚዘመነው ተግዳሮቱ ንቁ ሲሆን ብቻ ነው። የሽልማት ፈንዱ እንደተጨረሰ ወይም ጊዜው እንደተበቃ እድገቱ መዘመን ያቆማል።",
+          "point3": "ሽልማት ካሸነፉ ነገር ግን ካልጠየቁት ሚሽኑ ከተጠናቀቀ በኋላ በራስ-ሰር ወደ መለያዎ ይጨመራል።",
+          "point3-1": "ልዩ ሽልማት የሚደርስበት ጊዜ በኦፕሬተሩ መሰረት ሊለያይ ይችላል። ተጨማሪ መረጃ ለማግኘት እባክዎ የካሲኖ አቅራቢዎን ያነጋግሩ።",
+          "point4": "ኦፕሬተሩ ሚሽኑን ከመጠናቀቁ በፊት ቢሰርዝ በሰረዘበት ጊዜ እንደተጠናቀቀ ይቆጠራል፣ እና የሚሽኑን ሁኔታዎች ያሟሉ ለሁሉም ተጫዋቾች ሽልማቶች ይሰጣሉ።"
+        },
+        "pleaseNote": "እባክዎ ሚሽኑን ለመሳተፍ የሚያስፈልገውን አነስተኛ የውርርድ መጠን ያስተውሉ። ብቁ ለመሆን ውርርድዎ ይህን የተገለጸውን መጠን እንዲያሟላ ወይም እንዲበልጥ ያረጋግጡ።"
+      },
+      "xTournament": {
+        "title": "የቶርናመንት ደንቦች",
+        "stepInto": "ወደ Spribe ቶርናመንቶች ዓለም ግቡ፣ እዚያ አስደሳች ተግዳሮቶችና ተግባሮችን ትወስዳላችሁ። የቻላችሁትን ያህል ነጥብ ያሰባስቡ እና የደረጃ ሰሌዳውን ይቆጣጠሩ። ከጊዜ እና ከሌሎች ተጫዋቾች ጋር የሚደረግ ውድድር ነው፣ አስደሳች ሽልማቶችም ተዘጋጅተዋል። አሁን ተቀላቀሉ እና ችሎታዎን አሳዩ!",
+        "rules": {
+          "title": "ሕጎች",
+          "point1": "በቶርናመንቱ ለመሳተፍ \"ተቀላቀል\" አዝራሩን ጠቅ ያድርጉ እና ተግዳሮቱ እስኪጀምር ይጠብቁ።",
+          "point2": "ቶርናመንቱን ለማሸነፍ ተግባሮችን በማጠናቀቅ ነጥቦችን ይሰብስቡ እና ምርጥ ሽልማቱን ለማግኘት በየደረጃ ሰሌዳው ወደ ላይ ይውጡ።",
+          "point3": "በተመረጠው ምንዛሬ የተደረጉ ውርርዶች ብቻ ለቶርናመንቱ ይቆጠራሉ።",
+          "point4": "በቶርናመንቱ ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ነፃ ውርርዶችን መጠቀም ይችላሉ።",
+          "point5": "ቶርናመንቱ በቴክኒክ ችግኝ ወይም ሌሎች ያልተጠበቁ ሁኔታዎች ምክንያት ሊቋረጥ ይችላል።",
+          "point6": "በተቋረጠ ጊዜ እድገቱ ይቆያል፣ እና እርምጃዎች ለማጠናቀቅ አይቆጠሩም።",
+          "point7": "ኦፕሬተሩ በቴክኒክ ችግኝ ወይም ሌሎች ያልተጠበቁ ሁኔታዎች ምክንያት ቶርናመንቱን ለመሰረዝ መብቱን ይጠብቃል።",
+          "point8": "ኦፕሬተሩ ከፈቃዱ በመሠረት እና በመድረኩ ውሎችና ሁኔታዎች መሰረት አንዳንድ ወይም ሁሉንም ሽልማቶች በእጅ ሊያሰራጭ ይችላል።",
+          "betTypes": {
+            "noneAllowed": "በቶርናመንቱ ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ቦነስ ገንዘብ ወይም ነፃ ውርርዶችን መጠቀም አይችሉም።",
+            "bonusMoneyAllowed": "በቶርናመንቱ ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ቦነስ ገንዘብን መጠቀም ይችላሉ።",
+            "bonusMoneyNotAllowed": "በቶርናመንቱ ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ቦነስ ገንዘብን መጠቀም አይቻልም።",
+            "freeBetsNotAllowed": "በቶርናመንቱ ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ነፃ ውርርዶችን መጠቀም አይቻልም።",
+            "allAllowed": "በቶርናመንቱ ሲሳተፉ ከመሠረታዊ ውርርዶች በተጨማሪ ቦነስ ገንዘብን እና ነፃ ውርርዶችን መጠቀም ይችላሉ።"
+          }
+        },
+        "pointsMultiplier": {
+          "title": "የነጥብ ማባዣ",
+          "description": "ውርርድዎ ትልቅ እንደሆነ ቦስትዎም ይበልጣል! ከፍተኛ ውርርዶች ከፍተኛ የነጥብ ማባዣዎችን ያስከፍታሉ። የአሁኑን ማባዣ ለማየት ከታች ያሉትን የውርርድ ክልሎች ይመልከቱ።",
+          "From": "ከ",
+          "To": "እስከ",
+          "Points Mult.": "የነጥብ ማባዣ",
+          "Max Bet": "ከፍተኛው ውርርድ"
+        },
+        "tasks": {
+          "title": "ተግባሮች",
+          "beforeYouBegin": "ከመጀመርዎ በፊት የቶርናመንቱን መስፈርቶች ይመልከቱ፦",
+          "WIN_MONEY_IN_TOTAL": "አሸናፊው ጠቅላላ ያሸነፈው ገንዘብ መጠን ከፍተኛ ያለው ተጫዋች ነው። ካሽአውቶች ቢያንስ {{pointsConversionFactor}} {{currency}} = 1 ነጥብ መሆን አለባቸው።",
+          "BET_IN_TOTAL": "አሸናፊው ጠቅላላ የተደረገው ውርርድ ድምር ከፍተኛ ያለው ተጫዋች ነው። {{pointsConversionFactor}} {{currency}} = 1 ነጥብ።",
+          "PLACE_BETS": "አሸናፊው ጠቅላላ የተደረጉ የተለያዩ ውርርዶች ቁጥር ከፍተኛ ያለው ተጫዋች ነው። {{pointsConversionFactor}} = 1 ነጥብ።",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "አሸናፊው የሁሉም የማሸነፍ ተደራሾቹ የተዋሃደ ድምር ከፍተኛ ያለው ተጫዋች ነው። {{pointsConversionFactor}}x = 1 ነጥብ።",
+          "CATCH_HIGHEST_MULTIPLIER": "አሸናፊው በቶርናመንቱ ውስጥ አንድ ጊዜ ከፍተኛውን ተደራሽ ያገኘ ተጫዋች ነው። {{pointsConversionFactor}}x = 1 ነጥብ።",
+          "NET_PROFIT_IN_TOTAL": "አሸናፊው ጠቅላላ የተጣራ ትርፍ (ጠቅላላ የማሸነፍ መጠን ከጠቅላላ የውርርድ መጠን ተቀንሶ) ከፍተኛ ያለው ተጫዋች ነው። {{pointsConversionFactor}} {{currency}} = 1 ነጥብ።"
+        },
+        "prizes": {
+          "title": "ሽልማቶች",
+          "point1": "ሽልማት ለመውሰድ ቶርናመንቱ እስኪጠናቀቅ ድረስ ይወዳደሩ።",
+          "point2": "እያንዳንዱ አሸናፊ በመጨረሻ አቀማመጡ መሰረት ሽልማት ይቀበላል።",
+          "point2-1": "የተግዳሮቱ እድገት የሚዘመነው ተግዳሮቱ ንቁ ሲሆን ብቻ ነው። የሽልማት ፈንዱ እንደተጨረሰ ወይም ጊዜው እንደተበቃ እድገቱ መዘመን ያቆማል።",
+          "point3": "በመጨረሻ ቦታው ጋር የተያያዘ ሽልማት ካለ ቶርናመንቱ ከተጠናቀቀ በኋላ በራስ-ሰር ወደ መለያዎ ይጨመራል።",
+          "point3-1": "ልዩ ሽልማት የሚደርስበት ጊዜ በኦፕሬተሩ መሰረት ሊለያይ ይችላል። ተጨማሪ መረጃ ለማግኘት እባክዎ የካሲኖ አቅራቢዎን ያነጋግሩ።",
+          "point4": "በ\"የደረጃ ሰሌዳ\" ሞዳል መስኮት ውስጥ የተሳታፊዎችን ዝርዝር ማየት ይችላሉ።"
+        },
+        "pleaseNote": "እባክዎ በቶርናመንቱ ለመሳተፍ የሚያስፈልገውን አነስተኛ የውርርድ መጠን ያስተውሉ። ብቁ ለመሆን ውርርድዎ ይህን የተገለጸውን መጠን እንዲያሟላ ወይም እንዲበልጥ ያረጋግጡ።"
+      },
+      "shared": {
+        "point1": "በእውነተኛ ገንዘብ ቀሪ ሂሳብ የተደረጉ ውርዶች ብቻ ለቻሌንጅ እድገት ይቆጠራሉ። በቦነስ ገንዘብ የተደረጉ ውርዶች ለዚህ ቻሌንጅ አይቆጠሩም።"
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "{{targetMinMultiplier}}x ወይም ከዚያ በላይ ተደራሽ ያግኙ",
+      "WIN_MONEY_IN_TOTAL": "በጠቅላላ {{goal}} {{currency}} ያሸንፉ",
+      "BET_IN_TOTAL": "በጠቅላላ {{goal}} {{currency}} ውርርድ ያድርጉ",
+      "PLACE_BETS": "በጠቅላላ {{goal}} የተለያዩ ውርርዶችን ያድርጉ",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "በጠቅላላ ተደራሾች {{goal}}x ይሰብስቡ",
+      "NET_PROFIT_IN_TOTAL": "{{goal}} {{currency}} የተጣራ ትርፍ ይድረሱ",
+      "Min. bet": "አነስተኛ ውርርድ - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "የማሸነፍ ገንዘብ ሰብስብ",
+          "description": "አሸናፊው ጠቅላላ ያሸነፈው ገንዘብ መጠን ከፍተኛ ያለው ተጫዋች ነው። {{pointsConversionFactor}} {{currency}} = 1 ነጥብ።"
+        },
+        "BET_IN_TOTAL": {
+          "name": "ውርርዶችን ያድርጉ",
+          "description": "አሸናፊው ጠቅላላ የተደረገው ውርርድ መጠን ከፍተኛ ያለው ተጫዋች ነው። {{pointsConversionFactor}} {{currency}} = 1 ነጥብ።"
+        },
+        "PLACE_BETS": {
+          "name": "የተለያዩ ውርርዶችን ያድርጉ",
+          "description": "አሸናፊው ጠቅላላ የተደረጉ የተለያዩ ውርርዶች ቁጥር ከፍተኛ ያለው ተጫዋች ነው። {{pointsConversionFactor}} = 1 ነጥብ።"
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "ተደራሾችን ሰብስብ",
+          "description": "አሸናፊው የሁሉም የማሸነፍ ተደራሾቹ የተዋሃደ ድምር ከፍተኛ ያለው ተጫዋች ነው። {{pointsConversionFactor}}x = 1 ነጥብ።"
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "ከፍተኛውን ተደራሽ ያግኙ",
+          "description": "አሸናፊው በቶርናመንቱ ውስጥ አንድ ጊዜ ከፍተኛውን ተደራሽ ያገኘ ተጫዋች ነው። {{pointsConversionFactor}}x = 1 ነጥብ።"
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "በከፍተኛ የተጣራ ትርፍ",
+          "description": "አሸናፊው ጠቅላላ የተጣራ ትርፍ (ጠቅላላ የማሸነፍ መጠን ከጠቅላላ የውርርድ መጠን ተቀንሶ) ከፍተኛ ያለው ተጫዋች ነው። {{pointsConversionFactor}} {{currency}} = 1 ነጥብ።"
+        },
+        "Min. bet": "አነስተኛ ውርርድ - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "ተግባር ተጠናቋል:",
+        "Challenge completed. Take your prize!": "ሚሽኑ ተጠናቋል። ሽልማትዎን ይውሰዱ!",
+        "Prize has been paid. Congratulations!": "ሽልማቱ ተከፍሏል። እንኳን ደስ አልዎት!",
+        "Challenge ended: all prizes have been won": "ሚሽኑ ተጠናቋል፦ ሁሉም ሽልማቶች ተሸንፈዋል",
+        "Challenge has been paused": "ሚሽኑ ተቋርጧል",
+        "Challenge has been resumed": "ሚሽኑ ቀጥሏል",
+        "You have been removed from the Challenge by the Administrator": "በአስተዳዳሪው ሚሽኑ ውስጥ ከተሳትፎ ተወግደዋል",
+        "Challenge was canceled": "ሚሽኑ ተሰርዟል",
+        "Challenge is over! See you at the next challenge!": "ሚሽኑ ተጠናቋል! በሚቀጥለው ተግዳሮት እንገናኝ!",
+        "Challenge has started! Good luck!": "ሚሽኑ ተጀምሯል! መልካም ዕድል!"
+      },
+      "Tournament": {
+        "Task completed:": "ተግባር ተጠናቋል:",
+        "Challenge completed. Take your prize!": "ቶርናመንቱ ተጠናቋል። ሽልማትዎን ይውሰዱ!",
+        "Prize has been paid. Congratulations!": "ሽልማቱ ተከፍሏል። እንኳን ደስ አልዎት!",
+        "Challenge ended: all prizes have been won": "ቶርናመንቱ ተጠናቋል፦ ሁሉም ሽልማቶች ተሸንፈዋል",
+        "Challenge has been paused": "ቶርናመንቱ ተቋርጧል",
+        "Challenge has been resumed": "ቶርናመንቱ ቀጥሏል",
+        "You have been removed from the Challenge by the Administrator": "በአስተዳዳሪው ቶርናመንቱ ውስጥ ከተሳትፎ ተወግደዋል",
+        "Challenge was canceled": "ቶርናመንቱ ተሰርዟል",
+        "Challenge is over! See you at the next challenge!": "ቶርናመንቱ ተጠናቋል! በሚቀጥለው ተግዳሮት እንገናኝ!",
+        "Challenge has started! Good luck!": "ቶርናመንቱ ተጀምሯል! መልካም ዕድል!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "በመስመር ላይ:",
+    "Pinned Messages": "የተሰካ መልዕክቶች",
+    "New messages": "አዳዲስ መልዕክቶች",
+    "Send Rain": "ሬን ላክ",
+    "Your message...": "መልዕክትዎ...",
+    "Total amount": "ጠቅላላ መጠን",
+    "Total:": "ድምር:",
+    "Rain": "ሬን",
+    "Quantity:": "ብዛት:",
+    "Claim": "ውሰድ",
+    "Claimed": "ተወስዷል",
+    "Distributed": "ተከፋፍሏል",
+    "Expired": "ጊዜው አብቅቷል",
+    "Tickets Giveaway": "የቲኬት ስጦታ",
+    "Tickets": "ቲኬቶች",
+    "Spam Filter...": "የአይፈለጌ መልዕክት ማጣሪያ...",
+    "Search emoji..": "ኢሞጂ ይፈልጉ..",
+    "Number of players": "የተጫዋቾች ቁጥር",
+    "Amount per player": "መጠን በአንድ ተጫዋች",
+    "This feature will give selected amount to random users in chat.": "ይህ ባህሪ በውይይት ውስጥ ላሉ ለዘፈቀደ ተጠቃሚዎች የተመረጠ መጠን ይሰጣል።",
+    "chat-message": {
+      "Good job! 😮": "አሪፍ ሥራ! 😮",
+      "Wow! 😮": "ዋው! 😮",
+      "Awesome! 🌟": "ግሩም! 🌟",
+      "Cool! 😎": "አሪፍ! 😎",
+      "That's huge! 🛩": "በጣም ብዙ ነው! 🛩",
+      "Congratulations 👏": "እንኳን ደስ አልዎት 👏",
+      "Best in this round with HUGE WIN! 👏": "በትልቅ ድል ከዚህ ዙር አንደኛ! 👏",
+      "chat-message-ban": {
+        "you": " እርስዎ",
+        "have been": " ተደርገዋል",
+        "has been": " ተደርጓል",
+        "banned-other": " ታግዷል",
+        "banned-me": " ታግደዋል",
+        "from chat": " ከውይይት",
+        "from chat for": " ከውይይት ለ",
+        "from chat until": " ከውይይት እስከ",
+        "from chat permanently": " ከውይይት ለዘላቂነቱ",
+        "day": " ቀ",
+        "hour": " ሰ",
+        "min": " ደ",
+        "sec": " ሴ",
+        "reason": ". ምክንያት:- ",
+        "Reason:": "ምክንያት፦",
+        "strong language": "ሃይለ ቃል/ቃላት",
+        "spam": "አይፈለጌ መልዕክት",
+        "players": " ተጫዋቾች"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "ከ {{amount}} {{currency}} በታች ሒሳብ ላላቸው ተጫዋቾች የውይይት መዳረሻ የተገደበ ነው",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "የውይይት መዳረሻ ላለፉት {{duration}} ቀን(ቀናት) ከ{{amount}} {{currency}} በታች የውርርድ መጠን ላላቸው ተጫዋቾች የተገደበ ነው",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "የውይይት መዳረሻ መለያቸው ከ{{duration}} ቀን(ቀናት) ያነሰ ጊዜ ንቁ ለሆኑ ተጫዋቾች የተገደበ ነው።",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "መልዕክት የውይይት ሕግጋትን ስለጣሰ ታግዷል። ተጨማሪ ጥሰቶች እገዳን ሊያስከትሉ ይችላሉ።",
+        "You have been banned from chat. Reason: {reason}.": "ከውይይት ታግደዋል። ምክንያት፦ {{reason}}።",
+        "You have been banned from chat until {date}. Reason: {reason}.": "እስከ {{date}} ድረስ ከውይይት ታግደዋል። ምክንያት፦ {{reason}}።"
+      }
+    },
+    "chat-input": {
+      "please wait": "የአይፈለጌ መልዕክት ማጣሪያ...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "ተወዳጆች",
+          "people": "ሰዎች",
+          "nature": "ተፈጥሮ",
+          "objects": "እቃዎች",
+          "places": "ቦታዎች",
+          "symbols": "ምልክቶች"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "የውይይት ግንኙነት በመፍጠር ላይ",
+      "Chat has been disconnected.": "የውይይት ግንኙነት ተቋርጧል።",
+      "Under maintenance": "በጥገና ላይ"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "የውይይት ሕግጋት",
+        "point1": "በሚወያዩበት ጊዜ አይፈለጌ መልዕክትን አይላኩ ወይም ከልክ ያለፈ አቢይ ሆሄያትን አይጠቀሙ።",
+        "point2": "አክብሮት ይኑሩዎት፤ ሌሎች ተጫዋቾችን አያስቸግሩ ወይም አይተናኮሱ።",
+        "point3": "የራስዎን ወይም የሌሎች ተጫዋቾችን የግል መረጃ አያጋሩ።",
+        "point4": "ብድርን፣ ሬኖችን ወይም ቲፖችን አይለምኑ ወይም አይጠይቁ።",
+        "point5": "እንደ ማጭበርበር ሊመስሉ የሚችሉ ባህሪያትን ያስወግዱ።",
+        "point6": "በማንኛውም አይነት የማስታወቂያ፣ የንግድ፣ የመሸጥ፣ የመግዛት ወይም አገልግሎቶች መስጠት ላይ አይሳተፉ።",
+        "point7": "ከ{{minBalanceInPlayerCurrency}} {{currency}} በታች ሒሳብ ላላቸው ተጫዋቾች የውይይት መዳረሻ የተገደበ ነው",
+        "point8": "የውይይት መዳረሻ ላለፉት {{minWagerPeriodInDays}} ቀናት ከ{{minWagerInPlayerCurrency}} {{currency}} በታች የውርርድ መጠን ላላቸው ተጫዋቾች የተገደበ ነው",
+        "point9": "የውይይት መዳረሻ መለያቸው ከ{{minLifetimePeriodInDays}} ቀን(ቀናት) ያነሰ ጊዜ ንቁ ለሆኑ ተጫዋቾች የተገደበ ነው።"
+      }
+    }
+  }
+}

@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "飛離！"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "自動下注",
+        "auto cashout": "自動兌現",
+        "Auto Play": "自動遊戲"
+      },
+      "auto-play": {
+        "Auto play options": "自動遊戲選項",
+        "Number of Rounds:": "回合數：",
+        "Stop if cash decreases by": "停止若資金減少",
+        "Stop if cash increases by": "停止若資金增加",
+        "Stop if single win exceeds": "停止若單次贏獎超過",
+        "Reset": "重設",
+        "Start": "開始",
+        "Bet amount": "下注金額",
+        "Autoplay total amount:": "自動遊玩總金額：",
+        "Start Auto": "開始自動遊玩"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "所有投注",
+      "Previous": "上一回合",
+      "Round Result": "回合結果",
+      "Bet": "下注",
+      "Bets": "下注",
+      "Top": "最佳",
+      "Total win": "總贏獎",
+      "date": "日期",
+      "Player": "玩家",
+      "fairness": "公平性",
+      "Win": "贏獎",
+      "Result": "結果",
+      "Round max.": "回合最高",
+      "top": {
+        "Date & Time": "時間和日期",
+        "X": "X",
+        "Win": "贏獎",
+        "Rounds": "回合",
+        "Day": "每日",
+        "Month": "每月",
+        "Year": "每年"
+      }
+    },
+    "chat-widget": {
+      "Rules": "規則",
+      "New messages": "新訊息",
+      "Total:": "總計：",
+      "Rain": "紅包雨",
+      "Claim": "領取",
+      "Claimed": "已領取",
+      "Expired": "失效日期：",
+      "Number of players": "玩家數量",
+      "Amount per player": "每位玩家的金額",
+      "chat-message": {
+        "Good job! 😮": "幹得不錯！😮",
+        "Wow! 😮": "哇！😮",
+        "Awesome! 🌟": "太棒了！🌟",
+        "Cool! 😎": "帥！😎",
+        "That's huge! 🛩": "大賺！🛩",
+        "Congratulations 👏": "恭喜👏",
+        "Best in this round with HUGE WIN! 👏": "本回合最佳，大獲全勝！👏",
+        " made a rain! 🌧😊": " 發過紅包雨！🌧😊",
+        "Free bets for everyone! 😊": "每個人都可以免費投注！😊",
+        "chat-message-ban": {
+          "you": "您",
+          "have been": "已被",
+          "has been": "已被",
+          "banned-other": "禁止",
+          "banned-me": "禁止",
+          "from chat for": "進行聊天，封禁將維持",
+          "day": " 天",
+          "hour": " 小時",
+          "min": " 分",
+          "sec": " 秒",
+          "reason": "。原因： ",
+          "strong language": "語言粗魯",
+          "spam": "垃圾資訊"
+        }
+      },
+      "chat-input": {
+        "please wait": "垃圾資訊篩選",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "搜索Emoji……",
+            "favorites": "最常使用",
+            "people": "人物",
+            "nature": "自然",
+            "objects": "物品",
+            "places": "地點",
+            "symbols": "符號"
+          },
+          "chat-input-tool-rain": {
+            "description": "該功能將為聊天中的隨機使用者發放所選金額的紅包。",
+            "amount per player": "每位玩家的金額",
+            "number of players": "玩家數量"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "我已確認",
+    "animation": "動畫",
+    "archive": "存檔",
+    "auto": "自動",
+    "avatar": "頭像",
+    "back": "返回",
+    "bet": "投注",
+    "cancel": "取消",
+    "cash_out": "兌現",
+    "cashed_out": "已兌現",
+    "Challenge Tickets": "挑戰券",
+    "change": "變更",
+    "CHANGE": "更改",
+    "claim": "領取",
+    "CLAIM": "領取",
+    "close": "關閉",
+    "Game Room: Room #": "遊戲房間：房間 #{{value}}",
+    "Room #": "房間 #{{value}}",
+    "multiplier": "倍數",
+    "continue": "繼續",
+    "emoji": "Emoji",
+    "End balance": "最終餘額",
+    "free_bets": "免費投注",
+    "game_limits": "遊戲限額",
+    "game_rules": "遊戲規則",
+    "home": "首頁",
+    "how_to_play": "如何遊戲",
+    "load_more": "載入更多",
+    "music": "音樂",
+    "my_bet_history": "我的投注歷程記錄",
+    "notification": "通知",
+    "Other_Settings": "其他設定",
+    "provably_fair_settings": "Provably Fair設定",
+    "rain": "紅包雨",
+    "random": "隨機",
+    "reply": "回覆",
+    "round": "回合",
+    "round_history": "回合歷程記錄",
+    "save": "儲存",
+    "Settings": "設定",
+    "sound": "音效",
+    "Start_balance": "初始餘額",
+    "stop": "停止",
+    "thank_you_for_playing": "感謝您進行遊戲",
+    "This_functionality_is_disabled": "該功能被禁用",
+    "total": "總計",
+    "WAITING_FOR_NEXT_ROUND": "等待下一回合開始",
+    "waiting_for_next_round": "等待下一回合開始",
+    "watch": "關注",
+    "what_is_provably_fair": "Provably Fair是什麼",
+    "win": "贏獎",
+    "Connection...": "連接…",
+    "modals": {
+      "free-bets-management": {
+        "title": "免費投注管理",
+        "play with cash": "使用現金進行遊戲",
+        "active free bets": "有效的免費投注",
+        "quantity": "數量",
+        "granted": "獲取日期：",
+        "min cashout coefficient": "最低兌現倍數：",
+        "expires": "失效日期：",
+        "no active free bets": "還沒有有效的免費投注！",
+        "nothing yet": "無記錄"
+      },
+      "fairness": {
+        "server seed": "伺服器種子：",
+        "server tip": "在我們一方生成",
+        "client seed": "用戶端種子：",
+        "client tip": "在玩家端生成",
+        "player": "玩家 N{{value}}:",
+        "seed": "種子：",
+        "not enough": "玩家數量不夠",
+        "hash": "组合SHA512哈希值：",
+        "hash tip": "以上種子被組合並轉換為SHA512哈希值。這是您的遊戲結果",
+        "hex": "十六進位制：",
+        "decimal": "十進位制：",
+        "result": "結果：",
+        "help": "有關說明請查閱"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "本遊戲使用Provably Fair技術來決定遊戲結果。該工具使您能夠變更您的種子並檢視遊戲的公平性。"
+        },
+        "seed-change": {
+          "change seed": "變更種子",
+          "enter new seed": "輸入新種子："
+        },
+        "alert": "在投注有效時您無法變更種子",
+        "client-part": {
+          "title": "客戶端（您的）種子：",
+          "text": "回合結果由伺服器種子和回合的前3個投注的組合決定。",
+          "random": "每次新遊戲隨機",
+          "current": "目前：",
+          "manual": "手動輸入"
+        },
+        "server seed": "伺服器種子SHA256：",
+        "bottom": "您可以在投注歷程記錄中檢視每次投注的公平性"
+      },
+      "game-avatar": {
+        "title": "變更頭像"
+      },
+      "Change Room": {
+        "title": "更改房間",
+        "text": "更改房間將重啓遊戲。您希望繼續嗎？"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "飛行員是新一代的 iGaming 娛樂。您可以在幾秒內贏得多倍獎金！飛行員採用 provably fair 系統打造，而這目前是博彩業中唯一真正能保證誠信的方式。",
+          "main-text-neutral": "本遊戲是新一代的 iGaming 娛樂。您可以在幾秒內贏得多倍獎金！本遊戲採用 provably fair 系統打造，而這目前是博彩業中唯一真正能保證誠信的方式。",
+          "link": "閱讀更多關於Provably Fair系統的內容",
+          "steps": {
+            "title": "飛行員 的玩法就像 1-2-3 一樣簡單：",
+            "title-neutral": "本遊戲玩起來就像 1-2-3 一樣簡單：",
+            "first-step": " 在起飛之前",
+            "second-step": " 隨著您的幸運飛機起飛同時贏獎增長",
+            "third-step": "在飛機消失和贏取更多的X倍之前！",
+            "text": "但請記住，如果您來不及在 Lucky Plane 飛走前進行 Cash Out，您的投注將會損失。飛行員 充滿刺激！冒險並贏得勝利。一切都掌握在您手中！",
+            "text-neutral": "但請記住，如果在幸運飛機飛走之前您來不及兌現，您的投注將會損失。本遊戲純粹令人熱血沸騰！冒險並贏獎。一切都掌握在您手中！"
+          },
+          "details": {
+            "title": "更多詳細資料",
+            "point1": "隨著幸運飛機起飛，贏獎倍數從1倍開始增長，並將越來越大。",
+            "point2": "您的贏獎計算為：您兌現時的倍數乘以您的投注。",
+            "point3": "在每個回合開始之前，我們的 Provably Fair 隨機數字生成器會生成幸運飛機將會飛離的倍數。您可以在 Top 分頁中點選 {{icon}} 圖示來檢查此次生成的真實性。",
+            "multiplierFormula": "倍數增長速度各不相同，可以使用該公式來決定：倍數={{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "遊戲功能",
+            "bet-cashout": {
+              "title": "投注和兌現",
+              "point1": "選擇一個金額並按下「投注」按鈕來進行投注。",
+              "point2": "透過新增第二個投注面板，您可以同時下兩註。點選第一個投注面板右上角的加號按鈕，即可新增第二個投注面板。",
+              "point3": "點選「兌現」按鈕來兌現您的贏獎。您的贏獎是您的投注乘以兌現時的倍數。",
+              "point4": "如果您在飛機飛離之前沒有兌現，您的投注將會損失。",
+              "point4-example-1": "例如：",
+              "point4-example-2": "如果飛機在1.25倍的倍數時墜毀，這意味著倍數達到了1.24倍，然後墜毀了。",
+              "point4-example-3": "1.25倍被認為是墜毀倍數。如果您將自動兌現設定為1.25倍，您將會損失下注，因為飛機在達到自動兌現點之前就墜毀了。",
+              "point4-example-4": "始終確保在墜毀倍數之前兌現以保障你的贏獎！",
+              "point5": "如果回合尚未開始，您可以按下「取消」按鈕來取消投注。",
+              "point6": "透過“+”和“-”按鈕調整投注金額的大小。 您也可以設定一個預設值來選擇投注大小，或手動輸入一個值。"
+            },
+            "auto-play-auto-cashout": {
+              "title": "自動遊戲和自動兌現",
+              "point1": "透過在投注面板上「自動」索引標籤點選「自動遊戲」按鈕，可以啟用自動遊戲。",
+              "point2": "在自動遊戲面板，如果餘額減少了所選金額，「停止若資金減少」選項將停止自動遊戲。",
+              "point3": "在自動遊戲面板，如果餘額增加了所選金額，「停止若資金增加」選項將停止自動遊戲。",
+              "point4": "在自動遊戲面板，如果單次贏獎超過了所選金額，「停止若單次贏獎超過」選項將停止自動遊戲。",
+              "point5": "自動兌現可以透過投注面板上的「自動」按鈕啟用。啟用後，當您的投注達到輸入的倍數時，您的投注將被自動兌現。",
+              "point6": "透過選中「自動投注」核取方塊，自動遊戲可以透過投注面板中的「自動」索引標籤啟用。啟用後，投注將自動進行，但是對於兌現，您需要再每回合點選「兌現」。如果您希望投注自動兌現，使用「自動兌現」選項。",
+              "point5-detailed": "可透過投注面板上的「自動」標籤使用自動兌現。 啟動後，您的投注將在達到輸入的倍數時自動兌現。 如果飛機在倍數恰好與您選擇的自動兌現倍數相符時起飛，則該回合將被視為失敗。 例如，如果自動兌現倍數設定為 1.5 倍，且飛機以相同的 1.5 倍倍數起飛，則該回合失敗。",
+              "point7": "在開始自動遊戲之前，請選擇您想進行遊戲的投注大小。 在「投注和兌現」部分有關於如何選擇投注大小的説明。",
+              "point8": "配置自動遊戲時，從提供的選項中選擇回合數，以及一個或多個停止條件，例如「停止若餘額減少」「停止若餘額增加」「停止若單次贏獎超過某個數值」。",
+              "point9": "按下「停止」按鈕，您可以停止自動遊戲。",
+              "point10": "在設定自動遊玩時，請從提供的選項中選擇回合數，達到該回合數後自動遊玩將自動停止。",
+              "point11": "您也可以變更下注金額，系統將在所選回合數內自動下注。 "
+            },
+            "live-bets-statistics": {
+              "title": "實時投注和統計",
+              "point1": "在遊戲介面的左邊（或在移動端投注面板的下面）是實時投注面板。在這個面板中，您可以看到在當前回合中進行的所有投注。",
+              "point2": "通過點擊 {{icon}} 並粘貼到聊天中共享回合結果。",
+              "point3": "在「最佳」面板中有遊戲統計資訊。您可以按金額或兌現倍數瀏覽贏獎，並檢視最高回合倍數。"
+            },
+            "in-game-chat": {
+              "title": "遊戲內聊天",
+              "point1": "在遊戲介面的右邊（或在點選聊天圖示之後，在移動介面的右上角），即是聊天面板。在聊天中，您可以和其他玩家交流。此外，關於大額贏獎的資訊在聊天中會自動發佈。"
+            },
+            "free-bets": {
+              "point1": "您可以從遊戲選單 > 免費投注中查看免費投注的狀態。免費投注由運營商獎勵或在紅包雨功能中獲得。"
+            },
+            "rain-feature": {
+              "title": "紅包雨功能",
+              "point1": "透過「福利雨」功能，管理員可以在聊天中撒下免費投注。如需領取這些免費投注，只需在聊天中出現「領取」按鈕時點選該按鈕即可。",
+              "point2": "玩家可以使用「福利雨」面板為其他玩家撒下免費投注。如需分享免費投注，點選聊天底部的「福利雨」按鈕。其他玩家可以透過點選「領取」按鈕來搶領。"
+            },
+            "randomization": {
+              "title": "隨機化",
+              "point1": "每回合的倍數由「Provably Fair」演算法生成，完全透明，100%公平。 ",
+              "point2": "您可以從遊戲選單 > Provably Fair 設定中檢視並修改 Provably Fair 設定。",
+              "point3": "您可以通過按下位於“我的投注”或“排行榜”選項卡中的結果旁邊的 {{icon}} 來檢查每個回合的公平性。"
+            },
+            "minimum_bet_value": {
+              "title": "最低下注值",
+              "point1": "本遊戲的最低下注值為{{minBankValue}}{{currency}}（即最低下注乘以1.01）。"
+            },
+            "return-to-player": {
+              "title": "玩家回報率",
+              "point1": "整體理論玩家回報率為 {{returnToPlayer}}%。"
+            },
+            "game-menu": {
+              "title": "遊戲選單",
+              "point1": "按下螢幕右上角的選單按鈕可進入遊戲選單。",
+              "point2": "切換「聲音」開關可開啟或關閉遊戲聲音。",
+              "point3": "切換「音樂」開關可開啟或關閉背景音樂。",
+              "point4": "切換「動畫」開關可開啟或關閉飛機動畫。",
+              "point5": "按下「限額」按鈕可檢視最小和最大投注限額以及最高贏獎限額。",
+              "point6": "按下「我的投注歷史記錄」按鈕可檢視您的投注歷史記錄",
+              "point7": "打開「遊戲規則」可閱讀詳細遊戲規則"
+            },
+            "multi-rooms": {
+              "title": "多個房間",
+              "point1": "在每局遊戲開始時，玩家將被隨機分配至可用的房間之一，並一直在該房間中，直至這局結束。玩家可在遊戲菜單的“遊戲房間”部分中選擇一個選項來更改遊戲房間。",
+              "point2": "每個房間都會獨立生成回合結果，使用獨特的 Server 和 Players Seed 設定，以保證 Provably Fair 結果。"
+            },
+            "other": {
+              "title": "其他",
+              "point1": "當投注生效時，如果網路連結中斷，遊戲將自動以當前倍數兌現，贏獎金額將加入您的餘額。",
+              "point1Version2": "如果在投注有效期間網絡連接中斷，則投注將失效，除非已經達到兌現或最大贏取金額。",
+              "point2": "如果遊戲硬體/軟體發生故障，所有受到影響的遊戲投注和派彩將被作廢，所有受到影響的投注將被退還。",
+              "unfinished game": "未結束的遊戲將被自動兌現。",
+              "max_win": "如果您的贏獎達到 {{maxWin}} {{currency}} 或更多，遊戲將自動兌現。",
+              "inactivityTime": "如果玩家超過{{min}} 分鐘仍然沒有活動，系統將自動終止不活躍玩家的遊戲進程。"
+            },
+            "version": "版本"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100%公平的遊戲",
+        "top text": "「飛行員」基於名為「Provably Fair」的加密技術。此技術可保證遊戲結果 100% 公平。透過此技術，任何第三方都不可能介入遊戲過程。",
+        "top text-neutral": "本遊戲基於名為「Provably Fair」的加密技術。此技術可保證遊戲結果 100% 公平。透過此技術，任何第三方都不可能介入遊戲過程。",
+        "How does it work": "它如何運作",
+        "Simple": "快速解釋：",
+        "text1": "每一回合的結果（遊戲的 「飛離」倍數）不是在我們的伺服器上生成的。它是在玩家的幫助下生成的，並且完全透明。這樣，任何人都不可能操縱遊戲結果。此外，任何人都可以檢查和確認遊戲的公平性。",
+        "more": "更多資訊：",
+        "text2-1": "回合結果由回合的四名獨立參與者生成：遊戲運營商和回合的前3位投註者。運營商生成伺服器種子（隨機的16個符號）。在回合開始之前，該伺服器種子的哈希版本公開可見。",
+        "text2-2": "（在使用者選單中，檢視「Provably Fair 設定」，然後檢視「下一個伺服器種子 SHA256」）",
+        "text2-3": "用戶端種子在每個玩家一方生成，當回合開始時，前3位投註者參與生成回合結果。 ",
+        "text2-4": "回合開始時，遊戲會將伺服器種子和三個客戶種子結合。結合的符號生成SHA512哈希，然後由該哈希生成遊戲結果。",
+        "video title": "如何檢視",
+        "stats-1": "您可以從遊戲歷程記錄中，透過點選綠色圖示，檢視每一回合的公平性。",
+        "stats-2": "在打開的視窗中，您將看到伺服器種子，3個玩家種子，結合的哈希和回合結果。",
+        "settings-1": "下一回合伺服器種子的雜湊版本可在設定視窗中公開獲取（在使用者選單中，選中「Provably Fair 設定」，然後選中「下一個伺服器種子 SHA256」）。",
+        "settings-2": "您也可以在此更改您的用戶端種子。",
+        "settings-3": "如果您想參與回合結果生成，請確保您在該回合進行投注的前3名玩家之中。"
+      },
+      "quick-help": {
+        "step1": "進行投注，或甚至同時進行兩次投注並等待回合開始。",
+        "step2": "管理好幸運飛機。您的贏獎將乘以幸運飛機的係數。",
+        "step3": "在飛機飛走前兌現，贏錢就是您的！",
+        "details": "詳細規則"
+      },
+      "game-limits": {
+        "min-bet": "最低投注",
+        "max-bet": "最高投註",
+        "max-win-one-bet": "單次投注最高贏獎",
+        "Maximum Multiplier, X:": "最高倍數，X："
+      },
+      "other_settings": {
+        "title": "其他設定",
+        "Hide_My_Activity": "隱藏我的活動",
+        "Hide_Live_Bets_and_Statistics": "隱藏實時投注和統計"
+      },
+      "notification": {
+        "account_history": "帳戶歷程記錄",
+        "alderney_message": "本遊戲由經認證的實驗室測試，並獲得UKGC、MGA和其他權威機構的許可。遊戲不受Alderney Gambling Control Commission監管或監督，AGCC沒有義務對任何投訴採取行動。"
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "嘗試連結中……",
+        "slow connection": "連結緩慢"
+      },
+      "disconnect-message": {
+        "text": "您已斷開連結。檢查連結並重新整理您的瀏覽器，或返回至登陸頁面",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "對於您所在的地區，該遊戲只能使用{{allowedCurrencies}}貨幣進行",
+        "Sorry, the game is not available in your region": "抱歉，您的地區無法使用此遊戲",
+        "Session ended. The game was opened in another browser window.": "工作階段已結束。遊戲已在另一個瀏覽器視窗中開啟。"
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "因可疑活動，動作已被拒絕",
+          "New seed not saved!": "新種子未儲存！",
+          "New seed saved!": "新種子已儲存！",
+          "This bet has already been added": "已進行該投注",
+          "Not enough balance": "餘額不足",
+          "Bad request": "錯誤請求",
+          "Bet exists": "投注已存在",
+          "Free bet is not ready to cash out": "免費投注不可兌現",
+          "Bet is already cashed out": "投注已兌現",
+          "Free bet is not found": "未找到免費投注",
+          "No free bets left": "沒有剩餘的免費投注",
+          "Stage time out": "階段逾時",
+          "Something went wrong": "出現了問題",
+          "You have cashed out!": "您已兌現！",
+          "Bet {{betId}} has been cashed out!": "投注{{betId}}已被兌現！",
+          "Low balance": "餘額偏低",
+          "chat-low-balance": "如需使用聊天，您的餘額不能為0",
+          "Free bet has expired": "免費投注已過期",
+          "No free bets remaining": "沒有剩餘的免費投注",
+          "Rain can't be claimed": "無法領取紅包雨",
+          "Rain place not found": "未找到紅包位置",
+          "Anti spam delay time has not expired": "反垃圾資訊延遲時間尚未失效",
+          "copied": "已複製！",
+          "copied-for-chat": "已為聊天複製！",
+          "rain-has-been-dropped": "🌧紅包雨來襲。趕緊領取您的紅包！→",
+          "Please, set number of rounds": "請設定回合數",
+          "Can't set 0.00 as stop point": "無法將0.00設定為停止點",
+          "Please, specify decrease or exceed stop point": "請指定減少或超過的停止點",
+          "Loss limit has been reached": "已達到損失限額",
+          "Daily loss limit has been reached": "已達到每日的損失限額",
+          "Weekly loss limit has been reached": "已達到每周的損失限額",
+          "Monthly loss limit has been reached": "已達到每月的損失限額",
+          "Yearly loss limit has been reached": "已達到每年的損失限額",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "過去 {{duration}} 分鐘內的最低投注應該為 {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "餘額不足。最低餘額需要為 {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "您的免費投注已被管理員取消。",
+          "Your freebet was claimed by the administrator": "您的免費投注已被管理員領取。",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "您已經有一段時間沒有活動。請進行投注以避免連線中斷。",
+          "You can claim up to {amount} freebets within the promo": "您可以在促銷期間申請最多 {{amount}} 張免費投注",
+          "You can claim up to {amount} freebets within {duration} days": "您可以在 {{duration}} 天內申請最多 {{amount}} 張免費投注",
+          "You can claim up to {amount} freebets within {duration} hours": "您可以在 {{duration}} 小時內申請最多 {{amount}} 張免費投注",
+          "You can claim up to {amount} freebets within {duration} minutes": "您可以在 {{duration}} 分鐘內申請最多 {{amount}} 張免費投注",
+          "You already have a ticket for this challenge": "您已經擁有本次挑戰的票券",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "最後的投注機會。由於沒有活動，您的遊戲進程將被終止。",
+          "You've got a Free Bet!": "您獲得了免費投注！",
+          "You have reached the Maximum Win amount!": "您已達到了最高贏獎金額！",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "為了領取免費投注，您在過去{{duration}} 分鐘的最低投注必須至少為 {{amount}} {{currency}}。",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "為了領取免費投注，您的最低餘額必須至少為 {{amount}} {{currency}}。",
+          "Message blocked due to prohibited content or spam detection.": "由於禁止內容或垃圾監測，聊天被遮蔽。",
+          "The selected room is unavailable. You have been connected to another room.": "所選房間無法使用。您已連結到另一個房間。",
+          "Too many requests": "請求過多",
+          "Round details are not available for this round": "此回合無法提供回合詳情"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "可用的免費投注：",
+        "All free bets spent!": "已使用全部免費投注！",
+        "Minimum cashout multiplier:": "最低兌現：",
+        "Manage": "管理"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "1月",
+        "Feb": "2月",
+        "Mar": "3月",
+        "Apr": "4月",
+        "May": "5月",
+        "Jun": "6月",
+        "Jul": "7月",
+        "Aug": "8月",
+        "Sep": "9月",
+        "Oct": "10月",
+        "Nov": "11月",
+        "Dec": "12月"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "投注{{betId}}",
+    "Cash Out": "兌現"
+  },
+  "challenges": {
+    "Active": "進行中",
+    "Archive": "封存",
+    "Guaranteed": "保證",
+    "How to play": "如何遊玩？",
+    "Tasks": "任務",
+    "Tickets": "入場券",
+    "Start:": "開始：",
+    "End:": "結束：",
+    "Players": "玩家",
+    "Scored": "得分",
+    "By joining the event, you are agreeing to the:": "加入活動即表示您同意：",
+    "Leaderboard": "排行榜",
+    "No players yet :(": "尚無玩家 :(",
+    "You can be one of the first!": "您可以成為第一批之一！",
+    "Total Players": "玩家總數",
+    "Total Prizes": "獎品總額",
+    "Detailed rules": "詳細規則",
+    "Other Information": "其他資訊",
+    "Min. Bet:": "最低下注：",
+    "Prizes": "獎品",
+    "Left": "剩餘",
+    "Points scored": "得分",
+    "About Points": "關於點數",
+    "Points Mult.": "點數倍率",
+    "Yes": "是",
+    "Position": "名次",
+    "Place": "排名",
+    "Prize pool": "獎金池",
+    "Show all": "顯示全部",
+    "No Active Tickets. Yet!": "尚無可用入場券！",
+    "No Archive Tickets. Yet!": "尚無封存入場券！",
+    "Joining the Challenge requires Ticket": "加入挑戰需要入場券",
+    "CASH PRIZE": "現金獎金",
+    "Cash Prize": "現金獎金",
+    "Tournament": "錦標賽",
+    "Mission": "任務",
+    "action": {
+      "Back to top": "回到頂部",
+      "Take my Prize": "領取我的獎品",
+      "Join": "加入"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 您已成功加入任務。請等待開始。",
+        "You've already claimed your prize! See you at the next challenge": "您已成功領取您的獎金！下次挑戰再見😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "糟糕！任務已暫停，將很快恢復😕",
+        "xMission is over! See you at the next challenge": "任務已結束！下次挑戰再見😊",
+        "xMission is over! Try harder next time!": "任務已結束！😕\n下次再努力一點哦！",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "您的下注低於任務的最低金額 {{amount}} {{currency}}！進度已暫停。"
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 您已成功加入錦標賽。請等待開始。",
+        "You've already claimed your prize! See you at the next challenge": "您已成功領取您的獎金！下次挑戰再見😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "糟糕！錦標賽已暫停，將很快恢復😕",
+        "xTournament is over! See you at the next challenge": "錦標賽已結束！下次挑戰再見😊",
+        "xTournament is over! Try harder next time!": "錦標賽已結束！😕\n下次再努力一點哦！",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "您的下注低於錦標賽的最低金額 {{amount}} {{currency}}！進度已暫停。"
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "如何遊玩？",
+        "Welcome": "歡迎來到任務！準備好展開刺激的挑戰並獲得豐厚獎勵。",
+        "Here’s how it works:": "運作方式如下：",
+        "joinTheChallenge": {
+          "title": "加入任務",
+          "text": "當任務公布時，只要點擊「加入」按鈕即可確認參與。千萬別錯過！"
+        },
+        "taskProgress": {
+          "title": "任務進度",
+          "text": "任務開始後，您會看到追蹤任務完成度的進度條。進行遊戲並完成任務指派的特定目標。"
+        },
+        "fightForYourPrize": {
+          "title": "爭取您的獎品",
+          "text": "快點！時間有限，您需要在限定時間內完成任務才能獲得獎品。",
+          "textPrizeFundLimited": "趕緊行動！Mission 的獎金資金有限，所以您完成所有任務越快，領取獎勵的機會越高。"
+        },
+        "challengeCompletion": {
+          "title": "任務完成",
+          "text": "當您成功完成任務的所有目標後，即可獲得領取獎品的資格。是不是很刺激？"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "加入任務、全力以赴，並以成為得獎者之一為目標。祝您任務順利！",
+        "Detailed rules": "詳細規則"
+      },
+      "xTournament": {
+        "title": "如何遊玩？",
+        "Welcome": "歡迎來到錦標賽！準備好展開刺激的挑戰並獲得豐厚獎勵。",
+        "Here’s how it works:": "運作方式如下：",
+        "joinTheChallenge": {
+          "title": "加入錦標賽",
+          "text": "當錦標賽公布時，只要點擊「加入」按鈕即可確認參與。千萬別錯過！"
+        },
+        "taskProgress": {
+          "title": "任務進度",
+          "text": "錦標賽開始後，您會看到追蹤得分的分數條。進行遊戲並完成錦標賽指派的特定任務。"
+        },
+        "fightForYourPrize": {
+          "title": "爭取您的獎品",
+          "text": "快點！錦標賽的獎金池將依名次分配，因此您獲得的分數越多，贏得獎品的機會就越大。"
+        },
+        "challengeCompletion": {
+          "title": "錦標賽完成",
+          "text": "錦標賽結束並決定名次後，您可能符合領取獎品的資格。是不是很刺激？"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "加入錦標賽、全力以赴，並以成為得獎者之一為目標。祝您錦標賽順利！",
+        "Detailed rules": "詳細規則"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "任務規則",
+        "stepInto": "進入 Spribe 任務的世界，刺激的挑戰與任務正等著您。請在時間內完成以獲得獎勵。這是一場您與時間的個人競賽，還有誘人獎品等您拿。立即加入，完成任務並領取獎勵！",
+        "rules": {
+          "title": "規則",
+          "point1": "要參與任務，請點擊「加入」按鈕並等待任務開始。",
+          "point2": "要完成任務，請在時間內完成所有任務目標。",
+          "point3": "參與任務期間，請確保所有操作與下注皆符合任務規則與有效時間範圍。",
+          "point4": "僅以所選幣別進行的下注才會計入任務。",
+          "point5": "若某項操作同時符合多個任務的要求，將同時計入所有相關任務的完成進度。",
+          "point6": "參與任務時，除了基本下注外，您也可以使用免費投注。",
+          "point7": "若營運方在任務完成前取消任務，則視為於取消時結束，並將獎品發放給所有符合任務條件的玩家。",
+          "point8": "任務可能因技術問題或其他不可預見的情況而暫停。",
+          "point9": "暫停期間，進度將停止計算，且任何操作都不會計入完成度。",
+          "point10": "營運方保留因技術問題或其他不可預見情況而取消任務的權利。",
+          "point11": "營運方可依其裁量，並依平台條款與條件，選擇手動發放部分或全部獎品。",
+          "betTypes": {
+            "noneAllowed": "參與任務時，除了基本下注外，您不能使用紅利金或免費投注。",
+            "bonusMoneyAllowed": "參與任務時，除了基本下注外，您也可以使用紅利金。",
+            "bonusMoneyNotAllowed": "參與任務時，除了基本下注外，不能使用紅利金。",
+            "freeBetsNotAllowed": "參與任務時，除了基本下注外，不能使用免費投注。",
+            "allAllowed": "參與任務時，除了基本下注外，您也可以使用紅利金和免費投注。"
+          }
+        },
+        "tasks": {
+          "title": "任務",
+          "beforeYouBegin": "在開始之前，請先查看任務要求：",
+          "WIN_MONEY_IN_TOTAL": "要完成此任務，玩家需達到總獲勝派彩 {{goal}} {{currency}}。",
+          "CATCH_MULTIPLIERS": "要完成此任務，您必須在單一回合中獲得至少 {{targetMinMultiplier}}x 倍的單次勝利。",
+          "BET_IN_TOTAL": "要完成此任務，玩家需達到總下注金額 {{goal}} {{currency}}。",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "要完成此任務，玩家所有獲勝倍數的加總需達到 {{goal}}x。",
+          "NET_PROFIT_IN_TOTAL": "要完成此任務，玩家需達到總淨利 {{goal}} {{currency}}（總贏額減去總下注額）。",
+          "PLACE_BETS": "要完成此任務，玩家需累計下注 {{goal}} 次單筆下注。",
+          "The bet should be at least minBet currency.": "下注金額至少需為 {{minBet}} {{currency}}。"
+        },
+        "prizes": {
+          "title": "獎品",
+          "point1": "要領取獎品，請在任務結束前完成任務。",
+          "point2": "在指定時間內成功完成所有任務後，您可點擊「領取我的獎品」按鈕領取獎品。",
+          "point2-1": "挑戰進度僅在挑戰進行中更新。一旦獎金池耗盡或時間到期，進度將停止更新。",
+          "point3": "若您贏得獎品但未領取，任務結束後將自動發放至您的帳戶。",
+          "point3-1": "特殊獎品的入帳時間可能因營運方而異。詳情請聯絡您的賭場供應商。",
+          "point4": "若營運方在任務完成前取消任務，則視為於取消時結束，並將獎品發放給所有符合任務條件的玩家。"
+        },
+        "pleaseNote": "請注意參與任務所需的最低下注額。請確保您的下注達到或高於該門檻以符合資格。"
+      },
+      "xTournament": {
+        "title": "錦標賽規則",
+        "stepInto": "踏入 Spribe 錦標賽的世界，迎接刺激的挑戰與任務。盡可能多得分並稱霸排行榜。這是一場與時間及其他玩家的競賽，還有精彩獎品等您拿。立即加入，展現您的實力！",
+        "rules": {
+          "title": "規則",
+          "point1": "要參與錦標賽，請點擊「加入」按鈕並等待挑戰開始。",
+          "point2": "要贏得錦標賽，請透過完成任務累積點數並在排行榜上提升名次，以獲得最佳獎品。",
+          "point3": "僅以所選幣別進行的下注才會計入錦標賽。",
+          "point4": "參與錦標賽時，除了基本下注外，您也可以使用免費投注。",
+          "point5": "錦標賽可能因技術問題或其他不可預見的情況而暫停。",
+          "point6": "暫停期間，進度將停止計算，且任何操作都不會計入完成度。",
+          "point7": "營運方保留因技術問題或其他不可預見情況而取消錦標賽的權利。",
+          "point8": "營運方可依其裁量，並依平台條款與條件，選擇手動發放部分或全部獎品。",
+          "betTypes": {
+            "noneAllowed": "參與錦標賽時，除了基本下注外，您不能使用紅利金或免費投注。",
+            "bonusMoneyAllowed": "參與錦標賽時，除了基本下注外，您也可以使用紅利金。",
+            "bonusMoneyNotAllowed": "參與錦標賽時，除了基本下注外，不能使用紅利金。",
+            "freeBetsNotAllowed": "參與錦標賽時，除了基本下注外，不能使用免費投注。",
+            "allAllowed": "參與錦標賽時，除了基本下注外，您也可以使用紅利金和免費投注。"
+          }
+        },
+        "pointsMultiplier": {
+          "title": "積分倍數",
+          "description": "投注越大，加成越高！更高的投注可解鎖更高的積分倍數。查看下方的投注區間，了解你目前的倍數。",
+          "From": "從",
+          "To": "到",
+          "Points Mult.": "積分倍數",
+          "Max Bet": "最高投注"
+        },
+        "tasks": {
+          "title": "任務",
+          "beforeYouBegin": "在開始之前，請先查看錦標賽要求：",
+          "WIN_MONEY_IN_TOTAL": "得獎者為總贏得金額最高的玩家。收現金額至少需達 {{pointsConversionFactor}} {{currency}} = 1 點。",
+          "BET_IN_TOTAL": "得獎者為下注總額最高的玩家。{{pointsConversionFactor}} {{currency}} = 1 點。",
+          "PLACE_BETS": "得獎者為單筆下注次數總數最高的玩家。{{pointsConversionFactor}} = 1 點。",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "得獎者為所有獲勝倍數加總最高的玩家。{{pointsConversionFactor}}x = 1 點。",
+          "CATCH_HIGHEST_MULTIPLIER": "得獎者為在錦標賽中獲得最高單次倍數的玩家。{{pointsConversionFactor}}x = 1 點。",
+          "NET_PROFIT_IN_TOTAL": "得獎者為總淨利最高的玩家（總贏額減去總下注額）。{{pointsConversionFactor}} {{currency}} = 1 點。"
+        },
+        "prizes": {
+          "title": "獎品",
+          "point1": "要領取獎品，請持續參與錦標賽直到結束。",
+          "point2": "每位得獎者將依其最終名次獲得獎品。",
+          "point2-1": "挑戰進度僅在挑戰進行中更新。一旦獎金池耗盡或時間到期，進度將停止更新。",
+          "point3": "若名次有對應獎品，錦標賽結束後將自動發放至您的帳戶。",
+          "point3-1": "特殊獎品的入帳時間可能因營運方而異。詳情請聯絡您的賭場供應商。",
+          "point4": "您可以在排行榜彈窗中查看參與者名單。"
+        },
+        "pleaseNote": "請注意參與錦標賽所需的最低下注額。請確保您的下注達到或高於該門檻以符合資格。"
+      },
+      "shared": {
+        "point1": "只有使用真實資金餘額下注的投注才會計入挑戰進度。使用獎金資金下注的投注不會對此挑戰的進度有所貢獻。"
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "達成 {{targetMinMultiplier}}x 或以上倍數",
+      "WIN_MONEY_IN_TOTAL": "累計贏得 {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "累計下注 {{goal}} {{currency}}",
+      "PLACE_BETS": "累計下注 {{goal}} 次單筆下注",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "累計收集倍數總和 {{goal}}x",
+      "NET_PROFIT_IN_TOTAL": "達到淨利 {{goal}} {{currency}}",
+      "Min. bet": "最低下注 - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "收集獲勝金額",
+          "description": "得獎者為總贏得金額最高的玩家。{{pointsConversionFactor}} {{currency}} = 1 點。"
+        },
+        "BET_IN_TOTAL": {
+          "name": "下注",
+          "description": "得獎者為下注總額最高的玩家。{{pointsConversionFactor}} {{currency}} = 1 點。"
+        },
+        "PLACE_BETS": {
+          "name": "進行單筆下注",
+          "description": "得獎者為單筆下注次數總數最高的玩家。{{pointsConversionFactor}} = 1 點。"
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "收集倍數",
+          "description": "得獎者為所有獲勝倍數加總最高的玩家。{{pointsConversionFactor}}x = 1 點。"
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "達成最高倍數",
+          "description": "得獎者為在錦標賽中獲得最高單次倍數的玩家。{{pointsConversionFactor}}x = 1 點。"
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "淨利最高",
+          "description": "得獎者為總淨利最高的玩家（總贏額減去總下注額）。{{pointsConversionFactor}} {{currency}} = 1 點。"
+        },
+        "Min. bet": "最低下注 - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "任務完成：",
+        "Challenge completed. Take your prize!": "任務完成。領取您的獎品！",
+        "Prize has been paid. Congratulations!": "獎品已發放。恭喜！",
+        "Challenge ended: all prizes have been won": "任務結束：所有獎品已被領取",
+        "Challenge has been paused": "任務已暫停",
+        "Challenge has been resumed": "任務已恢復",
+        "You have been removed from the Challenge by the Administrator": "您已被管理員移出任務",
+        "Challenge was canceled": "任務已取消",
+        "Challenge is over! See you at the next challenge!": "任務已結束！下個挑戰見！",
+        "Challenge has started! Good luck!": "任務已開始！祝您好運！"
+      },
+      "Tournament": {
+        "Task completed:": "任務完成：",
+        "Challenge completed. Take your prize!": "錦標賽完成。領取您的獎品！",
+        "Prize has been paid. Congratulations!": "獎品已發放。恭喜！",
+        "Challenge ended: all prizes have been won": "錦標賽結束：所有獎品已被領取",
+        "Challenge has been paused": "錦標賽已暫停",
+        "Challenge has been resumed": "錦標賽已恢復",
+        "You have been removed from the Challenge by the Administrator": "您已被管理員移出錦標賽",
+        "Challenge was canceled": "錦標賽已取消",
+        "Challenge is over! See you at the next challenge!": "錦標賽已結束！下個挑戰見！",
+        "Challenge has started! Good luck!": "錦標賽已開始！祝您好運！"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "線上：",
+    "Pinned Messages": "置頂訊息",
+    "New messages": "新訊息",
+    "Send Rain": "發送紅包雨",
+    "Your message...": "輸入訊息……",
+    "Total amount": "總金額",
+    "Total:": "總計：",
+    "Rain": "紅包雨",
+    "Quantity:": "數量：",
+    "Claim": "領取",
+    "Claimed": "已領取",
+    "Distributed": "已發放",
+    "Expired": "已過期",
+    "Tickets Giveaway": "入場券贈送",
+    "Tickets": "入場券",
+    "Spam Filter...": "垃圾資訊篩選……",
+    "Search emoji..": "搜尋表情符號。。",
+    "Number of players": "玩家數量",
+    "Amount per player": "每位玩家金額",
+    "This feature will give selected amount to random users in chat.": "此功能會將所選金額發放給聊天室中的隨機使用者。",
+    "chat-message": {
+      "Good job! 😮": "幹得不錯！😮",
+      "Wow! 😮": "哇！😮",
+      "Awesome! 🌟": "太棒了！🌟",
+      "Cool! 😎": "帥！😎",
+      "That's huge! 🛩": "太狂了！🛩",
+      "Congratulations 👏": "恭喜👏",
+      "Best in this round with HUGE WIN! 👏": "本回合最佳，大獲全勝！👏",
+      "chat-message-ban": {
+        "you": " 您",
+        "have been": " 已被",
+        "has been": " 已被",
+        "banned-other": " 禁止",
+        "banned-me": " 禁止",
+        "from chat": " 禁止聊天",
+        "from chat for": " 禁止聊天，期限為",
+        "from chat until": " 禁止聊天直至",
+        "from chat permanently": " 永久禁止聊天",
+        "day": " 天",
+        "hour": " 小時",
+        "min": " 分",
+        "sec": " 秒",
+        "reason": "。原因： ",
+        "Reason:": "原因：",
+        "strong language": "語言粗魯",
+        "spam": "垃圾資訊",
+        "players": " 玩家"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "餘額低於 {{amount}} {{currency}} 的玩家將被限制使用聊天功能",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "過去 {{duration}} 天的下注金額低於 {{amount}} {{currency}} 的玩家將被限制使用聊天功能",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "帳號啟用未滿 {{duration}} 天的玩家將被限制使用聊天功能。",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "訊息因違反聊天規則而被封鎖。若再違規可能會遭到封禁。",
+        "You have been banned from chat. Reason: {reason}.": "您已被禁止聊天。原因：{{reason}}。",
+        "You have been banned from chat until {date}. Reason: {reason}.": "您已被禁止聊天直至 {{date}}。原因：{{reason}}。"
+      }
+    },
+    "chat-input": {
+      "please wait": "垃圾資訊篩選……",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "最常使用",
+          "people": "人物",
+          "nature": "自然",
+          "objects": "物品",
+          "places": "地點",
+          "symbols": "符號"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "正在建立聊天連線",
+      "Chat has been disconnected.": "聊天已被斷開。",
+      "Under maintenance": "維護中"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "聊天規則",
+        "point1": "聊天時請勿刷屏或過度使用大寫字母。",
+        "point2": "請保持尊重；不要騷擾或冒犯其他玩家。",
+        "point3": "不要分享您或其他玩家的個人資訊。",
+        "point4": "不要乞求或索取借款、紅包雨或小費。",
+        "point5": "避免可能被視為詐騙的行為。",
+        "point6": "不要從事任何形式的廣告、交易、出售、購買或提供服務。",
+        "point7": "餘額低於 {{minBalanceInPlayerCurrency}} {{currency}} 的玩家將被限制使用聊天功能",
+        "point8": "過去 {{minWagerPeriodInDays}} 天的下注金額低於 {{minWagerInPlayerCurrency}} {{currency}} 的玩家將被限制使用聊天功能",
+        "point9": "帳號啟用未滿 {{minLifetimePeriodInDays}} 天的玩家將被限制使用聊天功能。"
+      }
+    }
+  }
+}

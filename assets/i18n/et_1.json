@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "LENDAS MINEMA!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Automaatpanus",
+        "auto cashout": "Auto väljam.",
+        "Auto Play": "Automaatmäng"
+      },
+      "auto-play": {
+        "Auto play options": "Automaatmängu valikud",
+        "Number of Rounds:": "Voorude arv:",
+        "Stop if cash decreases by": "Peata, kui saldo väheneb",
+        "Stop if cash increases by": "Peata, kui saldo suureneb",
+        "Stop if single win exceeds": "Peata, kui üksik võit ületab",
+        "Reset": "Lähtesta",
+        "Start": "Alusta",
+        "Bet amount": "Panuse summa",
+        "Autoplay total amount:": "Automaatselt mängimise kogusumma:",
+        "Start Auto": "Käivita automaatne"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Kõik panused",
+      "Previous": "Eelmine",
+      "Round Result": "Vooru tulemus",
+      "Bet": "Panos",
+      "Bets": "Panused",
+      "Top": "TOP",
+      "Total win": "Koguvõit",
+      "date": "Kuupäev",
+      "Player": "Mängija",
+      "fairness": "Ausus",
+      "Win": "Võit",
+      "Result": "Tulemus",
+      "Round max.": "Vooru max.",
+      "top": {
+        "Date & Time": "Kuupäev ja kellaaeg",
+        "X": "X",
+        "Win": "Võit",
+        "Rounds": "Voorud",
+        "Day": "Päev",
+        "Month": "Kuu",
+        "Year": "Aasta"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Reeglid",
+      "New messages": "Uued sõnumid",
+      "Total:": "Kokku:",
+      "Rain": "Vihm",
+      "Claim": "Nõua",
+      "Claimed": "Nõutud",
+      "Expired": "Aegunud",
+      "Number of players": "Mängijate arv",
+      "Amount per player": "Summa mängija kohta",
+      "chat-message": {
+        "Good job! 😮": "Tubli töö! 😮",
+        "Wow! 😮": "Vau! 😮",
+        "Awesome! 🌟": "Vapustav! 🌟",
+        "Cool! 😎": "Lahe! 😎",
+        "That's huge! 🛩": "See on tohutu! 🛩",
+        "Congratulations 👏": "Palju õnne 👏",
+        "Best in this round with HUGE WIN! 👏": "Selle vooru parim SUURE VÕIDUGA! 👏",
+        " made a rain! 🌧😊": " tegi vihma! 🌧😊",
+        "Free bets for everyone! 😊": "Tasuta panused kõigile! 😊",
+        "chat-message-ban": {
+          "you": " Sina",
+          "have been": " oled olnud",
+          "has been": " on olnud",
+          "banned-other": " blokeeritud",
+          "banned-me": " blokeeritud",
+          "from chat for": " vestlusest",
+          "day": " p",
+          "hour": " t",
+          "min": " min",
+          "sec": " s",
+          "reason": ". Põhjus: ",
+          "strong language": "Ropp sõnakasutus",
+          "spam": "Spämm"
+        }
+      },
+      "chat-input": {
+        "please wait": "Spämmifilter...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Otsi emotikone...",
+            "favorites": "Lemmikud",
+            "people": "Inimesed",
+            "nature": "Loodus",
+            "objects": "Objektid",
+            "places": "Kohad",
+            "symbols": "Sümbolid"
+          },
+          "chat-input-tool-rain": {
+            "description": "See funktsioon annab valitud summa juhuslikele kasutajatele vestluses.",
+            "amount per player": "Summa mängija kohta,",
+            "number of players": "Mängijate arv"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Kinnita",
+    "animation": "Animatsioon",
+    "archive": "Arhiiv",
+    "auto": "Automaatne",
+    "avatar": "Avatar",
+    "back": "Tagasi",
+    "bet": "Panus",
+    "cancel": "Tühista",
+    "cash_out": "Välja maksta",
+    "cashed_out": "Välja makstud",
+    "Challenge Tickets": "Väljakutse piletid",
+    "change": "Muuda",
+    "CHANGE": "MUUDA",
+    "claim": "Nõua",
+    "CLAIM": "NÕUA",
+    "close": "Sulge",
+    "Game Room: Room #": "Mängutuba: tuba #{{value}}",
+    "Room #": "Tuba #{{value}}",
+    "multiplier": "Kordaja",
+    "continue": "Jätka",
+    "emoji": "Emotikon",
+    "End balance": "Lõppsaldo",
+    "free_bets": "Tasuta panused",
+    "game_limits": "Mängu piirangud",
+    "game_rules": "Mängureeglid",
+    "home": "Avaleht",
+    "how_to_play": "Kuidas mängida",
+    "load_more": "Laadi veel",
+    "music": "Muusika",
+    "my_bet_history": "Minu panuste ajalugu",
+    "notification": "Teavitus",
+    "Other_Settings": "Muud seaded",
+    "provably_fair_settings": "Provably Fairi seaded",
+    "rain": "Vihm",
+    "random": "Juhuslik",
+    "reply": "Vasta",
+    "round": "Voor",
+    "round_history": "Voorude ajalugu",
+    "save": "Salvesta",
+    "Settings": "Seaded",
+    "sound": "Heli",
+    "Start_balance": "Algussaldo",
+    "stop": "Peata",
+    "thank_you_for_playing": "Aitäh mängimast",
+    "This_functionality_is_disabled": "See funktsioon on keelatud",
+    "total": "Kokku",
+    "WAITING_FOR_NEXT_ROUND": "OOTAME JÄRGMIST VOORU",
+    "waiting_for_next_round": "Ootame järgmist vooru",
+    "watch": "Vaata",
+    "what_is_provably_fair": "Mis on Provably Fair",
+    "win": "Võit",
+    "Connection...": "Ühendus...",
+    "modals": {
+      "free-bets-management": {
+        "title": "TASUTA PANUSTE HALDAMINE",
+        "play with cash": "Mängi rahaga",
+        "active free bets": "AKTIIVSED TASUTA PANUSED",
+        "quantity": "Kogus",
+        "granted": "Antud:",
+        "min cashout coefficient": "Min. väljamakse kordaja:",
+        "expires": "Aegub:",
+        "no active free bets": "Aktiivseid tasuta panuseid pole. Veel!",
+        "nothing yet": "Veel mitte midagi"
+      },
+      "fairness": {
+        "server seed": "Serveri seeme:",
+        "server tip": "Genereeritud meie poolel",
+        "client seed": "Kliendi seeme:",
+        "client tip": "Genereeritud mängija poolel",
+        "player": "Mängija N{{value}}:",
+        "seed": "Seeme:",
+        "not enough": "Pole piisavalt mängijaid",
+        "hash": "Kombineeritud SHA512 räsi:",
+        "hash tip": "Ülaltoodud seemned on kombineeritud ja teisendatud SHA512 räsiks. See on sinu mängu tulemus",
+        "hex": "Heks:",
+        "decimal": "Kümnendarv:",
+        "result": "Tulemus:",
+        "help": "Juhiste jaoks vaata"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "See mäng kasutab mängutulemuse määramiseks Provably Fair tehnoloogiat. See tööriist annab teile võimaluse muuta oma seemet ja kontrollida mängu ausust."
+        },
+        "seed-change": {
+          "change seed": "MUUDA SEEMET",
+          "enter new seed": "Sisesta uus seeme:"
+        },
+        "alert": "Sa ei saa seemet muuta, kui panus on aktiivne",
+        "client-part": {
+          "title": "Kliendi (sinu) seeme:",
+          "text": "Vooru tulemus määratakse serveri seemne ja vooru esimese 3 panuse kombinatsiooni põhjal.",
+          "random": "Iga uue mängu korral juhuslik",
+          "current": "Praegune:",
+          "manual": "Sisesta käsitsi"
+        },
+        "server seed": "Serveri seemne SHA256:",
+        "bottom": "Saad kontrollida iga panuse ausust panuste ajaloost"
+      },
+      "game-avatar": {
+        "title": "MUUDA AVATARIT"
+      },
+      "Change Room": {
+        "title": "MUUDA TUBA",
+        "text": "Toa muutmine taaskäivitab mängu. Kas soovid jätkata?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator on uue põlvkonna iGamingu meelelahutus. Saate võita mitmekordselt rohkem mõne sekundiga! Aviator põhineb provably fair süsteemil, mis on praegu ainus tõeline aususe garantii hasartmängutööstuses.",
+          "main-text-neutral": "See mäng on uue põlvkonna iGamingu meelelahutus. Saate võita mitmekordselt rohkem mõne sekundiga! Mäng põhineb provably fair süsteemil, mis on praegu ainus tõeline aususe garantii hasartmängutööstuses.",
+          "link": "Lugege lisaks provably fair süsteemi kohta",
+          "steps": {
+            "title": "Aviatorit on sama lihtne mängida nagu 1-2-3:",
+            "title-neutral": "Mängu mängimine on sama lihtne kui 1-2-3:",
+            "first-step": " enne õhkutõusu",
+            "second-step": " kui sinu Õnnelennuk õhku tõuseb ja su võidud suurenevad.",
+            "third-step": "enne kui lennuk kaob ja võidad X korda rohkem!",
+            "text": "Kuid pea meeles, kui sul ei olnud aega enne Lucky Plane’i äralendu Cash Out’i teha, kaotad oma panuse. Aviator on puhas põnevus! Riski ja võida. Kõik on sinu kätes!",
+            "text-neutral": "Aga pea meeles: kui sa ei jõudnud enne, kui Lucky Plane ära lendab, \"Cash Out\"-i teha, kaotad oma panuse. Mäng on puhas põnevus! Riski ja võida. Kõik on sinu kätes!"
+          },
+          "details": {
+            "title": "Rohkem üksikasju",
+            "point1": "Võidu kordaja algab 1x-st ja kasvab üha suuremaks, kui Õnnelennuk õhku tõuseb.",
+            "point2": "Sinu võidud arvutatakse kordajaga, mille juures sa tegid väljamakse, korrutatuna sinu panusega.",
+            "point3": "Enne iga vooru algust genereerib meie provably fair juhuarvugeneraator kordaja, mille juures Lucky Plane ära lendab. Selle genereerimise ausust saate kontrollida, klõpsates vahekaardil Top ikoonil {{icon}}.",
+            "multiplierFormula": "Kordaja suurenemise kiirus varieerub ja seda saab määrata valemi abil: kordaja = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "MÄNGU FUNKTSIOONID",
+            "bet-cashout": {
+              "title": "Panus ja väljamakse",
+              "point1": "Vali summa ja vajuta panuse tegemiseks nuppu „Panus“.",
+              "point2": "Saad teha kaks panust samaaegselt, lisades teise panusepaneeli. Teise panusepaneeli lisamiseks vajuta plussikooni, mis asub esimese panusepaneeli paremas ülanurgas.",
+              "point3": "Vajuta nuppu „Välja maksta“, et oma võidud välja maksta. Sinu võit on sinu panus, mis on korrutatud väljamakse kordajaga.",
+              "point4": "Sinu panus läheb kaotsi, kui sa ei maksnud välja enne, kui lennuk ära lendab.",
+              "point4-example-1": "Näiteks:",
+              "point4-example-2": "Kui lennuk kukub kordajal 1.25x, tähendab see, et kordaja jõudis 1.24x-ni ja siis kukkus.",
+              "point4-example-3": "1.25x loetakse kukkumise kordajaks. Kui seadistad automaatse väljamakse 1.25x peale, läheb su panus kaotsi, sest lennuk kukkus vahetult enne automaatse väljamakse punkti.",
+              "point4-example-4": "Alati maksa välja enne kukkumise kordajat, et kindlustada oma võidud!",
+              "point5": "Saad panuse tühistada, vajutades nuppu \"Tühista\", kui voor pole veel alanud.",
+              "point6": "Reguleeri panuse suurust nuppudega \"+\" ja \"-\", et muuta panuse summat. Alternatiivina saad valida panuse suuruse eelseadistatud väärtustest või sisestada väärtuse käsitsi."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Automaatne mäng ja automaatne väljamakse",
+              "point1": "Automaatne mäng aktiveeritakse panusepaneeli vahekaardilt „Automaatne“, vajutades nuppu „Automaatne mäng“.",
+              "point2": "Automaatse mängu paneelis peatab valik „Peata, kui raha väheneb“ automaatse mängu, kui saldo väheneb valitud summa võrra.",
+              "point3": "Automaatse mängu paneelis peatab valik „Peata, kui raha suureneb“ automaatse mängu, kui saldo suureneb valitud summa võrra.",
+              "point4": "Automaatse mängu paneelis peatab valik „Peata, kui üksik võit ületab“ automaatse mängu, kui üksik võit ületab valitud summa.",
+              "point5": "Automaatne väljamakse on saadaval panusepaneeli vahekaardilt „Automaatne“. Pärast aktiveerimist makstakse sinu panus automaatselt välja, kui see jõuab sisestatud kordajani.",
+              "point6": "Automaatne mäng aktiveeritakse panusepaneeli vahekaardilt „Automaatne“, märkides ruudu „Automaatne panus“. Pärast aktiveerimist tehakse panused automaatselt, kuid väljamakseks pead igas voorus vajutama nuppu „Välja maksta“. Kui soovid, et panus makstaks automaatselt välja, kasuta valikut „Automaatne väljamakse“.",
+              "point5-detailed": "Automaatne väljamakse on saadaval panusepaneeli vahekaardilt „Auto“. Pärast aktiveerimist makstakse sinu panus automaatselt välja, kui see jõuab sisestatud kordajani. Kui lennuk õhku tõuseb täpselt siis, kui kordaja ühtib sinu valitud automaatse väljamakse kordajaga, loetakse voor kaotuseks. Näiteks kui automaatse väljamakse kordaja on seatud 1.5x peale ja lennuk õhku tõuseb samal 1.5x kordajal, on voor kaotatud.",
+              "point7": "Enne automaatse mängu alustamist vali panuse suurus, millega soovid mängida. Kuidas seda teha, on kirjeldatud jaotises „Panus ja väljamakse“.",
+              "point8": "Automaatset mängu seadistades vali voorude arv pakutud valikutest ning üks või mitu peatamistingimust, näiteks \"Peata, kui saldo väheneb\", \"Peata, kui saldo suureneb\", \"Peata, kui üksik võit ületab\".",
+              "point9": "Saad automaatse mängu peatada, vajutades nuppu Peata.",
+              "point10": "Automaatset mängu seadistades vali pakutud valikutest voorude arv, pärast mida automaatne mäng automaatselt peatub.",
+              "point11": "Samuti saad muuta panuse summat, mis tehakse automaatselt valitud voorude arvu jooksul. "
+            },
+            "live-bets-statistics": {
+              "title": "Reaalajas panused ja statistika",
+              "point1": "Mänguliidese vasakul küljel (või mobiilis panusepaneeli all) asub reaalajas panuste paneel. Siin näed kõiki panuseid, mis tehakse jooksvas voorus.",
+              "point2": "Jaga vooru tulemusi, klõpsates {{icon}} ja kleepides vestlusesse.",
+              "point3": "Paneelis „Top“ asub mängu statistika. Saad sirvida võite summa või väljamakse kordaja järgi ja näha suurimaid vooru kordajaid."
+            },
+            "in-game-chat": {
+              "title": "Mängusisene vestlus",
+              "point1": "Mänguliidese paremal küljel (või pärast vestluse ikooni vajutamist mobiililiidese paremas ülanurgas) asub vestluse paneel. Vestluses saad suhelda teiste mängijatega. Samuti postitatakse vestluses automaatselt info suurte võitude kohta."
+            },
+            "free-bets": {
+              "point1": "Saad kontrollida tasuta panuste olekut menüüst Mängumenüü > Tasuta panused. Tasuta panuseid annab operaator või Vihma funktsioon."
+            },
+            "rain-feature": {
+              "title": "Vihma funktsioon",
+              "point1": "Operaator saab Vihma funktsiooni kaudu vestlusesse lisada tasuta panuseid. Nende tasuta panuste nõudmiseks vajuta lihtsalt nuppu „Nõua“, kui need vestluses ilmuvad.",
+              "point2": "Mängijad saavad teistele tasuta panuseid jagada paneeli „Vihm“ kaudu. Tasuta panuste jagamiseks vajuta vestluse allosas nuppu „Vihm“. Teised mängijad saavad need kätte, vajutades nuppu „Nõua“."
+            },
+            "randomization": {
+              "title": "Juhuslikustamine",
+              "point1": "Iga vooru kordaja genereeritakse “Provably Fair” algoritmiga ning see on täielikult läbipaistev ja 100% õiglane. ",
+              "point2": "Saate kontrollida ja muuta Provably Fair seadeid menüüst Mäng > Provably Fair seaded.",
+              "point3": "Saad kontrollida iga vooru ausust, vajutades ikooni {{icon}} tulemustele vastas vahekaartidel „Minu panused“ või „Top“."
+            },
+            "minimum_bet_value": {
+              "title": "Minimaalne panuse väärtus",
+              "point1": "Selle mängu minimaalne panuse väärtus on {{minBankValue}} {{currency}} (minimaalne panus korrutatud 1.01-ga)."
+            },
+            "return-to-player": {
+              "title": "Tagastus mängijale",
+              "point1": "Mängija teoreetiline kogutagastus on {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Mängumenüü",
+              "point1": "Ava mängumenüü, puudutades ekraani paremas ülanurgas menüünuppu.",
+              "point2": "Lülita \"Heli\" lülitit, et mänguhelid sisse või välja lülitada.",
+              "point3": "Lülita \"Muusika\" lülitit, et taustamuusika sisse või välja lülitada.",
+              "point4": "Lülita \"Animatsioon\" lülitit, et lennuki animatsioon sisse või välja lülitada.",
+              "point5": "Vajuta nuppu \"Piirangud\", et vaadata minimaalsete ja maksimaalsete panuste piiranguid ning maksimaalse võidu piirangut.",
+              "point6": "Vajuta nuppu \"Minu panuste ajalugu\", et vaadata oma panuste ajalugu",
+              "point7": "Ava \"Mängureeglid\", et lugeda mängu üksikasjalikke reegleid"
+            },
+            "multi-rooms": {
+              "title": "Mitu tuba",
+              "point1": "Iga mänguseansi alguses määratakse mängijad juhuslikult ühte saadaolevatest tubadest ja nad jäävad sellesse tuppa kuni seansi lõpuni. Mängija saab mängutuba muuta, valides ühe saadaolevatest valikutest mängumenüü jaotises „Mängutuba“.",
+              "point2": "Iga tuba genereerib voorutulemused iseseisvalt, kasutades unikaalseid serveri ja mängijate seemne seadeid, et tagada Provably Fair tulemused."
+            },
+            "other": {
+              "title": "Muu",
+              "point1": "Kui internetiühendus katkeb ajal, mil panus on aktiivne, teeb mäng automaatse väljamakse praeguse kordajaga ning võidusumma lisatakse sinu saldole.",
+              "point1Version2": "Kui internetiühendus katkeb ajal, mil panus on aktiivne, läheb panus kaotsi, kui väljamakset või maksimaalset võidusummat ei ole saavutatud.",
+              "point2": "Mänguriistvara/-tarkvara rikke korral tunnistatakse kõik mõjutatud mängupanused ja väljamaksed kehtetuks ning kõik mõjutatud panused tagastatakse.",
+              "unfinished game": "Lõpetamata mäng makstakse automaatselt välja.",
+              "max_win": "Mäng maksab automaatselt välja, kui sinu võit jõuab {{maxWin}} {{currency}} või rohkem.",
+              "inactivityTime": "Kui mängijad on passiivsed kauem kui {{min}} minutit, lõpetab süsteem automaatselt passiivse mängija seansi."
+            },
+            "version": "Versioon"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100% AUS MÄNG",
+        "top text": "\"Aviator\" põhineb krüptograafilisel tehnoloogial nimega \"Provably Fair\". See tehnoloogia tagab mängutulemuse 100% õigluse. Selle tehnoloogiaga on võimatu, et ükski kolmas osapool sekkuks mänguprotsessi.",
+        "top text-neutral": "See mäng põhineb krüptograafilisel tehnoloogial nimega \"Provably Fair\". See tehnoloogia tagab mängutulemuse 100% õigluse. Selle tehnoloogiaga on võimatu, et ükski kolmas osapool sekkuks mänguprotsessi.",
+        "How does it work": "Kuidas see töötab",
+        "Simple": "Lühiselgitus:",
+        "text1": "Iga vooru tulemust (mängu \"ära lendamise\" kordajat) ei genereerita meie serverites. See genereeritakse vooru mängijate abiga ja on täiesti läbipaistev. Nii on võimatu, et keegi manipuleeriks mängu väljundit. Samuti saab igaüks kontrollida ja kinnitada mängu ausust",
+        "more": "Lisainfo:",
+        "text2-1": "Vooru tulemus genereeritakse nelja vooru sõltumatu osaleja põhjal: mängu operaator ja vooru esimesed 3 panustajat. Operaator genereerib serveri seemne (juhuslikult 16 sümbolit). Selle serveri seemne räsitud versioon on avalikult saadaval enne vooru algust",
+        "text2-2": "(Kasutajamenüüs valige \"Provably Fair Settings\" ja seejärel \"Next server seed SHA256\")",
+        "text2-3": "Kliendi seeme genereeritakse iga mängija poolel ja kui voor algab, osalevad esimesed 3 panustajat vooru tulemuse genereerimises. ",
+        "text2-4": "Kui voor algab, ühendab mäng serveri seemne kolme kliendi seemnega. Ühendatud sümbolitest genereeritakse SHA512 räsi ja sellest räsist mängu tulemus.",
+        "video title": "Kuidas kontrollida",
+        "stats-1": "Saad kontrollida iga vooru ausust mängu ajaloost, klõpsates rohelisel ikoonil.",
+        "stats-2": "Avanenud aknas näed serveri seemet, 3 paari mängijate seemneid, kombineeritud räsi ja vooru tulemust.",
+        "settings-1": "Järgmiste voorude serveri seemne räsitud versioon on avalikult kättesaadav seadete aknas (kasutajamenüüs valige \"Provably Fair Settings\" ja seejärel \"Next server seed SHA256\").",
+        "settings-2": "Siin saad ka oma kliendi seemet muuta.",
+        "settings-3": "Kui soovid osaleda vooru tulemuse genereerimises, veendu, et oled selle vooru esimese 3 panuse tegija seas."
+      },
+      "quick-help": {
+        "step1": "Tee panus või isegi kaks korraga ja oota vooru algust.",
+        "step2": "Hoia silm peal õnnelennukil. Sinu võit on panus, mis on korrutatud õnnelennuki kordajaga.",
+        "step3": "Maksa välja enne, kui lennuk ära lendab, ja raha on sinu!",
+        "details": "üksikasjalikud reeglid"
+      },
+      "game-limits": {
+        "min-bet": "Minimaalne panus",
+        "max-bet": "Maksimaalne panus",
+        "max-win-one-bet": "Maksimaalne võit ühe panuse kohta",
+        "Maximum Multiplier, X:": "Maksimaalne kordaja, X:"
+      },
+      "other_settings": {
+        "title": "MUUD SEADED",
+        "Hide_My_Activity": "Peida minu aktiivsus",
+        "Hide_Live_Bets_and_Statistics": "Peida reaalajas panused ja statistika"
+      },
+      "notification": {
+        "account_history": "Konto ajalugu",
+        "alderney_message": "Seda mängu testib sertifitseeritud labor, millel on UKGC, MGA ja teiste asutuste litsents.\nMängu ei reguleeri ega jälgi Alderney Gambling Control Commission ning AGCC ei ole kohustatud ühtegi kaebust menetlema."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Proovin ühenduda...",
+        "slow connection": "Aeglane ühendus"
+      },
+      "disconnect-message": {
+        "text": "Sinu ühendus katkestati. Kontrolli ühendust ja värskenda brauserit või mine tagasi avalehele",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Sinu piirkonnas saab seda mängu mängida ainult valuutaga(dega) {{allowedCurrencies}}",
+        "Sorry, the game is not available in your region": "Vabandust, mäng ei ole sinu piirkonnas saadaval",
+        "Session ended. The game was opened in another browser window.": "Seanss lõppes. Mäng avati teises brauseriaknas."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Toimingust keelduti kahtlase tegevuse tõttu",
+          "New seed not saved!": "Uut seemet ei salvestatud!",
+          "New seed saved!": "Uus seeme salvestatud!",
+          "This bet has already been added": "See panus on juba tehtud",
+          "Not enough balance": "Pole piisavalt saldot",
+          "Bad request": "Vigane päring",
+          "Bet exists": "Panus on olemas",
+          "Free bet is not ready to cash out": "Tasuta panus ei ole väljamakseks valmis",
+          "Bet is already cashed out": "Panus on juba välja makstud",
+          "Free bet is not found": "Tasuta panust ei leitud",
+          "No free bets left": "Tasuta panuseid ei ole enam",
+          "Stage time out": "Etapi ajalimiit",
+          "Something went wrong": "Midagi läks valesti",
+          "You have cashed out!": "Maksid välja!",
+          "Bet {{betId}} has been cashed out!": "Panus {{betId}} maksti välja!",
+          "Low balance": "Madal saldo",
+          "chat-low-balance": "Vestluse kasutamiseks ei tohi sinu saldo olla 0",
+          "Free bet has expired": "Tasuta panus on aegunud",
+          "No free bets remaining": "Tasuta panuseid ei ole enam",
+          "Rain can't be claimed": "Vihma ei saa nõuda",
+          "Rain place not found": "Vihma kohta ei leitud",
+          "Anti spam delay time has not expired": "Spämmivastase viivituse aeg ei ole veel möödunud",
+          "copied": "Kopeeritud!",
+          "copied-for-chat": "Vestluse jaoks kopeeritud!",
+          "rain-has-been-dropped": "🌧Vihm on maha visatud. Võta oma osa kiiresti! →",
+          "Please, set number of rounds": "Palun määra voorude arv",
+          "Can't set 0.00 as stop point": "Ei saa seada 0.00 peatamispunktiks",
+          "Please, specify decrease or exceed stop point": "Palun määra vähenemise või ületamise peatamispunkt",
+          "Loss limit has been reached": "Kaotuse limiit on saavutatud",
+          "Daily loss limit has been reached": "Päevase kaotuse limiit on saavutatud",
+          "Weekly loss limit has been reached": "Nädalase kaotuse limiit on saavutatud",
+          "Monthly loss limit has been reached": "Kuu kaotuse limiit on saavutatud",
+          "Yearly loss limit has been reached": "Aastase kaotuse limiit on saavutatud",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Minimaalne panustamine viimase {{duration}} min jooksul peab olema {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Pole piisavalt saldot. Min. saldo {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Administraator tühistas sinu tasuta panuse.",
+          "Your freebet was claimed by the administrator": "Administraator nõudis sinu tasuta panuse endale.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Sa pole mõnda aega aktiivne olnud. Tee panus, et vältida ühenduse katkestamist.",
+          "You can claim up to {amount} freebets within the promo": "Saad kampaania raames nõuda kuni {{amount}} tasuta panust",
+          "You can claim up to {amount} freebets within {duration} days": "Saad {{duration}} päeva jooksul nõuda kuni {{amount}} tasuta panust",
+          "You can claim up to {amount} freebets within {duration} hours": "Saad {{duration}} tunni jooksul nõuda kuni {{amount}} tasuta panust",
+          "You can claim up to {amount} freebets within {duration} minutes": "Saad {{duration}} minuti jooksul nõuda kuni {{amount}} tasuta panust",
+          "You already have a ticket for this challenge": "Sul on selle väljakutse jaoks juba pilet",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Viimane võimalus panus teha. Sinu seanss lõpetatakse passiivsuse tõttu.",
+          "You've got a Free Bet!": "Said tasuta panuse!",
+          "You have reached the Maximum Win amount!": "Oled saavutanud maksimaalse võidusumma!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Tasuta panuse nõudmiseks peab sinu minimaalne panustamine viimase {{duration}} minuti jooksul olema vähemalt {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Tasuta panuse nõudmiseks peab sinu minimaalne saldo olema vähemalt {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Sõnum blokeeriti keelatud sisu või spämmituvastuse tõttu.",
+          "The selected room is unavailable. You have been connected to another room.": "Valitud tuba pole saadaval. Sind ühendati teise tuppa.",
+          "Too many requests": "Liiga palju päringuid",
+          "Round details are not available for this round": "Selle vooru üksikasjad pole saadaval"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Saadaolevad tasuta panused:",
+        "All free bets spent!": "Tasuta panused otsas!",
+        "Minimum cashout multiplier:": "Min. väljamakse:",
+        "Manage": "Halda"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Jan",
+        "Feb": "Feb",
+        "Mar": "Mar",
+        "Apr": "Apr",
+        "May": "May",
+        "Jun": "Jun",
+        "Jul": "Jul",
+        "Aug": "Aug",
+        "Sep": "Sep",
+        "Oct": "Oct",
+        "Nov": "Nov",
+        "Dec": "Dec"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Panus {{betId}}",
+    "Cash Out": "Välja maksta"
+  },
+  "challenges": {
+    "Active": "Aktiivne",
+    "Archive": "Arhiiv",
+    "Guaranteed": "Garanteeritud",
+    "How to play": "Kuidas mängida?",
+    "Tasks": "Ülesanded",
+    "Tickets": "Piletid",
+    "Start:": "Algus:",
+    "End:": "Lõpp:",
+    "Players": "Mängijad",
+    "Scored": "Punktid",
+    "By joining the event, you are agreeing to the:": "Üritusega liitudes nõustud järgnevaga:",
+    "Leaderboard": "Edetabel",
+    "No players yet :(": "Mängijaid pole veel :(",
+    "You can be one of the first!": "Võid olla üks esimestest!",
+    "Total Players": "Mängijaid kokku",
+    "Total Prizes": "Auhindu kokku",
+    "Detailed rules": "Üksikasjalikud reeglid",
+    "Other Information": "Muu teave",
+    "Min. Bet:": "Min. panus:",
+    "Prizes": "Auhinnad",
+    "Left": "Jäänud",
+    "Points scored": "Teenitud punktid",
+    "About Points": "Punktide kohta",
+    "Points Mult.": "Punktide kordaja",
+    "Yes": "Jah",
+    "Position": "Koht",
+    "Place": "Koht",
+    "Prize pool": "Auhinnafond",
+    "Show all": "Näita kõiki",
+    "No Active Tickets. Yet!": "Aktiivseid pileteid pole. Veel!",
+    "No Archive Tickets. Yet!": "Arhiivis pileteid pole. Veel!",
+    "Joining the Challenge requires Ticket": "Väljakutsega liitumiseks on vaja piletit",
+    "CASH PRIZE": "RAHALINE AUHIND",
+    "Cash Prize": "Rahaline auhind",
+    "Tournament": "Turniir",
+    "Mission": "Missioon",
+    "action": {
+      "Back to top": "Tagasi üles",
+      "Take my Prize": "Võta mu auhind",
+      "Join": "Liitu"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Oled edukalt missiooniga liitunud. Oota algust.",
+        "You've already claimed your prize! See you at the next challenge": "Oled oma auhinna juba kätte saanud! Kohtume järgmisel väljakutsel 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Ups! Missioon on peatatud. See jätkub\npeagi 😕",
+        "xMission is over! See you at the next challenge": "Missioon on läbi! Kohtume järgmisel väljakutsel 😊",
+        "xMission is over! Try harder next time!": "Missioon on läbi! 😕\nProovi järgmine kord rohkem pingutada!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Sinu panus on alla missiooni miinimumi {{amount}} {{currency}}! Edenemine on peatatud."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Oled edukalt turniiriga liitunud. Oota algust.",
+        "You've already claimed your prize! See you at the next challenge": "Oled oma auhinna juba kätte saanud! Kohtume järgmisel väljakutsel 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Ups! Turniir on peatatud. See jätkub\npeagi 😕",
+        "xTournament is over! See you at the next challenge": "Turniir on läbi! Kohtume järgmisel väljakutsel 😊",
+        "xTournament is over! Try harder next time!": "Turniir on läbi! 😕\nProovi järgmine kord rohkem pingutada!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Sinu panus on alla turniiri miinimumi {{amount}} {{currency}}! Edenemine on peatatud."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Kuidas mängida?",
+        "Welcome": "Tere tulemast missioonile! Valmistu põnevateks väljakutseteks ja teeni suurepäraseid auhindu.",
+        "Here’s how it works:": "Nii see käib:",
+        "joinTheChallenge": {
+          "title": "Liitu missiooniga",
+          "text": "Kui missioon välja kuulutatakse, klõpsa osalemise kinnitamiseks lihtsalt nuppu “Liitu”. Ära maga võimalust maha!"
+        },
+        "taskProgress": {
+          "title": "Ülesannete edenemine",
+          "text": "Kui missioon algab, näed edenemisriba, mis jälgib sinu ülesannete täitmist. Mängi ja täida missioonile määratud konkreetsed ülesanded."
+        },
+        "fightForYourPrize": {
+          "title": "Võitle oma auhinna nimel",
+          "text": "Kiirusta! Aeg on piiratud, seega pead missiooni õigeaegselt lõpule viima, et auhind saada.",
+          "textPrizeFundLimited": "Kiirusta! Missiooni auhinnafond on piiratud, seega mida kiiremini kõik ülesanded täidad, seda suurem on sinu võimalus oma auhinnad kätte saada."
+        },
+        "challengeCompletion": {
+          "title": "Missiooni lõpetamine",
+          "text": "Kui oled missiooni kõik ülesanded edukalt lõpetanud, on sul õigus saada oma auhinnad. Põnev, eks?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Liitu missiooniga, anna endast parim ja sihi võitjate hulka. Edu sulle missioonil!",
+        "Detailed rules": "Üksikasjalikud reeglid"
+      },
+      "xTournament": {
+        "title": "Kuidas mängida?",
+        "Welcome": "Tere tulemast turniirile! Valmistu põnevateks väljakutseteks ja teeni suurepäraseid auhindu.",
+        "Here’s how it works:": "Nii see käib:",
+        "joinTheChallenge": {
+          "title": "Liitu turniiriga",
+          "text": "Kui turniir välja kuulutatakse, klõpsa osalemise kinnitamiseks lihtsalt nuppu \"Liitu\". Ära maga võimalust maha!"
+        },
+        "taskProgress": {
+          "title": "Ülesannete edenemine",
+          "text": "Kui turniir algab, näed skooririba, mis jälgib sinu punkte. Mängi ja täida turniirile määratud konkreetsed ülesanded."
+        },
+        "fightForYourPrize": {
+          "title": "Võitle oma auhinna nimel",
+          "text": "Kiirusta! Turniiri auhinnafond jagatakse lõpetamisjärjestuse järgi, seega mida rohkem punkte kogud, seda suurem on võimalus auhind võita."
+        },
+        "challengeCompletion": {
+          "title": "Turniiri lõpetamine",
+          "text": "Kui turniir lõpeb ja lõpetamiskohad on otsustatud, võib sul olla õigus saada oma auhinnad. Põnev, eks?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Liitu turniiriga, anna endast parim ja sihi võitjate hulka. Edu sulle turniiril!",
+        "Detailed rules": "Üksikasjalikud reeglid"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Missiooni reeglid",
+        "stepInto": "Sisene Spribe missioonide maailma, kus sind ootavad põnevad väljakutsed ja ülesanded. Täida need õigeaegselt, et teenida oma auhindu. See on sinu isiklik võidujooks aja vastu, kus mängus on ahvatlevad auhinnad. Liitu kohe, täida oma missioon ja nõua oma auhind!",
+        "rules": {
+          "title": "Reeglid",
+          "point1": "Missioonil osalemiseks klõpsa nuppu \"Liitu\" ja oota missiooni algust.",
+          "point2": "Missiooni lõpetamiseks täida kõik ülesanded õigeaegselt.",
+          "point3": "Osale missiooni ülesannetes, tagades, et kõik tegevused ja panused vastavad missiooni reeglitele ja aktiivsetele ajavahemikele.",
+          "point4": "Missiooni arvestusse lähevad ainult valitud valuutaga tehtud panused.",
+          "point5": "Kui tegevus täidab mitme ülesande nõuded, aitab see kaasa kõigi nende ülesannete täitmisele.",
+          "point6": "Missioonidel osalemisel saad lisaks põhipanustele kasutada ka tasuta panuseid.",
+          "point7": "Kui operaator tühistab missiooni enne selle lõpetamist, loetakse see lõpetatuks tühistamise hetkel ning auhinnad antakse kõigile mängijatele, kes on täitnud missiooni tingimused.",
+          "point8": "Missioon võidakse peatada tehniliste probleemide või muude ettenägematute asjaolude tõttu.",
+          "point9": "Peatamise ajal on edenemine pausil ja tegevused ei lähe lõpetamise arvestusse.",
+          "point10": "Operaator jätab endale õiguse missioon tühistada tehniliste probleemide või muude ettenägematute asjaolude tõttu.",
+          "point11": "Operaator võib otsustada jagada osa või kõik auhinnad käsitsi, operaatori äranägemisel ja vastavalt platvormi tingimustele.",
+          "betTypes": {
+            "noneAllowed": "Missioonidel osalemisel ei saa lisaks põhipanustele kasutada boonusr aha ega tasuta panuseid.",
+            "bonusMoneyAllowed": "Missioonidel osalemisel saad lisaks põhipanustele kasutada boonusraha.",
+            "bonusMoneyNotAllowed": "Missioonidel osalemisel ei saa lisaks põhipanustele kasutada boonusraha.",
+            "freeBetsNotAllowed": "Missioonidel osalemisel ei saa lisaks põhipanustele kasutada tasuta panuseid.",
+            "allAllowed": "Missioonidel osalemisel saad lisaks põhipanustele kasutada boonusraha ja tasuta panuseid."
+          }
+        },
+        "tasks": {
+          "title": "Ülesanded",
+          "beforeYouBegin": "Enne alustamist vaata üle missiooni nõuded:",
+          "WIN_MONEY_IN_TOTAL": "Selle ülesande täitmiseks peab mängija saavutama koguväljamaksena {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Selle ülesande täitmiseks pead saama ühes voorus ühe võidu kordajaga vähemalt {{targetMinMultiplier}}x.",
+          "BET_IN_TOTAL": "Selle ülesande täitmiseks peab mängija saavutama panuste kogusummana {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Selle ülesande täitmiseks peab mängija saavutama kõigi oma võidukordajate kombineeritud summana kokku {{goal}}x.",
+          "NET_PROFIT_IN_TOTAL": "Selle ülesande täitmiseks peab mängija saavutama netokasumina kokku {{goal}} {{currency}} (koguvõit miinus kogupanus).",
+          "PLACE_BETS": "Selle ülesande täitmiseks peab mängija tegema kokku {{goal}} individuaalset panust.",
+          "The bet should be at least minBet currency.": "Panus peab olema vähemalt {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Auhinnad",
+          "point1": "Auhinna nõudmiseks lõpeta missioon enne selle lõppu.",
+          "point2": "Pärast kõigi missiooni ülesannete edukat täitmist etteantud aja jooksul saad oma auhinda nõuda, klõpsates nuppu \"Võta mu auhind\".",
+          "point2-1": "Väljakutse edenemist uuendatakse ainult siis, kui väljakutse on aktiivne. Niipea kui auhinnafond on ammendunud või aeg saab täis, edenemise uuendamine peatub.",
+          "point3": "Kui võidad auhinna, kuid ei nõua seda, lisatakse see automaatselt sinu kontole pärast missiooni lõppu.",
+          "point3-1": "Eriauhinna kättesaamise aeg võib sõltuvalt operaatorist erineda. Lisainfo saamiseks võta ühendust oma kasiinopakkujaga.",
+          "point4": "Kui operaator tühistab missiooni enne selle lõpetamist, loetakse see lõpetatuks tühistamise hetkel ning auhinnad antakse kõigile mängijatele, kes on täitnud missiooni tingimused."
+        },
+        "pleaseNote": "Pane tähele missioonil osalemiseks vajalikku minimaalset panuse suurust. Veendu, et sinu panus vastab või ületab selle määratud piiri, et kvalifitseeruda."
+      },
+      "xTournament": {
+        "title": "Turniiri reeglid",
+        "stepInto": "Astu Spribe turniiride maailma, kus sind ootavad põnevad väljakutsed ja ülesanded. Kogu nii palju punkte kui saad ja domineeri edetabelis. See on võidujooks aja ja teiste mängijate vastu, kus mängus on põnevad auhinnad. Liitu kohe ja näita oma oskusi!",
+        "rules": {
+          "title": "Reeglid",
+          "point1": "Turniiril osalemiseks klõpsa nuppu \"Liitu\" ja oota väljakutse algust.",
+          "point2": "Turniiri võitmiseks kogu punkte ülesandeid täites ja tõuse edetabelis, et teenida parim auhind.",
+          "point3": "Turniiri arvestusse lähevad ainult valitud valuutaga tehtud panused.",
+          "point4": "Turniiril osalemisel saad lisaks põhipanustele kasutada ka tasuta panuseid.",
+          "point5": "Turniir võidakse peatada tehniliste probleemide või muude ettenägematute asjaolude tõttu.",
+          "point6": "Peatamise ajal on edenemine pausil ja tegevused ei lähe lõpetamise arvestusse.",
+          "point7": "Operaator jätab endale õiguse turniir tühistada tehniliste probleemide või muude ettenägematute asjaolude tõttu.",
+          "point8": "Operaator võib otsustada jagada osa või kõik auhinnad käsitsi, operaatori äranägemisel ja vastavalt platvormi tingimustele.",
+          "betTypes": {
+            "noneAllowed": "Turniiril osalemisel ei saa lisaks põhipanustele kasutada boonusraha ega tasuta panuseid.",
+            "bonusMoneyAllowed": "Turniiril osalemisel saad lisaks põhipanustele kasutada boonusraha.",
+            "bonusMoneyNotAllowed": "Turniiril osalemisel ei saa lisaks põhipanustele kasutada boonusraha.",
+            "freeBetsNotAllowed": "Turniiril osalemisel ei saa lisaks põhipanustele kasutada tasuta panuseid.",
+            "allAllowed": "Turniiril osalemisel saad lisaks põhipanustele kasutada boonusraha ja tasuta panuseid."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Punktide kordaja",
+          "description": "Mida suurem panus, seda suurem boonus! Suuremad panused avavad kõrgemad punktikordajad. Vaata allpool olevaid panuse vahemikke, et näha oma praegust kordajat.",
+          "From": "Alates",
+          "To": "Kuni",
+          "Points Mult.": "Punktikord.",
+          "Max Bet": "Maks panus"
+        },
+        "tasks": {
+          "title": "Ülesanded",
+          "beforeYouBegin": "Enne alustamist vaata üle turniiri nõuded:",
+          "WIN_MONEY_IN_TOTAL": "Võitja on mängija, kellel on suurim kogusumma võidetud raha. Väljamaksed peavad olema vähemalt {{pointsConversionFactor}} {{currency}} = 1 punkt.",
+          "BET_IN_TOTAL": "Võitja on mängija, kellel on suurim panuste kogusumma. {{pointsConversionFactor}} {{currency}} = 1 punkt.",
+          "PLACE_BETS": "Võitja on mängija, kes teeb suurima koguarvu individuaalseid panuseid. {{pointsConversionFactor}} = 1 punkt.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Võitja on mängija, kellel on kõigi oma võidukordajate suurim kombineeritud summa. {{pointsConversionFactor}}x = 1 punkt.",
+          "CATCH_HIGHEST_MULTIPLIER": "Võitja on mängija, kes püüab turniiril ühe kõrgeima kordaja. {{pointsConversionFactor}}x = 1 punkt.",
+          "NET_PROFIT_IN_TOTAL": "Võitja on mängija, kellel on suurim netokasum kokku (koguvõit miinus kogupanus). {{pointsConversionFactor}} {{currency}} = 1 punkt."
+        },
+        "prizes": {
+          "title": "Auhinnad",
+          "point1": "Auhinna nõudmiseks võistle turniiril kuni selle lõpuni.",
+          "point2": "Iga võitja saab auhinna vastavalt oma lõpetamiskohale.",
+          "point2-1": "Väljakutse edenemist uuendatakse ainult siis, kui väljakutse on aktiivne. Niipea kui auhinnafond on ammendunud või aeg saab täis, edenemise uuendamine peatub.",
+          "point3": "Kui lõpetamiskohaga on seotud auhind, lisatakse see automaatselt sinu kontole pärast turniiri lõppu.",
+          "point3-1": "Eriauhinna kättesaamise aeg võib sõltuvalt operaatorist erineda. Lisainfo saamiseks võta ühendust oma kasiinopakkujaga.",
+          "point4": "Osalejate nimekirja saad vaadata Edetabeli modaalses aknas."
+        },
+        "pleaseNote": "Pane tähele turniiril osalemiseks vajalikku minimaalset panuse suurust. Veendu, et sinu panus vastab või ületab selle määratud piiri, et kvalifitseeruda."
+      },
+      "shared": {
+        "point1": "Ainult pärisraha saldoga tehtud panused arvestatakse väljakutse edenemisse. Boonusvahenditega tehtud panused ei lähe selle väljakutse arvestusse."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Püüa kordaja {{targetMinMultiplier}}x või rohkem",
+      "WIN_MONEY_IN_TOTAL": "Võida kokku {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Panusta kokku {{goal}} {{currency}}",
+      "PLACE_BETS": "Tee kokku {{goal}} individuaalset panust",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Kogu kordajaid kokku {{goal}}x",
+      "NET_PROFIT_IN_TOTAL": "Saavuta netokasumina {{goal}} {{currency}}",
+      "Min. bet": "Min. panus – {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Kogu võidud",
+          "description": "Võitja on mängija, kellel on suurim kogusumma võidetud raha. {{pointsConversionFactor}} {{currency}} = 1 punkt."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Tee panuseid",
+          "description": "Võitja on mängija, kellel on suurim kogusumma tehtud panuseid. {{pointsConversionFactor}} {{currency}} = 1 punkt."
+        },
+        "PLACE_BETS": {
+          "name": "Tee individuaalseid panuseid",
+          "description": "Võitja on mängija, kes teeb suurima koguarvu individuaalseid panuseid. {{pointsConversionFactor}} = 1 punkt."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Kogu kordajaid",
+          "description": "Võitja on mängija, kellel on kõigi oma võidukordajate suurim koondsumma. {{pointsConversionFactor}}x = 1 punkt."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Püüa suurim kordaja",
+          "description": "Võitja on mängija, kes püüab turniiril üheainsa suurima kordaja. {{pointsConversionFactor}}x = 1 punkt."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Suurima NETO kasumiga",
+          "description": "Võitja on mängija, kellel on suurim koguneto kasum (koguvõidusumma miinus kogupanusesumma). {{pointsConversionFactor}} {{currency}} = 1 punkt."
+        },
+        "Min. bet": "Min. panus – {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Ülesanne täidetud:",
+        "Challenge completed. Take your prize!": "Missioon lõpetatud. Võta oma auhind!",
+        "Prize has been paid. Congratulations!": "Auhind on välja makstud. Palju õnne!",
+        "Challenge ended: all prizes have been won": "Missioon lõppes: kõik auhinnad on võidetud",
+        "Challenge has been paused": "Missioon on peatatud",
+        "Challenge has been resumed": "Missioon on jätkunud",
+        "You have been removed from the Challenge by the Administrator": "Administraator eemaldas sind missioonist",
+        "Challenge was canceled": "Missioon tühistati",
+        "Challenge is over! See you at the next challenge!": "Missioon on läbi! Kohtume järgmises väljakutses!",
+        "Challenge has started! Good luck!": "Missioon on alanud! Edu!"
+      },
+      "Tournament": {
+        "Task completed:": "Ülesanne täidetud:",
+        "Challenge completed. Take your prize!": "Turniir lõpetatud. Võta oma auhind!",
+        "Prize has been paid. Congratulations!": "Auhind on välja makstud. Palju õnne!",
+        "Challenge ended: all prizes have been won": "Turniir lõppes: kõik auhinnad on võidetud",
+        "Challenge has been paused": "Turniir on peatatud",
+        "Challenge has been resumed": "Turniir on jätkunud",
+        "You have been removed from the Challenge by the Administrator": "Administraator eemaldas sind turniirilt",
+        "Challenge was canceled": "Turniir tühistati",
+        "Challenge is over! See you at the next challenge!": "Turniir on läbi! Kohtume järgmises väljakutses!",
+        "Challenge has started! Good luck!": "Turniir on alanud! Edu!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Võrgus:",
+    "Pinned Messages": "Kinnitatud sõnumid",
+    "New messages": "Uued sõnumid",
+    "Send Rain": "Saada Rain",
+    "Your message...": "Sinu sõnum...",
+    "Total amount": "Kogusumma",
+    "Total:": "Kokku:",
+    "Rain": "Rain",
+    "Quantity:": "Kogus:",
+    "Claim": "Nõua",
+    "Claimed": "Nõutud",
+    "Distributed": "Jaotatud",
+    "Expired": "Aegunud",
+    "Tickets Giveaway": "Piletite loosimine",
+    "Tickets": "Piletid",
+    "Spam Filter...": "Rämpsufilter...",
+    "Search emoji..": "Otsi emojit..",
+    "Number of players": "Mängijate arv",
+    "Amount per player": "Summa mängija kohta",
+    "This feature will give selected amount to random users in chat.": "See funktsioon annab valitud summa juhuslikele kasutajatele vestluses.",
+    "chat-message": {
+      "Good job! 😮": "Tubli! 😮",
+      "Wow! 😮": "Vau! 😮",
+      "Awesome! 🌟": "Vägev! 🌟",
+      "Cool! 😎": "Lahe! 😎",
+      "That's huge! 🛩": "See on suur võit! 🛩",
+      "Congratulations 👏": "Palju õnne 👏",
+      "Best in this round with HUGE WIN! 👏": "Selle vooru parim SUURE VÕIDUGA! 👏",
+      "chat-message-ban": {
+        "you": " Sina",
+        "have been": " oled",
+        "has been": " on",
+        "banned-other": " bännitud",
+        "banned-me": " bännitud",
+        "from chat": " vestlusest",
+        "from chat for": " vestlusest ajaks",
+        "from chat until": " vestlusest kuni",
+        "from chat permanently": " vestlusest jäädavalt",
+        "day": " p",
+        "hour": " t",
+        "min": " min",
+        "sec": " s",
+        "reason": ". Põhjus: ",
+        "Reason:": "Põhjus:",
+        "strong language": "Ropp kõnepruuk",
+        "spam": "Rämpspost",
+        "players": " mängijat"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Vestlusele juurdepääs on piiratud mängijatele, kelle saldo on alla {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Vestlusele juurdepääs on piiratud mängijatele, kelle panustatud summa viimase {{duration}} päeva jooksul on alla {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Vestlusele juurdepääs on piiratud mängijatele, kelle konto on olnud aktiivne vähem kui {{duration}} päeva.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Sõnum blokeeriti vestlusreeglite rikkumise tõttu. Edasised rikkumised võivad kaasa tuua bänni.",
+        "You have been banned from chat. Reason: {reason}.": "Sind on vestlusest bännitud. Põhjus: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Sind on vestlusest bännitud kuni {{date}}. Põhjus: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Rämpsufilter...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Lemmikud",
+          "people": "Inimesed",
+          "nature": "Loodus",
+          "objects": "Objektid",
+          "places": "Kohad",
+          "symbols": "Sümbolid"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Vestluse ühenduse loomine",
+      "Chat has been disconnected.": "Ühendus vestlusega on katkestatud.",
+      "Under maintenance": "Hooldustööd käivad"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "VESTLUSREEGLID",
+        "point1": "Ära spämm i ega kasuta vesteldes liigselt suurtähti.",
+        "point2": "Ole lugupidav; ära ahista ega solva teisi mängijaid.",
+        "point3": "Ära jaga enda ega teiste mängijate isikuandmeid.",
+        "point4": "Ära kerja ega küsi laenu, rain'i ega jootraha.",
+        "point5": "Väldi käitumist, mida võidakse pidada potentsiaalseks pettuseks.",
+        "point6": "Ära tegele ühegi reklaami, vahetuse, müügi, ostu ega teenuste pakkumisega.",
+        "point7": "Vestluse kasutamine on piiratud mängijatele, kelle saldo on alla {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Vestluse kasutamine on piiratud mängijatele, kelle panuste summa viimase {{minWagerPeriodInDays}} päeva jooksul on alla {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Vestluse kasutamine on piiratud mängijatele, kelle konto on olnud aktiivne vähem kui {{minLifetimePeriodInDays}} päeva(de)."
+      }
+    }
+  }
+}

@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "IŠSKRIDO!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Automatinis statymas",
+        "auto cashout": "Aut. gr. išd.",
+        "Auto Play": "Automatinis žaidimas"
+      },
+      "auto-play": {
+        "Auto play options": "Automatinio paleidimo parinktys",
+        "Number of Rounds:": "Raundų skaičius:",
+        "Stop if cash decreases by": "Sustabdyti, jei grynųjų pinigų mažėja",
+        "Stop if cash increases by": "Sustabdyti, jei grynųjų pinigų daugėja",
+        "Stop if single win exceeds": "Sustabdyti, jei vienas laimėjimas viršija sumą",
+        "Reset": "Atstatyti",
+        "Start": "Pradėti",
+        "Bet amount": "Statymo suma",
+        "Autoplay total amount:": "Automatinio žaidimo bendra suma:",
+        "Start Auto": "Pradėti automatinį žaidimą"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Visi statymai",
+      "Previous": "Ankstesnis",
+      "Round Result": "Suapvalintas rezultatas",
+      "Bet": "Statymas",
+      "Bets": "Statymai",
+      "Top": "Didžiausieji",
+      "Total win": "Bendras laimėjimas",
+      "date": "Data",
+      "Player": "Žaidėjas",
+      "fairness": "Objektyvumas",
+      "Win": "Laimėjimas",
+      "Result": "Rezultatas",
+      "Round max.": "Maksimalus raundo daugiklis",
+      "top": {
+        "Date & Time": "Data ir laikas",
+        "X": "X",
+        "Win": "Laimėjimas",
+        "Rounds": "Raundai",
+        "Day": "Diena",
+        "Month": "Mėnuo",
+        "Year": "Metai"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Taisyklės",
+      "New messages": "Naujos žinutės",
+      "Total:": "Iš viso:",
+      "Rain": "Lietus",
+      "Claim": "Surinkti",
+      "Claimed": "Surinkta",
+      "Expired": "Galiojimo laikas baigiasi",
+      "Number of players": "Lošėjų skaičius",
+      "Amount per player": "Suma vienam lošėjui",
+      "chat-message": {
+        "Good job! 😮": "Šaunuolis! 😮",
+        "Wow! 😮": "Oho! 😮",
+        "Awesome! 🌟": "Nuostabu! 🌟",
+        "Cool! 😎": "Šaunu! 😎",
+        "That's huge! 🛩": "Kiek daug! 🛩",
+        "Congratulations 👏": "Sveikinu 👏",
+        "Best in this round with HUGE WIN! 👏": "Geriausias šiame raunde su DIDŽIULIU LAIMĖJIMU! 👏",
+        " made a rain! 🌧😊": " lyja lietus! 🌧😊",
+        "Free bets for everyone! 😊": "Nemokami statymai visiems! 😊",
+        "chat-message-ban": {
+          "you": " Tau",
+          "have been": " buvo",
+          "has been": " buvo",
+          "banned-other": " uždrausta",
+          "banned-me": " uždrausta",
+          "from chat for": " pokalbio funkcija",
+          "day": " d.",
+          "hour": " val.",
+          "min": "min",
+          "sec": "s",
+          "reason": ". Priežastis: ",
+          "strong language": "Šiurkšti kalba",
+          "spam": "Brukalas"
+        }
+      },
+      "chat-input": {
+        "please wait": "Brukalo filtras...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Ieškoti jaustukų...",
+            "favorites": "Mėgstamiausieji",
+            "people": "Žmonės",
+            "nature": "Gamta",
+            "objects": "Objektai",
+            "places": "Vietos",
+            "symbols": "Simboliai"
+          },
+          "chat-input-tool-rain": {
+            "description": "Ši funkcija per pokalbį atsitiktiniams naudotojams suteiks pasirinktą sumą.",
+            "amount per player": "Suma vienam lošėjui,",
+            "number of players": "Lošėjų skaičius"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Patvirtinti",
+    "animation": "Animacija",
+    "archive": "Archyvas",
+    "auto": "Automatinis",
+    "avatar": "Avataras",
+    "back": "Atgal",
+    "bet": "Statymas",
+    "cancel": "Atšaukti",
+    "cash_out": "Išmokėjimas",
+    "cashed_out": "Išmokėta",
+    "Challenge Tickets": "Iššūkio bilietai",
+    "change": "Keisti",
+    "CHANGE": "KEISTI",
+    "claim": "Surinkti",
+    "CLAIM": "SURINKTI",
+    "close": "Uždaryti",
+    "Game Room: Room #": "Žaidimų kambarys: Kambarys Nr. {{value}}",
+    "Room #": "Kambarys Nr. {{value}}",
+    "multiplier": "Daugiklis",
+    "continue": "Tęsti",
+    "emoji": "Jaustukai",
+    "End balance": "Likutis pabaigoje",
+    "free_bets": "Nemokami statymai",
+    "game_limits": "Žaidimo apribojimai",
+    "game_rules": "Žaidimo taisyklės",
+    "home": "Pradžia",
+    "how_to_play": "Kaip žaisti",
+    "load_more": "Įkelti daugiau",
+    "music": "Muzika",
+    "my_bet_history": "Mano statymų istorija",
+    "notification": "Pranešimas",
+    "Other_Settings": "Kiti nustatymai",
+    "provably_fair_settings": "„Provably Fair“ nustatymai",
+    "rain": "Lietus",
+    "random": "Atsitiktinis",
+    "reply": "Atsakyti",
+    "round": "Raundas",
+    "round_history": "Raundo istorija",
+    "save": "Saugoti",
+    "Settings": "Nustatymai",
+    "sound": "Garsas",
+    "Start_balance": "Pradinis balansas",
+    "stop": "Sustabdyti",
+    "thank_you_for_playing": "Ačiū, kad žaidžiate",
+    "This_functionality_is_disabled": "Šis funkcionalumas yra išjungtas",
+    "total": "Iš viso",
+    "WAITING_FOR_NEXT_ROUND": "LAUKIAMA KITO RAUNDO",
+    "waiting_for_next_round": "Laukiama kito raundo",
+    "watch": "Žiūrėti",
+    "what_is_provably_fair": "Kas yra „Provably Fair“",
+    "win": "Laimi",
+    "Connection...": "Ryšys...",
+    "modals": {
+      "free-bets-management": {
+        "title": "NEMOKAMŲ STATYMŲ VALDYMAS",
+        "play with cash": "Lošti grynaisiais pinigais",
+        "active free bets": "AKTYVŪS NEMOKAMI STATYMAI",
+        "quantity": "Skaičius",
+        "granted": "Suteikta:",
+        "min cashout coefficient": "Min grynųjų pinigų išdavimo koefic.:",
+        "expires": "Galiojimo laikas baigiasi:",
+        "no active free bets": "Nėra aktyvių nemokamų statymų. Kol kas!",
+        "nothing yet": "Kol kas nieko"
+      },
+      "fairness": {
+        "server seed": "Serverio pirminė reikšmė:",
+        "server tip": "Generuojama mūsų pusėje",
+        "client seed": "Kliento pirminė reikšmė:",
+        "client tip": "Generuojama lošėjų pusėje",
+        "player": "Lošėjo N{{value}}:",
+        "seed": "Pirminė reikšmė:",
+        "not enough": "Nepakanka lošėjų",
+        "hash": "Kombinuota SHA512 maiša:",
+        "hash tip": "Aukščiau esančios pirminės reikšmės sujungiamos ir paverčiamos į SHA512 maišą. Tai jūsų lošimo rezultatas",
+        "hex": "Šešioliktainis:",
+        "decimal": "Dešimtainis:",
+        "result": "Rezultatas:",
+        "help": "Instrukcijų peržiūra"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Šiame lošime naudojama „Provably Fair“ technologija lošimo rezultatui nustatyti. Šis įrankis suteikia tau galimybę pakeisti savo pirminę reikšmę ir patikrinti lošimo objektyvumą."
+        },
+        "seed-change": {
+          "change seed": "KEISTI PIRMINĘ REIKŠMĘ",
+          "enter new seed": "Įvesk naują pirminę reikšmę:"
+        },
+        "alert": "Negali pakeisti pirminės reikšmės, kol aktyvus statymas",
+        "client-part": {
+          "title": "Kliento (jūsų) prieiga prie serverio:",
+          "text": "Raundo rezultatas nustatomas pagal serverio pirminės reikšmės ir pirmųjų 3 raundo statymų derinį.",
+          "random": "Atsitiktinė kiekviename naujame lošime",
+          "current": "Dabartinė:",
+          "manual": "Įvesk rankiniu būdu"
+        },
+        "server seed": "Serverio vieta SHA256:",
+        "bottom": "Kiekvieno statymo objektyvumą gali patikrinti statymų istorijoje"
+      },
+      "game-avatar": {
+        "title": "KEISTI AVATARĄ"
+      },
+      "Change Room": {
+        "title": "KEISTI KAMBARĮ",
+        "text": "Pakeitus kambarį žaidimas bus paleistas iš naujo. Ar norite tęsti?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "„Aviator“ – tai naujos kartos „iGaming“ pramoga. Akimirksniu galite laimėti žymiai daugiau kartų! „Aviator“ sukurtas „Provably Fair“ sistemos pagrindu, kuri šiuo metu azartinių lošimų pramonėje yra vienintelė tikroji sąžiningumo garantija.",
+          "main-text-neutral": "Šis žaidimas – naujos kartos „iGaming“ pramoga. Akimirksniu galite laimėti žymiai daugiau kartų! Žaidimas sukurtas „Provably Fair“ sistemos pagrindu, kuri šiuo metu azartinių lošimų pramonėje yra vienintelė tikroji sąžiningumo garantija.",
+          "link": "Skaityk daugiau apie „Provably Fair“ sistemą",
+          "steps": {
+            "title": "„Aviator“ lengva lošti atliekant 1, 2, 3 veiksmus:",
+            "title-neutral": "Šį žaidimą lengva lošti atliekant 1, 2, 3 veiksmus:",
+            "first-step": " prieš pakylant",
+            "second-step": " kai tavo „Lucky Plane“ pakyla, didėja ir tavo laimėjimai.",
+            "third-step": "kol dar nedingo lėktuvas, ir laimėsi X kartų daugiau!",
+            "text": "Bet atmink, kad jei neturėjai laiko išsiimti grynųjų pinigų, kol dar neišskrido „Lucky Plane“, neteksi savo statymo. Dėl „Aviator“ gali visiškai pamesti galvą! Tiesiog rizikuok ir laimėk. Visi koziriai tavo rankose!",
+            "text-neutral": "Bet atmink, kad jei neturėjai laiko išsiimti grynųjų pinigų, kol dar neišskrido „Lucky Plane“, neteksi savo statymo. Žaidimas – grynas jaudulys! Tiesiog rizikuok ir laimėk. Visi koziriai tavo rankose!"
+          },
+          "details": {
+            "title": "Daugiau informacijos",
+            "point1": "Laimėjimo daugiklis pradedamas nuo 1 karto ir kylant „Lucky Plane“ vis labiau didėja.",
+            "point2": "Tavo laimėjimai yra daugiklis, kuriam esant išsiėmei grynuosius pinigus, padaugintas iš tavo statymo.",
+            "point3": "Prieš kiekvieno raundo pradžią mūsų „Provably Fair“ atsitiktinių skaičių generatorius sugeneruoja koeficientą, kuriam esant „Lucky Plane“ išskris. Šio generavimo sąžiningumą galite patikrinti skirtuke „Top“ spustelėję piktogramą {{icon}}.",
+            "multiplierFormula": "Greičio didinimo koeficientas skiriasi ir jį galima nustatyti pagal formulę: koeficientas = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "LOŠIMO FUNKCIJOS",
+            "bet-cashout": {
+              "title": "Statymas ir grynųjų pinigų išdavimas",
+              "point1": "Kad atliktum statymą, pasirink sumą ir paspausk mygtuką „Statyti“.",
+              "point2": "Vienu metu gali atlikti du statymus, pridėdamas antrąjį statymų skydelį. Kad jį pridėtum, paspausk pliuso piktogramą, esančią viršutiniame dešiniajame pirmojo statymų skydelio kampe.",
+              "point3": "Paspausk mygtuką „Grynųjų pinigų išdavimas“, kad išsiimtum grynuosius pinigus už savo laimėjimus. Tavo laimėjimas statomas padauginus iš grynųjų pinigų išdavimo koeficiento.",
+              "point4": "Jei neišsiėmei grynųjų pinigų, kol dar neišskrido lėktuvas, neteksi savo statymo.",
+              "point4-example-1": "Pavyzdžiui:",
+              "point4-example-2": "Jei lėktuvas sudužo, kai daugiklis yra 1,25x, tai reiškia, kad daugiklis pasiekė 1,24x ir tada sudužo.",
+              "point4-example-3": "1,25x laikomas avarijos daugikliu. Jei automatinį pinigų išėmimą nustatysite 1,25x, jūsų statymas bus prarastas, nes lėktuvas sudužo prieš pat pasiekęs automatinio išgryninimo tašką.",
+              "point4-example-4": "Visada įsitikinkite, kad išgryninate pinigus prieš avarijos daugiklį, kad užsitikrintumėte savo laimėjimą!",
+              "point5": "Jei raundas dar neprasidėjo, galite atšaukti statymą paspaudę mygtuką „Atšaukti“.",
+              "point6": "Statymo dydį galite pakeisti naudodami „+“ ir „-“ mygtukus. Tai pat statymą galite pasirinkti naudodami nustatytas vertes arba vertę įvesdami rankiniu būdu."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Automatinis paleidimas ir automatinis grynųjų pinigų išdavimas",
+              "point1": "Automatinis paleidimas įjungiamas statymų skydelio skirtuke „Automatinis“ paspaudus mygtuką „Automatinis paleidimas“.",
+              "point2": "Automatinio paleidimo skydelyje esančia parinktimi „Sustabdyti, jei grynųjų pinigų mažėja“ automatinis paleidimas sustabdomas, jei balansas sumažinamas pasirinkta suma.",
+              "point3": "Automatinio paleidimo skydelyje esančia parinktimi „Sustabdyti, jei grynųjų pinigų daugėja“ automatinis paleidimas sustabdomas, jei balansas padidinamas pasirinkta suma.",
+              "point4": "Automatinio paleidimo skydelyje esančia parinktimi „Sustabdyti, jei vienas laimėjimas viršija sumą“ automatinis paleidimas sustabdomas, jei vienas laimėjimas viršija pasirinktą sumą.",
+              "point5": "Automatinio grynųjų pinigų išdavimo funkciją galima rasti statymų skydelio skirtuke „Automatinis“. Ją įjungus ir per savo statymą pasiekus įvestą koeficientą, grynieji pinigai bus išduoti automatiškai.",
+              "point6": "Automatinio paleidimo funkcija įjungiama statymų skydelio skirtuke „Automatinis“, pažymint žymės langelį „Automatinis statymas“. Ją įjungus, statymai bus atliekami automatiškai, tačiau norėdamas išsiimti grynųjų pinigų, kiekviename raunde turėsi paspausti „grynųjų pinigų išdavimo“ mygtuką. Jei nori, kad per tavo statymą grynieji pinigai būtų išduoti automatiškai, naudok „automatinio grynųjų pinigų išdavimo“ parinktį.",
+              "point5-detailed": "Automatinį pinigų išmokėjimą galite pasirinkti iš lažybų skydelio skirtuko „Auto“. Aktyvavus šią funkciją, jūsų statymas bus automatiškai išmokėtas, kai pasieks įvestą daugiklį. Jei lėktuvas pakyla būtent tada, kai daugiklis sutampa su tuo, kurį pasirinkote automatiniam pinigų išmokėjimui, raundas bus laikomas pralaimėtu. Pavyzdžiui, jei nustatytas automatinio pinigų išmokėjimo daugiklis yra 1,5 karto, o lėktuvas pakyla esant tam pačiam 1,5 karto daugikliui, raundas yra pralaimėtas.",
+              "point7": "Prieš pradėdami Automatinį paleidimą pasirinkite norimą statymo dydį. Kaip tai padaryti aprašyta Statymų ir grynųjų pinigų išdavimo skyriuje.",
+              "point8": "Konfigūruodami Automatinį paleidimą, iš duotų pasirinkčių pasirinkite raundų skaičių ir vieną arba kelias sustabdymo sąlygas, tokias kaip „Sustabdyti jei balansas sumažėjo iki“, „Sustabdyti jei balansas padidėjo iki“, „Sustabdyti jei vienas laimėjimas viršijo“.",
+              "point9": "Automatinį paleidimą galite sustabdyti paspaudę „Sustabdyti“ mygtuką.",
+              "point10": "Konfigūruodami automatinį žaidimą, iš pateiktų parinkčių pasirinkite raundų skaičių, po kurio automatinis žaidimas bus automatiškai sustabdytas.",
+              "point11": "Taip pat galite pakeisti statymo sumą, kuri bus automatiškai atliekama pasirinktą raundų skaičių."
+            },
+            "live-bets-statistics": {
+              "title": "Tiesioginiai statymai ir statistika",
+              "point1": "Kairėje lošimo sąsajos pusėje (arba žemiau statymų skydelio mobiliuosiuose įrenginiuose) yra tiesioginių statymų skydelis. Čia gali pamatyti visus dabartiniame raunde atliekamus statymus.",
+              "point2": "Pasidalinkite raundo rezultatais spustelėję {{icon}} ir nukopijuokite į pokalbį.",
+              "point3": "Skydelyje „Didžiausieji“ pateikiama lošimų statistika. Gali peržiūrėti laimėjimus pagal sumą arba grynųjų pinigų išdavimo koeficientą ir pamatyti didžiausius raundų koeficientus."
+            },
+            "in-game-chat": {
+              "title": "Pokalbis per lošimą",
+              "point1": "Dešinėje lošimo sąsajos pusėje (arba viršutiniame dešiniajame mobiliojo įrenginio sąsajos kampe paspaudus pokalbio piktogramą) yra pokalbių skydelis. Naudodamasis pokalbio funkcija, gali bendrauti su kitais lošėjais. Be to, pokalbių lange informacija apie didžiulius laimėjimus skelbiama automatiškai."
+            },
+            "free-bets": {
+              "point1": "Nemokamų statymų būseną gali tikrinti dalyje „Lošimo meniu > Nemokami statymai“. Nemokamus statymus suteikia operatorius, jie galimi ir naudojantis „Lietaus“ funkcija."
+            },
+            "rain-feature": {
+              "title": "„Lietaus“ funkcija",
+              "point1": "Operatorius gali į pokalbį įmesti nemokamų statymų per funkciją „Lietus“. Norėdami pasinaudoti šiais nemokamais statymais, paspauskite mygtuką „Pasinaudoti“, kai jie pasirodys pokalbyje.",
+              "point2": "Žaidėjai gali išmesti nemokamus statymus kitiems naudodamiesi skydeliu „Lietus“. Norėdami dalintis nemokamais statymais, paspauskite pokalbio apačioje esantį mygtuką „Lietus“. Kiti žaidėjai gali juos atsiimti paspausdami mygtuką „Pasinaudoti“."
+            },
+            "randomization": {
+              "title": "Atsitiktinė atranka",
+              "point1": "Kiekvieno raundo koeficientas generuojamas naudojant „Provably Fair“ algoritmą, tad yra visiškai skaidrus ir 100 proc. objektyvus. ",
+              "point2": "„Provably Fair“ nuostatas galite tikrinti ir modifikuoti dalyje „Lošimo meniu“ > „Provably Fair“ nuostatos.",
+              "point3": "Galite patikrinti kiekvieno raundo sąžiningumą paspaudę {{icon}} ikoną, priešais rezultatus „Mano statymai“ arba „Viršuje“ skirtukuose."
+            },
+            "minimum_bet_value": {
+              "title": "Minimalaus statymo vertė",
+              "point1": "Minimali šio žaidimo statymo vertė yra {{minBankValue}} {{currency}} (minimalus statymas padaugintas iš 1,01)."
+            },
+            "return-to-player": {
+              "title": "Grąža lošėjui",
+              "point1": "Bendra teorinė žaidėjo grąža yra {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Žaidimo meniu",
+              "point1": "Į žaidimo meniu pateksite paspaudę viršutiniame dešiniajame ekrano kampe esantį mygtuką.",
+              "point2": "Mygtuku „Garsas“ įjungiamas arba išjungiamas žaidimo garsas.",
+              "point3": "Mygtuku „Muzika“ įjungiama arba išjungiama žaidimo muzika.",
+              "point4": "Mygtuku „Animacija“ įjungiama arba išjungiama lėktuvo animacija.",
+              "point5": "Paspauskite mygtuką „Limitai“ mažiausiems ir didžiausiems statymo ir didžiausio laimėjimo limitams peržiūrėti.",
+              "point6": "Paspauskite mygtuką „Mano statymų istorija“ savo atliktiems statymams peržiūrėti",
+              "point7": "Atidarykite „Žaidimo taisyklės“, kad perskaitytumėte išsamias žaidimo taisykles"
+            },
+            "multi-rooms": {
+              "title": "Keli kambariai",
+              "point1": "Kiekvienos žaidimo sesijos pradžioje žaidėjai atsitiktinai paskiriami į vieną iš laisvų kambarių ir lieka tame kambaryje iki sesijos pabaigos. Žaidėjas gali pakeisti žaidimų kambarį pasirinkdamas vieną iš galimų parinkčių žaidimo meniu skiltyje „Žaidimų kambarys“.",
+              "point2": "Kiekvienas kambarys generuoja raundų rezultatus nepriklausomai, naudodamas unikalius serverio ir žaidėjų pradinių parametrų nustatymus, kad būtų garantuoti „Provably Fair“ rezultatai."
+            },
+            "other": {
+              "title": "Kita",
+              "point1": "Jei esant aktyviam statymui nutrūksta interneto ryšys, lošimo grynieji pinigai išduodami automatiškai pagal esamą koeficientą ir laimėjimo sumą, kuri bus pridėta prie tavo balanso.",
+              "point1Version2": "Jei esant aktyviam statymui nutrūksta interneto ryšys, statymas bus prarastas, nebent pasiektas išmokėjimas arba maksimali laimėjimo suma.",
+              "point2": "Jei sugenda lošimų aparatinė / programinė įranga, visi paveikti lošimo statymai ir išmokos anuliuojami, o už visus paveiktus statymus grąžinami pinigai.",
+              "unfinished game": "Nebaigto lošimo grynieji pinigai bus išduoti automatiškai.",
+              "max_win": "Žaidimas automatiškai išmokės pinigus, jei jūsų laimėjimas pasieks {{maxWin}} {{currency}} ar daugiau.",
+              "inactivityTime": "Jei žaidėjai ilgiau nei {{min}} minučių yra neaktyvūs, sistema automatiškai nutraukia neaktyvaus žaidėjo sesiją."
+            },
+            "version": "Versija"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "ŠIMTAPROCENTINIO OBJEKTYVUMO LOŠIMAS",
+        "top text": "„Aviator“ grindžiamas kriptografine technologija, vadinama „Provably Fair“. Ši technologija garantuoja 100% žaidimo rezultato objektyvumą. Naudojant šią technologiją, jokia trečioji šalis negali kištis į žaidimo procesą.",
+        "top text-neutral": "Šis žaidimas grindžiamas kriptografine technologija, vadinama „Provably Fair“. Ši technologija garantuoja 100% žaidimo rezultato objektyvumą. Naudojant šią technologiją, jokia trečioji šalis negali kištis į žaidimo procesą.",
+        "How does it work": "Kaip tai veikia",
+        "Simple": "Trumpas paaiškinimas:",
+        "text1": "Kiekvieno raundo rezultatas (lošimo „Fly away“ koeficientas) mūsų serveriuose negeneruojamas. Jį generuoti padeda lošėjai, tad rezultatas yra visiškai skaidrus. Tokiu būdu niekam neįmanoma manipuliuoti lošimo rezultatais. Be to, visi gali patikrinti ir patvirtinti lošimo objektuvumą",
+        "more": "Daugiau informacijos:",
+        "text2-1": "Raundo rezultatas generuojamas iš keturių nepriklausomų raundo dalyvių: lošimo operatoriaus ir pirmųjų trijų raundo statymų lošėjų. Operatorius generuoja serverio pirminę reikšmę (atsitiktiniai 16 simbolių). Prieš pradedant raundą, šios serverio pradinės reikšmės maišos versija bus viešai prieinama",
+        "text2-2": "(Naudotojo meniu pažymėkite „Provably Fair“ nuostatos“, tada – „Kita serverio pirminė reikšmė SHA256“)",
+        "text2-3": "Kliento pirminė reikšmė generuojama kiekvieno lošėjo pusėje, o prasidėjus raundui pirmieji trys statymų lošėjai dalyvauja generuojant raundo rezultatą. ",
+        "text2-4": "Prasidėjus raundui, serverio pirminė reikšmė lošime sujungiama su trimis kliento pirminėmis reikšmėmis. Iš sujungtų simbolių sugeneruojama SHA512 maiša, o iš šios maišos – lošimo rezultatas.",
+        "video title": "Kaip patikrinti",
+        "stats-1": "Kiekvieno raundo objektyvumą gali patikrinti lošimų istorijoje spustelėdamas žalią piktogramą.",
+        "stats-2": "Atsidariusiame lange pamatysi serverio pirminę reikšmę, 3 lošėjų pirminių reikšmių poras, kombinuotą maišą bei raundo rezultatą.",
+        "settings-1": "Kitų raundų serverio pradinių reikšmių maišos versija viešai prieinama nuostatų lange (naudotojo meniu pažymėkite „Provably Fair“ nuostatos“, tada – „Kita serverio pirminė reikšmė SHA256“).",
+        "settings-2": "Čia taip pat gali pakeisti savo kliento pirminę reikšmę.",
+        "settings-3": "Jei nori dalyvauti generuojant raundo rezultatus, įsitikink, kad esi vienas iš pirmųjų 3 lošėjų, kuris tame raunde atlieka statymą."
+      },
+      "quick-help": {
+        "step1": "Atlik vieną ar net du statymus vienu metu ir palauk, kol prasidės raundas.",
+        "step2": "Prižiūrėk „Lucky Plane“. Tavo laimėjimas statomas padauginus iš „Lucky Plane“ koeficiento.",
+        "step3": "Išsiimk grynųjų pinigų, kol dar neišskrido lėktuvas, ir leisk juos, kaip tik nori!",
+        "details": "išsamios taisyklės"
+      },
+      "game-limits": {
+        "min-bet": "Minimalus statymas",
+        "max-bet": "Maksimalus statymas",
+        "max-win-one-bet": "Maksimalus laimėjimas už vieną statymą",
+        "Maximum Multiplier, X:": "Maksimalus daugiklis, X:"
+      },
+      "other_settings": {
+        "title": "KITI NUSTATYMAI",
+        "Hide_My_Activity": "Slėpti mano veiklą",
+        "Hide_Live_Bets_and_Statistics": "Slėpti tiesioginius statymus ir statistikas"
+      },
+      "notification": {
+        "account_history": "Paskyros istorija",
+        "alderney_message": "Šis žaidimas yra patikrintas sertifikuotoje laboratorijoje, licencijuotas UKGC, MGA ir kitų institucijų.\nŽaidimo nereguliuoja ir neprižiūri Aldernio lošimų kontrolės komisija, o AGCC neprivalo imtis veiksmų gavusi skundus."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Bandoma prisijungti...",
+        "slow connection": "Lėtas ryšys"
+      },
+      "disconnect-message": {
+        "text": "Tu atsijungei. Patikrink ryšį ir atnaujink savo naršyklę arba grįžk į nukreipimo puslapį",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Jūsų regione žaidimas gali būti žaidžiamas tik su {{allowedCurrencies}} valiuta (-omis)",
+        "Sorry, the game is not available in your region": "Atsiprašome, žaidimas nėra prieinamas jūsų regione.",
+        "Session ended. The game was opened in another browser window.": "Sesija baigta. Žaidimas buvo atidarytas kitame naršyklės lange."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Veiksmo atsisakyta dėl įtartinos veiklos",
+          "New seed not saved!": "Nauja pirminė reikšmė neišsaugota!",
+          "New seed saved!": "Nauja pirminė reikšmė išsaugota!",
+          "This bet has already been added": "Šis statymas jau atliktas",
+          "Not enough balance": "Nepakanka balanso",
+          "Bad request": "Bloga užklausa",
+          "Bet exists": "Statymas egzistuoja",
+          "Free bet is not ready to cash out": "Nemokamas statymas nėra paruoštas išsigryninti",
+          "Bet is already cashed out": "Statymas jau išmokėtas",
+          "Free bet is not found": "Nemokamas statymas nerastas",
+          "No free bets left": "Nemokamų statymų nebėra",
+          "Stage time out": "Baigėsi etapo skirtasis laikas",
+          "Something went wrong": "Kažkas nutiko",
+          "You have cashed out!": "Išsiėmėte grynųjų!",
+          "Bet {{betId}} has been cashed out!": "Statymas {{betId}} buvo išmokėtas!",
+          "Low balance": "Mažas balansas",
+          "chat-low-balance": "Kad galėtum naudotis pokalbio funkcija, tavo balansas neturėtų būti 0",
+          "Free bet has expired": "Nemokamo statymo galiojimas baigėsi",
+          "No free bets remaining": "Nemokamų statymų nėra",
+          "Rain can't be claimed": "Negalima pretenduoti naudotis „Lietaus“ funkcija",
+          "Rain place not found": "Lietaus vieta nerasta",
+          "Anti spam delay time has not expired": "Nesibaigė apsaugos nuo brukalo delsos galiojimo laikas",
+          "copied": "Nukopijuota!",
+          "copied-for-chat": "Nukopijuota pokalbiui!",
+          "rain-has-been-dropped": "🌧Nukrito nemokamų „Lietaus“ funkcijos statymų suma. Paskubėk ir pasiimk savo dalį! →",
+          "Please, set number of rounds": "Nustatyk raundų skaičių",
+          "Can't set 0.00 as stop point": "0,00 vertės negalima nustatyti kaip sustabdymo taško",
+          "Please, specify decrease or exceed stop point": "Nurodyk sumažėjusią arba viršytą sustabdymo taško vertę",
+          "Loss limit has been reached": "Pasiekta pralaimėjimų riba",
+          "Daily loss limit has been reached": "Pasiekta dienos pralaimėjimų riba",
+          "Weekly loss limit has been reached": "Pasiekta savaitės pralaimėjimų riba",
+          "Monthly loss limit has been reached": "Pasiekta mėnesio pralaimėjimų riba",
+          "Yearly loss limit has been reached": "Pasiekta metų pralaimėjimų ribą",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Minimalus statymas per paskutinę {{duration}} min. turėtų būti {{amount}} {{{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Nepakankamas balansas. Minimalus balansas {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Administratorius atšaukė jūsų nemokamą statymą.",
+          "Your freebet was claimed by the administrator": "Administratorius atsiėmė jūsų nemokamą statymą.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Jūs kurį laiką nebuvote aktyvus. Atlikite statymą, jei norite išvengti atjungimo.",
+          "You can claim up to {amount} freebets within the promo": "Galite pasinaudoti iki {{amount}} nemokamų statymų per akciją",
+          "You can claim up to {amount} freebets within {duration} days": "Galite pasinaudoti iki {{amount}} nemokamų statymų per {{duration}} dienas",
+          "You can claim up to {amount} freebets within {duration} hours": "Galite pasinaudoti iki {{amount}} nemokamų statymų per {{duration}} valandas",
+          "You can claim up to {amount} freebets within {duration} minutes": "Galite pasinaudoti iki {{amount}} nemokamų statymų per {{duration}} minutes",
+          "You already have a ticket for this challenge": "Jau turite bilietą šiam iššūkiui",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Paskutinė galimybė atlikti statymą. Jūsų sesija bus nutraukta dėl neaktyvumo.",
+          "You've got a Free Bet!": "Gavote nemokamą statymą!",
+          "You have reached the Maximum Win amount!": "Pasiekėte maksimalią galimą laimėjimo sumą!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Jei norite gauti nemokamą statymą, jūsų minimalus statymas per paskutines {{duration}} minutes turi būti bent {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Jei norite gauti nemokamą statymą, jūsų minimalus balansas turi būti bent {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Žinutė užblokuota dėl aptikto draudžiamo turinio arba šlamšto.",
+          "The selected room is unavailable. You have been connected to another room.": "Pasirinktas kambarys nepasiekiamas. Buvote prijungtas prie kito kambario.",
+          "Too many requests": "Per daug užklausų",
+          "Round details are not available for this round": "Šio raundo informacija nepasiekiama"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Galimi nemokami statymai:",
+        "All free bets spent!": "Panaudoti visi nemokami stat.!",
+        "Minimum cashout multiplier:": "Min. išgryninimas:",
+        "Manage": "Valdyti"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Sau",
+        "Feb": "Vas",
+        "Mar": "Kov",
+        "Apr": "Bal",
+        "May": "Geg",
+        "Jun": "Bir",
+        "Jul": "Lie",
+        "Aug": "Rgp",
+        "Sep": "Rgs",
+        "Oct": "Spa",
+        "Nov": "Lap",
+        "Dec": "Gru"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Statymas {{betId}}",
+    "Cash Out": "Išgryninimas"
+  },
+  "challenges": {
+    "Active": "Aktyvu",
+    "Archive": "Archyvas",
+    "Guaranteed": "Garantuota",
+    "How to play": "Kaip lošti?",
+    "Tasks": "Užduotys",
+    "Tickets": "Bilietai",
+    "Start:": "Pradžia:",
+    "End:": "Pabaiga:",
+    "Players": "Žaidėjai",
+    "Scored": "Surinkta",
+    "By joining the event, you are agreeing to the:": "Prisijungdami prie renginio jūs sutinkate su:",
+    "Leaderboard": "Lyderių lentelė",
+    "No players yet :(": "Dar nėra žaidėjų :(",
+    "You can be one of the first!": "Galite būti vieni iš pirmųjų!",
+    "Total Players": "Iš viso žaidėjų",
+    "Total Prizes": "Iš viso prizų",
+    "Detailed rules": "Išsamios taisyklės",
+    "Other Information": "Kita informacija",
+    "Min. Bet:": "Min. statymas:",
+    "Prizes": "Prizai",
+    "Left": "Liko",
+    "Points scored": "Surinkti taškai",
+    "About Points": "Apie taškus",
+    "Points Mult.": "Taškų daugiklis",
+    "Yes": "Taip",
+    "Position": "Pozicija",
+    "Place": "Vieta",
+    "Prize pool": "Prizų fondas",
+    "Show all": "Rodyti viską",
+    "No Active Tickets. Yet!": "Nėra aktyvių bilietų. Kol kas!",
+    "No Archive Tickets. Yet!": "Nėra archyvinių bilietų. Kol kas!",
+    "Joining the Challenge requires Ticket": "Norint prisijungti prie iššūkio, reikia bilieto",
+    "CASH PRIZE": "PINIGINIS PRIZAS",
+    "Cash Prize": "Piniginis prizas",
+    "Tournament": "Turnyras",
+    "Mission": "Misija",
+    "action": {
+      "Back to top": "Grįžti į viršų",
+      "Take my Prize": "Atsiimti prizą",
+      "Join": "Prisijungti"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Sėkmingai prisijungėte prie misijos. Laukite starto.",
+        "You've already claimed your prize! See you at the next challenge": "Jau atsiėmėte prizą! Iki pasimatymo kitame iššūkyje 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Ups! Misija pristabdyta. Greitai vėl atnaujinsime 😕",
+        "xMission is over! See you at the next challenge": "Misija baigėsi! Iki pasimatymo kitame iššūkyje 😊",
+        "xMission is over! Try harder next time!": "Misija baigėsi! 😕\nSekantį kartą pasistenkite labiau!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Jūsų statymas yra mažesnis nei misijos minimumas – {{amount}} {{currency}}! Progresas pristabdytas."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Sėkmingai prisijungėte prie turnyro. Laukite starto.",
+        "You've already claimed your prize! See you at the next challenge": "Jau atsiėmėte prizą! Iki pasimatymo kitame iššūkyje 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Ups! Turnyras pristabdytas. Greitai vėl atnaujinsime 😕",
+        "xTournament is over! See you at the next challenge": "Turnyras baigėsi! Iki pasimatymo kitame iššūkyje 😊",
+        "xTournament is over! Try harder next time!": "Turnyras baigėsi! 😕\nSekantį kartą pasistenkite labiau!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Jūsų statymas yra mažesnis nei turnyro minimumas – {{amount}} {{currency}}! Progresas pristabdytas."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Kaip lošti?",
+        "Welcome": "Sveiki atvykę į misiją! Pasiruoškite įveikti įdomius iššūkius ir pelnyti nuostabius apdovanojimus.",
+        "Here’s how it works:": "Štai kaip tai veikia:",
+        "joinTheChallenge": {
+          "title": "Prisijunkite prie misijos",
+          "text": "Kai paskelbiama misija, tiesiog spustelėkite mygtuką „Prisijungti“, kad patvirtintumėte dalyvavimą. Nepražiopsokite!"
+        },
+        "taskProgress": {
+          "title": "Užduočių pažanga",
+          "text": "Kai prasidės misija, matysite eigos juostą, kuri seka, kaip atliekate užduotis. Žaiskite žaidimą ir vykdykite konkrečias misijai priskirtas užduotis."
+        },
+        "fightForYourPrize": {
+          "title": "Kovokite dėl prizo",
+          "text": "Paskubėkite! Laikas ribotas, todėl turite įvykdyti misiją laiku, kad gautumėte prizą.",
+          "textPrizeFundLimited": "Paskubėkite! Misijos prizinis fondas yra ribotas, todėl kuo greičiau atliksite visas užduotis, tuo daugiau šansų turėsite atsiimti savo apdovanojimus."
+        },
+        "challengeCompletion": {
+          "title": "Misijos užbaigimas",
+          "text": "Kai sėkmingai užbaigsite visas misijos užduotis, galėsite gauti savo prizus. Įdomu, tiesa?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Prisijunkite prie misijos, žaiskite kuo geriau ir siekite tapti vienu iš laimėtojų. Sėkmės misijoje!",
+        "Detailed rules": "Išsamios taisyklės"
+      },
+      "xTournament": {
+        "title": "Kaip lošti?",
+        "Welcome": "Sveiki atvykę į turnyrą! Pasiruoškite įveikti įdomius iššūkius ir pelnyti nuostabius apdovanojimus.",
+        "Here’s how it works:": "Štai kaip tai veikia:",
+        "joinTheChallenge": {
+          "title": "Prisijunkite prie turnyro",
+          "text": "Kai paskelbiamas turnyras, tiesiog spustelėkite mygtuką „Prisijungti“, kad patvirtintumėte dalyvavimą. Nepražiopsokite!"
+        },
+        "taskProgress": {
+          "title": "Užduočių pažanga",
+          "text": "Kai prasidės turnyras, matysite rezultatų juostą, kuri seka jūsų taškus. Žaiskite žaidimą ir vykdykite konkrečias turnyrui priskirtas užduotis."
+        },
+        "fightForYourPrize": {
+          "title": "Kovokite dėl prizo",
+          "text": "Paskubėkite! Turnyro prizų fondas dalijamas pagal užimtas vietas, todėl kuo daugiau taškų surinksite, tuo didesnė tikimybė laimėti prizą."
+        },
+        "challengeCompletion": {
+          "title": "Turnyro užbaigimas",
+          "text": "Kai turnyras pasibaigs ir bus nustatytos užimtos vietos, galėsite gauti savo prizus. Įdomu, tiesa?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Prisijunkite prie turnyro, žaiskite kuo geriau ir siekite tapti vienu iš laimėtojų. Sėkmės turnyre!",
+        "Detailed rules": "Išsamios taisyklės"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Misijos taisyklės",
+        "stepInto": "Patekti į „Spribe“ misijų pasaulį, kuriame jūsų laukia įdomūs iššūkiai ir užduotys. Atlikite jas laiku, kad gautumėte apdovanojimus. Tai jūsų asmeninės lenktynės su laiku dėl viliojančių prizų. Prisijunkite dabar, įvykdykite misiją ir atsiimkite apdovanojimą!",
+        "rules": {
+          "title": "Taisyklės",
+          "point1": "Norėdami dalyvauti misijoje, spustelėkite mygtuką „Prisijungti“ ir palaukite, kol misija prasidės.",
+          "point2": "Norėdami užbaigti misiją, atlikite visas užduotis laiku.",
+          "point3": "Vykdykite misijos užduotis užtikrindami, kad visi veiksmai ir statymai atitiktų misijos taisykles ir galiojančius laikotarpius.",
+          "point4": "Į misiją bus įskaičiuojami tik statymai, atlikti pasirinkta valiuta.",
+          "point5": "Jei vienas veiksmas atitinka kelių užduočių reikalavimus, jis prisideda prie visų tų užduočių įvykdymo.",
+          "point6": "Dalyvaudami misijose, be įprastų statymų galite naudoti ir nemokamus statymus.",
+          "point7": "Jei operatorius atšaukia misiją jos neužbaigus, laikoma, kad ji baigėsi atšaukimo momentu, o prizai bus skirti visiems žaidėjams, įvykdžiusiems misijos sąlygas.",
+          "point8": "Misija gali būti pristabdyta dėl techninių nesklandumų ar kitų nenumatytų aplinkybių.",
+          "point9": "Pristabdymo metu pažanga sustabdoma, o veiksmai nebus įskaitomi į užbaigimą.",
+          "point10": "Operatorius pasilieka teisę atšaukti misiją dėl techninių nesklandumų ar kitų nenumatytų aplinkybių.",
+          "point11": "Operatorius savo nuožiūra ir laikydamasis platformos sąlygų gali nuspręsti išdalinti kai kuriuos ar visus prizus rankiniu būdu.",
+          "betTypes": {
+            "noneAllowed": "Dalyvaudami misijose, be įprastų statymų negalite naudoti premijinių pinigų ar nemokamų statymų.",
+            "bonusMoneyAllowed": "Dalyvaudami misijose, be įprastų statymų galite naudoti ir premijinius pinigus.",
+            "bonusMoneyNotAllowed": "Dalyvaudami misijose, be įprastų statymų negalima naudoti premijinių pinigų.",
+            "freeBetsNotAllowed": "Dalyvaudami misijose, be įprastų statymų negalima naudoti nemokamų statymų.",
+            "allAllowed": "Dalyvaudami misijose, be įprastų statymų galite naudoti premijinius pinigus ir nemokamus statymus."
+          }
+        },
+        "tasks": {
+          "title": "Užduotys",
+          "beforeYouBegin": "Prieš pradėdami peržiūrėkite misijos reikalavimus:",
+          "WIN_MONEY_IN_TOTAL": "Norėdamas įvykdyti šią užduotį, žaidėjas turi pasiekti bendrą laimėjimų išmoką {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Norėdami įvykdyti šią užduotį, per vieną raundą turite laimėti vieną kartą su ne mažesniu nei {{targetMinMultiplier}}x daugikliu.",
+          "BET_IN_TOTAL": "Norėdamas įvykdyti šią užduotį, žaidėjas turi pasiekti bendrą statymų sumą {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Norėdamas įvykdyti šią užduotį, žaidėjas turi pasiekti bendrą visų laimėjusių daugiklių sumą {{goal}}x.",
+          "NET_PROFIT_IN_TOTAL": "Norėdamas įvykdyti šią užduotį, žaidėjas turi pasiekti bendrą grynąjį pelną {{goal}} {{currency}} (bendra laimėjimų suma minus bendra statymų suma).",
+          "PLACE_BETS": "Norėdamas įvykdyti šią užduotį, žaidėjas turi atlikti iš viso {{goal}} atskirų statymų.",
+          "The bet should be at least minBet currency.": "Statymas turi būti ne mažesnis nei {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Prizai",
+          "point1": "Norėdami atsiimti prizą, užbaikite misiją iki jos pabaigos.",
+          "point2": "Sėkmingai atlikę visas misijos užduotis per nurodytą laiką, galite atsiimti prizą spustelėdami mygtuką „Atsiimti prizą“.",
+          "point2-1": "Iššūkio pažanga atnaujinama tik tada, kai iššūkis yra aktyvus. Kai tik prizų fondas išsenka arba baigiasi laikas, pažangos atnaujinimas sustoja.",
+          "point3": "Jei laimėjote prizą, bet jo neatsiėmėte, pasibaigus misijai jis bus automatiškai pridėtas prie jūsų paskyros.",
+          "point3-1": "Specialiojo prizo gavimo laikas gali skirtis priklausomai nuo operatoriaus. Dėl papildomos informacijos susisiekite su savo kazino paslaugų teikėju.",
+          "point4": "Jei operatorius atšaukia misiją jos neužbaigus, laikoma, kad ji baigėsi atšaukimo momentu, o prizai bus skirti visiems žaidėjams, įvykdžiusiems misijos sąlygas."
+        },
+        "pleaseNote": "Atkreipkite dėmesį į minimalų statymo dydį, reikalingą dalyvauti misijoje. Įsitikinkite, kad jūsų statymas atitinka arba viršija šią ribą, kad galėtumėte dalyvauti."
+      },
+      "xTournament": {
+        "title": "Turnyro taisyklės",
+        "stepInto": "Ženkite į „Spribe“ turnyrų pasaulį, kuriame jūsų laukia įdomūs iššūkiai ir užduotys. Surinkite kuo daugiau taškų ir dominuokite lyderių lentelėje. Tai lenktynės su laiku ir kitais žaidėjais dėl puikių prizų. Prisijunkite dabar ir parodykite savo įgūdžius!",
+        "rules": {
+          "title": "Taisyklės",
+          "point1": "Norėdami dalyvauti turnyre, spustelėkite mygtuką „Prisijungti“ ir palaukite, kol iššūkis prasidės.",
+          "point2": "Norėdami laimėti turnyrą, rinkite taškus atlikdami užduotis ir kilkite lyderių lentelėje, kad gautumėte geriausią prizą.",
+          "point3": "Į turnyrą bus įskaičiuojami tik statymai, atlikti pasirinkta valiuta.",
+          "point4": "Dalyvaudami turnyre, be įprastų statymų galite naudoti ir nemokamus statymus.",
+          "point5": "Turnyras gali būti pristabdytas dėl techninių nesklandumų ar kitų nenumatytų aplinkybių.",
+          "point6": "Pristabdymo metu pažanga sustabdoma, o veiksmai nebus įskaitomi į užbaigimą.",
+          "point7": "Operatorius pasilieka teisę atšaukti turnyrą dėl techninių nesklandumų ar kitų nenumatytų aplinkybių.",
+          "point8": "Operatorius savo nuožiūra ir laikydamasis platformos sąlygų gali nuspręsti išdalinti kai kuriuos ar visus prizus rankiniu būdu.",
+          "betTypes": {
+            "noneAllowed": "Dalyvaudami turnyre, be įprastų statymų negalite naudoti premijinių pinigų ar nemokamų statymų.",
+            "bonusMoneyAllowed": "Dalyvaudami turnyre, be įprastų statymų galite naudoti ir premijinius pinigus.",
+            "bonusMoneyNotAllowed": "Dalyvaudami turnyre, be įprastų statymų negalima naudoti premijinių pinigų.",
+            "freeBetsNotAllowed": "Dalyvaudami turnyre, be įprastų statymų negalima naudoti nemokamų statymų.",
+            "allAllowed": "Dalyvaudami turnyre, be įprastų statymų galite naudoti premijinius pinigus ir nemokamus statymus."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Taškų daugiklis",
+          "description": "Kuo didesnis statymas, tuo didesnis papildomas pranašumas! Didesni statymai atrakina didesnius taškų daugiklius. Peržiūrėkite toliau pateiktus statymų intervalus, kad matytumėte savo dabartinį daugiklį.",
+          "From": "Nuo",
+          "To": "Iki",
+          "Points Mult.": "Taškų daug.",
+          "Max Bet": "Maks. statymas"
+        },
+        "tasks": {
+          "title": "Užduotys",
+          "beforeYouBegin": "Prieš pradėdami peržiūrėkite turnyro reikalavimus:",
+          "WIN_MONEY_IN_TOTAL": "Laimėtojas yra žaidėjas, laimėjęs didžiausią bendrą pinigų sumą. Išsigryninimai turi būti ne mažesni nei {{pointsConversionFactor}} {{currency}} = 1 taškas.",
+          "BET_IN_TOTAL": "Laimėtojas yra žaidėjas, atlikęs didžiausią bendrą statymų sumą. {{pointsConversionFactor}} {{currency}} = 1 taškas.",
+          "PLACE_BETS": "Laimėtojas yra žaidėjas, atlikęs didžiausią bendrą atskirų statymų skaičių. {{pointsConversionFactor}} = 1 taškas.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Laimėtojas yra žaidėjas, surinkęs didžiausią bendrą visų savo laimėjusių daugiklių sumą. {{pointsConversionFactor}}x = 1 taškas.",
+          "CATCH_HIGHEST_MULTIPLIER": "Laimėtojas yra žaidėjas, pagavęs vieną didžiausią daugiklį turnyre. {{pointsConversionFactor}}x = 1 taškas.",
+          "NET_PROFIT_IN_TOTAL": "Laimėtojas yra žaidėjas, pasiekęs didžiausią bendrą grynąjį pelną (bendra laimėjimų suma minus bendra statymų suma). {{pointsConversionFactor}} {{currency}} = 1 taškas."
+        },
+        "prizes": {
+          "title": "Prizai",
+          "point1": "Norėdami atsiimti prizą, varžykitės turnyre iki jo pabaigos.",
+          "point2": "Kiekvienas laimėtojas gaus prizą pagal užimtą vietą.",
+          "point2-1": "Iššūkio pažanga atnaujinama tik tada, kai iššūkis yra aktyvus. Kai tik prizų fondas išsenka arba baigiasi laikas, pažangos atnaujinimas sustoja.",
+          "point3": "Jei su užimta vieta susijęs prizas, pasibaigus turnyrui jis bus automatiškai pridėtas prie jūsų paskyros.",
+          "point3-1": "Specialiojo prizo gavimo laikas gali skirtis priklausomai nuo operatoriaus. Dėl papildomos informacijos susisiekite su savo kazino paslaugų teikėju.",
+          "point4": "Dalyvių sąrašą galite peržiūrėti lyderių lentelės modaliniame lange."
+        },
+        "pleaseNote": "Atkreipkite dėmesį į minimalų statymo dydį, reikalingą dalyvauti turnyre. Įsitikinkite, kad jūsų statymas atitinka arba viršija šią ribą, kad galėtumėte dalyvauti."
+      },
+      "shared": {
+        "point1": "Į iššūkio progresą įskaitomi tik statymai, atlikti naudojant tikrų pinigų balansą. Statymai, atlikti naudojant bonuso lėšas, prie šio iššūkio neprisideda."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Pagaukite {{targetMinMultiplier}}x ar didesnį daugiklį",
+      "WIN_MONEY_IN_TOTAL": "Laimėkite iš viso {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Pastatykite iš viso {{goal}} {{currency}}",
+      "PLACE_BETS": "Atlikite iš viso {{goal}} atskirų statymų",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Surinkite iš viso {{goal}}x daugiklių",
+      "NET_PROFIT_IN_TOTAL": "Pasiekite {{goal}} {{currency}} grynojo pelno",
+      "Min. bet": "Min. statymas – {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Surinkti laimėjimus",
+          "description": "Laimėtojas yra žaidėjas, laimėjęs didžiausią bendrą pinigų sumą. {{pointsConversionFactor}} {{currency}} = 1 taškas."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Atlikti statymus",
+          "description": "Laimėtojas yra žaidėjas, atlikęs didžiausią bendrą statymų sumą. {{pointsConversionFactor}} {{currency}} = 1 taškas."
+        },
+        "PLACE_BETS": {
+          "name": "Atlikti atskirus statymus",
+          "description": "Laimėtojas yra žaidėjas, atlikęs didžiausią bendrą atskirų statymų skaičių. {{pointsConversionFactor}} = 1 taškas."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Surinkti daugiklius",
+          "description": "Laimėtojas yra žaidėjas, surinkęs didžiausią bendrą visų savo laimėjusių daugiklių sumą. {{pointsConversionFactor}}x = 1 taškas."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Pagauti didžiausią daugiklį",
+          "description": "Laimėtojas yra žaidėjas, pagavęs vieną didžiausią daugiklį turnyre. {{pointsConversionFactor}}x = 1 taškas."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Su didžiausiu grynuoju pelnu",
+          "description": "Laimėtojas yra žaidėjas, pasiekęs didžiausią bendrą grynąjį pelną (bendra laimėjimų suma minus bendra statymų suma). {{pointsConversionFactor}} {{currency}} = 1 taškas."
+        },
+        "Min. bet": "Min. statymas – {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Užduotis įvykdyta:",
+        "Challenge completed. Take your prize!": "Misija įvykdyta. Atsiimkite prizą!",
+        "Prize has been paid. Congratulations!": "Prizas išmokėtas. Sveikiname!",
+        "Challenge ended: all prizes have been won": "Misija baigėsi: visi prizai laimėti",
+        "Challenge has been paused": "Misija pristabdyta",
+        "Challenge has been resumed": "Misija atnaujinta",
+        "You have been removed from the Challenge by the Administrator": "Administratorius pašalino jus iš misijos",
+        "Challenge was canceled": "Misija atšaukta",
+        "Challenge is over! See you at the next challenge!": "Misija baigėsi! Iki pasimatymo kitame iššūkyje!",
+        "Challenge has started! Good luck!": "Misija prasidėjo! Sėkmės!"
+      },
+      "Tournament": {
+        "Task completed:": "Užduotis įvykdyta:",
+        "Challenge completed. Take your prize!": "Turnyras baigtas. Atsiimkite prizą!",
+        "Prize has been paid. Congratulations!": "Prizas išmokėtas. Sveikiname!",
+        "Challenge ended: all prizes have been won": "Turnyras baigėsi: visi prizai laimėti",
+        "Challenge has been paused": "Turnyras pristabdytas",
+        "Challenge has been resumed": "Turnyras atnaujintas",
+        "You have been removed from the Challenge by the Administrator": "Administratorius pašalino jus iš turnyro",
+        "Challenge was canceled": "Turnyras atšauktas",
+        "Challenge is over! See you at the next challenge!": "Turnyras baigėsi! Iki pasimatymo kitame iššūkyje!",
+        "Challenge has started! Good luck!": "Turnyras prasidėjo! Sėkmės!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Prisijungę:",
+    "Pinned Messages": "Prisegtos žinutės",
+    "New messages": "Naujos žinutės",
+    "Send Rain": "Siųsti lietų",
+    "Your message...": "Jūsų žinutė...",
+    "Total amount": "Bendra suma",
+    "Total:": "Iš viso:",
+    "Rain": "Lietus",
+    "Quantity:": "Kiekis:",
+    "Claim": "Atsiimti",
+    "Claimed": "Atsiimta",
+    "Distributed": "Išdalinta",
+    "Expired": "Nebegalioja",
+    "Tickets Giveaway": "Bilietų dalinimas",
+    "Tickets": "Bilietai",
+    "Spam Filter...": "Brukalo filtras...",
+    "Search emoji..": "Ieškoti jaustukų..",
+    "Number of players": "Žaidėjų skaičius",
+    "Amount per player": "Suma vienam žaidėjui",
+    "This feature will give selected amount to random users in chat.": "Ši funkcija per pokalbį atsitiktiniams naudotojams suteiks pasirinktą sumą.",
+    "chat-message": {
+      "Good job! 😮": "Šaunuolis! 😮",
+      "Wow! 😮": "Oho! 😮",
+      "Awesome! 🌟": "Nuostabu! 🌟",
+      "Cool! 😎": "Šaunu! 😎",
+      "That's huge! 🛩": "Koks didelis! 🛩",
+      "Congratulations 👏": "Sveikinu 👏",
+      "Best in this round with HUGE WIN! 👏": "Geriausias šiame raunde su DIDŽIULIU LAIMĖJIMU! 👏",
+      "chat-message-ban": {
+        "you": " Tu",
+        "have been": " buvai",
+        "has been": " buvo",
+        "banned-other": " uždrausta",
+        "banned-me": " uždrausta",
+        "from chat": " pokalbyje",
+        "from chat for": " pokalbyje dėl",
+        "from chat until": " pokalbyje iki",
+        "from chat permanently": " pokalbyje visam laikui",
+        "day": " d",
+        "hour": " val",
+        "min": " min",
+        "sec": " sek",
+        "reason": ". Priežastis: ",
+        "Reason:": "Priežastis:",
+        "strong language": "Šiurkšti kalba",
+        "spam": "Brukalas",
+        "players": " žaidėjai"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Prieiga prie pokalbių ribojama tiems žaidėjams, kurių balansas yra mažesnis nei {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Prieiga prie pokalbių ribojama tiems žaidėjams, kurių statymų suma per pastarąsias {{duration}} dienas yra mažesnė nei {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Prieiga prie pokalbių ribojama tiems žaidėjams, kurių paskyra buvo aktyvi trumpiau nei {{duration}} dienas.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Pranešimas užblokuotas dėl pokalbio taisyklių pažeidimo. Už tolesnius pažeidimus gali būti taikomas draudimas.",
+        "You have been banned from chat. Reason: {reason}.": "Jums uždrausta dalyvauti pokalbyje. Priežastis: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Jums uždrausta dalyvauti pokalbyje iki {{date}}. Priežastis: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Brukalo filtras...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Mėgstamiausi",
+          "people": "Žmonės",
+          "nature": "Gamta",
+          "objects": "Objektai",
+          "places": "Vietos",
+          "symbols": "Simboliai"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Kuriamas pokalbių ryšys",
+      "Chat has been disconnected.": "Pokalbis buvo atjungtas.",
+      "Under maintenance": "Vyksta techninė priežiūra"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "POKALBIO TAISYKLĖS",
+        "point1": "Nesiųskite šlamšto ir pokalbyje nenaudokite per daug didžiųjų raidžių.",
+        "point2": "Elkitės pagarbiai; nepriekabiaukite ir neįžeidinėkite kitų žaidėjų.",
+        "point3": "Nesidalinkite savo ar kitų žaidėjų asmenine informacija.",
+        "point4": "Neprašykite paskolų, „lietaus“ ar arbatpinigių.",
+        "point5": "Venkite elgesio, kuris gali būti vertinamas kaip galimas sukčiavimas.",
+        "point6": "Neužsiimkite jokia reklama, prekyba, pardavimu, pirkimu ar paslaugų siūlymu.",
+        "point7": "Prieiga prie pokalbių yra apribota tiems žaidėjams, kurių balansas yra žemesnis nei {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Prieiga prie pokalbių ribojama tiems žaidėjams, kurių statymų suma per pastarąsias {{minWagerPeriodInDays}} d. mažesnė nei {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Prieiga prie pokalbių ribojama tiems žaidėjams, kurių paskyra buvo aktyvi trumpiau nei {{minLifetimePeriodInDays}} dienas."
+      }
+    }
+  }
+}

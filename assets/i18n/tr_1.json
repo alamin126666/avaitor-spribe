@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "UZAKLAŞ!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Oto Bahis",
+        "auto cashout": "Oto Para Çekme",
+        "Auto Play": "Otomatik Oyun"
+      },
+      "auto-play": {
+        "Auto play options": "Oto oyun seçenekleri",
+        "Number of Rounds:": "Tur Sayısı:",
+        "Stop if cash decreases by": "Para bu miktara düşünce durdur",
+        "Stop if cash increases by": "Para bu miktara yükselince durdur",
+        "Stop if single win exceeds": "Tek kazanç bunu aşarsa durdur",
+        "Reset": "Sıfırla",
+        "Start": "Başlat",
+        "Bet amount": "Bahis tutarı",
+        "Autoplay total amount:": "Otomatik oynatma toplam tutarı:",
+        "Start Auto": "Otomatik Başlat"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Tüm Bahisler",
+      "Previous": "Önceki",
+      "Round Result": "Tur Sonucu",
+      "Bet": "Bahis",
+      "Bets": "Bahisler",
+      "Top": "En İyi",
+      "Total win": "Toplam kazanç",
+      "date": "Tarih",
+      "Player": "Oyuncu",
+      "fairness": "Eşitlik",
+      "Win": "Kazanç",
+      "Result": "Sonuç",
+      "Round max.": "Tur maks.",
+      "top": {
+        "Date & Time": "Tarih ve Saat",
+        "X": "X",
+        "Win": "Kazanç",
+        "Rounds": "Turlar",
+        "Day": "Gün",
+        "Month": "Ay",
+        "Year": "Yıl"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Kurallar",
+      "New messages": "Yeni mesajlar",
+      "Total:": "Toplam:",
+      "Rain": "Yağmur",
+      "Claim": "Talep et",
+      "Claimed": "Talep Edildi",
+      "Expired": "Geçerlilik süresi doldu",
+      "Number of players": "Oyuncu sayısı",
+      "Amount per player": "Oyuncu başına miktar",
+      "chat-message": {
+        "Good job! 😮": "Çok iyi! 😮",
+        "Wow! 😮": "Vay be! 😮",
+        "Awesome! 🌟": "Müthiş! 🌟",
+        "Cool! 😎": "Güzel! 😎",
+        "That's huge! 🛩": "Bu devasa! 🛩",
+        "Congratulations 👏": "Tebrikler 👏",
+        "Best in this round with HUGE WIN! 👏": "DEV KAZANÇ ile bu turun en iyisi! 👏",
+        " made a rain! 🌧😊": " yağmur yağdırdı! 🌧😊",
+        "Free bets for everyone! 😊": "Herkese ücretsiz bahis! 😊",
+        "chat-message-ban": {
+          "you": " Sen",
+          "have been": " oldun",
+          "has been": " oldu",
+          "banned-other": " yasaklandı",
+          "banned-me": " yasaklandın",
+          "from chat for": " sohbetten şu kadar süreliğine",
+          "day": " gün",
+          "hour": " sa",
+          "min": " dk",
+          "sec": " sn",
+          "reason": ". Sebep: ",
+          "strong language": "Küfürlü konuşma",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Spam filtresi...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Emoji ara...",
+            "favorites": "Favoriler",
+            "people": "İnsan",
+            "nature": "Doğa",
+            "objects": "Nesneler",
+            "places": "Yerler",
+            "symbols": "Semboller"
+          },
+          "chat-input-tool-rain": {
+            "description": "Bu özellik, sohbette rastgele kullanıcılara seçilen miktarı verir.",
+            "amount per player": "Oyuncu başına miktar,",
+            "number of players": "Oyuncu sayısı"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Onaylamak",
+    "animation": "Animasyon",
+    "archive": "Arşiv",
+    "auto": "Oto",
+    "avatar": "Avatar",
+    "back": "Geri",
+    "bet": "Bahis",
+    "cancel": "İptal",
+    "cash_out": "Nakit çekme",
+    "cashed_out": "Nakde çevrildi",
+    "Challenge Tickets": "Meydan Okuma Biletleri",
+    "change": "Değiştir",
+    "CHANGE": "DEĞİŞTİR",
+    "claim": "Talep",
+    "CLAIM": "TALEP",
+    "close": "Kapat",
+    "Game Room: Room #": "Oyun Odası: Oda #{{value}}",
+    "Room #": "Oda #{{value}}",
+    "multiplier": "Çarpan",
+    "continue": "Devam et",
+    "emoji": "Emoji",
+    "End balance": "Son bakiye",
+    "free_bets": "Bedava bahisler",
+    "game_limits": "Oyun limiti",
+    "game_rules": "Oyun kuralları",
+    "home": "Ev",
+    "how_to_play": "Nasıl oynamalı",
+    "load_more": "Daha fazla",
+    "music": "Müzik",
+    "my_bet_history": "Bahis geçmişim",
+    "notification": "Bildirim",
+    "Other_Settings": "Diğer Ayarlar",
+    "provably_fair_settings": "Provably Fair ayarları",
+    "rain": "Rain",
+    "random": "Rastgele",
+    "reply": "Yanıtla",
+    "round": "Tur",
+    "round_history": "Tur Geçmişi",
+    "save": "Kaydet",
+    "Settings": "Ayarlar",
+    "sound": "Ses",
+    "Start_balance": "Başlangıç bakiyesi",
+    "stop": "Dur",
+    "thank_you_for_playing": "Oynadığınız için teşekkürler",
+    "This_functionality_is_disabled": "Bu işlev devre dışı bırakıldı",
+    "total": "Toplam",
+    "WAITING_FOR_NEXT_ROUND": "SONRAKİ TUR BEKLENİYOR",
+    "waiting_for_next_round": "Sonraki tur için bekleniyor",
+    "watch": "İzle",
+    "what_is_provably_fair": "Provably Fair nedir",
+    "win": "Kazanç",
+    "Connection...": "Bağlantı...",
+    "modals": {
+      "free-bets-management": {
+        "title": "ÜCRETSİZ BAHİS YÖNETİMİ",
+        "play with cash": "Para ile oyna",
+        "active free bets": "AKTİF ÜCRETSİZ BAHİSLER",
+        "quantity": "Miktar",
+        "granted": "İzin verildi:",
+        "min cashout coefficient": "Min. nakit çıkış çarpanı:",
+        "expires": "Geçerlilik süresi:",
+        "no active free bets": "Aktif Ücretsiz Bahis Yok. Henüz!",
+        "nothing yet": "Henüz hiç yok"
+      },
+      "fairness": {
+        "server seed": "Server Seed:",
+        "server tip": "Bizim tarafımızdan oluşturuldu",
+        "client seed": "İstemci Seed:",
+        "client tip": "Oyuncu tarafından oluşturuldu",
+        "player": "Oyuncu N{{value}}:",
+        "seed": "Seed:",
+        "not enough": "Yeterli oyuncu yok",
+        "hash": "Birleştirilmiş SHA512 Hash:",
+        "hash tip": "Yukarıdaki seed'ler birleştirilmiş ve SHA512 Hash'e dönüştürülmüştür. Bu sizin oyun sonucunuz",
+        "hex": "Onaltılık:",
+        "decimal": "Onluk:",
+        "result": "Sonuç:",
+        "help": "Talimatlar için kontrol edin"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Bu oyun, oyun sonucunu belirlemek için Provably Fair teknolojisini kullanır. Bu araç kaynak değiştirmenizi ve oyunun adilliğini kontrol etmenizi sağlar."
+        },
+        "seed-change": {
+          "change seed": "SEED DEĞİŞTİR",
+          "enter new seed": "Yeni seed gir:"
+        },
+        "alert": "Bahis aktifken sid değiştiremezsiniz",
+        "client-part": {
+          "title": "İstemci (sizin) seed'i:",
+          "text": "Tur sonuçları, sunucu sidi ve turun ilk 3 bahis birleşimiyle belirlenir.",
+          "random": "Her yeni oyunda rastgele",
+          "current": "Şimdiki:",
+          "manual": "Manuel olarak gir"
+        },
+        "server seed": "Sunucu seed'i SHA256:",
+        "bottom": "Her bahsin adilliğini bahisler geçmişinden kontrol edebilirsiniz"
+      },
+      "game-avatar": {
+        "title": "AVATAR DEĞİŞTİR"
+      },
+      "Change Room": {
+        "title": "ODA DEĞİŞTİR",
+        "text": "Odayı değiştirmek oyunu yeniden başlatacaktır. Devam etmek istiyor musunuz?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator, yeni nesil bir iGaming eğlencesidir. Saniyeler içerisinde kat kat daha fazla kazanabilirsiniz! Aviator, şu anda kumar endüstrisinde dürüstlüğün tek gerçek garantisi olan Provably Fair sistemi üzerine kurulmuştur.",
+          "main-text-neutral": "Bu oyun, yeni nesil bir iGaming eğlencesidir. Saniyeler içinde kat kat daha fazla kazanabilirsiniz! Oyun, şu anda kumar endüstrisinde dürüstlüğün tek gerçek garantisi olan provably fair sistemi üzerine kuruludur.",
+          "link": "Provably Fair sistemi hakkında daha fazlasını okuyun",
+          "steps": {
+            "title": "Aviator oynamak 1-2-3 kadar kolay:",
+            "title-neutral": "Oyun oynamak 1-2-3 kadar kolay:",
+            "first-step": " kalkıştan önce",
+            "second-step": " senin Lucky Plane'in havalandıkça ve kazancınız arttıkça.",
+            "third-step": "uçak gözden kaybolup X kat daha fazla kazanmadan önce!",
+            "text": "Ama unutmayın, Lucky Plane uçup gitmeden önce Nakit Çıkış yapmaya vaktiniz olmadıysa, bahsiniz kaybedilir. Aviator saf heyecan! Risk alın ve kazanın. Her şey sizin elinizde!",
+            "text-neutral": "Ama unutmayın, Lucky Plane uçup gitmeden önce Nakit Çıkışı yapmak için zamanınız yoksa, bahsiniz kaybedilecektir. Oyun saf heyecan! Risk al ve kazan. Hepsi senin elinde!"
+          },
+          "details": {
+            "title": "Daha fazla",
+            "point1": "Kazanç çarpanı 1x'te başlar ve Lucky Plane havalandıkça daha da artar.",
+            "point2": "Kazançlarınız, Nakit Çekme yaptığınız çarpan ile bahsinizin çarpımı üzerinden hesaplanır.",
+            "point3": "Her turun başlangıcından önce, provably fair rastgele sayı üreticimiz Lucky Plane'in uçup gideceği çarpanı üretir. Bu üretimin dürüstlüğünü Top sekmesindeki {{icon}} simgesine tıklayarak kontrol edebilirsiniz.",
+            "multiplierFormula": "Çarpan artış hızı değişir ve şu formül kullanılarak belirlenebilir: çarpan = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "OYUN FONKSİYONLARI",
+            "bet-cashout": {
+              "title": "Bahis & Nakit Çekme",
+              "point1": "Bir bahis yapmak için miktarı seç ve \"Bahis\" tuşuna bas.",
+              "point2": "İkinci bir bahis paneli ekleyerek aynı anda iki bahis birden yapabilirsin. İkinci bahis panelini eklemek için ilk panelin sağ üst köşesinde bulunan artı simgesine bas.",
+              "point3": "Kazancınızı nakde çevirmek için \"Nakit Çekme\" düğmesine basın. Kazancınız, bahsinizin Nakit Çıkışı çarpanı ile çarpımıdır.",
+              "point4": "Uçak uçup gitmeden önce paranızı çekmediyseniz, bahsinizi kaybettiniz demektir.",
+              "point4-example-1": "Örneğin:",
+              "point4-example-2": "Eğer uçak 1,25x çarpanında düşerse, bu çarpanın 1,24x değerine ulaştığı ve sonra düştüğü anlamına gelir.",
+              "point4-example-3": "1,25x, düşme çarpanı olarak kabul edilir. Eğer otomatik nakit çekimini 1,25x olarak ayarlarsanız, bahis kaybedilir çünkü uçak otomatik nakit çekim noktasına ulaşmadan hemen önce düşmüştür.",
+              "point4-example-4": "Kazancınızı güvence altına almak için her zaman düşme çarpanından önce nakit çektiğinizden emin olun!",
+              "point5": "Tur henüz başlamadıysa \"İptal\" düğmesine basarak bahsi iptal edebilirsiniz.",
+              "point6": "Bahis miktarını değiştirmek için \"+\" ve \"-\" düğmelerini kullanarak bahsin boyutunu düzenleyin. Bundan farklı olarak, önceden belirlenmiş değerleri kullanarak bahsin boyutunu seçebilir veya kendiniz bir değer girebilirsiniz."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Oto Oyun & Oto Nakit Çekme",
+              "point1": "Oto Oyun, Bahis Panelindeki \"Oto\" sekmesinde \"Oto Oyun\" tuşuna basarak etkinleştirilir.",
+              "point2": "Oto Oyun Panelindeki \"Para bu miktara düşünce durdur\" seçeneği, bakiye seçilen miktara düştüğünde Oto Oyunu kapatır.",
+              "point3": "Oto Bahis Panelindeki \"Para bu miktara yükselince durdur\" seçeneği, bakiye seçilen miktara yükseldiğinde oto bahsi kapatır.",
+              "point4": "Oto Oyun Panelindeki \"Tek kazanç bunu aşarsa durdur\" seçeneği, kazanç seçilen miktarı aşarsa Oto Oyunu kapatır.",
+              "point5": "Otomatik Nakit Çıkışı, Bahis panelindeki \"Otomatik\" sekmesinden kullanılabilir. Etkinleştirmeden sonra, bahsiniz girilen çarpana ulaştığında otomatik olarak nakde çevrilecektir.",
+              "point6": "Oto Oyun, Bahis Panelindeki \"Oto\" sekmesinde \"Oto Bahis\" kutucuğunu işaretleyerek etkinleştirilir. Etkinleştirdikten sonra bahisler otomatik olarak oynanır ama Nakit Çekmek için her turda \"Nakit Çek\" tuşuna basman gereklidir. Bahsin otomatik olarak nakde çevrilmesini istiyorsanız, \"Oto Nakit Çek\" seçeneğini kullanın.",
+              "point5-detailed": "Otomatik Nakit Çekme, Bahis panelindeki \"Otomatik\" sekmesinde mevcuttur. Etkinleştirildikten sonra bahsiniz, girilen çarpana ulaştığında otomatik olarak nakite dönüştürülür. Otomatik nakit çekme için seçtiğiniz çarpana tam ulaşıldığında uçak kalkışa geçerse tur kaybedilmiş sayılır. Örneğin, otomatik nakit çekme çarpanı 1,5x olarak ayarlanmışsa ve uçak, aynı 1,5x çarpanında kalkışa geçiyorsa tur kaybedilmiştir.",
+              "point7": "Otomatik Oyun başlamadan önce oynamak istediğiniz bahsin boyutunu seçin. Bunun nasıl yapılacağı, Bahis ve nakit çekme bölümünde açıklanmıştır.",
+              "point8": "Otomatik Oyunu ayarlarken size sunulan seçeneklerden turların sayısını ve \"Bakiye şu kadar düşerse dur\", \"Bakiye şu kadar artarsa dur\" ve \"Tek kazanç şu değeri aşarsa dur\" gibi bir veya birden çok durma koşulu seçin.",
+              "point9": "Durdur düğmesine basarak Otomatik Oyunu durdurabilirsiniz.",
+              "point10": "Otomatik Oynatma yapılandırılırken, Oto Oynatma'nın otomatik olarak duracağı tur sayısını sunulan seçeneklerden seçin.",
+              "point11": "Ayrıca, seçilen tur sayısı boyunca otomatik olarak yatırılacak bahis tutarını da değiştirebilirsiniz."
+            },
+            "live-bets-statistics": {
+              "title": "Canlı Bahisler & İstatistikler",
+              "point1": "Oyun arayüzünün solunda (veya mobilde Bahis Panelinin altında) Canlı Bahisler paneli bulunur. Burada şimdiki turda yapılan tüm bahisleri görebilirsin.",
+              "point2": "Çevrimiçi sonuçları paylaşmak için {{icon}} simgesine tıklayın ve sohbet alanına yapıştırın.",
+              "point3": "\"En İyi\" panelinde oyun istatistikleri yer alır. Kazanılanların miktarına veya çarpanlarına göz atabilir, en büyük tur çarpanlarını görebilirsin."
+            },
+            "in-game-chat": {
+              "title": "Oyun içi Sohbet",
+              "point1": "Oyun arayüzünün sağında (veya mobil arayüzün sağ üst köşesindeki sohbet simgesine tıkladıktan sonra) Sohbet Paneli bulunur. Sohbette diğer oyuncularla iletişim kurabilirsin. Dahası, çok kazandıran bahislerle ilgili bilgi otomatik olarak sohbete gönderilir."
+            },
+            "free-bets": {
+              "point1": "Oyun Menüsü > Ücretsiz Bahisler kısmından Ücretsiz Bahislerin durumunu kontrol edebilirsin. Ücretsiz Bahisler operatör tarafından verilir ya da Yağmur Özelliği ile kazanılır."
+            },
+            "rain-feature": {
+              "title": "Yağmur Özelliği",
+              "point1": "Operatör, Yağmur özelliğiyle sohbete Ücretsiz Bahisler düşürebilir. Bu Ücretsiz Bahisleri talep etmek için sohbette belirdiğinde \"Talep Et\" düğmesine basabilirsiniz.",
+              "point2": "Oyuncular, \"Yağmur\" panelini kullanarak diğerleri için Ücretsiz Bahisler düşürebilirler. Ücretsiz Bahisleri paylaşmak için sohbetin altındaki \"Yağmur\" düğmesine basın. Diğer oyuncular, \"Talep Et\" düğmesine basarak bunları alabilir."
+            },
+            "randomization": {
+              "title": "Rastlantısal Seçim",
+              "point1": "Her turun çarpanı “Provably Fair” algoritması tarafından oluşturulur; tamamen şeffaftır ve %100 adildir.",
+              "point2": "Provably Fair ayarlarını Oyun menüsü > Provably Fair ayarları bölümünden kontrol edebilir ve değiştirebilirsiniz.",
+              "point3": "Her turun adil olup olmadığını {{icon}} simgesine basarak kontrol edebilirsiniz, \"Benim Bahislerim\" veya \"Üst\" sekmelerindeki sonuçların karşısında."
+            },
+            "minimum_bet_value": {
+              "title": "Minimum bahis değeri",
+              "point1": "Bu oyun için minimum bahis değeri: {{minBankValue}} {{currency}} (küçük değerdeki bahis 1,01 ile çarpılır)."
+            },
+            "return-to-player": {
+              "title": "Oyuncuya geri ödeme",
+              "point1": "Genel teorik oyuncu geri ödeme oranı %{{returnToPlayer}}’dir."
+            },
+            "game-menu": {
+              "title": "Oyun Menüsü",
+              "point1": "Ekranın sağ üst köşesindeki menü düğmesine dokunarak oyun menüsüne erişin.",
+              "point2": "Oyun seslerini açmak veya kapatmak için \"Ses\" düğmesini kullanın.",
+              "point3": "Arka plan müziğini açmak veya kapatmak için \"Müzik\" düğmesini kullanın.",
+              "point4": "Uçak animasyonunu açmak veya kapatmak için \"Animasyon\" düğmesini kullanın.",
+              "point5": "Minimum ve maksimum bahis sınırlarıyla birlikte maksimum kazanç sınırını görmek için \"Sınırlar\" düğmesine basın.",
+              "point6": "Bahis geçmişinizi görüntülemek için \"Bahis Geçmişim\" düğmesine basın",
+              "point7": "Oyunun ayrıntılı kurallarını okumak için \"Oyun Kuralları\" bölümünü açın"
+            },
+            "multi-rooms": {
+              "title": "Birden Fazla Oda",
+              "point1": "Her oyun oturumunun başında, oyuncular kullanılabilir odalardan birine rastgele atanarak oturum sona erene kadar bu odada kalırlar. Oyuncu, oyun menüsünün \"Oyun Odası\" bölümünde kullanılabilir seçeneklerden birini seçerek oyun odasını değiştirebilir.",
+              "point2": "Her oda, Provably Fair sonuçları garanti etmek için benzersiz Sunucu ve Oyuncu Seed ayarlarını kullanarak tur sonuçlarını bağımsız olarak üretir."
+            },
+            "other": {
+              "title": "Diğer",
+              "point1": "Bahis sırasında internet bağlantınız kesilirse oyun mevcut çarpanla otomatik olarak nakde çevrilecek ve kazanan miktar bakiyenize eklenecektir.",
+              "point1Version2": "Bahis aktifken internet bağlantısı kesilirse, bahis kaybedilir; nakde çevirme veya maksimum kazanç tutarına ulaşılmadıkça.",
+              "point2": "Oyun donanımında/yazılımında oluşan aksaklık halinde, etkilenen tüm oyun bahisleri ve ödemeler geçersiz olur ve etkilenen tüm bahisler iade edilir.",
+              "unfinished game": "Tamamlanmamış oyun otomatik olarak nakde çevrilecektir.",
+              "max_win": "Kazancınız {{maxWin}} {{currency}}  veya daha fazlasına ulaşırsa oyun otomatik olarak nakde çevrilir.",
+              "inactivityTime": "Oyuncular {{min}} dakikadan fazla eylemsiz kalırsa sistem eylemsiz oyuncunun oturumuna otomatik olarak son verir."
+            },
+            "version": "Sürüm"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "%100 ADİL OYUN",
+        "top text": "\"Aviator\", \"Provably Fair\" olarak adlandırılan kriptografik teknolojiye dayanır. Bu teknoloji, oyun sonucunun %100 adil olmasını garanti eder. Bu teknolojiyle, herhangi bir üçüncü tarafın oyun sürecine müdahale etmesi imkansızdır.",
+        "top text-neutral": "Bu oyun, \"Provably Fair\" olarak adlandırılan kriptografik teknolojiye dayanır. Bu teknoloji, oyun sonucunun %100 adil olmasını garanti eder. Bu teknolojiyle, herhangi bir üçüncü tarafın oyun sürecine müdahale etmesi imkansızdır.",
+        "How does it work": "Nasıl çalışır",
+        "Simple": "Hızlı açıklama:",
+        "text1": "Her turun sonucu (Oyunun \"Uçup gitti\" katsayısı ) sunucularımızda oluşturulmaz. Tur oyuncularının yardımıyla şeffaf bir şekilde elde edilir. Bu oyun sonucunu manipüle etmeği imkansız hale getirir. Aynı zamanda, herkes oyunun tarafsızlığını kontrol ve teyit edebilir",
+        "more": "Daha fazla bilgi:",
+        "text2-1": "Tur sonucu, turdaki dört bağımsız katılımcıdan elde edilir: oyun operatörü ve turun ilk 3 bahisçisi. Operatör sunucu seed'ini oluşturur (rasgele 16 sembol). Bu sunucu seed'inin hash'li versiyonu tur başlamadan önce herkese açıktır",
+        "text2-2": "(Kullanıcı menüsünde, \"Provably Fair Ayarları\"nı ve ardından \"Sonraki sunucu seed SHA256\"yi kontrol edin)",
+        "text2-3": "Her oyuncu tarafında istemci seed'i oluşturulur ve tur başladığında ilk 3 bahisçi tur sonucunun oluşturulmasına katılır. ",
+        "text2-4": "Tur başladığında oyun, sunucu seed'ini üç istemci seed'iyle birleştirir. Birleştirilen sembollerden SHA512 hash oluşturulur ve bu hash'ten - oyun sonucu.",
+        "video title": "Nasıl kontrol edilir",
+        "stats-1": "Her bir turun tarafsızlığını oyun geçmişinden yeşil ikona tıklayarak kontrol edebilirsiniz.",
+        "stats-2": "Açılan pencerede sunucu seed'ini, 3 çift oyuncu seed'ini, birleştirilmiş hash ve tur sonucunu göreceksiniz.",
+        "settings-1": "Sonraki turun sunucu seed'inin hash'li sürümü ayarlar penceresinde herkese açık olarak mevcuttur (Kullanıcı menüsünde \"Provably Fair Ayarları\"nı ve ardından \"Sonraki sunucu seed SHA256\"yi kontrol edin).",
+        "settings-2": "İstemci seed'i buradan değiştirebilirsin.",
+        "settings-3": "Tur sonucunun oluşturulmasına katılmak istiyorsanız, o turda bahis yapan ilk 3 oyuncu arasında olduğunuzdan emin olun."
+      },
+      "quick-help": {
+        "step1": "Bir ya da aynı anda iki bahis oyna ve turun başlamasını bekle.",
+        "step2": "Şanslı uçağa dikkat et. Kazancın, bahsinin şanslı uçağın katsayısıyla çarpımıdır.",
+        "step3": "Uçak uçup gitmeden bahsini bozdur ve para senin olsun!",
+        "details": "detaylı kurallar"
+      },
+      "game-limits": {
+        "min-bet": "En az bahis",
+        "max-bet": "En çok bahis",
+        "max-win-one-bet": "Tek bahiste en çok kazanç",
+        "Maximum Multiplier, X:": "Maksimum Çarpan, X:"
+      },
+      "other_settings": {
+        "title": "DİĞER AYARLAR",
+        "Hide_My_Activity": "Etkinliğimi Gizle",
+        "Hide_Live_Bets_and_Statistics": "Canlı Bahisleri ve İstatistikleri Gizle"
+      },
+      "notification": {
+        "account_history": "Hesap geçmişi",
+        "alderney_message": "Bu oyunu sertifikalı laboratuvar test etmiş, UKGC, MGA ve diğer yetkililer lisanslamıştır. Oyunu Alderney Kumar Kontrol Komisyonu düzenlemez veya denetlemez ve AGCC olası şikayet üzerine harekete geçmek zorunda değildir."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Bağlanıyor...",
+        "slow connection": "Bağlantı yavaş"
+      },
+      "disconnect-message": {
+        "text": "Bağlantı kesildi. Bağlantıyı kontrol edin ve tarayıcınızı yenileyin veya ana sayfaya geri dönün",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Bölgenizde oyun yalnızca {{allowedCurrencies}} para birimleriyle oynanabilir",
+        "Sorry, the game is not available in your region": "Üzgünüz, oyun bölgede kullanılamıyor.",
+        "Session ended. The game was opened in another browser window.": "Oturum sona erdi. Oyun başka bir tarayıcı penceresinde açıldı."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Şüpheli etkinlik sebebiyle eylem reddedildi",
+          "New seed not saved!": "Yeni seed kaydedilmedi!",
+          "New seed saved!": "Yeni seed kaydedildi!",
+          "This bet has already been added": "Bu bahis zaten eklenmiş",
+          "Not enough balance": "Yeterli bakiye yok",
+          "Bad request": "Geçersiz istek",
+          "Bet exists": "Bahis mevcut",
+          "Free bet is not ready to cash out": "Ücretsiz bahis, nakde çevrilmeye hazır değil",
+          "Bet is already cashed out": "Bahis zaten nakde çevrildi",
+          "Free bet is not found": "Ücretsiz bahis bulunamadı",
+          "No free bets left": "Ücretsiz bahis kalmadı",
+          "Stage time out": "Etap zaman aşımı",
+          "Something went wrong": "Bir şeyler yanlış gitti",
+          "You have cashed out!": "Parayı aldınız!",
+          "Bet {{betId}} has been cashed out!": "{{betId}} bahsi nakde çevrildi!",
+          "Low balance": "Düşük Bakiye",
+          "chat-low-balance": "Sohbeti kullanmak için, bakiyeniz 0 olmamalı",
+          "Free bet has expired": "Ücretsiz bahsin süresi doldu",
+          "No free bets remaining": "Ücretsiz bahis kalmadı",
+          "Rain can't be claimed": "Yağmur talep edilemiyor",
+          "Rain place not found": "Hediye yağmuru yeri bulunamadı",
+          "Anti spam delay time has not expired": "İstenmeyen e-posta engelleyicisi erteleme süresi dolmadı",
+          "copied": "Kopyalandı!",
+          "copied-for-chat": "Sohbet için kopyalandı!",
+          "rain-has-been-dropped": "🌧Yağmur düştü. Payına düşeni hemen al! →",
+          "Please, set number of rounds": "Lütfen tur sayısını seç",
+          "Can't set 0.00 as stop point": "Durma noktası 0.00 olarak seçilemez",
+          "Please, specify decrease or exceed stop point": "Lütfen düşme ve aşma durma noktası belirtin",
+          "Loss limit has been reached": "Kaybetme sınırına ulaşıldı",
+          "Daily loss limit has been reached": "Günlük kaybetme sınırına ulaşıldı",
+          "Weekly loss limit has been reached": "Haftalık kaybetme sınırına ulaşıldı",
+          "Monthly loss limit has been reached": "Aylık kaybetme sınırına ulaşıldı",
+          "Yearly loss limit has been reached": "Yıllık kaybetme sınırına ulaşıldı",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Son {{duration}} dakikada minimum bahis, {{amount}} {{currency}} olmalıdır",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Yeterli bakiye yok. Minimum bakiye {{minBalance}} {{currency}} olmalıdır.",
+          "Your freebet was canceled by the administrator": "Ücretsiz bahsiniz, yönetici tarafından iptal edildi.",
+          "Your freebet was claimed by the administrator": "Ücretsiz bahsiniz, yönetici tarafından alındı.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Bir süredir eylemde bulunmadınız. Bağlantı kopmasını önlemek için bir bahis yapın.",
+          "You can claim up to {amount} freebets within the promo": "Promosyon kapsamında {{amount}} adet ücretsiz bahis talep edebilirsiniz",
+          "You can claim up to {amount} freebets within {duration} days": "{{duration}} gün içerisinde {{amount}} adet ücretsiz bahis talep edebilirsiniz",
+          "You can claim up to {amount} freebets within {duration} hours": "{{duration}} saat içerisinde {{amount}} adet ücretsiz bahis talep edebilirsiniz",
+          "You can claim up to {amount} freebets within {duration} minutes": "{{duration}} dakika içerisinde {{amount}} adet ücretsiz bahis talep edebilirsiniz",
+          "You already have a ticket for this challenge": "Bu meydan okumaya zaten bir biletiniz var",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Bahis yapmak için son şansınız. Eylemsizlikten dolayı oturumunuz sona erdirilecektir.",
+          "You've got a Free Bet!": "Ücretsiz Bahsiniz var!",
+          "You have reached the Maximum Win amount!": "Maksimum Kazanç miktarına ulaştınız!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Ücretsiz bahis talep etmek için son {{duration}} dakikadan minimum bahsiniz en az {{amount}} {{currency}} olmalıdır.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Ücretsiz bahis talep etmek için minimum bakiyeniz en az {{amount}} {{currency}} olmalıdır.",
+          "Message blocked due to prohibited content or spam detection.": "Yasaklanan içerik veya istenmeyen mesaj tespiti nedeniyle mesaj engellendi.",
+          "The selected room is unavailable. You have been connected to another room.": "Seçili oda kullanılamıyor. Başka bir odaya bağlandınız.",
+          "Too many requests": "Çok fazla istek",
+          "Round details are not available for this round": "Bu tur için tur detayları mevcut değil"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Ücretsiz bahisler mevcut:",
+        "All free bets spent!": "Tüm ücretsiz bahisler harcandı",
+        "Minimum cashout multiplier:": "Min. para çekme:",
+        "Manage": "Bahis Seçenekleri"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Oca",
+        "Feb": "Şub",
+        "Mar": "Mart",
+        "Apr": "Nis",
+        "May": "Mayıs",
+        "Jun": "Haz",
+        "Jul": "Tem",
+        "Aug": "Ağu",
+        "Sep": "Eyl",
+        "Oct": "Eki",
+        "Nov": "Kas",
+        "Dec": "Ara"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "{{betId}} bahsi",
+    "Cash Out": "Nakit Çekme"
+  },
+  "challenges": {
+    "Active": "Aktif",
+    "Archive": "Arşiv",
+    "Guaranteed": "Garantili",
+    "How to play": "Nasıl oynanır?",
+    "Tasks": "Görevler",
+    "Tickets": "Biletler",
+    "Start:": "Başlangıç:",
+    "End:": "Bitiş:",
+    "Players": "Oyuncular",
+    "Scored": "Kazanılan",
+    "By joining the event, you are agreeing to the:": "Etkinliğe katılarak şunları kabul etmiş olursunuz:",
+    "Leaderboard": "Liderlik Tablosu",
+    "No players yet :(": "Henüz oyuncu yok :(",
+    "You can be one of the first!": "İlklerden biri olabilirsiniz!",
+    "Total Players": "Toplam Oyuncu",
+    "Total Prizes": "Toplam Ödüller",
+    "Detailed rules": "Detaylı kurallar",
+    "Other Information": "Diğer Bilgiler",
+    "Min. Bet:": "Min. Bahis:",
+    "Prizes": "Ödüller",
+    "Left": "Kalan",
+    "Points scored": "Kazanılan Puan",
+    "About Points": "Puanlar Hakkında",
+    "Points Mult.": "Puan Çarp.",
+    "Yes": "Evet",
+    "Position": "Pozisyon",
+    "Place": "Sıra",
+    "Prize pool": "Ödül havuzu",
+    "Show all": "Tümünü göster",
+    "No Active Tickets. Yet!": "Henüz aktif bilet yok!",
+    "No Archive Tickets. Yet!": "Henüz arşiv bilet yok!",
+    "Joining the Challenge requires Ticket": "Mücadeleye katılmak için Bilet gerekir",
+    "CASH PRIZE": "NAKİT ÖDÜL",
+    "Cash Prize": "Nakit Ödül",
+    "Tournament": "Turnuva",
+    "Mission": "Görev",
+    "action": {
+      "Back to top": "Başa dön",
+      "Take my Prize": "Ödülümü al",
+      "Join": "Katıl"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Göreve başarıyla katıldınız. Başlamasını bekleyin.",
+        "You've already claimed your prize! See you at the next challenge": "Ödülünüzü zaten talep ettiniz! Bir sonraki görevde görüşmek üzere 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Ne yazık ki, görev duraklatıldı. Yakında devam edecek 😕",
+        "xMission is over! See you at the next challenge": "Görev bitti! Bir sonraki mücadelede görüşmek üzere😊",
+        "xMission is over! Try harder next time!": "Görev bitti! 😕\nBir dahaki sefere daha iyisini yapın!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Bahsiniz, görev için gereken minimum {{amount}} {{currency}} tutarının altında! İlerleme duraklatıldı."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Turnuvaya başarıyla katıldınız. Başlamasını bekleyin.",
+        "You've already claimed your prize! See you at the next challenge": "Ödülünüzü zaten talep ettiniz! Bir sonraki görevde görüşmek üzere 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Ne yazık ki, turnuva duraklatıldı. Yakında devam edecek 😕",
+        "xTournament is over! See you at the next challenge": "Turnuva bitti! Bir sonraki mücadelede görüşmek üzere😊",
+        "xTournament is over! Try harder next time!": "Turnuva bitti! 😕\nBir dahaki sefere daha iyisini yapın!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Bahsiniz, turnuva için gereken minimum {{amount}} {{currency}} tutarının altında! İlerleme duraklatıldı."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Nasıl oynanır?",
+        "Welcome": "Göreve hoş geldiniz! Heyecan verici mücadelelere atılmaya ve harika ödüller kazanmaya hazır olun.",
+        "Here’s how it works:": "Nasıl çalışır:",
+        "joinTheChallenge": {
+          "title": "Göreve katılın",
+          "text": "Bir Görev duyurulduğunda, katılımınızı onaylamak için sadece “Katıl” düğmesine tıklayın. Kaçırmadığınızdan emin olun!"
+        },
+        "taskProgress": {
+          "title": "Görev İlerlemesi",
+          "text": "Görev başladığında, görev tamamlamanızı takip eden bir ilerleme çubuğu göreceksiniz. Oyunu oynayın ve Göreve atanan belirli görevleri yerine getirin."
+        },
+        "fightForYourPrize": {
+          "title": "Ödülünüz için mücadele edin",
+          "text": "Acele edin! Zaman sınırlı; bu nedenle ödülü almak için Görevi zamanında tamamlamanız gerekir.",
+          "textPrizeFundLimited": "Acele edin! Görev için ödül fonu sınırlıdır; bu nedenle tüm görevleri ne kadar hızlı tamamlarsanız ödüllerinizi alma şansınız o kadar artar."
+        },
+        "challengeCompletion": {
+          "title": "Görevin tamamlanması",
+          "text": "Görev için tüm görevleri başarıyla tamamladığınızda, ödüllerinizi almaya hak kazanırsınız. Heyecan verici, değil mi?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Göreve katılın, elinizden gelenin en iyisini yapın ve kazananlardan biri olmayı hedefleyin. Görevinizde bol şans!",
+        "Detailed rules": "Detaylı kurallar"
+      },
+      "xTournament": {
+        "title": "Nasıl oynanır?",
+        "Welcome": "Turnuvaya hoş geldiniz! Heyecan verici mücadelelere atılmaya ve harika ödüller kazanmaya hazır olun.",
+        "Here’s how it works:": "Nasıl çalışır:",
+        "joinTheChallenge": {
+          "title": "Turnuvaya katılın",
+          "text": "Bir Turnuva duyurulduğunda, katılımınızı onaylamak için sadece \"Katıl\" düğmesine tıklayın. Kaçırmadığınızdan emin olun!"
+        },
+        "taskProgress": {
+          "title": "Görev İlerlemesi",
+          "text": "Turnuva başladığında, puanlarınızı takip eden bir skor çubuğu göreceksiniz. Oyunu oynayın ve Turnuvaya atanan belirli görevleri yerine getirin."
+        },
+        "fightForYourPrize": {
+          "title": "Ödülünüz için mücadele edin",
+          "text": "Acele edin! Turnuva için ödül fonu derecelere göre bölüştürülür; bu yüzden ne kadar çok puan kazanırsanız, ödülü kazanma şansınız o kadar artar."
+        },
+        "challengeCompletion": {
+          "title": "Turnuvanın tamamlanması",
+          "text": "Turnuva sona erdiğinde ve dereceler belirlendiğinde, ödüllerinizi almaya hak kazanabilirsiniz. Heyecan verici, değil mi?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Turnuvaya katılın, elinizden gelenin en iyisini yapın ve kazananlardan biri olmayı hedefleyin. Turnuvanızda bol şans!",
+        "Detailed rules": "Detaylı kurallar"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Görev Kuralları",
+        "stepInto": "Sizi heyecan verici mücadeleler ve görevlerin beklediği Spribe Görevleri dünyasına girin. Ödüllerinizi kazanmak için onları zamanında tamamlayın. Kapılacak çekici ödüllerle, zamana karşı kişisel yarışınız. Hemen katılın, görevinizi tamamlayın ve ödülünüzü alın!",
+        "rules": {
+          "title": "Kurallar",
+          "point1": "Göreve katılmak için \"Katıl\" düğmesine tıklayın ve görevin başlamasını bekleyin.",
+          "point2": "Görevi tamamlamak için tüm görevleri zamanında yerine getirin.",
+          "point3": "Görev görevlerine katılın; tüm aksiyonların ve bahislerin görev kurallarına ve aktif zaman aralıklarına uygun olduğundan emin olun.",
+          "point4": "Yalnızca seçilen para birimiyle yapılan bahisler Görev için sayılır.",
+          "point5": "Bir aksiyon birden fazla görevin gereksinimlerini karşılıyorsa, bu aksiyon o görevlerin tamamının başarısına katkıda bulunur.",
+          "point6": "Görevlere katılırken temel bahislere ek olarak Ücretsiz Bahisleri de kullanabilirsiniz.",
+          "point7": "Operatör görevi tamamlanmadan önce iptal ederse, iptal anında tamamlanmış sayılır ve görev koşullarını sağlayan tüm oyunculara ödüller verilir.",
+          "point8": "Görev, teknik sorunlar veya diğer öngörülemeyen durumlar nedeniyle duraklatılabilir.",
+          "point9": "Duraklatıldığında ilerleme askıya alınır ve aksiyonlar tamamlanmaya sayılmaz.",
+          "point10": "Operatör, teknik sorunlar veya diğer öngörülemeyen durumlar nedeniyle Görevi iptal etme hakkını saklı tutar.",
+          "point11": "Operatör, kendi takdirine bağlı olarak ve platformun hüküm ve koşullarına uygun şekilde, ödüllerin bir kısmını veya tamamını manuel olarak dağıtmayı seçebilir.",
+          "betTypes": {
+            "noneAllowed": "Görevlere katılırken temel bahislere ek olarak Bonus Para veya Ücretsiz Bahisleri kullanamazsınız.",
+            "bonusMoneyAllowed": "Görevlere katılırken temel bahislere ek olarak Bonus Para kullanabilirsiniz.",
+            "bonusMoneyNotAllowed": "Görevlere katılırken temel bahislere ek olarak Bonus Para kullanılamaz.",
+            "freeBetsNotAllowed": "Görevlere katılırken temel bahislere ek olarak Ücretsiz Bahisler kullanılamaz.",
+            "allAllowed": "Görevlere katılırken temel bahislere ek olarak Bonus Para ve Ücretsiz Bahisleri kullanabilirsiniz."
+          }
+        },
+        "tasks": {
+          "title": "Görevler",
+          "beforeYouBegin": "Başlamadan önce Görev gereksinimlerini inceleyin:",
+          "WIN_MONEY_IN_TOTAL": "Bu görevi tamamlamak için oyuncunun toplam kazanç ödemesinde {{goal}} {{currency}} tutarına ulaşması gerekir.",
+          "CATCH_MULTIPLIERS": "Bu görevi tamamlamak için bir turda en az {{targetMinMultiplier}}x çarpanla tek bir kazanç elde etmeniz gerekir.",
+          "BET_IN_TOTAL": "Bu görevi tamamlamak için oyuncunun toplam bahis tutarında {{goal}} {{currency}} değerine ulaşması gerekir.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Bu görevi tamamlamak için oyuncunun tüm kazanan çarpanlarından oluşan toplamda {{goal}}x değerine ulaşması gerekir.",
+          "NET_PROFIT_IN_TOTAL": "Bu görevi tamamlamak için oyuncunun toplam net kârda {{goal}} {{currency}} tutarına ulaşması gerekir (toplam kazanç tutarı eksi toplam bahis tutarı).",
+          "PLACE_BETS": "Bu görevi tamamlamak için oyuncunun toplam {{goal}} adet ayrı bahis yapması gerekir.",
+          "The bet should be at least minBet currency.": "Bahis en az {{minBet}} {{currency}} olmalıdır."
+        },
+        "prizes": {
+          "title": "Ödüller",
+          "point1": "Bir ödül almak için Görev bitmeden önce Görevi tamamlayın.",
+          "point2": "Belirtilen süre içinde tüm Görev görevlerini başarıyla tamamladıktan sonra, \"Ödülümü al\" düğmesine tıklayarak ödülünüzü alabilirsiniz.",
+          "point2-1": "Mücadele ilerlemesi yalnızca mücadele aktifken güncellenir. Ödül havuzu tükendiği veya süre dolduğu anda ilerleme güncellenmeyi durdurur.",
+          "point3": "Bir ödül kazanıp talep etmezseniz, Görev bittikten sonra otomatik olarak hesabınıza eklenir.",
+          "point3-1": "Özel Ödülün hesabınıza geçme süresi operatöre bağlı olarak değişebilir. Daha fazla bilgi için lütfen casino sağlayıcınızla iletişime geçin.",
+          "point4": "Operatör Görevi tamamlanmadan önce iptal ederse, iptal anında tamamlanmış sayılır ve Görev koşullarını sağlayan tüm oyunculara ödüller verilir."
+        },
+        "pleaseNote": "Göreve katılım için gereken minimum bahis tutarını lütfen dikkate alın. Bahsinizin bu belirtilen eşiği karşıladığından veya aştığından emin olun."
+      },
+      "xTournament": {
+        "title": "Turnuva Kuralları",
+        "stepInto": "Sizi heyecan verici mücadeleler ve görevlerin beklediği Spribe Turnuvaları dünyasına adım atın. Yapabildiğiniz kadar çok puan toplayın ve liderlik tablosuna hükmedin. Zaman ve diğer oyunculara karşı bir yarış; kapılacak heyecan verici ödüller var. Hemen katılın ve becerilerinizi gösterin!",
+        "rules": {
+          "title": "Kurallar",
+          "point1": "Turnuvaya katılmak için \"Katıl\" düğmesine tıklayın ve mücadelenin başlamasını bekleyin.",
+          "point2": "Turnuvayı kazanmak için görevleri tamamlayarak puan toplayın ve en iyi ödülü kazanmak için liderlik tablosunda yükselin.",
+          "point3": "Yalnızca seçilen para birimiyle yapılan bahisler Turnuva için sayılır.",
+          "point4": "Turnuvaya katılırken temel bahislere ek olarak Ücretsiz Bahisleri de kullanabilirsiniz.",
+          "point5": "Turnuva, teknik sorunlar veya diğer öngörülemeyen durumlar nedeniyle duraklatılabilir.",
+          "point6": "Duraklatıldığında ilerleme askıya alınır ve aksiyonlar tamamlanmaya sayılmaz.",
+          "point7": "Operatör, teknik sorunlar veya diğer öngörülemeyen durumlar nedeniyle Turnuvayı iptal etme hakkını saklı tutar.",
+          "point8": "Operatör, kendi takdirine bağlı olarak ve platformun hüküm ve koşullarına uygun şekilde, ödüllerin bir kısmını veya tamamını manuel olarak dağıtmayı seçebilir.",
+          "betTypes": {
+            "noneAllowed": "Turnuvaya katılırken temel bahislere ek olarak Bonus Para veya Ücretsiz Bahisleri kullanamazsınız.",
+            "bonusMoneyAllowed": "Turnuvaya katılırken temel bahislere ek olarak Bonus Para kullanabilirsiniz.",
+            "bonusMoneyNotAllowed": "Turnuvaya katılırken temel bahislere ek olarak Bonus Para kullanılamaz.",
+            "freeBetsNotAllowed": "Turnuvaya katılırken temel bahislere ek olarak Ücretsiz Bahisler kullanılamaz.",
+            "allAllowed": "Turnuvaya katılırken temel bahislere ek olarak Bonus Para ve Ücretsiz Bahisleri kullanabilirsiniz."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Puan Çarpanı",
+          "description": "Bahsiniz ne kadar yüksekse, artışınız da o kadar büyük! Daha yüksek bahisler, daha yüksek puan çarpanlarının kilidini açar. Mevcut çarpanınızı görmek için aşağıdaki bahis aralıklarını kontrol edin.",
+          "From": "Buradan",
+          "To": "Buraya",
+          "Points Mult.": "Puan Çarp.",
+          "Max Bet": "Maks. Bahis"
+        },
+        "tasks": {
+          "title": "Görevler",
+          "beforeYouBegin": "Başlamadan önce Turnuva gereksinimlerini inceleyin:",
+          "WIN_MONEY_IN_TOTAL": "Kazanan, toplamda en yüksek para kazanan oyuncudur. Cash out'lar en az {{pointsConversionFactor}} {{currency}} = 1 Puan olmalıdır.",
+          "BET_IN_TOTAL": "Kazanan, yapılan bahislerin toplam tutarı en yüksek olan oyuncudur. {{pointsConversionFactor}} {{currency}} = 1 Puan.",
+          "PLACE_BETS": "Kazanan, toplamda en fazla sayıda ayrı bahis yapan oyuncudur. {{pointsConversionFactor}} = 1 Puan.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Kazanan, tüm kazanan çarpanlarının birleşik toplamı en yüksek olan oyuncudur. {{pointsConversionFactor}}x = 1 Puan.",
+          "CATCH_HIGHEST_MULTIPLIER": "Kazanan, turnuvada tek seferde en yüksek çarpanı yakalayan oyuncudur. {{pointsConversionFactor}}x = 1 Puan.",
+          "NET_PROFIT_IN_TOTAL": "Kazanan, toplam net kârı en yüksek olan oyuncudur (toplam kazanç tutarı eksi toplam bahis tutarı). {{pointsConversionFactor}} {{currency}} = 1 Puan."
+        },
+        "prizes": {
+          "title": "Ödüller",
+          "point1": "Bir ödül almak için Turnuva bitene kadar Turnuvada yarışın.",
+          "point2": "Her kazanan, bitiş sırasına göre bir ödül alır.",
+          "point2-1": "Mücadele ilerlemesi yalnızca mücadele aktifken güncellenir. Ödül havuzu tükendiği veya süre dolduğu anda ilerleme güncellenmeyi durdurur.",
+          "point3": "Bitiş sırasıyla ilişkili bir ödül varsa, Turnuva bittikten sonra otomatik olarak hesabınıza eklenir.",
+          "point3-1": "Özel Ödülün hesabınıza geçme süresi operatöre bağlı olarak değişebilir. Daha fazla bilgi için lütfen casino sağlayıcınızla iletişime geçin.",
+          "point4": "Katılımcıların listesini Liderlik Tablosu modal penceresinde görebilirsiniz."
+        },
+        "pleaseNote": "Turnuvaya katılım için gereken minimum bahis tutarını lütfen dikkate alın. Bahsinizin bu belirtilen eşiği karşıladığından veya aştığından emin olun."
+      },
+      "shared": {
+        "point1": "Yalnızca gerçek para bakiyesiyle yapılan bahisler meydan okuma ilerlemesine sayılır. Bonus fonları kullanarak yapılan bahisler bu meydan okumaya katkıda bulunmaz."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "{{targetMinMultiplier}}x veya daha yüksek çarpanı yakalayın",
+      "WIN_MONEY_IN_TOTAL": "Toplam {{goal}} {{currency}} kazanın",
+      "BET_IN_TOTAL": "Toplam {{goal}} {{currency}} bahis yapın",
+      "PLACE_BETS": "Toplam {{goal}} adet ayrı bahis yapın",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Çarpanlarda toplam {{goal}}x toplayın",
+      "NET_PROFIT_IN_TOTAL": "Net kârda {{goal}} {{currency}} değerine ulaşın",
+      "Min. bet": "Min. bahis - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Kazançları Topla",
+          "description": "Kazanan, toplamda en yüksek para kazanan oyuncudur. {{pointsConversionFactor}} {{currency}} = 1 Puan."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Bahis Yap",
+          "description": "Kazanan, yapılan bahislerin toplam tutarı en yüksek olan oyuncudur. {{pointsConversionFactor}} {{currency}} = 1 Puan."
+        },
+        "PLACE_BETS": {
+          "name": "Ayrı bahisler yapın",
+          "description": "Kazanan, toplamda en fazla sayıda ayrı bahis yapan oyuncudur. {{pointsConversionFactor}} = 1 Puan."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Çarpanları topla",
+          "description": "Kazanan, tüm kazanan çarpanlarının birleşik toplamı en yüksek olan oyuncudur. {{pointsConversionFactor}}x = 1 Puan."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "En Yüksek Çarpanı Yakala",
+          "description": "Kazanan, turnuvada tek seferde en yüksek çarpanı yakalayan oyuncudur. {{pointsConversionFactor}}x = 1 Puan."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "En yüksek NET kâr ile",
+          "description": "Kazanan, toplam net kârı en yüksek olan oyuncudur (toplam kazanç tutarı eksi toplam bahis tutarı). {{pointsConversionFactor}} {{currency}} = 1 Puan."
+        },
+        "Min. bet": "Min. bahis - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Görev tamamlandı:",
+        "Challenge completed. Take your prize!": "Görev tamamlandı. Ödülünü al!",
+        "Prize has been paid. Congratulations!": "Ödül ödendi. Tebrikler!",
+        "Challenge ended: all prizes have been won": "Görev sona erdi: tüm ödüller kazanıldı",
+        "Challenge has been paused": "Görev duraklatıldı",
+        "Challenge has been resumed": "Görev devam ettirildi",
+        "You have been removed from the Challenge by the Administrator": "Yönetici tarafından Görevden çıkarıldınız",
+        "Challenge was canceled": "Görev iptal edildi",
+        "Challenge is over! See you at the next challenge!": "Görev bitti! Bir sonraki mücadelede görüşürüz!",
+        "Challenge has started! Good luck!": "Görev başladı! Bol şans!"
+      },
+      "Tournament": {
+        "Task completed:": "Görev tamamlandı:",
+        "Challenge completed. Take your prize!": "Turnuva tamamlandı. Ödülünü al!",
+        "Prize has been paid. Congratulations!": "Ödül ödendi. Tebrikler!",
+        "Challenge ended: all prizes have been won": "Turnuva sona erdi: tüm ödüller kazanıldı",
+        "Challenge has been paused": "Turnuva duraklatıldı",
+        "Challenge has been resumed": "Turnuva devam ettirildi",
+        "You have been removed from the Challenge by the Administrator": "Yönetici tarafından Turnuvadan çıkarıldınız",
+        "Challenge was canceled": "Turnuva iptal edildi",
+        "Challenge is over! See you at the next challenge!": "Turnuva bitti! Bir sonraki mücadelede görüşürüz!",
+        "Challenge has started! Good luck!": "Turnuva başladı! Bol şans!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Çevrimiçi:",
+    "Pinned Messages": "Sabitlenmiş Mesajlar",
+    "New messages": "Yeni mesajlar",
+    "Send Rain": "Rain Gönder",
+    "Your message...": "Mesajınız...",
+    "Total amount": "Toplam tutar",
+    "Total:": "Toplam:",
+    "Rain": "Yağmur",
+    "Quantity:": "Miktar:",
+    "Claim": "Talep et",
+    "Claimed": "Talep edildi",
+    "Distributed": "Dağıtıldı",
+    "Expired": "Süresi doldu",
+    "Tickets Giveaway": "Bilet Çekilişi",
+    "Tickets": "Biletler",
+    "Spam Filter...": "Spam Filtresi...",
+    "Search emoji..": "Emoji ara..",
+    "Number of players": "Oyuncu sayısı",
+    "Amount per player": "Oyuncu başına miktar",
+    "This feature will give selected amount to random users in chat.": "Bu özellik, sohbette rastgele kullanıcılara seçilen miktarı verir.",
+    "chat-message": {
+      "Good job! 😮": "Çok iyi! 😮",
+      "Wow! 😮": "Vay be! 😮",
+      "Awesome! 🌟": "Müthiş! 🌟",
+      "Cool! 😎": "Güzel! 😎",
+      "That's huge! 🛩": "Bu devasa! 🛩",
+      "Congratulations 👏": "Tebrikler 👏",
+      "Best in this round with HUGE WIN! 👏": "DEV KAZANÇ ile bu turun en iyisi! 👏",
+      "chat-message-ban": {
+        "you": " Sen",
+        "have been": " oldun",
+        "has been": " oldu",
+        "banned-other": " yasaklandı",
+        "banned-me": " yasaklandın",
+        "from chat": " sohbetten",
+        "from chat for": " sohbetten şu kadar süreliğine",
+        "from chat until": " sohbetten şu zamana kadar",
+        "from chat permanently": " sohbetten kalıcı olarak",
+        "day": " gün",
+        "hour": " sa",
+        "min": " dk",
+        "sec": " sn",
+        "reason": ". Sebep: ",
+        "Reason:": "Sebep:",
+        "strong language": "Küfürlü konuşma",
+        "spam": "Spam",
+        "players": " oyuncular"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Bakiyesi {{amount}} {{currency}} miktarının altında olan oyuncuların sohbete erişimi kısıtlanmıştır",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Son {{duration}} günde {{amount}} {{currency}} tutarının altında bahis yapan oyuncular için sohbet erişimi kısıtlanmıştır",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Hesabı {{duration}} günden daha kısa süredir aktif olan oyuncular için sohbet erişimi kısıtlanmıştır.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Sohbet kuralları ihlal edildiği için mesaj engellendi. Daha fazla ihlal engellemeyle sonuçlanabilir.",
+        "You have been banned from chat. Reason: {reason}.": "Sohbetten men edildiniz. Sebebi: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "{{date}} tarihine kadar sohbetten men edildiniz. Sebebi: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Spam filtresi...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Favoriler",
+          "people": "İnsanlar",
+          "nature": "Doğa",
+          "objects": "Nesneler",
+          "places": "Yerler",
+          "symbols": "Semboller"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Bir sohbet bağlantısı oluşturuluyor",
+      "Chat has been disconnected.": "Sohbet bağlantısı kesildi.",
+      "Under maintenance": "Bakımda"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "SOHBET KURALLARI",
+        "point1": "Sohbet ederken spam yapmayın veya aşırı büyük harf kullanmayın.",
+        "point2": "Saygılı olun; diğer oyuncuları taciz etmeyin veya onlara karşı saldırgan davranmayın.",
+        "point3": "Kendinizin veya diğer oyuncuların kişisel bilgilerini paylaşmayın.",
+        "point4": "Borç, rain veya bahşiş için yalvarmayın ya da istemeyin.",
+        "point5": "Potansiyel dolandırıcılık olarak görülebilecek davranışlardan kaçının.",
+        "point6": "Herhangi bir reklam, ticaret, satış, alış veya hizmet sunma faaliyetine girmeyin.",
+        "point7": "Bakiyesi {{minBalanceInPlayerCurrency}} {{currency}} miktarının altında olan oyuncuların sohbete erişimi kısıtlanmıştır",
+        "point8": "Son {{minWagerPeriodInDays}} günde {{minWagerInPlayerCurrency}} {{currency}} miktarının altında bahis yapan oyuncuların sohbete erişimi kısıtlanmıştır",
+        "point9": "Hesabı {{minLifetimePeriodInDays}} günden daha kısa süredir aktif olan oyuncular için sohbet erişimi kısıtlanmıştır."
+      }
+    }
+  }
+}

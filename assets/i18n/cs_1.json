@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "ODLETĚL!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Automatická sázka",
+        "auto cashout": "Auto výplata",
+        "Auto Play": "Automatická hra"
+      },
+      "auto-play": {
+        "Auto play options": "Možnosti automatické hry",
+        "Number of Rounds:": "Počet kol:",
+        "Stop if cash decreases by": "Zastavit, pokud se hotovost sníží o",
+        "Stop if cash increases by": "Zastavit, pokud se hotovost zvýší o",
+        "Stop if single win exceeds": "Zastavit, pokud jednotlivá výhra překročí",
+        "Reset": "Restartovat",
+        "Start": "Start",
+        "Bet amount": "Výše sázky",
+        "Autoplay total amount:": "Celková částka automatické hry:",
+        "Start Auto": "Spustit automatickou hru"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Všechny sázky",
+      "Previous": "Předchozí",
+      "Round Result": "Výsledek kola",
+      "Bet": "Sázka",
+      "Bets": "Sázky",
+      "Top": "Nejlepší",
+      "Total win": "Celková výhra",
+      "date": "Datum",
+      "Player": "Hráč",
+      "fairness": "Férovost",
+      "Win": "Výhra",
+      "Result": "Výsledek",
+      "Round max.": "Max. v kole",
+      "top": {
+        "Date & Time": "Datum a čas",
+        "X": "X",
+        "Win": "Výhra",
+        "Rounds": "Kola",
+        "Day": "Den",
+        "Month": "Měsíc",
+        "Year": "Rok"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Pravidla",
+      "New messages": "Nové zprávy",
+      "Total:": "Celkem:",
+      "Rain": "Déšť",
+      "Claim": "Potvrdit",
+      "Claimed": "Potvrzeno",
+      "Expired": "Vypršelo",
+      "Number of players": "Počet hráčů",
+      "Amount per player": "Částka na hráče",
+      "chat-message": {
+        "Good job! 😮": "Dobrá práce! 😮",
+        "Wow! 😮": "Wow! 😮",
+        "Awesome! 🌟": "Skvělé! 🌟",
+        "Cool! 😎": "Super! 😎",
+        "That's huge! 🛩": "To je obrovské! 🛩",
+        "Congratulations 👏": "Gratulujeme 👏",
+        "Best in this round with HUGE WIN! 👏": "Nejlepší v tomto kole s OBROVSKOU VÝHROU! 👏",
+        " made a rain! 🌧😊": " způsobil déšť! 🌧😊",
+        "Free bets for everyone! 😊": "Sázky zdarma pro každého! 😊",
+        "chat-message-ban": {
+          "you": " Vy",
+          "have been": " jste dostali",
+          "has been": " dostal",
+          "banned-other": " ban",
+          "banned-me": " ban",
+          "from chat for": " v chatu na",
+          "day": " d",
+          "hour": " h",
+          "min": " m",
+          "sec": " s",
+          "reason": ". Důvod: ",
+          "strong language": "Hrubé vyjadřování",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Spamový filtr...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Hledat emoji...",
+            "favorites": "Oblíbené",
+            "people": "Lidé",
+            "nature": "Příroda",
+            "objects": "Objekty",
+            "places": "Místa",
+            "symbols": "Symboly"
+          },
+          "chat-input-tool-rain": {
+            "description": "Tato funkce přidělí vybranou částku náhodným uživatelům v chatu.",
+            "amount per player": "Částka na hráče,",
+            "number of players": "Počet hráčů"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Potvrdit",
+    "animation": "Animace",
+    "archive": "Archiv",
+    "auto": "Auto",
+    "avatar": "Obrázek",
+    "back": "Zpět",
+    "bet": "Sázka",
+    "cancel": "Zrušit",
+    "cash_out": "Vybrat výhru",
+    "cashed_out": "Vyplaceno",
+    "Challenge Tickets": "Výzvové lístky",
+    "change": "Změnit",
+    "CHANGE": "ZMĚNA",
+    "claim": "Potvrdit",
+    "CLAIM": "POTVRDIT",
+    "close": "Zavřít",
+    "Game Room: Room #": "Herní místnost: Místnost č. {{value}}",
+    "Room #": "Místnost č. {{value}}",
+    "multiplier": "Koeficient",
+    "continue": "Pokračovat",
+    "emoji": "Smajlík",
+    "End balance": "Konečný zůstatek",
+    "free_bets": "Sázky zdarma",
+    "game_limits": "Limity hry",
+    "game_rules": "Pravidla hry",
+    "home": "Domů",
+    "how_to_play": "Jak hrát",
+    "load_more": "Načíst další",
+    "music": "Hudba",
+    "my_bet_history": "Moje historie sázek",
+    "notification": "Upozornění",
+    "Other_Settings": "Ostaní nastavení",
+    "provably_fair_settings": "Nastavení Provably Fair",
+    "rain": "Déšť",
+    "random": "Náhodně",
+    "reply": "Odpovědět",
+    "round": "Kolo",
+    "round_history": "Historie kola",
+    "save": "Uložit",
+    "Settings": "Nastavení",
+    "sound": "Zvuk",
+    "Start_balance": "Počáteční zůstatek",
+    "stop": "Stop",
+    "thank_you_for_playing": "Děkuejme za hraní",
+    "This_functionality_is_disabled": "Tato funkce je vypnutá",
+    "total": "Celkem",
+    "WAITING_FOR_NEXT_ROUND": "ČEKÁNÍ NA DALŠÍ KOLO",
+    "waiting_for_next_round": "Čekání na další kolo",
+    "watch": "Sledovat",
+    "what_is_provably_fair": "Co je Provably Fair",
+    "win": "Výhra",
+    "Connection...": "Připojování...",
+    "modals": {
+      "free-bets-management": {
+        "title": "SPRÁVA SÁZEK ZDARMA",
+        "play with cash": "Hrajte s hotovostí",
+        "active free bets": "AKTIVNÍ SÁZKY ZDARMA",
+        "quantity": "Množství",
+        "granted": "Poskytnuto:",
+        "min cashout coefficient": "Min. koeficient výplaty:",
+        "expires": "Vyprší:",
+        "no active free bets": "Žádné aktivní sázky zdarma. Zatím!",
+        "nothing yet": "Zatím nic"
+      },
+      "fairness": {
+        "server seed": "Serverový seed:",
+        "server tip": "Generovaný na naší straně",
+        "client seed": "Seed klienta:",
+        "client tip": "Generovaný na straně hráče",
+        "player": "Hráč N{{value}}:",
+        "seed": "Seed:",
+        "not enough": "Nedostatek hráčů",
+        "hash": "Kombinovaný hash SHA512:",
+        "hash tip": "Výše uvedené seedy byly kombinovány a převedeny na SHA512 Hash. Toto je váš výsledek hry",
+        "hex": "Hex:",
+        "decimal": "Decimální:",
+        "result": "Výsledek:",
+        "help": "Pokyny najdete na"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Tato hra používá k určení výsledku hry technologii Provably Fair. Tento nástroj vám dává možnost změnit váš seed a zkontrolovat férovost hry."
+        },
+        "seed-change": {
+          "change seed": "ZMĚNIT SEED",
+          "enter new seed": "Zadejte nový seed:"
+        },
+        "alert": "Pokud je sázka aktivní, nemůžete měnit seed",
+        "client-part": {
+          "title": "Sazba klenta (vaše):",
+          "text": "Výsledek kola je určen kombinací serverového seedu a prvních 3 sázek kola.",
+          "random": "Náhodně při každé nové hře",
+          "current": "Aktuální:",
+          "manual": "Zadejte ručně"
+        },
+        "server seed": "Sada serveru SHA256:",
+        "bottom": "Férovost každé sázky můžete zkontrolovat v historii sázek"
+      },
+      "game-avatar": {
+        "title": "ZMĚNIT AVATAR"
+      },
+      "Change Room": {
+        "title": "ZMĚNIT MÍSTNOST",
+        "text": "Změna místnosti restartuje hru. Chcete pokračovat?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator je hazardní hra nové generace. Vyhrajte mnohokrát více během několika sekund! Aviator je postaven na systému Provably fair, který je v současnosti jedinou skutečnou zárukou poctivosti v oboru hazardních her.",
+          "main-text-neutral": "Tato hra je zábava iGamingu nové generace. Můžete vyhrát mnohokrát více během několika sekund! Hra je postavena na systému provably fair, který je v současnosti jedinou skutečnou zárukou poctivosti v oboru hazardních her.",
+          "link": "Přečtěte si více o systému Provably Fair",
+          "steps": {
+            "title": "Hrát Aviator je snadné jako 1-2-3:",
+            "title-neutral": "Hru zvládnete stejně snadno jako 1-2-3:",
+            "first-step": " před vzletem.",
+            "second-step": " jak vaše Šťastné letadlo vzlétne a vaše výhry rostou.",
+            "third-step": "než letadlo zmizí a vyhraje Xkrát více!",
+            "text": "Ale pamatujte, že pokud jste neměli čas vybrat výhru, než Šťastné letadlo odletí, vaše sázka je ztracena. Aviator je čisté vzrušení! Riskujte a vyhrajte. Vše je ve vašich rukou!",
+            "text-neutral": "Ale pamatujte, že pokud jste nestihli Cash Out dříve, než Šťastné letadlo odletí, vaše sázka bude ztracena. Hra je čisté vzrušení! Riskujte a vyhrajte. Vše je ve vašich rukou!"
+          },
+          "details": {
+            "title": "Další podrobnosti",
+            "point1": "Multiplikátor výhry začíná na 1x a roste čím dál více po vzletu Šťastného letadla.",
+            "point2": "Vaše výhra je vaše výplata vynásobená vaší sázkou.",
+            "point3": "Před začátkem každého kola generuje náš generátor náhodných čísel provably fair koeficient, při kterém Šťastné letadlo odletí. Poctivost tohoto generování můžete zkontrolovat kliknutím na ikonu {{icon}} na kartě Top.",
+            "multiplierFormula": "Tempo navýšení multiplikátoru se liší a lze ho určit pomocí vzorce: multiplikátor = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "FUNKCE HRY",
+            "bet-cashout": {
+              "title": "Sázejte a vybírejte",
+              "point1": "K zadání sázky vyberte částku a stiskněte tlačítko „Vsadit“.",
+              "point2": "Můžete vložit dvě sázky současně přidáním druhého panelu sázek. Chcete-li přidat druhý panel sázek, stiskněte ikonu plus v pravém horním rohu prvního panelu sázek.",
+              "point3": "Stisknutím tlačítka „Vyplatit“ vyplatíte své výhry. Vaše výhra je sázka vynásobená koeficientem výplaty.",
+              "point4": "Vaše sázka je ztracena, pokud jste nevyplatili předtím, než letadlo odletí.",
+              "point4-example-1": "Například:",
+              "point4-example-2": "Pokud letadlo havaruje při násobiteli 1,25x, znamená to, že násobitel dosáhl 1,24x a poté havaroval.",
+              "point4-example-3": "1,25x se považuje za multiplikátor pádu. Pokud nastavíte automatické vyplacení na 1,25x, vaše sázka bude ztracena, protože letadlo spadlo těsně před dosažením bodu automatického vyplacení.",
+              "point4-example-4": "Vždy se ujistěte, že si vyberete výhru před násobitelem pádu, abyste zajistili své výhry!",
+              "point5": "Pokud nebylo kolo dosud zahájeno, stisknutím tlačítka „Zrušit“ můžete sázku odvolat.",
+              "point6": "Velikost sázky upravíte s pomocí tlačítek „+“ a „-“. Případně můžete vybrat velikost sázky s pomocí přednastavených hodnot nebo hodnotu zadat ručně."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Automatická hra a automatická výplata",
+              "point1": "Automatická hra se aktivuje na kartě „Auto“ na panelu sázek stisknutím tlačítka „Automatická hra“.",
+              "point2": "Na panelu automatické hry možnost „Zastavit, pokud se hotovost sníží o“ zastaví automatickou hru, pokud se zůstatek sníží o zvolenou částku.",
+              "point3": "Na panelu automatické hry možnost „Zastavit, pokud se hotovost zvýší o“ zastaví automatickou hru, pokud se zůstatek zvýší o zvolenou částku.",
+              "point4": "Na panelu automatické hry možnost „Zastavit, pokud jednotlivá výhra překročí“ zastaví automatickou hru, pokud se zůstatek překročí zvolenou částku.",
+              "point5": "Automatická výplata je k dispozici na kartě „Auto“ na panelu sázek. Po aktivaci bude vaše sázka automaticky vyplacena, jakmile dosáhne zadaného koeficientu.",
+              "point6": "Automatická hra se aktivuje na kartě „Auto“ na panelu sázek zaškrtnutím políčka „Automatická sázka“. Po aktivaci se sázky vkládají automaticky, ale pro výplatu musíte v každém kole stisknout tlačítko „výplata“. Pokud chcete, aby se sázka vyplácela automaticky, použijte možnost „Automatická výplata“.",
+              "point5-detailed": "Funkce Auto Cash Out je dostupná na kartě Auto na panelu sázek. Po aktivaci bude vaše sázka automaticky vyplacena, jakmile dosáhne zadaného násobitele. Pokud letadlo vzlétne přesně ve chvíli, kdy se násobitel shoduje s tím, který jste zvolili pro automatické vyplacení, kolo se počítá jako prohra. Pokud je například násobitel pro automatické vyplacení nastaven na 1,5x a letadlo vzlétne při stejném násobiteli 1,5x, kolo je prohrané.",
+              "point7": "Než spustíte automatickou hru Auto Play, vyberte velikost sázky, se kterou chcete hrát. Postup, jak to provést, najdete v části Bet & cash out.",
+              "point8": "Při konfiguraci automatického hraní Auto Play vyberte z uvedených možností počet kol a jednu nebo více podmínek pro zastavení, např. „Zastavit, pokud zůstatek klesne o“, „Zastavit, pokud zůstatek naroste o“, „Zastavit, pokud jedna výhra překročí“.",
+              "point9": "Automatické hraní Auto Play můžete zastavit stisknutím tlačítka Stop.",
+              "point10": "Při nastavování Automatické hry vyberte z nabízených možností počet kol, po kterých se Automatická hra automaticky zastaví.",
+              "point11": "Můžete také změnit výši sázky, která bude automaticky vsazena po zvolený počet kol."
+            },
+            "live-bets-statistics": {
+              "title": "Živé sázky a statistiky",
+              "point1": "Na levé straně herního rozhraní (nebo pod panelem Sázka v mobilu) je panel Živé sázky. Zde vidíte všechny vkládané v aktuálním kole.",
+              "point2": "Sdílejte výsledky kola kliknutím na {{icon}} a vložením do chatu.",
+              "point3": "Na panelu „Nejlepší“ jsou herní statistiky. Můžete procházet výhry podle částky nebo koeficientu výplaty a zobrazit největší koeficienty kola."
+            },
+            "in-game-chat": {
+              "title": "Chat ve hře",
+              "point1": "Na pravé straně herního rozhraní (nebo po stisknutí ikony chatu v pravém horním rohu mobilního rozhraní) se nachází panel Chat. V chatu můžete komunikovat s ostatními hráči. V chatu se také automaticky zveřejňují informace o obrovských výhrách."
+            },
+            "free-bets": {
+              "point1": "Stav bezplatných sázek můžete zkontrolovat v nabídce Hry > Sázky zdarma. Sázky zdarma jsou udělovány operátorem nebo z funkce Déšť."
+            },
+            "rain-feature": {
+              "title": "Funkce Déšť",
+              "point1": "Operátor může pomocí funkce „Déšť“ přidat do chatu sázky zdarma. Chcete-li si nárokovat tyto Sázky zdarma, jednoduše po jejich zobrazení v chatu klikněte na tlačítko „Nárokovat“.",
+              "point2": "Hráči mohou ostatním pomocí panelu „Déšť“ poskytnout sázky zdarma. Chcete-li sdílet sázky zdarma, v dolní části chatu stiskněte tlačítko „Déšť“. Ostatní hráči je mohou získat stisknutím tlačítka „Nárokovat“."
+            },
+            "randomization": {
+              "title": "Randomizace",
+              "point1": "Každý koeficient kola pochází z algoritmu „Provably Fair“ a je zcela transparentní a 100% férový. ",
+              "point2": "Nastavení Provably Fair můžete zkontrolovat a upravit v nabídce Hra > Nastavení Provably Fair.",
+              "point3": "Můžete zkontrolovat spravedlnost každého kola stisknutím ikony {{icon}}, naproti výsledkům v záložkách „Moje sázky“ nebo uvnitř záložek „Top“."
+            },
+            "minimum_bet_value": {
+              "title": "Minimální hodnota sázky",
+              "point1": "Minimální hodnota sázky pro tuto hru je {{minBankValue}} {{currency}} (minimální sázka vynásobená koeficientem 1,01)."
+            },
+            "return-to-player": {
+              "title": "Zpět na hráče",
+              "point1": "Celková teoretická návratnost pro hráče je {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Herní menu",
+              "point1": "Herní menu otevřete klepnutím na tlačítko menu v pravém horním rohu obrazovky.",
+              "point2": "Otočením spínače „Sound“ (Zvuk) zapnete nebo vypnete zvuky ze hry.",
+              "point3": "Otočením spínače „Music“ (Hudba) zapnete nebo vypnete hudbu ze hry.",
+              "point4": "Přepnutím spínače „Animation“ (Animace) zapnete nebo vypnete animace letadla.",
+              "point5": "Stisknutím tlačítka „Limity“ zobrazíte limity minimálních a maximálních sázek a také maximální limit výhry.",
+              "point6": "Pro zobrazení svých sázek stiskněte tlačítko „My Bets History“ (Historie mých sázek).",
+              "point7": "Podrobná pravidla hry si můžete zobrazit kliknutím na „Game Rules“ (Pravidla hry)."
+            },
+            "multi-rooms": {
+              "title": "Multi místnosti",
+              "point1": "Na začátku každé herní relace jsou hráči náhodně přiřazeni k jednomu z dostupných místností a zůstávají v této místnosti až do konce relace. Hráč může změnit herní místnost výběrem jedné z dostupných možností v sekci „Herní místnost“ herního menu.",
+              "point2": "Každá místnost generuje výsledky kola nezávisle pomocí jedinečného nastavení seedu serveru a hráčů, což zajišťuje výsledky Provably Fair."
+            },
+            "other": {
+              "title": "Další",
+              "point1": "Pokud je připojení k internetu přerušeno, když je sázka aktivní, hra se automaticky vyplatí s aktuálním koeficientem a výherní částka se přičte k vašemu zůstatku.",
+              "point1Version2": "Pokud je připojení k internetu přerušeno, když je sázka aktivní, sázka bude ztracena, pokud není dosaženo výplaty nebo maximální výhry.",
+              "point2": "V případě poruchy herního hardwaru / softwaru jsou všechny dotčené herní sázky a výplaty neplatné a všechny dotčené sázky vráceny.",
+              "unfinished game": "Nedokončená hra bude automaticky vyplacena.",
+              "max_win": "Hra bude automaticky vyplacena, pokud dosáhnete {{maxWin}} {{currency}} nebo více.",
+              "inactivityTime": "Zůstanou-li hráči déle než {{min}} minut neaktivní, bude relace takto neaktivního hráče automaticky ukončena."
+            },
+            "version": "Verze"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100% FÉROVÁ HRA",
+        "top text": "„Aviator“ je založen na kryptografické technologii zvané „Provably Fair“. Tato technologie zaručuje 100% férový výsledek hry. Díky této technologii je nemožné, aby do herního procesu zasahovala jakákoli třetí strana.",
+        "top text-neutral": "Tato hra je založena na kryptografické technologii zvané „Provably Fair“. Tato technologie zaručuje 100% férový výsledek hry. Díky této technologii je nemožné, aby do herního procesu zasahovala jakákoli třetí strana.",
+        "How does it work": "Jak to funguje",
+        "Simple": "Rychlé vysvětlení:",
+        "text1": "Výsledek každého kola (koeficient „Odlet“) se negeneruje na našich serverech. Je generován pomocí hráčů kola a je plně transparentní. Tímto způsobem je nemožné, aby někdo manipuloval s výstupem hry. Kdokoli může také zkontrolovat a potvrdit férovost hry",
+        "more": "Více informací:",
+        "text2-1": "Výsledek kola je generován čtyřmi nezávislými účastníky kola: operátorem hry a prvními 3 sázejícími v kole. Operátor generuje seed serveru (náhodných 16 symbolů). Před zahájením kola je veřejně dostupná hashovaná verze tohoto serverového seedu",
+        "text2-2": "(V uživatelské nabídce zaškrtněte „Nastavení Provably Fair“ a poté „Další seed serveru SHA256“)",
+        "text2-3": "Seed klienta se generuje na straně každého hráče a při zahájení kola se první 3 sázející účastní generování výsledku kola. ",
+        "text2-4": "Když kolo začne, hra sloučí serverový seed se třemi klientskými seedy. Ze sloučených symbolů je generován hash SHA512 a z tohoto hase pak výsledek hry.",
+        "video title": "Jak zkontrolovat",
+        "stats-1": "Férovost každého kola můžete zkontrolovat v historii hry kliknutím na zelenou ikonu.",
+        "stats-2": "V otevřeném okně uvidíte seed serveru, seedy 3 párů hráčů, kombinovaný hash a výsledek kola.",
+        "settings-1": "Hashovaná verze serverového seedu pro další kola je veřejně dostupná v okně nastavení (v uživatelské nabídce zaškrtněte „Nastavení Provably Fair“ a poté „Další seed serveru SHA256“).",
+        "settings-2": "Zde můžete také změnit svůj klientský seed.",
+        "settings-3": "Pokud se chcete účastnit generování výsledků kola, musíte být mezi prvními 3 hráči, kteří v tomto kole vsadili."
+      },
+      "quick-help": {
+        "step1": "Vložte sázku nebo i dvě najednou a počkejte, až začne kolo.",
+        "step2": "Hlídejte si Šťastné letadlo. Vaše výhra je sázka vynásobená koeficientem Šťastného letadla.",
+        "step3": "Vyberte výhru, než letadlo odletí, a peníze jsou vaše!",
+        "details": "podrobná pravidla"
+      },
+      "game-limits": {
+        "min-bet": "Minimální sázka",
+        "max-bet": "Maximální sázka",
+        "max-win-one-bet": "Maximální výhra na jednu sázku",
+        "Maximum Multiplier, X:": "Maximální multiplikátor, X:"
+      },
+      "other_settings": {
+        "title": "OSTATNÍ NASTAVENÍ",
+        "Hide_My_Activity": "Skrýt mou aktivitu",
+        "Hide_Live_Bets_and_Statistics": "Skrýt živé sázky a statistiku"
+      },
+      "notification": {
+        "account_history": "Historie účtu",
+        "alderney_message": "Tato hra je testována v certifikované laboratoři, licencována UKGC, MGA a dalšími úřady.\nHra není regulována ani monitorována Komisí pro kontrolu hazardních her Alderney a AGCC není povinna jednat v případě stížností."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Pokus o připojení...",
+        "slow connection": "Pomalé připojení"
+      },
+      "disconnect-message": {
+        "text": "Byli jste odpojeni. Zkontrolujte připojení a obnovte stránku nebo se vraťte na úvodní stránku",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Ve vašem regionu lze hrát hru pouze s měnou (měnami) {{allowedCurrencies}}",
+        "Sorry, the game is not available in your region": "Omlouváme se, hra není dostupná ve vaší oblasti.",
+        "Session ended. The game was opened in another browser window.": "Relace ukončena. Hra byla otevřena v jiném okně prohlížeče."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Akce byla z důvodu podezřelé aktivity zamítnuta",
+          "New seed not saved!": "Nový seed nebyl uložen!",
+          "New seed saved!": "Nový seed uložen!",
+          "This bet has already been added": "Tato sázka už byla vložena",
+          "Not enough balance": "Nedostatečný zůstatek",
+          "Bad request": "Chybný požadavek",
+          "Bet exists": "Sázka existuje",
+          "Free bet is not ready to cash out": "Sázku zdarma není možné vyplatit",
+          "Bet is already cashed out": "Sázka je již vyplacena",
+          "Free bet is not found": "Sázka zdarma nenalezena",
+          "No free bets left": "Nezbývají žádné sázky zdarma",
+          "Stage time out": "Vypršel časový limit",
+          "Something went wrong": "Něco se pokazilo",
+          "You have cashed out!": "Vybrali jste peníze!",
+          "Bet {{betId}} has been cashed out!": "Sázka {{betId}} byla vyplacena!",
+          "Low balance": "Nízký zůstatek",
+          "chat-low-balance": "Chcete-li používat chat, váš zůstatek nesmí být 0",
+          "Free bet has expired": "Sázka zdarma vypršela",
+          "No free bets remaining": "K dispozici již nejsou sázky zdarma",
+          "Rain can't be claimed": "Déšť nelze nárokovat",
+          "Rain place not found": "Nenalezeno místo Rainu",
+          "Anti spam delay time has not expired": "Antispamové zpoždění nevypršelo",
+          "copied": "Zkopírováno!",
+          "copied-for-chat": "Zkopírováno pro chat!",
+          "rain-has-been-dropped": "🌧Byl spuštěn déšť. Pospěšte získat svůj podíl! →",
+          "Please, set number of rounds": "Nastavte počet kol",
+          "Can't set 0.00 as stop point": "Nelze nastavit 0,00 jako bod zastavení",
+          "Please, specify decrease or exceed stop point": "Zadejte pokles nebo překročení k bodu zastavení",
+          "Loss limit has been reached": "Bylo dosaženo limitu ztrát",
+          "Daily loss limit has been reached": "Bylo dosaženo denního limitu ztrát",
+          "Weekly loss limit has been reached": "Bylo dosaženo týdenního limitu ztrát",
+          "Monthly loss limit has been reached": "Bylo dosaženo měsíčního limitu ztrát",
+          "Yearly loss limit has been reached": "Bylo dosaženo ročního limitu ztrát",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Minimální sázka v posledních {{duration}} min. by měla být {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Nedostatečný zůstatek. Min. zůstatek {{minBalance}}{{currency}}",
+          "Your freebet was canceled by the administrator": "Vaše bezplatná sázka byla zrušena správcem.",
+          "Your freebet was claimed by the administrator": "Vaše bezplatná sázka byla vyzvednuta správcem.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Nějakou dobu jste nebyli aktivní. Umístěte sázku a vyhněte se odpojení.",
+          "You can claim up to {amount} freebets within the promo": "Můžete si nárokovat až {{amount}} volných sázek v rámci propagace",
+          "You can claim up to {amount} freebets within {duration} days": "Můžete si nárokovat až {{amount}} volných sázek během {{duration}} dnů",
+          "You can claim up to {amount} freebets within {duration} hours": "Můžete si nárokovat až {{amount}} volných sázek během {{duration}} hodin",
+          "You can claim up to {amount} freebets within {duration} minutes": "Můžete si nárokovat až {{amount}} volných sázek během {{duration}} minut",
+          "You already have a ticket for this challenge": "Už máte lístek na tuto výzvu",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Poslední šance na umístění sázky. Vaše relace bude z důvodu nečinnosti ukončena.",
+          "You've got a Free Bet!": "Máte sázku zdarma!",
+          "You have reached the Maximum Win amount!": "Dosáhli jste částky Maximální výhry!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Pro získání sázky zdarma musí být vaše minimální sázka za posledních {{duration}} minut alespoň {{amount}}. {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Pro získání sázky zdarma musí být váš minimální zůstatek alespoň {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Zpráva zablokována z důvodu zakázaného obsahu nebo detekce spamu.",
+          "The selected room is unavailable. You have been connected to another room.": "Vybraný server není k dispozici. Byli jste připojeni k jinému serveru.",
+          "Too many requests": "Příliš mnoho požadavků",
+          "Round details are not available for this round": "Podrobnosti kola pro toto kolo nejsou k dispozici"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Dostupné sázky zdarma:",
+        "All free bets spent!": "Všechny sázky zdarma využity!",
+        "Minimum cashout multiplier:": "Min. výplata:",
+        "Manage": "Spravovat"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Leden",
+        "Feb": "Únor",
+        "Mar": "Březen",
+        "Apr": "Duben",
+        "May": "Květen",
+        "Jun": "Červen",
+        "Jul": "Červenec",
+        "Aug": "Srpen",
+        "Sep": "Září",
+        "Oct": "Říjen",
+        "Nov": "Listopad",
+        "Dec": "Prosinec"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Sázka {{betId}}",
+    "Cash Out": "Vybrat výhru"
+  },
+  "challenges": {
+    "Active": "Aktivní",
+    "Archive": "Archiv",
+    "Guaranteed": "Zaručené",
+    "How to play": "Jak hrát?",
+    "Tasks": "Úkoly",
+    "Tickets": "Tikety",
+    "Start:": "Začátek:",
+    "End:": "Konec:",
+    "Players": "Hráči",
+    "Scored": "Získáno",
+    "By joining the event, you are agreeing to the:": "Připojením k události souhlasíte s:",
+    "Leaderboard": "Žebříček",
+    "No players yet :(": "Zatím žádní hráči :(",
+    "You can be one of the first!": "Můžete být mezi prvními!",
+    "Total Players": "Hráčů celkem",
+    "Total Prizes": "Ceny celkem",
+    "Detailed rules": "Podrobná pravidla",
+    "Other Information": "Další informace",
+    "Min. Bet:": "Min. sázka:",
+    "Prizes": "Ceny",
+    "Left": "Zbývá",
+    "Points scored": "Získané body",
+    "About Points": "O bodech",
+    "Points Mult.": "Násob. bodů",
+    "Yes": "Ano",
+    "Position": "Pozice",
+    "Place": "Místo",
+    "Prize pool": "Fond výher",
+    "Show all": "Zobrazit vše",
+    "No Active Tickets. Yet!": "Zatím žádné aktivní tikety!",
+    "No Archive Tickets. Yet!": "Zatím žádné tikety v archivu!",
+    "Joining the Challenge requires Ticket": "Pro připojení k výzvě je potřeba tiket",
+    "CASH PRIZE": "PENĚŽNÍ VÝHRA",
+    "Cash Prize": "Peněžní výhra",
+    "Tournament": "Turnaj",
+    "Mission": "Mise",
+    "action": {
+      "Back to top": "Zpět nahoru",
+      "Take my Prize": "Vyzvednout výhru",
+      "Join": "Připojit se"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Úspěšně jste se připojili k misi. Počkejte na zahájení.",
+        "You've already claimed your prize! See you at the next challenge": "O svou výhru jste se již přihlásili! Uvidíme se v další soutěži 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Ups! Mise je pozastavena. Brzy bude\nobnovena 😕",
+        "xMission is over! See you at the next challenge": "Mise je u konce! Uvidíme se na další soutěži 😊",
+        "xMission is over! Try harder next time!": "Mise je u konce! 😕\nPříště se snažte víc!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Vaše sázka je nižší než minimální {{amount}} {{currency}} pro misi! Postup je pozastaven."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Úspěšně jste se připojili k turnaji. Počkejte na zahájení.",
+        "You've already claimed your prize! See you at the next challenge": "O svou výhru jste se již přihlásili! Uvidíme se v další soutěži 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Ups! Turnaj je pozastaven. Brzy bude\nobnoven 😕",
+        "xTournament is over! See you at the next challenge": "Turnaj je u konce! Uvidíme se na další soutěži 😊",
+        "xTournament is over! Try harder next time!": "Turnaj je u konce! 😕\nPříště se snažte víc!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Vaše sázka je nižší než minimální {{amount}} {{currency}} pro turnaj! Postup je pozastaven."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Jak hrát?",
+        "Welcome": "Vítejte v misi! Připravte se na napínavé výzvy a získejte skvělé odměny.",
+        "Here’s how it works:": "Jak to funguje:",
+        "joinTheChallenge": {
+          "title": "Připojte se k misi",
+          "text": "Když je mise vyhlášena, jednoduše klikněte na tlačítko „Připojit se“ a potvrďte svou účast. Nenechte si to ujít!"
+        },
+        "taskProgress": {
+          "title": "Postup úkolů",
+          "text": "Jakmile mise začne, uvidíte ukazatel postupu, který sleduje plnění úkolů. Hrajte hru a plňte konkrétní úkoly přiřazené k misi."
+        },
+        "fightForYourPrize": {
+          "title": "Bojujte o svou výhru",
+          "text": "Pospěšte si! Čas je omezený, takže musíte misi dokončit včas, abyste získali výhru.",
+          "textPrizeFundLimited": "Pospěšte si! Výherní fond pro Misi je omezený, takže čím rychleji splníte všechny úkoly, tím větší šanci máte na získání odměn."
+        },
+        "challengeCompletion": {
+          "title": "Dokončení mise",
+          "text": "Jakmile úspěšně dokončíte všechny úkoly mise, budete mít nárok na získání výher. Vzrušující, že?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Připojte se k misi, hrajte co nejlépe a snažte se být mezi výherci. Hodně štěstí v misi!",
+        "Detailed rules": "Podrobná pravidla"
+      },
+      "xTournament": {
+        "title": "Jak hrát?",
+        "Welcome": "Vítejte v turnaji! Připravte se na napínavé výzvy a získejte skvělé odměny.",
+        "Here’s how it works:": "Jak to funguje:",
+        "joinTheChallenge": {
+          "title": "Připojte se k turnaji",
+          "text": "Když je turnaj vyhlášen, jednoduše klikněte na tlačítko \"Připojit se\" a potvrďte svou účast. Nenechte si to ujít!"
+        },
+        "taskProgress": {
+          "title": "Postup úkolů",
+          "text": "Jakmile turnaj začne, uvidíte ukazatel skóre, který sleduje vaše body. Hrajte hru a plňte konkrétní úkoly přiřazené k turnaji."
+        },
+        "fightForYourPrize": {
+          "title": "Bojujte o svou výhru",
+          "text": "Pospěšte si! Fond výher turnaje je rozdělen podle umístění, takže čím více bodů získáte, tím větší máte šanci vyhrát cenu."
+        },
+        "challengeCompletion": {
+          "title": "Dokončení turnaje",
+          "text": "Jakmile turnaj skončí a o umístěních je rozhodnuto, můžete mít nárok na získání výher. Vzrušující, že?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Připojte se k turnaji, hrajte co nejlépe a snažte se být mezi výherci. Hodně štěstí v turnaji!",
+        "Detailed rules": "Podrobná pravidla"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Pravidla mise",
+        "stepInto": "Vstupte do světa Spribe misí, kde na vás čekají napínavé výzvy a úkoly. Dokončete je včas a získejte odměny. Je to váš osobní závod s časem o lákavé ceny. Připojte se nyní, splňte svou misi a vyzvedněte si odměnu!",
+        "rules": {
+          "title": "Pravidla",
+          "point1": "Chcete-li se zúčastnit mise, klikněte na tlačítko \"Připojit se\" a počkejte, až mise začne.",
+          "point2": "Chcete-li misi dokončit, splňte všechny úkoly včas.",
+          "point3": "Plňte úkoly mise a zajistěte, aby všechny akce a sázky odpovídaly pravidlům mise a probíhaly v aktivním časovém rámci.",
+          "point4": "Do mise se započítávají pouze sázky vsazené ve vybrané měně.",
+          "point5": "Pokud akce splní požadavky více úkolů, přispívá k úspěšnému splnění všech těchto úkolů.",
+          "point6": "Při účasti v misích můžete kromě základních sázek použít i sázky zdarma.",
+          "point7": "Pokud operátor zruší misi před jejím dokončením, považuje se za ukončenou v okamžiku zrušení a ceny budou uděleny všem hráčům, kteří splnili podmínky mise.",
+          "point8": "Mise může být pozastavena kvůli technickým problémům nebo jiným nepředvídaným okolnostem.",
+          "point9": "Během pozastavení bude postup pozastaven a akce se nebudou započítávat do dokončení.",
+          "point10": "Operátor si vyhrazuje právo misi zrušit z důvodu technických problémů nebo jiných nepředvídaných okolností.",
+          "point11": "Operátor se může rozhodnout rozdělit některé nebo všechny ceny ručně, podle uvážení operátora a v souladu s podmínkami platformy.",
+          "betTypes": {
+            "noneAllowed": "Při účasti v misích nemůžete kromě základních sázek použít bonusové peníze ani sázky zdarma.",
+            "bonusMoneyAllowed": "Při účasti v misích můžete kromě základních sázek použít bonusové peníze.",
+            "bonusMoneyNotAllowed": "Při účasti v misích nelze kromě základních sázek použít bonusové peníze.",
+            "freeBetsNotAllowed": "Při účasti v misích nelze kromě základních sázek použít sázky zdarma.",
+            "allAllowed": "Při účasti v misích můžete kromě základních sázek použít bonusové peníze i sázky zdarma."
+          }
+        },
+        "tasks": {
+          "title": "Úkoly",
+          "beforeYouBegin": "Než začnete, zkontrolujte požadavky mise:",
+          "WIN_MONEY_IN_TOTAL": "Pro splnění tohoto úkolu musí hráč dosáhnout celkové výplaty výher ve výši {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Pro splnění tohoto úkolu musíte v jednom kole získat jednu výhru s násobitelem alespoň {{targetMinMultiplier}}x.",
+          "BET_IN_TOTAL": "Pro splnění tohoto úkolu musí hráč dosáhnout celkové vsazené částky {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Pro splnění tohoto úkolu musí hráč dosáhnout souhrnné hodnoty {{goal}}x ze všech svých výherních násobitelů.",
+          "NET_PROFIT_IN_TOTAL": "Pro splnění tohoto úkolu musí hráč dosáhnout celkového čistého zisku {{goal}} {{currency}} (celková výše výher minus celková výše sázek).",
+          "PLACE_BETS": "Pro splnění tohoto úkolu musí hráč podat celkem {{goal}} jednotlivých sázek.",
+          "The bet should be at least minBet currency.": "Sázka musí být alespoň {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Ceny",
+          "point1": "Chcete-li získat cenu, dokončete misi před jejím koncem.",
+          "point2": "Po úspěšném splnění všech úkolů mise v daném časovém rámci si můžete vyzvednout výhru kliknutím na tlačítko \"Vyzvednout výhru\".",
+          "point2-1": "Průběh výzvy se aktualizuje pouze během její aktivity. Jakmile se fond výher vyčerpá nebo vyprší čas, aktualizace postupu se zastaví.",
+          "point3": "Pokud vyhrajete cenu, ale nevyzvednete si ji, bude po skončení mise automaticky připsána na váš účet.",
+          "point3-1": "Doba připsání speciální ceny se může lišit v závislosti na operátorovi. Pro více informací kontaktujte prosím svého poskytovatele kasina.",
+          "point4": "Pokud operátor zruší misi před jejím dokončením, bude považována za ukončenou v okamžiku zrušení a ceny budou uděleny všem hráčům, kteří splnili podmínky mise."
+        },
+        "pleaseNote": "Vezměte prosím na vědomí minimální výši sázky požadovanou pro účast v misi. Ujistěte se, že vaše sázka této stanovené hranice dosahuje nebo ji překračuje, abyste splnili podmínky."
+      },
+      "xTournament": {
+        "title": "Pravidla turnaje",
+        "stepInto": "Vstupte do světa turnajů Spribe, kde vás čekají napínavé výzvy a úkoly. Získejte co nejvíce bodů a ovládněte žebříček. Je to závod s časem a ostatními hráči o skvělé ceny. Připojte se nyní a předveďte své dovednosti!",
+        "rules": {
+          "title": "Pravidla",
+          "point1": "Chcete-li se zúčastnit turnaje, klikněte na tlačítko \"Připojit se\" a počkejte, až výzva začne.",
+          "point2": "Chcete-li vyhrát turnaj, sbírejte body plněním úkolů a postupujte v žebříčku, abyste získali nejlepší cenu.",
+          "point3": "Do turnaje se započítávají pouze sázky vsazené ve vybrané měně.",
+          "point4": "Při účasti v turnaji můžete kromě základních sázek použít i sázky zdarma.",
+          "point5": "Turnaj může být pozastaven kvůli technickým problémům nebo jiným nepředvídaným okolnostem.",
+          "point6": "Během pozastavení bude postup pozastaven a akce se nebudou započítávat do dokončení.",
+          "point7": "Operátor si vyhrazuje právo turnaj zrušit z důvodu technických problémů nebo jiných nepředvídaných okolností.",
+          "point8": "Operátor se může rozhodnout rozdělit některé nebo všechny ceny ručně, podle uvážení operátora a v souladu s podmínkami platformy.",
+          "betTypes": {
+            "noneAllowed": "Při účasti v turnaji nemůžete kromě základních sázek použít bonusové peníze ani sázky zdarma.",
+            "bonusMoneyAllowed": "Při účasti v turnaji můžete kromě základních sázek použít bonusové peníze.",
+            "bonusMoneyNotAllowed": "Při účasti v turnaji nelze kromě základních sázek použít bonusové peníze.",
+            "freeBetsNotAllowed": "Při účasti v turnaji nelze kromě základních sázek použít sázky zdarma.",
+            "allAllowed": "Při účasti v turnaji můžete kromě základních sázek použít bonusové peníze i sázky zdarma."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Násobitel bodů",
+          "description": "Čím vyšší sázka, tím větší boost! Vyšší sázky odemykají vyšší násobitele bodů. Podívejte se na rozsahy sázek níže a zjistěte svůj aktuální násobitel.",
+          "From": "Od",
+          "To": "Do",
+          "Points Mult.": "Násob. bodů",
+          "Max Bet": "Max. sázka"
+        },
+        "tasks": {
+          "title": "Úkoly",
+          "beforeYouBegin": "Než začnete, zkontrolujte požadavky turnaje:",
+          "WIN_MONEY_IN_TOTAL": "Vítězem je hráč s nejvyšší celkovou částkou vyhraných peněz. Výběry výhry musí být alespoň ve výši {{pointsConversionFactor}} {{currency}} = 1 bod.",
+          "BET_IN_TOTAL": "Vítězem je hráč s nejvyšší celkovou vsazenou částkou. {{pointsConversionFactor}} {{currency}} = 1 bod.",
+          "PLACE_BETS": "Vítězem je hráč, který podá nejvyšší celkový počet jednotlivých sázek. {{pointsConversionFactor}} = 1 bod.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Vítězem je hráč s nejvyšším souhrnným součtem všech svých výherních násobitelů. {{pointsConversionFactor}}x = 1 bod.",
+          "CATCH_HIGHEST_MULTIPLIER": "Vítězem je hráč, který v turnaji získá jeden nejvyšší násobitel. {{pointsConversionFactor}}x = 1 bod.",
+          "NET_PROFIT_IN_TOTAL": "Vítězem je hráč s nejvyšším celkovým čistým ziskem (celková výše výher minus celková výše sázek). {{pointsConversionFactor}} {{currency}} = 1 bod."
+        },
+        "prizes": {
+          "title": "Ceny",
+          "point1": "Chcete-li získat cenu, soutěžte v turnaji až do jeho konce.",
+          "point2": "Každý výherce obdrží cenu podle svého konečného umístění.",
+          "point2-1": "Průběh výzvy se aktualizuje pouze během její aktivity. Jakmile se fond výher vyčerpá nebo vyprší čas, aktualizace postupu se zastaví.",
+          "point3": "Pokud je k umístění přiřazena výhra, bude po skončení turnaje automaticky připsána na váš účet.",
+          "point3-1": "Doba připsání speciální ceny se může lišit v závislosti na operátorovi. Pro více informací kontaktujte prosím svého poskytovatele kasina.",
+          "point4": "Seznam účastníků si můžete prohlédnout v modálním okně Žebříček."
+        },
+        "pleaseNote": "Vezměte prosím na vědomí minimální výši sázky požadovanou pro účast v turnaji. Ujistěte se, že vaše sázka této stanovené hranice dosahuje nebo ji překračuje, abyste splnili podmínky."
+      },
+      "shared": {
+        "point1": "Do postupu ve výzvě se započítávají pouze sázky podané ze zůstatku s reálnými penězi. Sázky podané z bonusových prostředků se do této výzvy nezapočítávají."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Získejte násobitel {{targetMinMultiplier}}x nebo vyšší",
+      "WIN_MONEY_IN_TOTAL": "Vyhrajte celkem {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Vsadit celkem {{goal}} {{currency}}",
+      "PLACE_BETS": "Podat celkem {{goal}} jednotlivých sázek",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Nasbírejte celkem {{goal}}x v násobitelích",
+      "NET_PROFIT_IN_TOTAL": "Dosáhněte čistého zisku {{goal}} {{currency}}",
+      "Min. bet": "Min. sázka – {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Sbírat výhry",
+          "description": "Vítězem je hráč s nejvyšší celkovou částkou vyhraných peněz. {{pointsConversionFactor}} {{currency}} = 1 bod."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Podat sázky",
+          "description": "Vítězem je hráč s nejvyšší celkovou částkou vsazených peněz. {{pointsConversionFactor}} {{currency}} = 1 bod."
+        },
+        "PLACE_BETS": {
+          "name": "Podat jednotlivé sázky",
+          "description": "Vítězem je hráč, který podá nejvyšší celkový počet jednotlivých sázek. {{pointsConversionFactor}} = 1 bod."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Sbírat násobitele",
+          "description": "Vítězem je hráč s nejvyšším souhrnným součtem všech svých výherních násobitelů. {{pointsConversionFactor}}x = 1 bod."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Získat nejvyšší násobitel",
+          "description": "Vítězem je hráč, který v turnaji získá jeden nejvyšší násobitel. {{pointsConversionFactor}}x = 1 bod."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "S nejvyšším čistým ziskem",
+          "description": "Vítězem je hráč s nejvyšším celkovým čistým ziskem (celková výše výher minus celková výše sázek). {{pointsConversionFactor}} {{currency}} = 1 bod."
+        },
+        "Min. bet": "Min. sázka – {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Úkol splněn:",
+        "Challenge completed. Take your prize!": "Mise dokončena. Vyzvedněte si výhru!",
+        "Prize has been paid. Congratulations!": "Výhra byla vyplacena. Gratulujeme!",
+        "Challenge ended: all prizes have been won": "Mise skončila: všechny ceny byly vyhrány",
+        "Challenge has been paused": "Mise byla pozastavena",
+        "Challenge has been resumed": "Mise byla obnovena",
+        "You have been removed from the Challenge by the Administrator": "Administrátor vás z mise odebral",
+        "Challenge was canceled": "Mise byla zrušena",
+        "Challenge is over! See you at the next challenge!": "Mise skončila! Uvidíme se u další výzvy!",
+        "Challenge has started! Good luck!": "Mise začala! Hodně štěstí!"
+      },
+      "Tournament": {
+        "Task completed:": "Úkol splněn:",
+        "Challenge completed. Take your prize!": "Turnaj dokončen. Vyzvedněte si výhru!",
+        "Prize has been paid. Congratulations!": "Výhra byla vyplacena. Gratulujeme!",
+        "Challenge ended: all prizes have been won": "Turnaj skončil: všechny ceny byly vyhrány",
+        "Challenge has been paused": "Turnaj byl pozastaven",
+        "Challenge has been resumed": "Turnaj byl obnoven",
+        "You have been removed from the Challenge by the Administrator": "Administrátor vás z turnaje odebral",
+        "Challenge was canceled": "Turnaj byl zrušen",
+        "Challenge is over! See you at the next challenge!": "Turnaj skončil! Uvidíme se u další výzvy!",
+        "Challenge has started! Good luck!": "Turnaj začal! Hodně štěstí!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Online:",
+    "Pinned Messages": "Připnuté zprávy",
+    "New messages": "Nové zprávy",
+    "Send Rain": "Poslat rain",
+    "Your message...": "Vaše zpráva...",
+    "Total amount": "Celková částka",
+    "Total:": "Celkem:",
+    "Rain": "Déšť",
+    "Quantity:": "Množství:",
+    "Claim": "Vyzvednout",
+    "Claimed": "Vyzvednuto",
+    "Distributed": "Rozdáno",
+    "Expired": "Vypršelo",
+    "Tickets Giveaway": "Rozdávání tiketů",
+    "Tickets": "Tikety",
+    "Spam Filter...": "Spamový filtr...",
+    "Search emoji..": "Hledat emoji..",
+    "Number of players": "Počet hráčů",
+    "Amount per player": "Částka na hráče",
+    "This feature will give selected amount to random users in chat.": "Tato funkce přidělí vybranou částku náhodným uživatelům v chatu.",
+    "chat-message": {
+      "Good job! 😮": "Dobrá práce! 😮",
+      "Wow! 😮": "Páni! 😮",
+      "Awesome! 🌟": "Skvělé! 🌟",
+      "Cool! 😎": "Super! 😎",
+      "That's huge! 🛩": "To je obrovské! 🛩",
+      "Congratulations 👏": "Gratulujeme 👏",
+      "Best in this round with HUGE WIN! 👏": "Nejlepší v tomto kole s OBROVSKOU VÝHROU! 👏",
+      "chat-message-ban": {
+        "you": " Vy",
+        "have been": " jste byli",
+        "has been": " byl",
+        "banned-other": " zabanován",
+        "banned-me": " zabanováni",
+        "from chat": " z chatu",
+        "from chat for": " z chatu na",
+        "from chat until": " z chatu až do",
+        "from chat permanently": " z chatu trvale",
+        "day": " d",
+        "hour": " h",
+        "min": " m",
+        "sec": " s",
+        "reason": ". Důvod: ",
+        "Reason:": "Důvod:",
+        "strong language": "Hrubé vyjadřování",
+        "spam": "Spam",
+        "players": " hráči"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Přístup na chat je omezen pro hráče s zůstatkem nižším než {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Přístup k chatu je omezen pro hráče, kteří za posledních {{duration}} dní vsadili méně než {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Přístup k chatu je omezen pro hráče, jejichž účet je aktivní méně než {{duration}} dní.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Zpráva zablokována pro porušení pravidel chatu. Další porušení může vést k banu.",
+        "You have been banned from chat. Reason: {reason}.": "Byl vám zakázán přístup do chatu. Důvod: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Byl vám zakázán přístup na chat až do {{date}}. Důvod: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Spamový filtr...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Oblíbené",
+          "people": "Lidé",
+          "nature": "Příroda",
+          "objects": "Objekty",
+          "places": "Místa",
+          "symbols": "Symboly"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Navázání chatového připojení",
+      "Chat has been disconnected.": "Chat byl odpojen.",
+      "Under maintenance": "V údržbě"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "PRAVIDLA CHATU",
+        "point1": "Při chatování neposílejte spam ani nepoužívejte nadměrné množství velkých písmen.",
+        "point2": "Chovejte se ohleduplně, neobtěžujte ostatní hráče a neurážejte je.",
+        "point3": "Nesdílejte osobní údaje o sobě ani o ostatních hráčích.",
+        "point4": "Nežebrejte ani nežádejte o půjčky, rain nebo spropitné.",
+        "point5": "Vyhněte se chování, které může být považováno za potenciální podvod.",
+        "point6": "Nezapojujte se do žádné formy reklamy, obchodování, prodeje, nákupu ani nabízení služeb.",
+        "point7": "Přístup na chat je omezen pro hráče s zůstatkem nižším než {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Přístup k chatu je omezen pro hráče, kteří za posledních {{minWagerPeriodInDays}} dnů vsadili méně než {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Přístup k chatu je omezen pro hráče, jejichž účet je aktivní méně než {{minLifetimePeriodInDays}} dní."
+      }
+    }
+  }
+}

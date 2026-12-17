@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "AIZLIDOJA!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Auto likme",
+        "auto cashout": "Auto izmaksa",
+        "Auto Play": "Automātiska spēle"
+      },
+      "auto-play": {
+        "Auto play options": "Auto spēles iespējas",
+        "Number of Rounds:": "Raundu skaits:",
+        "Stop if cash decreases by": "Apturēt, ja naudas daudzums ir mazāks, nekā",
+        "Stop if cash increases by": "Apturēt, ja naudas daudzums ir lielāks par",
+        "Stop if single win exceeds": "Apturēt, ja viena uzvara pārsniedz",
+        "Reset": "Atiestatīt",
+        "Start": "Sākt",
+        "Bet amount": "Likmes summa",
+        "Autoplay total amount:": "Automātiskās spēles kopējā summa:",
+        "Start Auto": "Sākt automātisko spēli"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Visas likmes",
+      "Previous": "Iepriekšējā",
+      "Round Result": "Kārtas Rezultāts",
+      "Bet": "Likme",
+      "Bets": "Likmes",
+      "Top": "Tops",
+      "Total win": "Kopējais laimests",
+      "date": "Datums",
+      "Player": "Spēlētājs",
+      "fairness": "Taisnīgums",
+      "Win": "Laimests",
+      "Result": "Rezultāts",
+      "Round max.": "Kārta maks.",
+      "top": {
+        "Date & Time": "Datums un laiks",
+        "X": "X",
+        "Win": "Laimests",
+        "Rounds": "Kārta",
+        "Day": "Diena",
+        "Month": "Mēnesis",
+        "Year": "Gads"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Noteikumi",
+      "New messages": "Jaunas ziņas",
+      "Total:": "Kopā:",
+      "Rain": "Nolīt",
+      "Claim": "Savākt",
+      "Claimed": "Savākts",
+      "Expired": "Beidzas",
+      "Number of players": "Spēlētāju skaits",
+      "Amount per player": "Summa vienam spēlētājam",
+      "chat-message": {
+        "Good job! 😮": "Labi pastrādāts! 😮",
+        "Wow! 😮": "Oho! 😮",
+        "Awesome! 🌟": "Satriecoši! 🌟",
+        "Cool! 😎": "Forši! 😎",
+        "That's huge! 🛩": "Iespaidīgi! 🛩",
+        "Congratulations 👏": "Apsveicam 👏",
+        "Best in this round with HUGE WIN! 👏": "Labākais šajā raundā ar MILZU LAIMESTU! 👏",
+        " made a rain! 🌧😊": " radīja lietu! 🌧😊",
+        "Free bets for everyone! 😊": "Bezmaksas likmes visiem! 😊",
+        "chat-message-ban": {
+          "you": " Jūs",
+          "have been": " esiet",
+          "has been": " esiet",
+          "banned-other": " bloķēts",
+          "banned-me": " bloķēts",
+          "from chat for": " no čata uz",
+          "day": " d",
+          "hour": " h",
+          "min": " m",
+          "sec": " s",
+          "reason": ". Iemesls: ",
+          "strong language": "Rupja leksika",
+          "spam": "Spams"
+        }
+      },
+      "chat-input": {
+        "please wait": "Spam filtrs...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Meklēt emodži...",
+            "favorites": "Izlase",
+            "people": "Cilvēki",
+            "nature": "Daba",
+            "objects": "Objekti",
+            "places": "Vietas",
+            "symbols": "Simboli"
+          },
+          "chat-input-tool-rain": {
+            "description": "Šī funkcija piešķirs atlasīto summu nejaušiem lietotājiem čatā.",
+            "amount per player": "Summa vienam spēlētājam,",
+            "number of players": "Spēlētāju skaits"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Sapratu",
+    "animation": "Animācija",
+    "archive": "Arhīvs",
+    "auto": "Auto",
+    "avatar": "Avatars",
+    "back": "Atpakaļ",
+    "bet": "Likme",
+    "cancel": "Atcelt",
+    "cash_out": "Izmaksāt",
+    "cashed_out": "Izmaksāts",
+    "Challenge Tickets": "Izsaukuma biļetes",
+    "change": "Mainīt",
+    "CHANGE": "MAINĪT",
+    "claim": "Savākt",
+    "CLAIM": "SAVĀKT",
+    "close": "Aizvērt",
+    "Game Room: Room #": "Spēļu Istaba: Istaba #{{value}}",
+    "Room #": "Istaba #{{value}}",
+    "multiplier": "Koeficents",
+    "continue": "Turpināt",
+    "emoji": "Emodži",
+    "End balance": "Beigu bilance",
+    "free_bets": "Bezmaksas likmes",
+    "game_limits": "Spēles ierobežojumi",
+    "game_rules": "Spēles noteikumi",
+    "home": "Uz sākumekrānu",
+    "how_to_play": "Kā spēlēt",
+    "load_more": "Ielādēt vairāk",
+    "music": "Mūzika",
+    "my_bet_history": "Manu likmju vēsture",
+    "notification": "Paziņojums",
+    "Other_Settings": "Citi iestatījumi",
+    "provably_fair_settings": "Provably Fair iestatījumi",
+    "rain": "Nolīt",
+    "random": "Nejaušs",
+    "reply": "Atbildēt",
+    "round": "Raunds",
+    "round_history": "Kārtas vēsture",
+    "save": "Saglabāt",
+    "Settings": "Iestatījumi",
+    "sound": "Skaņa",
+    "Start_balance": "Sākuma bilance",
+    "stop": "Stop",
+    "thank_you_for_playing": "Paldies par spēli",
+    "This_functionality_is_disabled": "Šī funkcionalitāte ir atspējota",
+    "total": "Kopā",
+    "WAITING_FOR_NEXT_ROUND": "GAIDA NĀKAMO KĀRTU",
+    "waiting_for_next_round": "Gaidām nākošo raundu",
+    "watch": "Skaties",
+    "what_is_provably_fair": "Kas ir Provably Fair",
+    "win": "Vinnests",
+    "Connection...": "Savienojums...",
+    "modals": {
+      "free-bets-management": {
+        "title": "PĀRVALDĪT BEZMAKSAS LIKMES",
+        "play with cash": "Spēlēt ar naudu",
+        "active free bets": "AKTĪVĀS BEZMAKSAS LIKMES",
+        "quantity": "Daudzums",
+        "granted": "Piešķirts:",
+        "min cashout coefficient": "Min. izmaksas koeficients:",
+        "expires": "Beidzas:",
+        "no active free bets": "Nav aktīvu bezmaksas likmju. Pagaidām!",
+        "nothing yet": "Pagaidām nekas"
+      },
+      "fairness": {
+        "server seed": "Servera kombinācija:",
+        "server tip": "Ģenerēta no mums",
+        "client seed": "Klienta kombinācija:",
+        "client tip": "Ģenerēta no spēlētāja",
+        "player": "Spēlētājs N{{value}}:",
+        "seed": "Kombinācija:",
+        "not enough": "Nepietiek spēlētāju",
+        "hash": "Kombinēts sajaukts SHA512:",
+        "hash tip": "Kombinācijas ir apvienotas un pārveidotas jauktā SHA512. Šis ir Jūsu spēles rezultāts",
+        "hex": "Hex:",
+        "decimal": "Decimāls:",
+        "result": "Rezultāts:",
+        "help": "Instrukcijām skatiet"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Šī spēle izmanto Provably Fair tehnoloģiju, lai noteiktu spēles rezultātu. Šis rīks Jums dod iespēju mainīt savu kombināciju un pārbaudīt spēles taisnīgumu."
+        },
+        "seed-change": {
+          "change seed": "MAINĪT KOMBINĀCIJU",
+          "enter new seed": "Ievadīt jaunu kombināciju:"
+        },
+        "alert": "Jūs nevariet mainīt kombināciju kamēr likme ir aktīva",
+        "client-part": {
+          "title": "Klienta (jūsu) sākotnējā vērtība:",
+          "text": "Raunda rezultāts tiek noteikts apvienojot servera kombināciju un pirmās 3 raunda likmes.",
+          "random": "Nejauši izvēlēts uz katru jauno spēli",
+          "current": "Esošais:",
+          "manual": "Ievadīt manuāli"
+        },
+        "server seed": "Servera sākotnējā vērtība SHA256:",
+        "bottom": "Katras likmes taisnīgumu varat pārbaudīt likmju vēsturē"
+      },
+      "game-avatar": {
+        "title": "MAINĪT AVATĀRU"
+      },
+      "Change Room": {
+        "title": "MAINĪT ISTABU",
+        "text": "Mainot istabu, spēle tiks restartēta. Vai vēlaties turpināt?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator ir jaunās paaudzes azartspēļu izklaide. Laimējiet vairākas reizes dažu sekunžu laikā! Aviator ir veidots uz Provably Fair sistēmas, kas šobrīd ir vienīgā patiesā godīguma garantija azartspēļu nozarē.",
+          "main-text-neutral": "Šī spēle ir jaunās paaudzes iGaming izklaide. Jūs varat laimēt vairākas reizes vairāk dažu sekunžu laikā! Spēle ir veidota uz Provably Fair sistēmas, kas šobrīd ir vienīgā patiesā godīguma garantija azartspēļu nozarē.",
+          "link": "Lasīt vairāk par Provably Fair sistēmu",
+          "steps": {
+            "title": "Aviator ir tikpat viegli spēlēt kā skaitīt 1-2-3:",
+            "title-neutral": "Šī spēle ir tikpat viegli spēlējama kā skaitīt 1-2-3:",
+            "first-step": " pirms pacelšanās.",
+            "second-step": " kā Lucky Plane paceļas un palielinās Jūsu laimests.",
+            "third-step": "pirms lidmašīna pazūd un laimē X reizes vairāk!",
+            "text": "Atcerieties, ja Jums nepietika laika, lai izņemtu naudu pirms aizlido laimīgā lidmašīna, Jūsu likme tiek zaudēta. Aviator ir tik aizraujošs! Riskējiet un laimējiet. Viss ir Jūsu rokās!",
+            "text-neutral": "Taču atcerieties: ja Jums nepietika laika, lai izņemtu naudu pirms aizlido laimīgā lidmašīna, Jūsu likme tiks zaudēta. Spēle ir tīra aizrautība! Riskējiet un laimējiet. Viss ir Jūsu rokās!"
+          },
+          "details": {
+            "title": "Skatīt vairāk",
+            "point1": "Laimesta koeficents sākas ar 1x un pieaug arvien vairāk, kad laimīgā lidmašīna paceļas.",
+            "point2": "Jūsu laimests tiek aprēķināts pēc koeficenta, ar kuru Jūs veicāt naudas izmaksu un tad tiek reizināts ar Jūsu likmi.",
+            "point3": "Pirms katra raunda sākuma mūsu provably fair nejaušo skaitļu ģenerators ģenerē koeficientu, pie kura aizlidos Laimīgā lidmašīna. Jūs varat pārbaudīt šīs ģenerēšanas godīgumu, noklikšķinot uz {{icon}} ikonas cilnē Top.",
+            "multiplierFormula": "Reizinātāja palielināšanas ātrums mainās, un to var noteikt, izmantojot formulu: reizinātājs = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "SPĒLES FUNKCIJAS",
+            "bet-cashout": {
+              "title": "Likmes un naudas izmaksas",
+              "point1": "Izvēlieties summu un nospiediet pogu “Likme”, lai veiktu likmi.",
+              "point2": "Jūs varat veikt divas likmes vienlaicīgi, pievienojot otru likmju paneli. Lai pievienotu otru likmju paneli, nospiediet pluszīmes ikonu, kas atrodas pirmā likmes paneļa augšējā labajā stūrī.",
+              "point3": "Nospiediet pogu “Naudas izmaksa”, lai izņemtu laimestu. Jūsu laimests tiek reizināts ar naudas izmaksas koeficientu.",
+              "point4": "Jūsu likme ir zaudēta, ja neesat izņēmis naudu pirms lidmašīna aizlido.",
+              "point4-example-1": "Piemēram:",
+              "point4-example-2": "Ja lidmašīna avarē ar reizinātāju 1.25x, tas nozīmē, ka reizinātājs sasniedza 1.24x un pēc tam avarēja.",
+              "point4-example-3": "1.25x tiek uzskatīts par avārijas reizinātāju. Ja Jūs iestatāt automātisko izmaksu uz 1.25x, Jūsu likme tiek zaudēta, jo lidmašīna avarēja pirms noteiktās automātiskās izmaksas.",
+              "point4-example-4": "Vienmēr pārliecinieties, ka izņemat naudu pirms reizinātāja avārijas, lai nodrošinātu savu laimestu!",
+              "point5": "Jūs varat atcelt likmi, nospiežot pogu \"Atcelt\", ja kārta vēl nav sākusies.",
+              "point6": "Pielāgojiet likmes lielumu, izmantojot pogas \" + \" un \" -\", lai mainītu likmes summu. Jūs vēl varat izvēlēties likmes lielumu, izmantojot iepriekš iestatītās vērtības, vai ievadīt vērtību manuāli."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Auto spēlēšana un naudas izmaksāšana",
+              "point1": "Auto spēli var aktivizēt likmju panelī izvēloties “Auto”, un nospiežot pogu “Auto spēle”.",
+              "point2": "Opcija auto spēles panelī “Apturēt, ja nauda samazinās par” pārtrauc auto spēli, ja atlikums ir mazāks par norādīto summu.",
+              "point3": "Opcija auto spēles panelī “Apturēt, ja nauda palielinās par” pārtrauc auto spēli, ja atlikums ir lielāks par norādīto summu.",
+              "point4": "Opcija auto spēles panelī “Apturēt, ja viena uzvara pārsniedz” pārtrauc auto spēli, ja viena uzvara pārsniedz norādīto summu.",
+              "point5": "Automātiskā naudas izmaksa ir pieejama likmju paneļa sadaļā “Automātiski”. P pēc aktivizēšanas Jūsu likme tiks automātiski izņemta, kad sasniegs norādīto koeficientu.",
+              "point6": "Auto spēle tiek aktivizēta likmju panelī izvēloties “Auto”, un atzīmējot “Auto likme”. Pēc aktivizēšanas likmes tiks veiktas automātiski, taču, lai izņemtu naudu, Jums katrā raundā jānospiež poga “Izmaksa”. Ja vēlaties, lai likme tiktu automātiski izņemta, izmantojiet opciju “Auto izmaksa”",
+              "point5-detailed": "Auto izmaksa ir pieejama, nospiežot uz pogas ‘Auto’ Bet panelī. Pēc aktivizēšanas Jūsu likme tiks automātiski iekasēta, kad tiks sasniegts izvēlētais koeficienta skaitlis. Ja lidmašīna ir aizlidojusi, kad koeficients atbilst tam, kuru esat izvēlējies automātiskai naudas izņemšanai, kārta tiek uzskatīta par zaudētu. Piemēram, ja automātiskais izmaksas režīms ir iestatīts uz 1,5 x un lidmašīna paceļas tajā pašā 1,5 x koeficientā, kārta tiek zaudēta.",
+              "point7": "Pirms Auto spēles sākšanas, izvēlieties likmes lielumu atkarībā no sava spēles budžeta. Kā to var izdarīt, ir aprakstīts Bet & cash out sadaļā.",
+              "point8": "Konfigurējot Auto spēles, izvēlieties no piedāvātajām opcijām raundu skaitu un vienu vai vairākus apstāšanās nosacījumus, piemēram, \"Apturēt, ja naudas daudzums ir mazāks, nekā\", \"Apturēt, ja naudas daudzums ir lielāks par\", \"Apturēt, ja viena uzvara pārsniedz\".",
+              "point9": "Jūs varat pārtraukt Auto spēles, nospiežot pogu Stop.",
+              "point10": "Konfigurējot automātisko spēli, izvēlieties no piedāvātajām opcijām raundu skaitu, pēc kura automātiskā spēle automātiski apstāsies.",
+              "point11": "Varat arī mainīt likmes summu, kas automātiski tiks veikta izvēlētajam raundu skaitam. "
+            },
+            "live-bets-statistics": {
+              "title": "Tiešsaistes likmes un statistika",
+              "point1": "Spēles interfeisa kreisajā pusē (vai zem likmju paneļa mobilajā ierīcē) atrodas tiešaistes likmju panelis. Šeit Jūs varat redzēt visas likmes, kas tiek veiktas pašreizējā raundā.",
+              "point2": "Dalieties ar raunda rezultātiem, nospiežot {{icon}} un ielīmējot čatā.",
+              "point3": "Sadaļā “Tops” ir atrodama spēles statistika. Te Jūs varat redzēt laimestus pēc summas vai naudas izmaksas koeficienta, kā arī redzēt raunda lielākos koeficientus."
+            },
+            "in-game-chat": {
+              "title": "Spēles čats",
+              "point1": "Spēles interfeisa labajā pusē (vai nospiežot čata ikonu augšējā labajā stūrī mobilajā ierīcē) atrodas čata panelis. Čatā var sazināties ar citiem spēlētājiem. Informācija čatā par milzīgajiem laimestiem tiek ievietota automātiski."
+            },
+            "free-bets": {
+              "point1": "Bezmaksas likmes statusu var pārbaudīt sadaļā Spēles izvēlne > Bezmaksas likmes. Bezmaksas likmes piešķir operators vai Lietus funkcija."
+            },
+            "rain-feature": {
+              "title": "Lietus funkcija",
+              "point1": "Operators var nomest Bezmaksas Likmes tērzēšanā, izmantojot Rain funkciju. Lai pieprasītu šīs Bezmaksas Likmes, nospiediet pogu \"Pieprasīt\", kad tās parādās tērzēšanā.",
+              "point2": "Spēlētāji var nomest Bezmaksas Likmes citiem, izmantojot paneli \"Rain\". Lai dalīties ar Bezmaksas Likmēm, tērzēšanas loga apakšā nospiediet pogu \"Rain\". Citi spēlētāji var paņemt tos, nospiežot pogu \"Pieprasīt\"."
+            },
+            "randomization": {
+              "title": "Nejaušības metode",
+              "point1": "Katra raunda koeficients tiek ģenerēts, izmantojot “Provably Fair” algoritmu, un ir pilnīgi pārskatāms un 100% godīgs. ",
+              "point2": "Provably Fair iestatījumus Jūs varat pārbaudīt un mainīt sadaļā Spēles izvēlne > Provably Fair iestatījumi.",
+              "point3": "Jūs varat pārbaudīt katra raunda godīgumu, nospiežot {{icon}} ikonu, kas atrodas pretī rezultātiem cilnēs „Manas likmes” vai „Augšā”."
+            },
+            "minimum_bet_value": {
+              "title": "Minimālā likmes vērtība",
+              "point1": "Šīs spēles minimālā likmes summa ir {{minBankValue}} {{currency}} (minimālā likme reizināta ar 1,01)."
+            },
+            "return-to-player": {
+              "title": "Spēlētāja ienākumi",
+              "point1": "Kopējā teorētiskā atdeve spēlētājam ir {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Spēļu Izvēlne",
+              "point1": "Piekļūstiet spēles izvēlnei, pieskaroties izvēlnes pogai ekrāna augšējā labajā stūrī.",
+              "point2": "Pārslēdziet slēdzi \"Skaņa\", lai ieslēgtu vai izslēgtu spēles skaņu.",
+              "point3": "Pārslēdziet slēdzi \"Mūzika\", lai ieslēgtu vai izslēgtu fona mūziku.",
+              "point4": "Pārslēdziet slēdzi \"Animācija\", lai ieslēgtu vai izslēgtu lidmašīnas animāciju.",
+              "point5": "Nospiediet pogu \"Limiti\", lai redzētu minimālo un maksimālo likmju limitus, kā arī maksimālo laimesta limitu.",
+              "point6": "Nospiediet pogu \"Manas Likmes Vēsture\", lai redzētu savu likmju vēsturi",
+              "point7": "Atveriet \"Spēles Noteikumus\", lai izlasītu detalizētus spēles noteikumus"
+            },
+            "multi-rooms": {
+              "title": "Vairākas Istabas",
+              "point1": "Katras spēles sesijas sākumā spēlētāji tiek nejauši iedalīti vienā no pieejamajām istabām un paliek šajā telpā līdz sesijas beigām. Spēlētājs var mainīt spēļu istabu, izvēloties vienu no pieejamajām iespējām spēļu izvēlnes sadaļā \"Spēļu Istaba\".",
+              "point2": "Katra istaba ģenerē raunda rezultātus neatkarīgi, izmantojot unikālus Server un Players Seed iestatījumus, lai garantētu Provably Fair rezultātus."
+            },
+            "other": {
+              "title": "Cits",
+              "point1": "Ja interneta savienojums tiek pārtraukts, kad likme ir aktīva, spēle automātiski izmaksā naudu ar pašreizējo koeficientu, un Jūsu bilancei tiek pievienota laimesta summa.",
+              "point1Version2": "Ja interneta savienojums tiek pārtraukts, kad likme ir aktīva, likme tiks zaudēta, ja vien naudas izņemšana vai maksimālā laimesta summa nav sasniegta.",
+              "point2": "Spēles aparatūras/programmatūras darbības traucējumu gadījumā visas spēļu likmes un naudas izmaksas tiek anulētas un atmaksātas.",
+              "unfinished game": "Nepabeigtas spēles gadījumā tiks veikta automātiska naudas izmaksa.",
+              "max_win": "Spēles laimests tiks automātiski izmaksāts, ja tas pārsniegs {{maxWin}} {{currency}} vai vairāk.",
+              "inactivityTime": "Ja spēlētāji paliek neaktīvi ilgāk par {{min}} minūtēm, sistēma automātiski pārtrauks neaktīvā spēlētāja sesiju."
+            },
+            "version": "Versija"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100% GODĪGA SPĒLE",
+        "top text": "\"Aviator\" pamatā ir kriptogrāfijas tehnoloģija, kuras nosaukums ir \"Provably Fair\". Šī tehnoloģija garantē 100% taisnīgu spēles rezultātu. Izmantojot šo tehnoloģiju, neviena trešā puse nevar iejaukties spēles procesā.",
+        "top text-neutral": "Šīs spēles pamatā ir kriptogrāfijas tehnoloģija, kuras nosaukums ir \"Provably Fair\". Šī tehnoloģija garantē 100% taisnīgu spēles rezultātu. Izmantojot šo tehnoloģiju, neviena trešā puse nevar iejaukties spēles procesā.",
+        "How does it work": "Kā tas darbojas",
+        "Simple": "Ātrais skaidrojums:",
+        "text1": "Katra raunda rezultāts (spēles \"Aizlido projām\" koeficients) netiek ģenerēts mūsu serveros. Tas tiek izveidots ar raunda spēlētāju palīdzību un ir pilnībā caurskatāms. Tādā veidā nevienam nav iespējams manipulēt ar spēles iznākumu. Kā arī ikviens var pārbaudīt un apstiprināt spēles taisnīgumu",
+        "more": "Vairāk informācijas:",
+        "text2-1": "Raunda rezultāts tiek iegūts no četriem neatkarīgiem raunda dalībniekiem: spēles operatora un pirmajiem 3 raunda labākajiem spēlētājiem. Operators ģenerē servera kombināciju (nejauši 16 simboli). Servera kombinācijas sajauktā versija ir publiski pieejama pirms raunda sākuma",
+        "text2-2": "(Lietotāja izvēlnē atzīmējiet \"Provably Fair iestatījumi\" un pēc tam \"Nākamā servera kombinācija SHA256\")",
+        "text2-3": "Klienta kombinācija tiek ģenerēta katra spēlētāja pusē un, kad sākas raunds, 3 labākie spēlētāji ģenerē raunda rezultātu. ",
+        "text2-4": "Kad raunds sākas, spēle apvieno servera kombināciju ar trim klienta kombinācijām. No apvienotajiem simboliem tiek ģenerēts sajaukts SHA512, un no šī - spēles rezultāts.",
+        "video title": "Kā pārbaudīt",
+        "stats-1": "Spēles vēsturē varat pārbaudīt katra raunda godīgumu, noklikšķinot uz zaļās ikonas.",
+        "stats-2": "Atvērtajā logā Jūs redzēsiet servera kombināciju, 3 spēlētāju pāra kombinācijas, sajaukto kombināciju un raunda rezultātu.",
+        "settings-1": "Nākamā raunda servera kombinācijas jauktā versija ir publiski pieejama iestatījumu logā (lietotāja izvēlnē atzīmējiet \"Provably Fair iestatījumi\" un pēc tam \"Nākamā servera kombinācija SHA256\").",
+        "settings-2": "Šeit Jūs varat mainīt arī savu klienta kombināciju.",
+        "settings-3": "Ja vēlaties piedalīties raunda rezultātu ģenerēšanā, pārliecinieties, ka esiet starp pirmajiem 3 spēlētājiem, kuri šajā raundā veic likmi."
+      },
+      "quick-help": {
+        "step1": "Veicat likmi vai pat divas vienlaikus un gaidiet, kad sāksies raunds.",
+        "step2": "Skatieties uz laimīgo lidmašīnu. Jūsu laimests tiek reizināts ar lidmašīnas koeficientu.",
+        "step3": "Veic naudas izmaksu, pirms lidmašīna aizlido un nauda ir tava!",
+        "details": "sīkāki noteikumi"
+      },
+      "game-limits": {
+        "min-bet": "Minimālā likme",
+        "max-bet": "Maksimālā likme",
+        "max-win-one-bet": "Maksimālais laimests par vienu likmi",
+        "Maximum Multiplier, X:": "Maksimālais reizinātājs, X:"
+      },
+      "other_settings": {
+        "title": "CITI IESTATĪJUMI",
+        "Hide_My_Activity": "Nerādīt manas darbības",
+        "Hide_Live_Bets_and_Statistics": "Nerādīt Live likmes un statistiku"
+      },
+      "notification": {
+        "account_history": "Konta vēsture",
+        "alderney_message": "Šo spēli ir pārbaudījusi sertificēta laborotorija, ko licencējusi UKGC, MGA un citas iestādes. Spēli neregulē un neuzrauga Aldernijas Azartspēļu Kontroles Komisija un AAKK nepienākas rīkoties ar sūdzībām."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Mēģina izveidot savienojumu...",
+        "slow connection": "Lēns savienojums"
+      },
+      "disconnect-message": {
+        "text": "Jūs esat atvienots. Pārbaudiet interneta savienojumu un pārlādējiet pārlūku vai atgriezieties galvenajā lapā",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Jūsu reģionam spēli var spēlēt tikai ar {{allowedCurrencies}} valūtu (- ām)",
+        "Sorry, the game is not available in your region": "Atvainojiet, spēle jūsu reģionā nav pieejama",
+        "Session ended. The game was opened in another browser window.": "Sesija beigusies. Spēle tika atvērta citā pārlūkprogrammas logā."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Darbība atteikta jo šķiet aizdomīga",
+          "New seed not saved!": "Jaunā kombinācija nav saglabāta!",
+          "New seed saved!": "Jaunā kombinācija saglabāta!",
+          "This bet has already been added": "Šī likme jau ir izdarīta",
+          "Not enough balance": "Nepietiekama bilance",
+          "Bad request": "Nepareizs pieprasījums",
+          "Bet exists": "Likme eksistē",
+          "Free bet is not ready to cash out": "Bezmaksas likme nav gatava izmaksai",
+          "Bet is already cashed out": "Likme jau ir iekasēta",
+          "Free bet is not found": "Bezmaksas likme nav atrasta",
+          "No free bets left": "Nav palikušas bezmaksas likmes",
+          "Stage time out": "Noilgums",
+          "Something went wrong": "Kaut kas nogāja greizi",
+          "You have cashed out!": "Jūs esat izņēmis naudu!",
+          "Bet {{betId}} has been cashed out!": "Likme {{betId}} ir iekasēta!",
+          "Low balance": "Zema bilance",
+          "chat-low-balance": "Lai izmantotu čatu, Jūsu bilance nevar būt 0",
+          "Free bet has expired": "Bezmaksas likmes ir beigušās",
+          "No free bets remaining": "Bezmaksas likmes nav pieejamas",
+          "Rain can't be claimed": "Lietu nevar apstiprināt",
+          "Rain place not found": "Rain bonusa vieta nav atrasta",
+          "Anti spam delay time has not expired": "Pret spama aizkavēšanas laiks nav beidzies",
+          "copied": "Nokopēts!",
+          "copied-for-chat": "Nokopēts čatam!",
+          "rain-has-been-dropped": "🌧Lietus ir nolijis. Pasteidzieties iegūt savu daļu! →",
+          "Please, set number of rounds": "Lūdzu, nosakiet raundu skaitu",
+          "Can't set 0.00 as stop point": "Nevar iestatīt 0.00 kā apstāšanās punktu",
+          "Please, specify decrease or exceed stop point": "Lūdzu, norādiet samazināšanās vai pārsniegšanas apstāšanās punktu",
+          "Loss limit has been reached": "Sasniegts zaudējumu ierobežojums",
+          "Daily loss limit has been reached": "Sasniegts dienas zaudējumu ierobežojums",
+          "Weekly loss limit has been reached": "Sasniegts nedēļas zaudējumu ierobežojums",
+          "Monthly loss limit has been reached": "Sasniegts mēneša zaudējumu ierobežojums",
+          "Yearly loss limit has been reached": "Sasniegts gada zaudējumu ierobežojums",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Minimālajai likmei pēdējā(-ās) {{duration}} min. ir jābūt šādai: {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Nepietiekams atlikums. Minimālais atlikums: {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Administrators atcēla Jūsu bezmaksas likmi.",
+          "Your freebet was claimed by the administrator": "Administrators pieprasīja Jūsu bezmaksas likmi.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Jūs kādu laiku neesat bijis aktīvs. Veiciet likmi, lai izvairītos no atvienošanas.",
+          "You can claim up to {amount} freebets within the promo": "Jūs varat pieprasīt līdz {{amount}} bezmaksas likmēm akcijas laikā",
+          "You can claim up to {amount} freebets within {duration} days": "Jūs varat pieprasīt līdz {{amount}} bezmaksas likmēm  {{duration}} dienu laikā",
+          "You can claim up to {amount} freebets within {duration} hours": "Jūs varat pieprasīt līdz {{amount}} bezmaksas likmēm  {{duration}} stundu laikā",
+          "You can claim up to {amount} freebets within {duration} minutes": "Jūs varat pieprasīt līdz {{amount}} bezmaksas likmēm  {{duration}} minūšu laikā",
+          "You already have a ticket for this challenge": "Jums jau ir biļete uz šo izaicinājumu",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Pēdējā iespēja veikt likmi. Jūsu sesija tiks pārtraukta neaktivitātes dēļ.",
+          "You've got a Free Bet!": "Esat saņēmis bezmaksas likmi!",
+          "You have reached the Maximum Win amount!": "Esat sasniedzis maksimālā laimesta summu!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Lai pieprasītu bezmaksas likmi, jūsu pēdējās norādītajās minūtēs ({{duration}}) uzliktajai minimālajai likmei ir jāatbilst vismaz šādai summai: {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Lai pieprasītu bezmaksas likmi, jūsu minimālajam atlikumam jābūt vismaz šādam: {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Ziņa ir bloķēta, jo ir konstatēts aizliegts vai nevēlams saturs.",
+          "The selected room is unavailable. You have been connected to another room.": "Izvēlēta istaba šobrīd nav pieejama. Jūs esat savienots ar citu istabu.",
+          "Too many requests": "Pārāk daudz pieprasījumu",
+          "Round details are not available for this round": "Šīs kārtas informācija nav pieejama"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Pieejamas bezmaksas likmes:",
+        "All free bets spent!": "Visas bezmaksas likmes iztērētas!",
+        "Minimum cashout multiplier:": "Min. izmaksa:",
+        "Manage": "Pārvaldīt"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Jan",
+        "Feb": "Feb",
+        "Mar": "Mar",
+        "Apr": "Apr",
+        "May": "Maj",
+        "Jun": "Jūn",
+        "Jul": "Jūl",
+        "Aug": "Aug",
+        "Sep": "Sep",
+        "Oct": "Okt",
+        "Nov": "Nov",
+        "Dec": "Dec"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Likme {{betId}}",
+    "Cash Out": "Izmaksāt"
+  },
+  "challenges": {
+    "Active": "Aktīvs",
+    "Archive": "Arhīvs",
+    "Guaranteed": "Garantēts",
+    "How to play": "Kā spēlēt?",
+    "Tasks": "Uzdevumi",
+    "Tickets": "Biļetes",
+    "Start:": "Sākums:",
+    "End:": "Beigas:",
+    "Players": "Spēlētāji",
+    "Scored": "Iegūts",
+    "By joining the event, you are agreeing to the:": "Pievienojoties pasākumam, jūs piekrītat:",
+    "Leaderboard": "Līderu saraksts",
+    "No players yet :(": "Vēl nav spēlētāju :(",
+    "You can be one of the first!": "Jūs varat būt viens no pirmajiem!",
+    "Total Players": "Spēlētāju kopskaits",
+    "Total Prizes": "Kopējā balvu summa",
+    "Detailed rules": "Sīkāki noteikumi",
+    "Other Information": "Cita informācija",
+    "Min. Bet:": "Min. likme:",
+    "Prizes": "Balvas",
+    "Left": "Atlikuši",
+    "Points scored": "Iegūtie punkti",
+    "About Points": "Par punktiem",
+    "Points Mult.": "Punktu reizin.",
+    "Yes": "Jā",
+    "Position": "Pozīcija",
+    "Place": "Vieta",
+    "Prize pool": "Balvu fonds",
+    "Show all": "Rādīt visu",
+    "No Active Tickets. Yet!": "Vēl nav aktīvu biļešu. Pagaidām!",
+    "No Archive Tickets. Yet!": "Vēl nav arhīva biļešu. Pagaidām!",
+    "Joining the Challenge requires Ticket": "Lai pievienotos izaicinājumam, nepieciešama biļete",
+    "CASH PRIZE": "NAUDAS BALVA",
+    "Cash Prize": "Naudas balva",
+    "Tournament": "Turnīrs",
+    "Mission": "Misija",
+    "action": {
+      "Back to top": "Atpakaļ uz augšu",
+      "Take my Prize": "Saņemt manu balvu",
+      "Join": "Pievienoties"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Jūs esat veiksmīgi pievienojies misijai. Gaidiet sākumu.",
+        "You've already claimed your prize! See you at the next challenge": "Jūs jau esat pieprasījis savu balvu! Tiekamies nākamajā izaicinājumā 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Hmm! Misija ir apturēta. Tā drīz tiks\natsākta 😕",
+        "xMission is over! See you at the next challenge": "Misija ir beigusies! Tiekamies nākamajā izaicinājumā 😊",
+        "xMission is over! Try harder next time!": "Misija ir beigusies! 😕\nNākamreiz mēģiniet nedaudz stiprāk!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Jūsu likme ir mazāka par minimālo {{amount}} {{currency}} misijai! Progress ir apturēts."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Jūs esat veiksmīgi pievienojies turnīram. Gaidiet sākumu.",
+        "You've already claimed your prize! See you at the next challenge": "Jūs jau esat pieprasījis savu balvu! Tiekamies nākamajā izaicinājumā 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Hmm! Turnīrs ir apturēts. Tas drīz tiks\natsākts 😕",
+        "xTournament is over! See you at the next challenge": "Turnīrs ir beidzies! Tiekamies nākamajā izaicinājumā 😊",
+        "xTournament is over! Try harder next time!": "Turnīrs ir beidzies! 😕\nNākamreiz mēģiniet nedaudz stiprāk!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Jūsu likme ir mazāka par minimālo {{amount}} {{currency}} turnīram! Progress ir apturēts."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Kā spēlēt?",
+        "Welcome": "Laipni lūdzam misijā! Sagatavojieties aizraujošiem izaicinājumiem un pelniet lieliskas balvas.",
+        "Here’s how it works:": "Lūk, kā tas darbojas:",
+        "joinTheChallenge": {
+          "title": "Pievienojieties misijai",
+          "text": "Kad misija tiek izsludināta, vienkārši noklikšķiniet uz pogas “Pievienoties”, lai apstiprinātu dalību. Nepalaidiet garām!"
+        },
+        "taskProgress": {
+          "title": "Uzdevumu progress",
+          "text": "Kad misija sāksies, jūs redzēsiet progresa joslu, kas seko uzdevumu izpildei. Spēlējiet spēli un veiciet misijai piešķirtos konkrētos uzdevumus."
+        },
+        "fightForYourPrize": {
+          "title": "Cīnieties par savu balvu",
+          "text": "Pasteidzieties! Laiks ir ierobežots, tāpēc jums misija jāpabeidz laikā, lai saņemtu balvu.",
+          "textPrizeFundLimited": "Pasteidzieties! Misijas balvu fonds ir ierobežots, tāpēc, jo ātrāk izpildīsit visus uzdevumus, jo lielākas būs iespējas pieprasīt atlīdzību."
+        },
+        "challengeCompletion": {
+          "title": "Misijas pabeigšana",
+          "text": "Kad būsiet veiksmīgi izpildījis visus Misijas uzdevumus, jums būs tiesības saņemt savas balvas. Aizraujoši, vai ne?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Pievienojieties misijai, spēlējiet no visas sirds un tiecieties kļūt par vienu no uzvarētājiem. Veiksmi misijā!",
+        "Detailed rules": "Sīkāki noteikumi"
+      },
+      "xTournament": {
+        "title": "Kā spēlēt?",
+        "Welcome": "Laipni lūdzam turnīrā! Sagatavojieties aizraujošiem izaicinājumiem un pelniet lieliskas balvas.",
+        "Here’s how it works:": "Lūk, kā tas darbojas:",
+        "joinTheChallenge": {
+          "title": "Pievienojieties turnīram",
+          "text": "Kad turnīrs tiek izsludināts, vienkārši noklikšķiniet uz pogas \"Pievienoties\", lai apstiprinātu dalību. Nepalaidiet garām!"
+        },
+        "taskProgress": {
+          "title": "Uzdevumu progress",
+          "text": "Kad turnīrs sāksies, jūs redzēsiet punktu joslu, kas seko jūsu punktiem. Spēlējiet spēli un veiciet turnīram piešķirtos konkrētos uzdevumus."
+        },
+        "fightForYourPrize": {
+          "title": "Cīnieties par savu balvu",
+          "text": "Pasteidzieties! Turnīra balvu fonds tiek sadalīts starp finiša vietām, tāpēc, jo vairāk punktu iegūsiet, jo lielākas būs jūsu izredzes laimēt balvu."
+        },
+        "challengeCompletion": {
+          "title": "Turnīra pabeigšana",
+          "text": "Kad turnīrs būs beidzies un finiša vietas būs noteiktas, jums var būt tiesības saņemt balvas. Aizraujoši, vai ne?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Pievienojieties turnīram, spēlējiet no visas sirds un tiecieties kļūt par vienu no uzvarētājiem. Veiksmi turnīrā!",
+        "Detailed rules": "Sīkāki noteikumi"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Misijas noteikumi",
+        "stepInto": "Ienāciet Spribe misiju pasaulē, kur jūs gaida aizraujoši izaicinājumi un uzdevumi. Izpildiet tos laikā, lai saņemtu balvas. Tā ir jūsu personīgā sacensība ar laiku par vilinošām balvām. Pievienojieties tagad, izpildiet savu misiju un saņemiet atlīdzību!",
+        "rules": {
+          "title": "Noteikumi",
+          "point1": "Lai piedalītos misijā, noklikšķiniet uz pogas \"Pievienoties\" un gaidiet, līdz misija sāksies.",
+          "point2": "Lai pabeigtu misiju, izpildiet visus uzdevumus laikā.",
+          "point3": "Veicot misijas uzdevumus, pārliecinieties, ka visas darbības un likmes atbilst misijas noteikumiem un aktīvajiem laika periodiem.",
+          "point4": "Misijā tiks ieskaitītas tikai likmes, kas veiktas izvēlētajā valūtā.",
+          "point5": "Ja darbība atbilst vairāku uzdevumu prasībām, tā tiek ieskaitīta visu šo uzdevumu izpildē.",
+          "point6": "Piedaloties misijās, papildus pamata likmēm varat izmantot arī bezmaksas likmes.",
+          "point7": "Ja operators atceļ misiju pirms tās pabeigšanas, tā tiek uzskatīta par pabeigtu atcelšanas brīdī, un balvas tiks piešķirtas visiem spēlētājiem, kuri ir izpildījuši misijas nosacījumus.",
+          "point8": "Misija var tikt apturēta tehnisku problēmu vai citu neparedzētu apstākļu dēļ.",
+          "point9": "Apturēšanas laikā progress būs iesaldēts, un darbības netiks ieskaitītas izpildē.",
+          "point10": "Operators patur tiesības atcelt misiju tehnisku problēmu vai citu neparedzētu apstākļu dēļ.",
+          "point11": "Operators pēc saviem ieskatiem un saskaņā ar platformas noteikumiem un nosacījumiem var izvēlēties izmaksāt dažas vai visas balvas manuāli.",
+          "betTypes": {
+            "noneAllowed": "Piedaloties misijās, papildus pamata likmēm nevarat izmantot bonusa naudu vai bezmaksas likmes.",
+            "bonusMoneyAllowed": "Piedaloties misijās, papildus pamata likmēm varat izmantot bonusa naudu.",
+            "bonusMoneyNotAllowed": "Piedaloties misijās, papildus pamata likmēm nevar izmantot bonusa naudu.",
+            "freeBetsNotAllowed": "Piedaloties misijās, papildus pamata likmēm nevar izmantot bezmaksas likmes.",
+            "allAllowed": "Piedaloties misijās, papildus pamata likmēm varat izmantot bonusa naudu un bezmaksas likmes."
+          }
+        },
+        "tasks": {
+          "title": "Uzdevumi",
+          "beforeYouBegin": "Pirms sākat, iepazīstieties ar misijas prasībām:",
+          "WIN_MONEY_IN_TOTAL": "Lai izpildītu šo uzdevumu, spēlētājam jāsasniedz kopējā laimestu izmaksa {{goal}} {{currency}} apmērā.",
+          "CATCH_MULTIPLIERS": "Lai izpildītu šo uzdevumu, jums vienā raundā jānoķer viens laimests ar reizinātāju vismaz {{targetMinMultiplier}}x.",
+          "BET_IN_TOTAL": "Lai izpildītu šo uzdevumu, spēlētājam jāsasniedz kopējā likmju summa {{goal}} {{currency}} apmērā.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Lai izpildītu šo uzdevumu, spēlētājam jāsasniedz visu laimēto reizinātāju kopējā summa {{goal}}x.",
+          "NET_PROFIT_IN_TOTAL": "Lai izpildītu šo uzdevumu, spēlētājam jāsasniedz kopējā neto peļņa {{goal}} {{currency}} apmērā (kopējais laimests mīnus kopējā likmju summa).",
+          "PLACE_BETS": "Lai izpildītu šo uzdevumu, spēlētājam jāveic kopā {{goal}} atsevišķas likmes.",
+          "The bet should be at least minBet currency.": "Likmei jābūt vismaz {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Balvas",
+          "point1": "Lai saņemtu balvu, pabeidziet misiju pirms tās beigām.",
+          "point2": "Pēc visu misijas uzdevumu veiksmīgas izpildes noteiktajā laikā varat saņemt balvu, noklikšķinot uz pogas \"Saņemt manu balvu\".",
+          "point2-1": "Izaicinājuma progress tiek atjaunināts tikai tad, kad izaicinājums ir aktīvs. Tiklīdz balvu fonds ir izsmelts vai laiks ir beidzies, progress vairs netiek atjaunināts.",
+          "point3": "Ja laimējat balvu, bet to nesaņemat, tā automātiski tiks pievienota jūsu kontam pēc misijas beigām.",
+          "point3-1": "Īpašās balvas saņemšanas laiks var atšķirties atkarībā no operatora. Lai iegūtu vairāk informācijas, sazinieties ar savu kazino pakalpojumu sniedzēju.",
+          "point4": "Ja operators atceļ misiju pirms tās pabeigšanas, tā tiks uzskatīta par pabeigtu atcelšanas brīdī, un balvas tiks piešķirtas visiem spēlētājiem, kuri ir izpildījuši misijas nosacījumus."
+        },
+        "pleaseNote": "Lūdzu, ņemiet vērā minimālo likmes apmēru, kas nepieciešams dalībai misijā. Pārliecinieties, ka jūsu likme atbilst vai pārsniedz šo norādīto slieksni, lai kvalificētos."
+      },
+      "xTournament": {
+        "title": "Turnīra noteikumi",
+        "stepInto": "Ienāciet Spribe turnīru pasaulē, kur jūs gaida aizraujoši izaicinājumi un uzdevumi. Iegūstiet pēc iespējas vairāk punktu un dominējiet līderu sarakstā. Tā ir sacensība ar laiku un citiem spēlētājiem par vilinošām balvām. Pievienojieties tagad un parādiet savas prasmes!",
+        "rules": {
+          "title": "Noteikumi",
+          "point1": "Lai piedalītos turnīrā, noklikšķiniet uz pogas \"Pievienoties\" un gaidiet, līdz izaicinājums sāksies.",
+          "point2": "Lai uzvarētu turnīrā, vāciet punktus, izpildot uzdevumus, un kāpiet augšup līderu sarakstā, lai iegūtu labāko balvu.",
+          "point3": "Turnīrā tiks ieskaitītas tikai likmes, kas veiktas izvēlētajā valūtā.",
+          "point4": "Piedaloties turnīrā, papildus pamata likmēm varat izmantot arī bezmaksas likmes.",
+          "point5": "Turnīrs var tikt apturēts tehnisku problēmu vai citu neparedzētu apstākļu dēļ.",
+          "point6": "Apturēšanas laikā progress būs iesaldēts, un darbības netiks ieskaitītas izpildē.",
+          "point7": "Operators patur tiesības atcelt turnīru tehnisku problēmu vai citu neparedzētu apstākļu dēļ.",
+          "point8": "Operators pēc saviem ieskatiem un saskaņā ar platformas noteikumiem un nosacījumiem var izvēlēties izmaksāt dažas vai visas balvas manuāli.",
+          "betTypes": {
+            "noneAllowed": "Piedaloties turnīrā, papildus pamata likmēm nevarat izmantot bonusa naudu vai bezmaksas likmes.",
+            "bonusMoneyAllowed": "Piedaloties turnīrā, papildus pamata likmēm varat izmantot bonusa naudu.",
+            "bonusMoneyNotAllowed": "Piedaloties turnīrā, papildus pamata likmēm nevar izmantot bonusa naudu.",
+            "freeBetsNotAllowed": "Piedaloties turnīrā, papildus pamata likmēm nevar izmantot bezmaksas likmes.",
+            "allAllowed": "Piedaloties turnīrā, papildus pamata likmēm varat izmantot bonusa naudu un bezmaksas likmes."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Punktu reizinātājs",
+          "description": "Jo lielāka likme, jo lielāks pastiprinājums! Lielākas likmes atbloķē augstākus punktu reizinātājus. Apskatiet zemāk norādītos likmju diapazonus, lai redzētu savu pašreizējo reizinātāju.",
+          "From": "No",
+          "To": "Līdz",
+          "Points Mult.": "Punktu reizin.",
+          "Max Bet": "Maks. likme"
+        },
+        "tasks": {
+          "title": "Uzdevumi",
+          "beforeYouBegin": "Pirms sākat, iepazīstieties ar turnīra prasībām:",
+          "WIN_MONEY_IN_TOTAL": "Uzvarētājs ir spēlētājs ar lielāko kopējo laimēto naudas summu. Izmaksām jābūt vismaz {{pointsConversionFactor}} {{currency}} = 1 punkts.",
+          "BET_IN_TOTAL": "Uzvarētājs ir spēlētājs ar lielāko kopējo veikto likmju summu. {{pointsConversionFactor}} {{currency}} = 1 punkts.",
+          "PLACE_BETS": "Uzvarētājs ir spēlētājs, kurš veic vislielāko kopējo atsevišķo likmju skaitu. {{pointsConversionFactor}} = 1 punkts.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Uzvarētājs ir spēlētājs ar lielāko visu laimēto reizinātāju kopējo summu. {{pointsConversionFactor}}x = 1 punkts.",
+          "CATCH_HIGHEST_MULTIPLIER": "Uzvarētājs ir spēlētājs, kurš turnīrā noķer vienu augstāko reizinātāju. {{pointsConversionFactor}}x = 1 punkts.",
+          "NET_PROFIT_IN_TOTAL": "Uzvarētājs ir spēlētājs ar lielāko kopējo neto peļņu (kopējais laimests mīnus kopējā likmju summa). {{pointsConversionFactor}} {{currency}} = 1 punkts."
+        },
+        "prizes": {
+          "title": "Balvas",
+          "point1": "Lai saņemtu balvu, sacentieties turnīrā līdz tā beigām.",
+          "point2": "Katrs uzvarētājs saņems balvu atbilstoši savai finiša vietai.",
+          "point2-1": "Izaicinājuma progress tiek atjaunināts tikai tad, kad izaicinājums ir aktīvs. Tiklīdz balvu fonds ir izsmelts vai laiks ir beidzies, progress vairs netiek atjaunināts.",
+          "point3": "Ja par finiša vietu pienākas balva, tā automātiski tiks pievienota jūsu kontam pēc turnīra beigām.",
+          "point3-1": "Īpašās balvas saņemšanas laiks var atšķirties atkarībā no operatora. Lai iegūtu vairāk informācijas, sazinieties ar savu kazino pakalpojumu sniedzēju.",
+          "point4": "Dalībnieku sarakstu varat skatīt Līderu saraksta modālajā logā."
+        },
+        "pleaseNote": "Lūdzu, ņemiet vērā minimālo likmes apmēru, kas nepieciešams dalībai turnīrā. Pārliecinieties, ka jūsu likme atbilst vai pārsniedz šo norādīto slieksni, lai kvalificētos."
+      },
+      "shared": {
+        "point1": "Izaicinājuma progresā tiek ieskaitītas tikai likmes, kas veiktas ar reālās naudas bilanci. Likmes, kas veiktas, izmantojot bonusa līdzekļus, netiek ieskaitītas šajā izaicinājumā."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Noķeriet reizinātāju {{targetMinMultiplier}}x vai vairāk",
+      "WIN_MONEY_IN_TOTAL": "Laimējiet kopā {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Veiciet likmes kopā {{goal}} {{currency}} apmērā",
+      "PLACE_BETS": "Veiciet kopā {{goal}} atsevišķas likmes",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Savāciet reizinātājus kopā {{goal}}x",
+      "NET_PROFIT_IN_TOTAL": "Sasniedziet neto peļņu {{goal}} {{currency}} apmērā",
+      "Min. bet": "Min. likme — {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Savākt laimestus",
+          "description": "Uzvarētājs ir spēlētājs ar lielāko kopējo laimēto naudas summu. {{pointsConversionFactor}} {{currency}} = 1 punkts."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Veikt likmes",
+          "description": "Uzvarētājs ir spēlētājs ar lielāko kopējo veikto likmju summu. {{pointsConversionFactor}} {{currency}} = 1 punkts."
+        },
+        "PLACE_BETS": {
+          "name": "Veikt atsevišķas likmes",
+          "description": "Uzvarētājs ir spēlētājs, kurš veic vislielāko kopējo atsevišķo likmju skaitu. {{pointsConversionFactor}} = 1 punkts."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Savākt reizinātājus",
+          "description": "Uzvarētājs ir spēlētājs ar lielāko visu laimēto reizinātāju kopējo summu. {{pointsConversionFactor}}x = 1 punkts."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Noķert augstāko reizinātāju",
+          "description": "Uzvarētājs ir spēlētājs, kurš turnīrā noķer vienu augstāko reizinātāju. {{pointsConversionFactor}}x = 1 punkts."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Ar lielāko NETO peļņu",
+          "description": "Uzvarētājs ir spēlētājs ar lielāko kopējo neto peļņu (kopējais laimests mīnus kopējā likmju summa). {{pointsConversionFactor}} {{currency}} = 1 punkts."
+        },
+        "Min. bet": "Min. likme — {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Uzdevums izpildīts:",
+        "Challenge completed. Take your prize!": "Misija pabeigta. Saņemiet savu balvu!",
+        "Prize has been paid. Congratulations!": "Balva ir izmaksāta. Apsveicam!",
+        "Challenge ended: all prizes have been won": "Misija beigusies: visas balvas ir izcīnītas",
+        "Challenge has been paused": "Misija ir apturēta",
+        "Challenge has been resumed": "Misija ir atsākta",
+        "You have been removed from the Challenge by the Administrator": "Administrators jūs ir izslēdzis no misijas",
+        "Challenge was canceled": "Misija tika atcelta",
+        "Challenge is over! See you at the next challenge!": "Misija ir beigusies! Tiksimies nākamajā izaicinājumā!",
+        "Challenge has started! Good luck!": "Misija ir sākusies! Veiksmi!"
+      },
+      "Tournament": {
+        "Task completed:": "Uzdevums izpildīts:",
+        "Challenge completed. Take your prize!": "Turnīrs pabeigts. Saņemiet savu balvu!",
+        "Prize has been paid. Congratulations!": "Balva ir izmaksāta. Apsveicam!",
+        "Challenge ended: all prizes have been won": "Turnīrs beidzies: visas balvas ir izcīnītas",
+        "Challenge has been paused": "Turnīrs ir apturēts",
+        "Challenge has been resumed": "Turnīrs ir atsākts",
+        "You have been removed from the Challenge by the Administrator": "Administrators jūs ir izslēdzis no turnīra",
+        "Challenge was canceled": "Turnīrs tika atcelts",
+        "Challenge is over! See you at the next challenge!": "Turnīrs ir beidzies! Tiksimies nākamajā izaicinājumā!",
+        "Challenge has started! Good luck!": "Turnīrs ir sācies! Veiksmi!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Tiešsaistē:",
+    "Pinned Messages": "Piespraustie ziņojumi",
+    "New messages": "Jaunas ziņas",
+    "Send Rain": "Nosūtīt lietu",
+    "Your message...": "Jūsu ziņojums...",
+    "Total amount": "Kopējā summa",
+    "Total:": "Kopā:",
+    "Rain": "Lietus",
+    "Quantity:": "Daudzums:",
+    "Claim": "Savākt",
+    "Claimed": "Savākts",
+    "Distributed": "Izdalīts",
+    "Expired": "Beidzies termiņš",
+    "Tickets Giveaway": "Biļešu dāvināšana",
+    "Tickets": "Biļetes",
+    "Spam Filter...": "Spama filtrs...",
+    "Search emoji..": "Meklēt emocijzīmes..",
+    "Number of players": "Spēlētāju skaits",
+    "Amount per player": "Summa vienam spēlētājam",
+    "This feature will give selected amount to random users in chat.": "Šī funkcija piešķirs atlasīto summu nejaušiem lietotājiem čatā.",
+    "chat-message": {
+      "Good job! 😮": "Labi pastrādāts! 😮",
+      "Wow! 😮": "Oho! 😮",
+      "Awesome! 🌟": "Satriecoši! 🌟",
+      "Cool! 😎": "Forši! 😎",
+      "That's huge! 🛩": "Iespaidīgi! 🛩",
+      "Congratulations 👏": "Apsveicam 👏",
+      "Best in this round with HUGE WIN! 👏": "Labākais šajā raundā ar MILZU LAIMESTU! 👏",
+      "chat-message-ban": {
+        "you": " Jūs",
+        "have been": " esat",
+        "has been": " ir",
+        "banned-other": " bloķēts",
+        "banned-me": " bloķēts",
+        "from chat": " no čata",
+        "from chat for": " no čata uz",
+        "from chat until": " no čata līdz",
+        "from chat permanently": " no čata pastāvīgi",
+        "day": " d",
+        "hour": " h",
+        "min": " m",
+        "sec": " s",
+        "reason": ". Iemesls: ",
+        "Reason:": "Iemesls:",
+        "strong language": "Rupja leksika",
+        "spam": "Spams",
+        "players": " spēlētāji"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Piekļuve čatam ir ierobežota spēlētājiem, kuru bilance ir zemāka par {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Piekļuve čatam ir ierobežota spēlētājiem, kuru likmju summa pēdējo {{duration}} dienu laikā ir mazāka par {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Piekļuve čatam ir ierobežota spēlētājiem, kuru konts ir bijis aktīvs mazāk nekā {{duration}} dienu.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Ziņojums bloķēts, jo ir pārkāpti čata noteikumi. Turpmāki pārkāpumi var izraisīt aizliegumu.",
+        "You have been banned from chat. Reason: {reason}.": "Jums ir aizliegts izmantot čatu. Iemesls: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Jums ir aizliegts tērzēt līdz {{date}}. Iemesls: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Spama filtrs...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Izlase",
+          "people": "Cilvēki",
+          "nature": "Daba",
+          "objects": "Objekti",
+          "places": "Vietas",
+          "symbols": "Simboli"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Tiek izveidots savienojums ar tērzēšanas pakalpojumu",
+      "Chat has been disconnected.": "Savienojums ar čatu ir pārtraukts.",
+      "Under maintenance": "Notiek apkope"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "ČATA NOTEIKUMI",
+        "point1": "Čatojot, nesūtiet spamu un nelietojiet pārmērīgi daudz lielo burtu.",
+        "point2": "Esiet cieņpilns; neapvainojiet un neaizskariet citus spēlētājus.",
+        "point3": "Neizpaudiet personisko informāciju par sevi vai citiem spēlētājiem.",
+        "point4": "Nelūdziet un neprasiet aizdevumus, lietu vai dzeramnaudu.",
+        "point5": "Izvairieties no uzvedības, ko var uzskatīt par iespējamu krāpniecību.",
+        "point6": "Neiesaistieties nekādā reklāmā, tirdzniecībā, pārdošanā, pirkšanā vai pakalpojumu piedāvāšanā.",
+        "point7": "Piekļuve čatam ir ierobežota spēlētājiem, kuru bilance ir zemāka par {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Piekļuve čatam ir ierobežota spēlētājiem, kuru likmju summa pēdējo {{minWagerPeriodInDays}} dienu laikā ir mazāka par {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Piekļuve čatam ir ierobežota spēlētājiem, kuru konts ir bijis aktīvs mazāk nekā {{minLifetimePeriodInDays}} dienu(-as)."
+      }
+    }
+  }
+}

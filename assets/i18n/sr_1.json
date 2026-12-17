@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "ODLETEO!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Auto opklade",
+        "auto cashout": "Auto Isplata",
+        "Auto Play": "Automatska igra"
+      },
+      "auto-play": {
+        "Auto play options": "Auto play podešavanja",
+        "Number of Rounds:": "Broj runda:",
+        "Stop if cash decreases by": "Zaustavi ako se iznos depozita smanji za",
+        "Stop if cash increases by": "Zaustavi ako se iznos depozita poveća za",
+        "Stop if single win exceeds": "Zaustavi ako pojedinačni dobitak premaši",
+        "Reset": "Resetuj",
+        "Start": "Pokreni",
+        "Bet amount": "Iznos uloga",
+        "Autoplay total amount:": "Ukupan iznos automatske igre:",
+        "Start Auto": "Pokreni auto"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Sve opklade",
+      "Previous": "Prethodno",
+      "Round Result": "Rezultat runde",
+      "Bet": "Ulog",
+      "Bets": "Opklade",
+      "Top": "Top",
+      "Total win": "Ukupni dobitak",
+      "date": "Datum",
+      "Player": "Igrač",
+      "fairness": "Poštenje",
+      "Win": "Dobitak",
+      "Result": "Rezultat",
+      "Round max.": "Maksimum runde.",
+      "top": {
+        "Date & Time": "Datum i vreme",
+        "X": "X",
+        "Win": "Dobitak",
+        "Rounds": "Runde",
+        "Day": "Dan",
+        "Month": "Mesec",
+        "Year": "Godina"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Pravila",
+      "New messages": "Nove poruke",
+      "Total:": "Ukupno:",
+      "Rain": "Kiša",
+      "Claim": "Preuzmi",
+      "Claimed": "Preuzeto",
+      "Expired": "Isteklo",
+      "Number of players": "Broj igrača",
+      "Amount per player": "Iznos po igraču",
+      "chat-message": {
+        "Good job! 😮": "Bravo! 😮",
+        "Wow! 😮": "Wow! 😮",
+        "Awesome! 🌟": "Sjajno! 🌟",
+        "Cool! 😎": "Kul! 😎",
+        "That's huge! 🛩": "Veliki dobitak! 🛩",
+        "Congratulations 👏": "Čestitke 👏",
+        "Best in this round with HUGE WIN! 👏": "Najbolji u ovoj rundi sa VELIKIM DOBITKOM! 👏",
+        " made a rain! 🌧😊": " je napravio kišu! 🌧😊",
+        "Free bets for everyone! 😊": "Freebet za sve! 😊",
+        "chat-message-ban": {
+          "you": " Tvoj nalog",
+          "have been": " je",
+          "has been": " je",
+          "banned-other": " banovan",
+          "banned-me": " banovan",
+          "from chat for": " sa chata još",
+          "day": " dana",
+          "hour": " č",
+          "min": " min",
+          "sec": " s",
+          "reason": ". Razlog: ",
+          "strong language": "Neprikladno ponašanje",
+          "spam": "Spam"
+        }
+      },
+      "chat-input": {
+        "please wait": "Spam filter...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Nađi emotikon...",
+            "favorites": "Omiljeni",
+            "people": "Ljudi",
+            "nature": "Priroda",
+            "objects": "Objekti",
+            "places": "Mesta",
+            "symbols": "Simboli"
+          },
+          "chat-input-tool-rain": {
+            "description": "Ova opcija će izabrani iznos dodeliti slučajnim korisnicima u chatu.",
+            "amount per player": "Iznos po igraču,",
+            "number of players": "Broj igrača"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "K znanju",
+    "animation": "Animacija",
+    "archive": "Arhiva",
+    "auto": "Auto",
+    "avatar": "Avatar",
+    "back": "Nazad",
+    "bet": "Ulog",
+    "cancel": "Otkaži",
+    "cash_out": "Isplati",
+    "cashed_out": "Isplaćeno je",
+    "Challenge Tickets": "Ulaznice za izazov",
+    "change": "Zameni",
+    "CHANGE": "PROMENITI",
+    "claim": "Preuzmi",
+    "CLAIM": "PREUZMI",
+    "close": "Zatvori",
+    "Game Room: Room #": "Soba igre: Soba #{{value}}",
+    "Room #": "Soba #{{value}}",
+    "multiplier": "Multiplikator",
+    "continue": "Nastavi",
+    "emoji": "Emotikon",
+    "End balance": "Krajnji bilans",
+    "free_bets": "Besplatne opklade",
+    "game_limits": "Limite u igri",
+    "game_rules": "Pravila igre",
+    "home": "Na početnu",
+    "how_to_play": "Kako igrati",
+    "load_more": "Učitaj više",
+    "music": "Muzika",
+    "my_bet_history": "Istorija mojih opklada",
+    "notification": "Obaveštenja",
+    "Other_Settings": "Ostala podešavanja",
+    "provably_fair_settings": "Provably Fair podešavanja",
+    "rain": "Kiša",
+    "random": "Nasumično",
+    "reply": "Odgovori",
+    "round": "Runda",
+    "round_history": "Istorija rundi",
+    "save": "Sačuvaj",
+    "Settings": "Podešavanja",
+    "sound": "Zvuk",
+    "Start_balance": "Početni saldo",
+    "stop": "Stop",
+    "thank_you_for_playing": "Hvala što igrate",
+    "This_functionality_is_disabled": "Ova opcija je isključena",
+    "total": "Ukupno",
+    "WAITING_FOR_NEXT_ROUND": "ČEKANJE NA SLEDEĆU RUNDU",
+    "waiting_for_next_round": "Čekanje na sledeću rundu",
+    "watch": "Gledaj",
+    "what_is_provably_fair": "Šta je Provably Fair",
+    "win": "Dobitak",
+    "Connection...": "Konekcija...",
+    "modals": {
+      "free-bets-management": {
+        "title": "UPRAVLJANJE BESPLATNIM ULOZIMA",
+        "play with cash": "Igraj za keš",
+        "active free bets": "AKTIVNI BESPLATNI ULOZI",
+        "quantity": "Količina",
+        "granted": "Dodeljeno:",
+        "min cashout coefficient": "Min. koeficijent za isplatu:",
+        "expires": "Ističe:",
+        "no active free bets": "Nema aktivnih besplatnih uloga. Još uvek!",
+        "nothing yet": "Još uvek ništa"
+      },
+      "fairness": {
+        "server seed": "Server:",
+        "server tip": "Seed generisan na serveru",
+        "client seed": "Client Seed:",
+        "client tip": "Seed generisan od strane igrača",
+        "player": "Igrač N{{value}}:",
+        "seed": "Seed:",
+        "not enough": "Nema dovoljno igrača",
+        "hash": "Kombinovani SHA512 Hash:",
+        "hash tip": "Gore navedene šifre pretvorene u SHA512 Hash daju rezultat igre.",
+        "hex": "Hex broj:",
+        "decimal": "Decimalno:",
+        "result": "Rezultat:",
+        "help": "Za više detalja"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Ova igra koristi Provably Fair tehnologiju za određivanje ishoda igre. Ovaj alat vam daje mogućnost da promenite svoj seed i proverite fer-plej u igri."
+        },
+        "seed-change": {
+          "change seed": "IZMENI SEED",
+          "enter new seed": "Unesi novi seed:"
+        },
+        "alert": "Nije moguće izmeniti seed dok je opklada aktivna",
+        "client-part": {
+          "title": "Klijentska (vaša) početna vrednost:",
+          "text": "Rezultat runde je određen kombinacijom Server Seeda i prve tri opklade u rundi.",
+          "random": "Slučajan izbor na svakoj novoj igri",
+          "current": "Trenutni:",
+          "manual": "Unesi ručno"
+        },
+        "server seed": "Serverska početna vrednost SHA256:",
+        "bottom": "Proveri korektnost opklada u istoriji opklada"
+      },
+      "game-avatar": {
+        "title": "PROMENITI AVATAR"
+      },
+      "Change Room": {
+        "title": "PROMENITI SOBU",
+        "text": "Promena sobe će restartovati igru. Da li želite da nastavite?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator je nova generacija iGaming zabave. Možete osvojiti mnogo puta više, za nekoliko sekundi! Aviator je zasnovan na provably fair sistemu, koji je trenutno jedina prava garancija poštenja u industriji igara na sreću.",
+          "main-text-neutral": "Ova igra je nova generacija iGaming zabave. Možete osvojiti mnogo puta više, za nekoliko sekundi! Igra je zasnovana na provably fair sistemu, koji je trenutno jedina prava garancija poštenja u industriji igara na sreću.",
+          "link": "Pročitajte više o provably fair sistemu",
+          "steps": {
+            "title": "Aviator se igra lako kao 1-2-3:",
+            "title-neutral": "Igra se igra lako kao 1-2-3:",
+            "first-step": " pre poletanja.",
+            "second-step": " kako tvoj dobitak raste dok avion poleće.",
+            "third-step": "dobitak pre nego što avion ne odleti!",
+            "text": "Ali zapamtite, ako niste stigli da isplatite dobitak pre nego što Lucky Plane odleti, vaša opklada će biti izgubljena. Aviator je čisto uzbuđenje! Rizikujte i osvojite. Sve je u vašim rukama!",
+            "text-neutral": "Ali zapamtite, ako niste stigli da Cash Out pre nego što Lucky Plane odleti, vaš ulog će biti izgubljen. Igra je čisto uzbuđenje! Rizikujte i pobedite. Sve je u vašim rukama!"
+          },
+          "details": {
+            "title": "Više detalja",
+            "point1": "Množilac uloga počinje od 1x i raste sve više i više, dok avion leti.",
+            "point2": "Tvoj dobitak je proizvod postavljenog uloga i množioca na kojem si zatražio isplatu.",
+            "point3": "Pre početka svake runde, naš provably fair generator slučajnih brojeva generiše multiplikator na kojem će Lucky Plane odleteti. Možete proveriti poštenje ovog generisanja klikom na ikonu {{icon}} u kartici Top.",
+            "multiplierFormula": "Brzina kojom se množilac uvećava varira i može se odrediti pomoću formule: množilac = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "FUNKCIJE IGRE",
+            "bet-cashout": {
+              "title": "Kladi se & Isplati",
+              "point1": "Izaberi ulog i klikni na \"Kladi se\" kako bi postavio opkladu.",
+              "point2": "Istovremeno možeš plasirati do dve opklade po rundi, dodavanjem drugog panela za uloge. Kako bi dodao drugi panel, pritisni ikonicu plus koja se nalazi u gornjem desnom uglu prvog panela za uloge.",
+              "point3": "Klikni na dugme \"Isplati\" kako bi isplatio svoj dobitak. Isplaćeni dobitak predstavlja ulog pomnožen sa koeficijentom u trenutku isplate.",
+              "point4": "Tvoj ulog je izgubljen, ukoliko nisi isplatio pre nego što je avion odleteo.",
+              "point4-example-1": "Na primer:",
+              "point4-example-2": "Ako avion padne na koeficijentu od 1.25x, to znači da je koeficijent dostigao 1.24x i zatim je došlo do pada.",
+              "point4-example-3": "1.25x se smatra koeficijentom za pad. Ako postavite automatsko plaćanje na 1.25x, vaš ulog će biti izgubljen jer se avion srušio neposredno pre nego što je dostigao tačku automatskog plaćanja.",
+              "point4-example-4": "Uvek se pobrinite da unovčite pre nego što dođe do koeficijenta pada kako biste obezbedili svoje dobitke!",
+              "point5": "Možete otkazati ulog pritiskom na dugme \"Otkaži\" ako runda još nije počela.",
+              "point6": "Podesite veličinu uloga pomoću dugmadi \"+\" i \"-\" da biste promenili iznos uloga. Alternativno, možete da izaberete veličinu uloga koristeći unapred podešene vrednosti ili da unesete vrednost ručno."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Auto Play & Automatska isplata",
+              "point1": "Auto Play se aktivira na “Auto” tabu u panelu, klikom na \"Auto Play\" dugme.",
+              "point2": "U Auto Play panelu opcija \"Zaustavi ako se iznos smanji za\" zaustavlja automatski igru u slučaju da se iznos depozita smanji za izabrani iznos.",
+              "point3": "U Auto Play panelu opcija \"Zaustavi ako se iznos poveća za\" zaustavlja automatski igru u slučaju da se iznos depozita poveća za izabrani iznos.",
+              "point4": "U Auto Play panelu opcija \"Zaustavi ako pojedinačni dobitak premaši\" zaustavlja automatsku igru u slučaju da iznos pojedinačnog dobitka premaši izabrani iznos.",
+              "point5": "Automatska isplata je dostupna u tabu \"Auto\" na panelu. Nakon aktivacije, tvoja opklada će automatski biti isplaćena po prelasku odabranog koeficijenta.",
+              "point6": "Auto Play opciju je moguće aktivirati u tabu \"Auto\" na panelu - štikliranjem opcije \"Auto Bet\". Nakon aktivacije, opklade će biti plasirane automatski, dok isplatu u svakoj pojedinačnoj rundi možeš klikom na \"Isplati\". Ukoliko želiš i automatske isplate u svakoj rundi, možeš upotrebiti opciju \"Automatska Isplata\"",
+              "point5-detailed": "Automatska isplata je dostupna u tabu “Auto” na panelu. Nakon aktivacije, tvoja opklada će automatski biti isplaćena po prelasku odabranog koeficijenta. Ako avion poleti tačno kada množilac bude odgovarao onome koji ste izabrali za automatsku isplatu, računa se da je runda izgubljena. Na primer, ako je množilac automatske isplate podešen na 1,5x i avion poleti kada je množilac isto 1,5x, runda je izgubljena.",
+              "point7": "Pre nego što započnete Automatsku igru, izaberite veličinu uloga sa kojim želite da igrate. Kako to da uradite je opisano u odeljku Ulozi i isplate.",
+              "point8": "Kada konfigurišete Automatsku igru, izaberite broj rundi iz ponuđenih opcija i jedan ili više uslova za zaustavljanje kao što su \"Zaustavi ako se saldo smanji za\", \"Zaustavi ako se saldo poveća za\", \"Zaustavi ako pojedinačni dobitak premaši\".",
+              "point9": "Možete zaustaviti Automatsku igru pritiskom na dugme Zaustavi.",
+              "point10": "Prilikom podešavanja automatske igre, izaberite broj rundi iz ponuđenih opcija nakon kojih će se automatska igra automatski zaustaviti.",
+              "point11": "Takođe možete promeniti iznos uloga, koji će se automatski postavljati za izabrani broj rundi. "
+            },
+            "live-bets-statistics": {
+              "title": "Opklade uživo i statistika",
+              "point1": "Sekcija svih opklada koje su postavljene uživo se nalazi na levoj strani panela (ili ispod panela na mobilnom uređaju). Ovde možeš videti opklade svih igrača koje su postavljene u tekućoj rundi.",
+              "point2": "Deli rezultate runde klikom na {{icon}} i nalepi u chat.",
+              "point3": "Pod “Top” možeš pronaći najveće dobitke sortirane prema iznosu ulogu, dobitku ili koeficijentu."
+            },
+            "in-game-chat": {
+              "title": "Chat",
+              "point1": "Na desnoj strani panela (ili nakon klika na ikonicu za ćaskanje, u gornjem desnom uglu mobilnog menija) nalazi se Chat panel. U chatu možete komunicirati sa drugim igračima. Takođe, informacije o velikim dobicima se automatski objavljuju u chatu."
+            },
+            "free-bets": {
+              "point1": "Status besplatnih opklada (Freebet) možeš proveriti u meniju pod opcijom \"Freebet\". Freebet u Aviatoru je moguće osvojiti u \"Funkciji Kiše\"."
+            },
+            "rain-feature": {
+              "title": "Funkcija Kiše",
+              "point1": "Operater može da spusti besplatne opklade u čet koristeći opciju Rain. Da biste preuzeli ove besplatne oplade, samo pritisnite dugme „Preuzeti“ čim se pojave u četu.",
+              "point2": "Igrači mogu da spuste besplatne opklade za druge koristeći tablu „Rain“. Da biste podelili besplatne opklade, pritisnite dugme „Rain“ na dnu četa. Ostali igrači mogu da ih preuzmu pritiskom da dugme „Preuzeti“."
+            },
+            "randomization": {
+              "title": "Slučajnost",
+              "point1": "Multiplikator za svaku rundu se generiše algoritmom „Provably Fair“ i potpuno je transparentan, i 100% fer. ",
+              "point2": "Možete proveriti i izmeniti Provably Fair podešavanja iz menija igre > Provably Fair podešavanja.",
+              "point3": "Možeš proveriti pravednost svake runde pritiskom na {{icon}} ikonu, nasuprot rezultatima u karticama 'Moje opklade' ili unutar 'Top' kartica."
+            },
+            "minimum_bet_value": {
+              "title": "Vrednost minimalnog uloga",
+              "point1": "Vrednost minimalnog uloga za ovu igru je {{minBankValue}} {{currency}} (minimalni ulog pomnožen sa 1,01)."
+            },
+            "return-to-player": {
+              "title": "RTP",
+              "point1": "Ukupni teorijski povraćaj igraču je {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Meni igre",
+              "point1": "Pristupite meniju igre dodirom na dugme menija u gornjem desnom uglu ekrana.",
+              "point2": "Prebacite prekidač \"Zvuk\" da biste uključili ili isključili zvukove igre.",
+              "point3": "Prebacite prekidač \"Muzika\" da biste uključili ili isključili muziku u pozadini.",
+              "point4": "Prebacite prekidač \"Animacija\" da biste uključili ili isključili animaciju aviona.",
+              "point5": "Pritisnite dugme \"Ograničenja\" da biste videli ograničenja za minimalne i maksimalne uloge, kao i ograničenja maksimalnog dobitka.",
+              "point6": "Pritisnite dugme \"Moja istorija uloga\" da biste videli istoriju svojih uloga",
+              "point7": "Otvorite \"Pravila igre\" da biste pročitali detaljna pravila igre"
+            },
+            "multi-rooms": {
+              "title": "Više soba",
+              "point1": "Na početku svake sesije igre, igrači se nasumično dodeljuju jednoj od dostupnih soba i ostaju u toj sobi dok se sesija ne završi. Igrač može da promeni igraonicu izborom jedne od dostupnih opcija u odeljku „Igraonica“ u meniju igre.",
+              "point2": "Svaka soba generiše rezultate rundi nezavisno, koristeći jedinstvena podešavanja seed-a servera i igrača kako bi garantovala Provably Fair rezultate."
+            },
+            "other": {
+              "title": "Ostalo",
+              "point1": "Ukoliko je veza sa internetom prekinuta kada je ulog aktivan, igra će automatski isplatiti opkladu sa trenutnim koeficijentom, u trenutku prekida, a dobitni iznos će biti dodat vašem saldu.",
+              "point1Version2": "Ako dođe do prekida internet veze dok je opklada aktivna, opklada će biti izgubljena, osim ako nije došlo do isplate ili je dostignut maksimalni dobitak.",
+              "point2": "U slučaju kvara hardvera / softvera za igre, sve pogođene opklade za igre i isplate postaju nevažeće, a svi ulozi vraćeni.",
+              "unfinished game": "Nedovršena igra biće automatski isplaćena.",
+              "max_win": "Igra će automatski isplatiti ukoliko vaš dobitak dostigne {{maxWin}} {{currency}} ili više.",
+              "inactivityTime": "Ako igrači ostanu neaktivni duže od {{min}} minuta, sistem će automatski prekinuti sesiju neaktivnog igrača."
+            },
+            "version": "Verzija"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "100% FER IGRA",
+        "top text": "\"Aviator\" je zasnovan na kriptografskoj tehnologiji pod nazivom \"Provably Fair\". Ova tehnologija garantuje 100% fer-plej ishoda igre. Uz ovu tehnologiju, nemoguće je da se bilo koja treća strana umeša u proces igre.",
+        "top text-neutral": "Ova igra je zasnovana na kriptografskoj tehnologiji pod nazivom \"Provably Fair\". Ova tehnologija garantuje 100% fer-plej ishoda igre. Uz ovu tehnologiju, nemoguće je da se bilo koja treća strana umeša u proces igre.",
+        "How does it work": "Kako funkcioniše?",
+        "Simple": "Kratko objašnjenje:",
+        "text1": "Rezultat svake pojedinačne runde (\"Odleteo\" množilac) nije generisan na našim serverima. Rezultat se stvara uz pomoć grupe igrača koji su u igri i potpuno je transparentan. Ovaj način, onemogućuje manipulacije rezultatima. Takođe, svako u bilo kom trenutku može proveriti i potvrditi korektnost igre",
+        "more": "Više informacija:",
+        "text2-1": "Rezultat svake runde se generiše od četiri nezavisna učesnika runde: operatera, i prve 3 opklade runde. Operater generiše Server Seed (16 slučajnih simbola). Generisana verzija Server Seed-a je uvek dostupna javno pre početka runde.",
+        "text2-2": "(U korisničkom meniju, proverite \"Provably Fair Settings\", a zatim \"Next server seed SHA256\")",
+        "text2-3": "Client seed se generiše od strane svakog igrača, a kada krene runda. Prve 3 opklade učestvuju u generisanju rezultata runde. ",
+        "text2-4": "Kada započne runda, igra spaja Server Seed sa tri Client Seeda. Iz spojenih simbola generiše se SHA512 Hash, a potom iz ovog Hash-a rezultat runde.",
+        "video title": "Kako proveriti?",
+        "stats-1": "Korektnost svake pojedinačne runde možeš proveriti u istoriji opklada, klikom na zelenu ikonicu.",
+        "stats-2": "U otvorenom prozoru možeš videti Server Seed, 3 Client Seeda, kombinovani hash i okrugli rezultat.",
+        "settings-1": "Hešovana verzija seed-a servera za sledeću rundu je javno dostupna u prozoru podešavanja (U korisničkom meniju, proverite \"Provably Fair Settings\", a zatim \"Next server seed SHA256\").",
+        "settings-2": "U ovim podešavanjima možeš ručno promeniti svoj Client Seed.",
+        "settings-3": "Ukoliko želiš da tvoj Seed učestvuje u generisanju rezultata u rundi, neophodno je da postaviš svoj ulog među prva tri igrača u rundi."
+      },
+      "quick-help": {
+        "step1": "Napravite opkladu, ili čak dve istovremeno i sačekajte početak runde.",
+        "step2": "Dok avion poleće, tvoj dobitak raste. Dobitak predstavlja proizvod uloga pomnoženog sa koeficijentom.",
+        "step3": "Isplati dobitak pre nego što avion odleti, i novac je tvoj!",
+        "details": "detaljna pravila"
+      },
+      "game-limits": {
+        "min-bet": "Min. ulog",
+        "max-bet": "Max. ulog",
+        "max-win-one-bet": "Max. dobitak po ulogu",
+        "Maximum Multiplier, X:": "Maksimalni multiplikator, X:"
+      },
+      "other_settings": {
+        "title": "OSTALA PODEŠAVANJA",
+        "Hide_My_Activity": "Sakrij moju aktivnost",
+        "Hide_Live_Bets_and_Statistics": "Sakrij opklade uživo i statistiku"
+      },
+      "notification": {
+        "account_history": "Istorija naloga",
+        "alderney_message": "Ova igra je istestirana od strane sertifikovane laboratorije, licencirana od strane Komisije za igre na sreću Velike Britanije, Uprave za igre na sreću Malte i ostalih ovlašćenih organa. Igru ne kontroliše niti nadgleda Komisija za kontrolu igara na sreću Alderney, i KKISA nije u obavezi da odgovara na bilo kakve žalbe."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Povezivanje u toku...",
+        "slow connection": "Sporo povezivanje"
+      },
+      "disconnect-message": {
+        "text": "Veza je prekinuta. Proverite vezu sa internetom i osvežite stranicu, ili se vratite na početnu stranicu",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Za vaš region igra može da se igra samo sa {{allowedCurrencies}} valutom(ama)",
+        "Sorry, the game is not available in your region": "Žao nam je, igra nije dostupna u vašem regionu",
+        "Session ended. The game was opened in another browser window.": "Sesija je završena. Igra je otvorena u drugom prozoru pregledača."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Radnja odbijena zbog sumnjive aktivnosti",
+          "New seed not saved!": "Novi Seed nije sačuvan!",
+          "New seed saved!": "Novi Seed je sačuvan!",
+          "This bet has already been added": "Opklada je već plasirana",
+          "Not enough balance": "Nedovoljno sredstava",
+          "Bad request": "Pogrešan zahtev",
+          "Bet exists": "Opklada postoji",
+          "Free bet is not ready to cash out": "Besplatna opklada nije spremna za isplatu",
+          "Bet is already cashed out": "Opklada je već isplaćena",
+          "Free bet is not found": "Besplatna opklada nije pronađena",
+          "No free bets left": "Nema preostalih besplatnih opklada",
+          "Stage time out": "Isteklo je vreme",
+          "Something went wrong": "Nešto nije u redu",
+          "You have cashed out!": "Isplatio si dobitak!",
+          "Bet {{betId}} has been cashed out!": "Ulog {{betId}} je isplaćen!",
+          "Low balance": "Preostalo je malo sredstava",
+          "chat-low-balance": "Da bi koristio Chat, tvoj Balans mora biti veći od 0",
+          "Free bet has expired": "Besplatna opklada je istekla",
+          "No free bets remaining": "Nema preostalih besplatnih uloga",
+          "Rain can't be claimed": "Kiša se ne može zahtevati",
+          "Rain place not found": "Mesto za kišu nije pronađeno",
+          "Anti spam delay time has not expired": "Anti Spam pauza još nije istekla",
+          "copied": "Kopirano!",
+          "copied-for-chat": "Kopirano za chat!",
+          "rain-has-been-dropped": "🌧Kiša je počela! Zgrabi svoj deo! →",
+          "Please, set number of rounds": "Molimo, podesi broj rundi",
+          "Can't set 0.00 as stop point": "Nemoguće postaviti 0.00 kao tačku zaustavljanja",
+          "Please, specify decrease or exceed stop point": "Molimo, odredite smanjenje ili prekoračenje tačke zaustavljanja",
+          "Loss limit has been reached": "Ograničenje gubitka je dostignuto",
+          "Daily loss limit has been reached": "Dnevno ograničenje gubitka je dostignuto",
+          "Weekly loss limit has been reached": "Nedeljno ograničenje gubitka je dostignuto",
+          "Monthly loss limit has been reached": "Mesečno ograničenje gubitka je dostignuto",
+          "Yearly loss limit has been reached": "Godišnje ograničenje gubitka je dostignuto",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Minimalni ulog u poslednjih {{duration}} min. treba da bude {{amount}} {{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Nema dovoljno salda. Min. saldo {{minBalance}} {{currency}}",
+          "Your freebet was canceled by the administrator": "Vaš besplatni ulog je otkazao administrator.",
+          "Your freebet was claimed by the administrator": "Administrator je preuzeo vaš freebet.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Već neko vreme niste aktivni. Postavite opkladu da biste izbegli prekid veze.",
+          "You can claim up to {amount} freebets within the promo": "Možete zahtevati do {{amount}} besplatnih opklada u promociji",
+          "You can claim up to {amount} freebets within {duration} days": "Možete zahtevati do {{amount}} besplatnih opklada tokom {{duration}} dana",
+          "You can claim up to {amount} freebets within {duration} hours": "Možete zahtevati do {{amount}} besplatnih opklada tokom {{duration}} sati",
+          "You can claim up to {amount} freebets within {duration} minutes": "Možete zahtevati do {{amount}} besplatnih opklada tokom {{duration}} minuta",
+          "You already have a ticket for this challenge": "Već imate kartu za ovaj izazov",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Poslednja prilika za postavljanje opklade. Vaša sesija će biti prekinuta zbog neaktivnosti.",
+          "You've got a Free Bet!": "Dobili ste besplatnu opkladu!",
+          "You have reached the Maximum Win amount!": "Dostigli ste maksimalan iznos dobitka!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Da biste preuzeli besplatnu opkladu vaš minimalni ulog u poslednjih {{duration}} minuta mora biti najmanje {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Da biste preuzeli besplatnu opkladu vaš minimalni saldo mora biti najmanje {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Poruka je blokirana zbog zabranjenog sadržaja ili otkrivenog spama.",
+          "The selected room is unavailable. You have been connected to another room.": "Izabrana soba nije dostupna. Povezani ste sa drugom sobom.",
+          "Too many requests": "Previše zahteva",
+          "Round details are not available for this round": "Detalji runde nisu dostupni za ovu rundu"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Dostupne Besplatne opklade:",
+        "All free bets spent!": "Potrošeni svi besplatni ulozi!",
+        "Minimum cashout multiplier:": "Min. isplata:",
+        "Manage": "Upravljanje"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Jan",
+        "Feb": "Feb",
+        "Mar": "Mar",
+        "Apr": "Apr",
+        "May": "Maj",
+        "Jun": "Jun",
+        "Jul": "Jul",
+        "Aug": "Avg",
+        "Sep": "Sept",
+        "Oct": "Okt",
+        "Nov": "Nov",
+        "Dec": "Dec"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Ulog {{betId}}",
+    "Cash Out": "Unovčavanje"
+  },
+  "challenges": {
+    "Active": "Aktivno",
+    "Archive": "Arhiva",
+    "Guaranteed": "Garantovano",
+    "How to play": "Kako igrati?",
+    "Tasks": "Zadaci",
+    "Tickets": "Tiketi",
+    "Start:": "Početak:",
+    "End:": "Kraj:",
+    "Players": "Igrači",
+    "Scored": "Osvojeno",
+    "By joining the event, you are agreeing to the:": "Pristupanjem događaju, slažete se sa:",
+    "Leaderboard": "Tabela",
+    "No players yet :(": "Još nema igrača :(",
+    "You can be one of the first!": "Možete biti među prvima!",
+    "Total Players": "Ukupno igrača",
+    "Total Prizes": "Ukupno nagrada",
+    "Detailed rules": "Detaljna pravila",
+    "Other Information": "Ostale informacije",
+    "Min. Bet:": "Min. ulog:",
+    "Prizes": "Nagrade",
+    "Left": "Preostalo",
+    "Points scored": "Osvojeni poeni",
+    "About Points": "O poenima",
+    "Points Mult.": "Množilac poena",
+    "Yes": "Da",
+    "Position": "Pozicija",
+    "Place": "Mesto",
+    "Prize pool": "Nagradni fond",
+    "Show all": "Prikaži sve",
+    "No Active Tickets. Yet!": "Još nema aktivnih tiketa!",
+    "No Archive Tickets. Yet!": "Još nema tiketa u arhivi!",
+    "Joining the Challenge requires Ticket": "Za pridruživanje izazovu potreban je tiket",
+    "CASH PRIZE": "NOVČANA NAGRADA",
+    "Cash Prize": "Novčana nagrada",
+    "Tournament": "Turnir",
+    "Mission": "Misija",
+    "action": {
+      "Back to top": "Nazad na vrh",
+      "Take my Prize": "Preuzmi moju nagradu",
+      "Join": "Pridruži se"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Uspešno ste se pridružili Misiji. Sačekajte početak.",
+        "You've already claimed your prize! See you at the next challenge": "Već ste preuzeli svoju nagradu! Vidimo se u sledećem izazovu 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Ups! Misija je pauzirana. Uskoro će\nbiti nastavljena 😕",
+        "xMission is over! See you at the next challenge": "Misija je završena! Vidimo se u sledećem izazovu 😊",
+        "xMission is over! Try harder next time!": "Misija je završena! 😕\nPotrudite se više sledeći put!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Vaša opklada je ispod minimalnog iznosa od {{amount}} {{currency}} za Misiju! Napredak je pauziran."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Uspešno ste se pridružili Turniru. Sačekajte početak.",
+        "You've already claimed your prize! See you at the next challenge": "Već ste preuzeli svoju nagradu! Vidimo se u sledećem izazovu 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Ups! Turnir je pauziran. Uskoro će\nbiti nastavljen 😕",
+        "xTournament is over! See you at the next challenge": "Turnir je završen! Vidimo se u sledećem izazovu 😊",
+        "xTournament is over! Try harder next time!": "Turnir je završen! 😕\nPotrudite se više sledeći put!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Vaša opklada je ispod minimalnog iznosa od {{amount}} {{currency}} za Turnir! Napredak je pauziran."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Kako igrati?",
+        "Welcome": "Dobrodošli u misiju! Pripremite se za uzbudljive izazove i osvojite sjajne nagrade.",
+        "Here’s how it works:": "Evo kako funkcioniše:",
+        "joinTheChallenge": {
+          "title": "Pridružite se misiji",
+          "text": "Kada se misija najavi, samo kliknite na dugme \"Pridruži se\" da potvrdite učešće. Ne propustite!"
+        },
+        "taskProgress": {
+          "title": "Napredak zadataka",
+          "text": "Kada misija počne, videćete traku napretka koja prati završavanje zadataka. Igrajte igru i izvršavajte određene zadatke dodeljene misiji."
+        },
+        "fightForYourPrize": {
+          "title": "Borite se za nagradu",
+          "text": "Požurite! Vreme je ograničeno, zato morate završiti misiju na vreme da biste dobili nagradu.",
+          "textPrizeFundLimited": "Požurite! Fond nagrada za Misiju je ograničen, zato što brže završite sve zadatke, veće su vam šanse da preuzmete svoje nagrade."
+        },
+        "challengeCompletion": {
+          "title": "Završetak misije",
+          "text": "Kada uspešno završite sve zadatke misije, steći ćete pravo da dobijete nagrade. Uzbudljivo, zar ne?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Pridružite se misiji, igrajte najbolje što možete i ciljajte da budete među pobednicima. Srećno u misiji!",
+        "Detailed rules": "Detaljna pravila"
+      },
+      "xTournament": {
+        "title": "Kako igrati?",
+        "Welcome": "Dobrodošli na turnir! Pripremite se za uzbudljive izazove i osvojite sjajne nagrade.",
+        "Here’s how it works:": "Evo kako funkcioniše:",
+        "joinTheChallenge": {
+          "title": "Pridružite se turniru",
+          "text": "Kada se turnir najavi, samo kliknite na dugme \"Pridruži se\" da potvrdite učešće. Ne propustite!"
+        },
+        "taskProgress": {
+          "title": "Napredak zadataka",
+          "text": "Kada turnir počne, videćete traku rezultata koja prati vaše poene. Igrajte igru i izvršavajte određene zadatke dodeljene turniru."
+        },
+        "fightForYourPrize": {
+          "title": "Borite se za nagradu",
+          "text": "Požurite! Nagradni fond turnira se deli po plasmanu, pa što više poena osvojite, veće su šanse da osvojite nagradu."
+        },
+        "challengeCompletion": {
+          "title": "Završetak turnira",
+          "text": "Kada se turnir završi i odrede se plasmani, možda ćete imati pravo da dobijete nagrade. Uzbudljivo, zar ne?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Pridružite se turniru, igrajte najbolje što možete i ciljajte da budete među pobednicima. Srećno na turniru!",
+        "Detailed rules": "Detaljna pravila"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Pravila misije",
+        "stepInto": "Uđite u svet Spribe misija, gde vas očekuju uzbudljivi izazovi i zadaci. Završite ih na vreme da osvojite nagrade. To je vaša lična trka protiv vremena, uz primamljive nagrade koje možete osvojiti. Pridružite se sada, ostvarite svoju misiju i preuzmite nagradu!",
+        "rules": {
+          "title": "Pravila",
+          "point1": "Da biste učestvovali u misiji, kliknite na dugme \"Pridruži se\" i sačekajte da misija počne.",
+          "point2": "Da biste završili misiju, ispunite sve zadatke na vreme.",
+          "point3": "Učestvujte u zadacima misije i vodite računa da sve radnje i ulozi budu u skladu sa pravilima misije i aktivnim vremenskim okvirima.",
+          "point4": "Samo ulozi napravljeni u izabranoj valuti računaju se za misiju.",
+          "point5": "Ako radnja ispunjava uslove za više zadataka, doprinosi uspehu svih tih zadataka.",
+          "point6": "Možete koristiti besplatne opklade uz osnovne opklade kada učestvujete u misijama.",
+          "point7": "Ako operater otkaže misiju pre završetka, smatraće se završenom u trenutku otkazivanja, a nagrade će biti dodeljene svim igračima koji su ispunili uslove misije.",
+          "point8": "Misija može biti pauzirana zbog tehničkih problema ili drugih nepredviđenih okolnosti.",
+          "point9": "Dok je pauzirana, napredak će biti zaustavljen, a radnje se neće računati za završetak.",
+          "point10": "Operater zadržava pravo da otkaže misiju zbog tehničkih problema ili drugih nepredviđenih okolnosti.",
+          "point11": "Operater može odlučiti da neke ili sve nagrade dodeli ručno, prema sopstvenom nahođenju i u skladu sa uslovima korišćenja platforme.",
+          "betTypes": {
+            "noneAllowed": "Ne možete koristiti Bonus novac ili besplatne opklade uz osnovne opklade kada učestvujete u misijama.",
+            "bonusMoneyAllowed": "Možete koristiti Bonus novac uz osnovne opklade kada učestvujete u misijama.",
+            "bonusMoneyNotAllowed": "Bonus novac se ne može koristiti uz osnovne opklade kada učestvujete u misijama.",
+            "freeBetsNotAllowed": "Besplatne opklade se ne mogu koristiti uz osnovne opklade kada učestvujete u misijama.",
+            "allAllowed": "Možete koristiti Bonus novac i besplatne opklade uz osnovne opklade kada učestvujete u misijama."
+          }
+        },
+        "tasks": {
+          "title": "Zadaci",
+          "beforeYouBegin": "Pre nego što počnete, pregledajte uslove misije:",
+          "WIN_MONEY_IN_TOTAL": "Da biste završili ovaj zadatak, igrač treba da dostigne ukupnu isplatu dobitaka od {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Da biste završili ovaj zadatak, morate ostvariti jednu pobedu sa multiplikatorom od najmanje {{targetMinMultiplier}}x u jednoj rundi.",
+          "BET_IN_TOTAL": "Da biste završili ovaj zadatak, igrač treba da dostigne ukupan iznos uloga od {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Da biste završili ovaj zadatak, igrač treba da dostigne zbirni ukupni iznos od {{goal}}x iz svih svojih dobitnih multiplikatora.",
+          "NET_PROFIT_IN_TOTAL": "Da biste završili ovaj zadatak, igrač treba da dostigne ukupan neto profit od {{goal}} {{currency}} (ukupan iznos dobitka minus ukupan iznos uloga).",
+          "PLACE_BETS": "Da biste završili ovaj zadatak, igrač treba da postavi ukupno {{goal}} pojedinačnih opklada.",
+          "The bet should be at least minBet currency.": "Ulog treba da bude najmanje {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Nagrade",
+          "point1": "Da biste preuzeli nagradu, završite misiju pre nego što se završi.",
+          "point2": "Nakon što uspešno završite sve zadatke misije u predviđenom vremenu, možete preuzeti nagradu klikom na dugme \"Preuzmi moju nagradu\".",
+          "point2-1": "Napredak izazova ažurira se samo dok je izazov aktivan. Čim se nagradni fond isprazni ili istekne vreme, napredak prestaje da se ažurira.",
+          "point3": "Ako osvojite nagradu, ali je ne preuzmete, biće automatski dodata na vaš nalog nakon završetka misije.",
+          "point3-1": "Vreme prijema specijalne nagrade može varirati u zavisnosti od operatera. Molimo kontaktirajte svog kazino provajdera za više informacija.",
+          "point4": "Ako operater otkaže misiju pre završetka, smatraće se završenom u trenutku otkazivanja, a nagrade će biti dodeljene svim igračima koji su ispunili uslove misije."
+        },
+        "pleaseNote": "Imajte u vidu minimalnu veličinu uloga potrebnu za učešće u misiji. Uverite se da vaš ulog ispunjava ili premašuje ovaj navedeni prag da biste se kvalifikovali."
+      },
+      "xTournament": {
+        "title": "Pravila turnira",
+        "stepInto": "Zakoračite u svet Spribe turnira, gde vas očekuju uzbudljivi izazovi i zadaci. Osvojite što više poena i dominirajte na tabeli. To je trka protiv vremena i drugih igrača, uz sjajne nagrade koje možete osvojiti. Pridružite se sada i pokažite svoje veštine!",
+        "rules": {
+          "title": "Pravila",
+          "point1": "Da biste učestvovali u turniru, kliknite na dugme \"Pridruži se\" i sačekajte da izazov počne.",
+          "point2": "Da biste pobedili na turniru, skupljajte poene izvršavanjem zadataka i penjite se na tabeli da biste osvojili najbolju nagradu.",
+          "point3": "Samo ulozi napravljeni u izabranoj valuti računaju se za turnir.",
+          "point4": "Možete koristiti besplatne opklade uz osnovne opklade kada učestvujete u turniru.",
+          "point5": "Turnir može biti pauziran zbog tehničkih problema ili drugih nepredviđenih okolnosti.",
+          "point6": "Dok je pauziran, napredak će biti zaustavljen, a radnje se neće računati za završetak.",
+          "point7": "Operater zadržava pravo da otkaže turnir zbog tehničkih problema ili drugih nepredviđenih okolnosti.",
+          "point8": "Operater može odlučiti da neke ili sve nagrade dodeli ručno, prema sopstvenom nahođenju i u skladu sa uslovima korišćenja platforme.",
+          "betTypes": {
+            "noneAllowed": "Ne možete koristiti Bonus novac ili besplatne opklade uz osnovne opklade kada učestvujete u turniru.",
+            "bonusMoneyAllowed": "Možete koristiti Bonus novac uz osnovne opklade kada učestvujete u turniru.",
+            "bonusMoneyNotAllowed": "Bonus novac se ne može koristiti uz osnovne opklade kada učestvujete u turniru.",
+            "freeBetsNotAllowed": "Besplatne opklade se ne mogu koristiti uz osnovne opklade kada učestvujete u turniru.",
+            "allAllowed": "Možete koristiti Bonus novac i besplatne opklade uz osnovne opklade kada učestvujete u turniru."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Multiplikator poena",
+          "description": "Što je veći vaš ulog, veći je i vaš bonus! Veći ulozi otključavaju veće multiplikatore poena. Proverite opsege uloga ispod da biste videli svoj trenutni multiplikator.",
+          "From": "Od",
+          "To": "Do",
+          "Points Mult.": "Mult. poena",
+          "Max Bet": "Maks. ulog"
+        },
+        "tasks": {
+          "title": "Zadaci",
+          "beforeYouBegin": "Pre nego što počnete, pregledajte uslove turnira:",
+          "WIN_MONEY_IN_TOTAL": "Pobednik je igrač sa najvećim ukupnim iznosom osvojenog novca. Isplate moraju biti najmanje {{pointsConversionFactor}} {{currency}} = 1 poen.",
+          "BET_IN_TOTAL": "Pobednik je igrač sa najvećim ukupnim zbirom postavljenih uloga. {{pointsConversionFactor}} {{currency}} = 1 poen.",
+          "PLACE_BETS": "Pobednik je igrač koji postavi najveći ukupan broj pojedinačnih opklada. {{pointsConversionFactor}} = 1 poen.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Pobednik je igrač sa najvećim zbirnim zbirom svih svojih dobitnih multiplikatora {{pointsConversionFactor}}x = 1 poen.",
+          "CATCH_HIGHEST_MULTIPLIER": "Pobednik je igrač koji uhvati jedan najveći multiplikator na turniru. {{pointsConversionFactor}}x = 1 poen.",
+          "NET_PROFIT_IN_TOTAL": "Pobednik je igrač sa najvećim ukupnim neto profitom (ukupan iznos dobitka minus ukupan iznos uloga). {{pointsConversionFactor}} {{currency}} = 1 poen."
+        },
+        "prizes": {
+          "title": "Nagrade",
+          "point1": "Da biste preuzeli nagradu, takmičite se u turniru dok se ne završi.",
+          "point2": "Svaki pobednik će dobiti nagradu u skladu sa svojim plasmanom.",
+          "point2-1": "Napredak izazova ažurira se samo dok je izazov aktivan. Čim se nagradni fond isprazni ili istekne vreme, napredak prestaje da se ažurira.",
+          "point3": "Ako je sa plasmanom povezana nagrada, biće automatski dodata na vaš nalog nakon završetka turnira.",
+          "point3-1": "Vreme prijema specijalne nagrade može varirati u zavisnosti od operatera. Molimo kontaktirajte svog kazino provajdera za više informacija.",
+          "point4": "Listu učesnika možete pogledati u modalnom prozoru tabele."
+        },
+        "pleaseNote": "Imajte u vidu minimalnu veličinu uloga potrebnu za učešće u turniru. Uverite se da vaš ulog ispunjava ili premašuje ovaj navedeni prag da biste se kvalifikovali."
+      },
+      "shared": {
+        "point1": "Samo opklade postavljene sa stanjem realnog novca računaju se u napredak izazova. Opklade postavljene korišćenjem bonus sredstava ne doprinose ovom izazovu."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Uhvati multiplikator {{targetMinMultiplier}}x ili više",
+      "WIN_MONEY_IN_TOTAL": "Osvoji ukupno {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Uloži ukupno {{goal}} {{currency}}",
+      "PLACE_BETS": "Postavi ukupno {{goal}} pojedinačnih opklada",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Sakupi ukupno {{goal}}x u multiplikatorima",
+      "NET_PROFIT_IN_TOTAL": "Dostigni {{goal}} {{currency}} neto profita",
+      "Min. bet": "Min. ulog - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Prikupi dobitke",
+          "description": "Pobednik je igrač sa najvećim ukupnim iznosom osvojenog novca. {{pointsConversionFactor}} {{currency}} = 1 poen."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Postavljaj uloge",
+          "description": "Pobednik je igrač sa najvećim ukupnim iznosom postavljenih uloga. {{pointsConversionFactor}} {{currency}} = 1 poen."
+        },
+        "PLACE_BETS": {
+          "name": "Postavi pojedinačne opklade",
+          "description": "Pobednik je igrač koji postavi najveći ukupan broj pojedinačnih opklada. {{pointsConversionFactor}} = 1 poen."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Sakupi multiplikatore",
+          "description": "Pobednik je igrač sa najvećim zbirnim zbirom svih svojih dobitnih multiplikatora {{pointsConversionFactor}}x = 1 poen."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Uhvati najveći multiplikator",
+          "description": "Pobednik je igrač koji uhvati jedan najveći multiplikator na turniru. {{pointsConversionFactor}}x = 1 poen."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Sa najvećim NETO profitom",
+          "description": "Pobednik je igrač sa najvećim ukupnim neto profitom (ukupan iznos dobitka minus ukupan iznos uloga). {{pointsConversionFactor}} {{currency}} = 1 poen."
+        },
+        "Min. bet": "Min. ulog - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Zadatak završen:",
+        "Challenge completed. Take your prize!": "Misija završena. Preuzmite nagradu!",
+        "Prize has been paid. Congratulations!": "Nagrada je isplaćena. Čestitamo!",
+        "Challenge ended: all prizes have been won": "Misija je završena: sve nagrade su osvojene",
+        "Challenge has been paused": "Misija je pauzirana",
+        "Challenge has been resumed": "Misija je nastavljena",
+        "You have been removed from the Challenge by the Administrator": "Administrator vas je uklonio iz misije",
+        "Challenge was canceled": "Misija je otkazana",
+        "Challenge is over! See you at the next challenge!": "Misija je završena! Vidimo se u sledećem izazovu!",
+        "Challenge has started! Good luck!": "Misija je počela! Srećno!"
+      },
+      "Tournament": {
+        "Task completed:": "Zadatak završen:",
+        "Challenge completed. Take your prize!": "Turnir završen. Preuzmite nagradu!",
+        "Prize has been paid. Congratulations!": "Nagrada je isplaćena. Čestitamo!",
+        "Challenge ended: all prizes have been won": "Turnir je završen: sve nagrade su osvojene",
+        "Challenge has been paused": "Turnir je pauziran",
+        "Challenge has been resumed": "Turnir je nastavljen",
+        "You have been removed from the Challenge by the Administrator": "Administrator vas je uklonio iz turnira",
+        "Challenge was canceled": "Turnir je otkazan",
+        "Challenge is over! See you at the next challenge!": "Turnir je završen! Vidimo se u sledećem izazovu!",
+        "Challenge has started! Good luck!": "Turnir je počeo! Srećno!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Na mreži:",
+    "Pinned Messages": "Zakačene poruke",
+    "New messages": "Nove poruke",
+    "Send Rain": "Pošalji kišu",
+    "Your message...": "Vaša poruka...",
+    "Total amount": "Ukupan iznos",
+    "Total:": "Ukupno:",
+    "Rain": "Kiša",
+    "Quantity:": "Količina:",
+    "Claim": "Preuzmi",
+    "Claimed": "Preuzeto",
+    "Distributed": "Raspodeljeno",
+    "Expired": "Isteklo",
+    "Tickets Giveaway": "Poklon tiketi",
+    "Tickets": "Tiketi",
+    "Spam Filter...": "Filter za spam...",
+    "Search emoji..": "Pretraži emoji..",
+    "Number of players": "Broj igrača",
+    "Amount per player": "Iznos po igraču",
+    "This feature will give selected amount to random users in chat.": "Ova funkcija će dodeliti izabrani iznos nasumičnim korisnicima u četu.",
+    "chat-message": {
+      "Good job! 😮": "Dobar posao! 😮",
+      "Wow! 😮": "Vau! 😮",
+      "Awesome! 🌟": "Sjajno! 🌟",
+      "Cool! 😎": "Kul! 😎",
+      "That's huge! 🛩": "To je ogromno! 🛩",
+      "Congratulations 👏": "Čestitamo 👏",
+      "Best in this round with HUGE WIN! 👏": "Najbolji u ovoj rundi sa OGROMNIM DOBITKOM! 👏",
+      "chat-message-ban": {
+        "you": " Vi",
+        "have been": " ste",
+        "has been": " je",
+        "banned-other": " banovan",
+        "banned-me": " banovani ste",
+        "from chat": " iz četa",
+        "from chat for": " iz četa na",
+        "from chat until": " iz četa do",
+        "from chat permanently": " iz četa trajno",
+        "day": " d",
+        "hour": " h",
+        "min": " m",
+        "sec": " s",
+        "reason": ". Razlog: ",
+        "Reason:": "Razlog:",
+        "strong language": "Psovanje",
+        "spam": "Spam",
+        "players": " igrači"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Pristup četu je ograničen za igrače sa saldom ispod {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Pristup četu je ograničen za igrače čiji je iznos opklade u poslednjih {{duration}} dana ispod {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Pristup četu je ograničen za igrače čiji je nalog aktivan kraće od {{duration}} dana.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Poruka je blokirana zbog kršenja pravila četa. Dalja kršenja mogu dovesti do zabrane.",
+        "You have been banned from chat. Reason: {reason}.": "Banovani ste iz četa. Razlog: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Banovani ste iz četa do {{date}}. Razlog: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Filter za spam...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Omiljeno",
+          "people": "Ljudi",
+          "nature": "Priroda",
+          "objects": "Objekti",
+          "places": "Mesta",
+          "symbols": "Simboli"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Uspostavljanje veze sa ćaskanjem",
+      "Chat has been disconnected.": "Veza sa četom je prekinuta.",
+      "Under maintenance": "Na održavanju"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "PRAVILA ČETA",
+        "point1": "Ne spamujte i ne koristite previše velikih slova u razgovoru.",
+        "point2": "Budite pristojni; ne uznemiravajte druge igrače i ne budite uvredljivi.",
+        "point3": "Ne delite lične informacije o sebi ili drugim igračima.",
+        "point4": "Ne prosjačite i ne tražite pozajmice, kišu ili napojnice.",
+        "point5": "Izbegavajte ponašanje koje se može shvatiti kao potencijalna prevara.",
+        "point6": "Ne upuštajte se ni u kakav vid oglašavanja, trgovine, prodaje, kupovine ili nuđenja usluga.",
+        "point7": "Pristup četu je ograničen za igrače sa saldom ispod {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Pristup četu je ograničen za igrače čiji je iznos klađenja u poslednjih {{minWagerPeriodInDays}} dana ispod {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Pristup četu je ograničen za igrače čiji je nalog aktivan kraće od {{minLifetimePeriodInDays}} dana."
+      }
+    }
+  }
+}

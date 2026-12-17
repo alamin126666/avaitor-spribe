@@ -1,0 +1,825 @@
+{
+  "canvas": {
+    "flew_away": "FLUTUROI!"
+  },
+  "game": {
+    "bet-controls": {
+      "bet-control": {
+        "Auto bet": "Auto bast",
+        "auto cashout": "Auto arkëtimi",
+        "Auto Play": "Auto loja"
+      },
+      "auto-play": {
+        "Auto play options": "Opsionet e auto lojës",
+        "Number of Rounds:": "Numri i raundeve:",
+        "Stop if cash decreases by": "Ndalo nëse paratë ulen me",
+        "Stop if cash increases by": "Ndalo nëse paratë rriten me",
+        "Stop if single win exceeds": "Ndalo nëse fitorja e vetme tejkalon",
+        "Reset": "Rivendos",
+        "Start": "Fillo",
+        "Bet amount": "Shuma e bastit",
+        "Autoplay total amount:": "Shuma totale e \"Autoplay\":",
+        "Start Auto": "Fillo Auto"
+      }
+    },
+    "bets-widget": {
+      "All Bets": "Gjithë bastet",
+      "Previous": "E mëparshme",
+      "Round Result": "Rezultati i Rrethit",
+      "Bet": "Basti",
+      "Bets": "Bastet",
+      "Top": "Në krye",
+      "Total win": "Fitimi total",
+      "date": "Data",
+      "Player": "Lojtari",
+      "fairness": "Ndershmëria",
+      "Win": "Fito",
+      "Result": "Rezultati",
+      "Round max.": "Maks. rrethit",
+      "top": {
+        "Date & Time": "Data & Koha",
+        "X": "X",
+        "Win": "Fito",
+        "Rounds": "Radhët",
+        "Day": "Dita",
+        "Month": "Muaji",
+        "Year": "Viti"
+      }
+    },
+    "chat-widget": {
+      "Rules": "Rregullat",
+      "New messages": "Mesazhe të reja",
+      "Total:": "Totali:",
+      "Rain": "Shi",
+      "Claim": "Përdor",
+      "Claimed": "Përdorur",
+      "Expired": "Skadon",
+      "Number of players": "Numri i lojtarëve",
+      "Amount per player": "Shuma për lojtar",
+      "chat-message": {
+        "Good job! 😮": "Punë e mirë",
+        "Wow! 😮": "Uau! 😮",
+        "Awesome! 🌟": "Mbresëlënës",
+        "Cool! 😎": "Mirë! 😎",
+        "That's huge! 🛩": "Kjo është e madhe! 🛩",
+        "Congratulations 👏": "Urime 👏",
+        "Best in this round with HUGE WIN! 👏": "Më i miri në këtë raund me FITORE TË MADHE! 👏",
+        " made a rain! 🌧😊": " krijoi shi! 🌧😊",
+        "Free bets for everyone! 😊": "Baste falas për të gjithë",
+        "chat-message-ban": {
+          "you": " Ti",
+          "have been": " ke qenë",
+          "has been": " ka qenë",
+          "banned-other": " u hoq",
+          "banned-me": " ndaluar",
+          "from chat for": " nga biseda për",
+          "day": " d",
+          "hour": " o",
+          "min": " m",
+          "sec": " s",
+          "reason": "Arsyeja: ",
+          "strong language": "Gjuhë e fortë",
+          "spam": "Mesazh i padëshiruar"
+        }
+      },
+      "chat-input": {
+        "please wait": "Filtri për të padëshiruarat...",
+        "chat-input-tools": {
+          "chat-input-tool-emoji": {
+            "search emoji": "Kërko emotikonën...",
+            "favorites": "Të preferuarat",
+            "people": "Njerëzit",
+            "nature": "Natyra",
+            "objects": "Objektet",
+            "places": "Vendet",
+            "symbols": "Simbolet"
+          },
+          "chat-input-tool-rain": {
+            "description": "Ky funksion do t'i japë shumën e zgjedhur përdoruesve të rastësishëm në bisedë.",
+            "amount per player": "Shuma për lojtar,",
+            "number of players": "Numri i lojtarëve"
+          }
+        }
+      }
+    }
+  },
+  "shared": {
+    "acknowledge": "Njohni",
+    "animation": "Animimi",
+    "archive": "Arkivo",
+    "auto": "Automatik",
+    "avatar": "Avatari",
+    "back": "Pas",
+    "bet": "Bast",
+    "cancel": "Anulo",
+    "cash_out": "Arkëto",
+    "cashed_out": "U arkëtuan",
+    "Challenge Tickets": "Biletat e Sfidës",
+    "change": "Ndrysho",
+    "CHANGE": "NDRYSHO",
+    "claim": "Përdor",
+    "CLAIM": "PËRDOR",
+    "close": "Mbyll",
+    "Game Room: Room #": "Dhoma e lojës: Dhoma #{{value}}",
+    "Room #": "Dhoma #{{value}}",
+    "multiplier": "Me shumë lojtarë",
+    "continue": "Vazhdo",
+    "emoji": "Emotikonë",
+    "End balance": "Gjendja përfundimtare",
+    "free_bets": "Baste falas",
+    "game_limits": "Kufizimet e lojës",
+    "game_rules": "Rregullat e lojës",
+    "home": "Faqja bazë",
+    "how_to_play": "Si të luash",
+    "load_more": "Ngarko më shumë",
+    "music": "Muzikë",
+    "my_bet_history": "Historiku i basteve të mia",
+    "notification": "Njoftim",
+    "Other_Settings": "Cilësimet e tjera",
+    "provably_fair_settings": "Cilësimet e \"Provably Fair \"",
+    "rain": "Shi",
+    "random": "Rastësor",
+    "reply": "Përgjigju",
+    "round": "Raundi",
+    "round_history": "Historiku i radhëve",
+    "save": "Ruaj",
+    "Settings": "Cilësimet",
+    "sound": "Zëri",
+    "Start_balance": "Gjendja fillestare",
+    "stop": "Ndalo",
+    "thank_you_for_playing": "Faleminderit që luajte",
+    "This_functionality_is_disabled": "Ky funksion është çaktivizuar",
+    "total": "Totali",
+    "WAITING_FOR_NEXT_ROUND": "DUKE PRITUR RAUNDIN E RADHËS",
+    "waiting_for_next_round": "Duke pritur raundin e radhës",
+    "watch": "Shiko",
+    "what_is_provably_fair": "Çfarë është \"Provably Fair\"",
+    "win": "Fito",
+    "Connection...": "Lidhja...",
+    "modals": {
+      "free-bets-management": {
+        "title": "MENAXHIMI I BASTEVE FALAS",
+        "play with cash": "Luaj me para",
+        "active free bets": "BASTE FALAS AKTIVE",
+        "quantity": "Sasia",
+        "granted": "Garantuar:",
+        "min cashout coefficient": "Koeficienti minimali i arkëtimit:",
+        "expires": "Skadon:",
+        "no active free bets": "Nuk ka akoma baste falas aktive!",
+        "nothing yet": "Nuk ka akoma asgjë"
+      },
+      "fairness": {
+        "server seed": "Fara e serverit:",
+        "server tip": "Gjeneruar nga ne",
+        "client seed": "Fara e klientit:",
+        "client tip": "Gjeneruar nga ana e lojtarëve",
+        "player": "Lojtari N{{value}}:",
+        "seed": "Fara:",
+        "not enough": "Nuk ka mjaftueshëm lojtarë",
+        "hash": "Fragmenti i kombinuar SHA512:",
+        "hash tip": "Farat e mësipërme u kombinuan dhe u konvertuan në fragmentin SHA512. Ky është rezultati i lojës",
+        "hex": "Heksadecimal:",
+        "decimal": "Decimal:",
+        "result": "Rezultati:",
+        "help": "Për kontrollin e udhëzimeve"
+      },
+      "fairness-settings": {
+        "tooltip": {
+          "text": "Kjo lojë përdor teknologjinë \"Provably Fair\" për të përcaktuar rezultatin e lojës. Ky mjet të jep aftësinë të ndryshosh farën dhe të kontrollosh ndershmërinë e lojës."
+        },
+        "seed-change": {
+          "change seed": "NDRYSHO FARËN",
+          "enter new seed": "Fut farën e re:"
+        },
+        "alert": "Nuk mund ta ndryshosh farën ndërkohë që basti është aktiv",
+        "client-part": {
+          "title": "Fara (jote) e klientit:",
+          "text": "Rezultati i raundit përcaktohet nga kombinimi i farës së serverit dhe 3 bastet e para të raundit.",
+          "random": "Rastësor në çdo lojë të re",
+          "current": "Aktual:",
+          "manual": "Fut manualisht"
+        },
+        "server seed": "Fara e serverit SHA256:",
+        "bottom": "Mund ta kontrollosh ndershmërinë e çdo basti nga historiku i basteve"
+      },
+      "game-avatar": {
+        "title": "NDYSHO AVATARIN"
+      },
+      "Change Room": {
+        "title": "NDËRRONI DHOMËN",
+        "text": "Ndërrimi i dhomës do të rifillojë lojën. Dëshiron të vazhdosh?"
+      },
+      "rules": {
+        "game-rules": {
+          "main-text": "Aviator-i është një gjeneratë e re e argëtimit me lojërat në internet. Mund të fitosh shumë herë më shumë, për disa sekonda! Aviator-i është ndërtuar mbi një sistem \"Provably Fair\", që është aktualisht garancia e vetme e ndershmërisë në industrinë e bixhozit.",
+          "main-text-neutral": "Kjo lojë është një gjeneratë e re e argëtimit me lojërat në internet. Mund të fitosh shumë herë më shumë, për disa sekonda! Loja është ndërtuar mbi një sistem \"Provably Fair\", që është aktualisht garancia e vetme e ndershmërisë në industrinë e bixhozit.",
+          "link": "Lexo më shumë për sistemin \"Provably Fair\"",
+          "steps": {
+            "title": "Aviator-i mund të luhet lehtësisht si 1-2-3:",
+            "title-neutral": "Loja mund të luhet lehtësisht si 1-2-3:",
+            "first-step": " përpara nisjes",
+            "second-step": " teksa avioni i fatit niset dhe fitimet e tua rriten.",
+            "third-step": "përpara se avioni të zhduket dhe të fitojë X herë më shumë!",
+            "text": "Por mos harro, nëse nuk pate kohë të arkëtoje paratë përpara se të fluturonte avioni i fatit, basti yt do të humbë. Aviator-i është emocion i pastër! Rreziko dhe fito. E gjitha është në duart e tua!",
+            "text-neutral": "Por mos harro, nëse nuk pate kohë të arkëtoje paratë përpara se të fluturonte avioni i fatit, basti yt do të humbë. Loja është emocion i pastër! Rreziko dhe fito. E gjitha është në duart e tua!"
+          },
+          "details": {
+            "title": "Më shumë detaje",
+            "point1": "Koeficienti i fitores fillon me 1x dhe rritet gjithnjë e më shumë teksa avioni i fatit niset.",
+            "point2": "Fitimet e tua llogariten me koeficientin me të cilin arkëtove paratë, shumëzuar me bastin tënd.",
+            "point3": "Përpara fillimit të çdo raundi, gjeneratori ynë i numrave të rastësishëm që është \"provably fair\" gjeneron koeficientin me të cilin do të fluturojë \"Avioni i fatit\". Mund ta kontrollosh ndershmërinë e këtij gjenerimi duke klikuar në ikonën {{icon}} te skeda Top.",
+            "multiplierFormula": "Shpejtësia e rritjes me koefiecient ndryshon dhe mund të përcaktohet duke përdorur formulën: koeficienti = {{multiplierFormula}}"
+          },
+          "game-functions": {
+            "title": "FUNKSIONET E LOJËS",
+            "bet-cashout": {
+              "title": "Vër bast dhe arkëto paratë",
+              "point1": "Zgjidh një shumë dhe shtyp butonin \"Bast\" për të vënë një bast.",
+              "point2": "Mund të vësh dy baste në të njëjtën kohë, duke shtuar një panel të dytë bastesh. Për të shtuar një panel të dytë bastesh, shtyp ikonën e plusit, që gjendet në cepin e sipërm djathtas të panelit të bastit të parë.",
+              "point3": "Shtyp butonin \"Arkëto paratë\" për të arkëtuar paratë e fitimeve të tua. Fitorja jote është basti yt shumëzuar me koeficientin e \"Arkëtimit të parave\".",
+              "point4": "Bastin e ke humbur nëse nuk arkëton paratë përpara se të fluturojë avioni.",
+              "point4-example-1": "Për shembull:",
+              "point4-example-2": "Nëse avioni rrëzohet me një shumëzues prej 1.25x, do të thotë se shumëzuesi ka arritur 1.24x dhe më pas është rrëzuar.",
+              "point4-example-3": "1.25x konsiderohet shumëzuesi i rrëzimit. Nëse vendosni arkëtimin automatik në 1.25x, basti juaj do të humb sepse avioni u rrëzua pak para se të arrinte në pikën e arkëtimit automatik.",
+              "point4-example-4": "Gjithmonë sigurohuni që të arkëtoni para se shumëzuesi të rrëzohet për të siguruar fitimet tuaja!",
+              "point5": "Mund ta anulosh bastin duke shtypur butonin \"Anulo\" nëse raundi nuk ka filluar akoma.",
+              "point6": "Rregullo shumën e bastit duke përdorur butonat \"+\" dhe \"-\" për të ndryshuar shumën e bastit. Përndryshe, mund të zgjedhësh shumën e bastit duke përdorur vlerat e paracaktuara ose duke futur një vlerë manualisht."
+            },
+            "auto-play-auto-cashout": {
+              "title": "Loja automatike dhe arkëtimi automatik i parave",
+              "point1": "Loja automatike aktivizohet nga skeda \"Automatike\" në panelin e basteve duke shtypur butonin \"Loja automatike\".",
+              "point2": "Në panelin e lojës automatike, opsioni \"Ndalo nëse paratë ulen me\" ndalon lojën automatike nëse gjendja e parave ulet me shumën e zgjedhur.",
+              "point3": "Në panelin e lojës automatike, opsioni \"Ndalo nëse paratë rriten me\" ndalon lojën automatike nëse gjendja e parave rritet me shumën e zgjedhur.",
+              "point4": "Në panelin e lojës automatike, opsioni \"Ndalo nëse një fitore tejkalon\" ndalon lojën automatike nëse një fitore e vetme e kalon shumën e zgjedhur.",
+              "point5": "Arkëtimi automatik i parave është i disponueshëm nga skeda \"Automatike\" në panelin e basteve. Pas aktivizimit, basti yt do të arkëtohet automatikisht kur të arrijë koeficientin e futur.",
+              "point6": "Loja automatike aktivizohet nga skeda \"Automatike\" në panelin e basteve, duke zgjedhur kutinë \"Bast automatik\". Pas aktivizimit, bastet do të vendosen automatikisht, por për t'i arkëtuar paratë, duhet të shtypësh butonin \"Arkëto paratë\" në çdo raund. Nëse dëshiron që basti të arkëtohet automatikisht, atëherë përdor opsionin \"Arkëto paratë automatikisht\".",
+              "point5-detailed": "Arkëtimi automatik i parave është në dispozicion nga skeda \"Automatike\" te paneli i basteve. Pas aktivizimit, paratë e bastit tënd do të arkëtohen automatikisht kur të arrijnë koeficientin e futur. Nëse avioni niset saktësisht kur koefiecienti është i njëjtë me atë që ke zgjedhur ti për arkëtimin automatik të parave, raundi do të quhet si humbje. Për shembull nëse faktori i arkëtimit automatik të parave është vendosur në 1.5x dhe avioni niset në të njëjtin koeficient 1.5x, raundi është i humbur.",
+              "point7": "Përpara se të fillosh lojën automatike, zgjidh shumën e bastit me të cilën dëshiron të luash. Në seksionin \"Basti dhe arkëtimi i parave\" përshkruhet se si bëhet kjo.",
+              "point8": "Kur konfiguron lojën automatike, zgjidh numrin e raundeve nga opsionet e ofruara dhe një ose më shumë kushte ndalimi si \"Ndalo nëse gjendja ulet me\", \"Ndalo nëse gjendja rritet me\", \"Ndalo nëse një fitore tejkalon\".",
+              "point9": "Mund ta ndalosh lojën automatike duke shtypur butonin e ndalimit.",
+              "point10": "Kur konfiguroni \"Auto Play\", zgjidhni numrin e raundeve nga opsionet e dhëna, pas të cilëve \"Auto Play\" do të ndalet automatikisht.",
+              "point11": "Mund të ndryshoni gjithashtu shumën e bastit, e cila do të vendoset automatikisht për numrin e zgjedhur të raundeve. "
+            },
+            "live-bets-statistics": {
+              "title": "Bastet drejtpërdrejt dhe statistikat",
+              "point1": "Në anën e majtë të ndërfaqes së lojës (ose poshtë panelit të basteve në celular), gjendet paneli i basteve drejtpërdrejt. Këtu mund të shohësh të gjitha bastet që po vihen në raundin aktual.",
+              "point2": "Ndaje rezultatin e raundit duke klikuar {{icon}} dhe ngjitur në bisedë.",
+              "point3": "Në panelin \"Kryesoret\", gjenden statistikat e lojës. Mund t'i shfletosh fitoret sipas shumës, ose koeficientit të arkëtimit të parave dhe shiko koeficientët më të mëdhenj të raundit."
+            },
+            "in-game-chat": {
+              "title": "Biseda në lojë",
+              "point1": "Në anën e djathtë të ndërfaqes së lojës (ose pasi ke shtypur ikonën e bisedës, në cepin e sipërm djathtas të ndërfaqes celulare), gjendet paneli i bisedës. Në bisedë, mund të komunikosh me lojtarët e tjerë. Gjithashtu, informacioni për fitoret e mëdha postohet në bisedë automatikisht."
+            },
+            "free-bets": {
+              "point1": "Mund të kontrollosh statusin e basteve falas, nga \"Menyja e lojës\" > \"Bastet falas\". Bastet flas jepen nga operatori ose nga funksioni i shiut."
+            },
+            "rain-feature": {
+              "title": "Funksioni i shiut",
+              "point1": "Operatori mund të japë baste falas në bisedë përmes funksionit \"Shiu\". Për të kërkuar këto baste falas, thjesht shtyp butonin \"Kërko\" kur ato të shfaqen në bisedë.",
+              "point2": "Lojtarët mund t'u japin baste falas të tjerëve duke përdorur panelin \"Shiu\". Për të ndarë baste falas, shtyp butonin \"Shiu\" në fund të bisedës. Lojtarët e tjerë mund t'i marrin ato duke shtypur butonin \"Kërko\"."
+            },
+            "randomization": {
+              "title": "Rastësia",
+              "point1": "Koeficienti për çdo raund gjenerohet nga algoritmi \"Provably Fair\" dhe është plotësisht transparent dhe 100% i drejtë. ",
+              "point2": "Mund t'i kontrollosh dhe modifikosh cilësimet e \"Provably Fair\" te menyja e lojës > Cilësimet e \"Provably Fair\".",
+              "point3": "Mund të kontrollosh ndershmërinë e çdo raundi duke shtypur ikonën {{icon}}, përball rezultateve në tab-in \"Bashkime të mia\" ose brenda tab-eve \"Sipër\"."
+            },
+            "minimum_bet_value": {
+              "title": "Vlera minimale e bastit",
+              "point1": "Vlera minimale e bastit për këtë lojë është {{minBankValue}} {{currency}} (basti minimal shumëzuar me 1.01)."
+            },
+            "return-to-player": {
+              "title": "Kthehu te lojtari",
+              "point1": "Kthimi teorik i përgjithshëm për lojtarin është {{returnToPlayer}}%."
+            },
+            "game-menu": {
+              "title": "Menyja e lojës",
+              "point1": "Ki qasje te menyja e lojës duke prekur butonin e menysë në cepin e sipërm djathtas të ekranit.",
+              "point2": "Ndrysho çelësin \"Zëri\" për ta aktivizuar ose çaktivizuar zërin e lojës.",
+              "point3": "Ndrysho çelësin \"Muzika\" për ta aktvizuar ose çaktivizuar muzikën në sfond.",
+              "point4": "Ndrysho çelësin \"Animimi\" për ta aktivizuar ose çaktivizuar animimin e avionit.",
+              "point5": "Shtyp butonin \"Kufizimet\" për të parë kufizimet për bastet minimale dhe maksimale, po ashtu edhe kufizimin e fitores maksimale.",
+              "point6": "Shtyp butonin \"Historiku i basteve të mia\" për të parë historikun e basteve",
+              "point7": "Hap \"Rregullat e lojës\" për të lexuar rregullat e hollësishme të lojës"
+            },
+            "multi-rooms": {
+              "title": "Shumë dhoma",
+              "point1": "Në fillim të çdo sesioni loje, lojtarët caktohen rastësisht në një nga dhomat e disponueshme dhe qëndrojnë në atë dhomë derisa të përfundojë sesioni. Lojtari mund ta ndërrojë dhomën e lojës duke zgjedhur një nga opsionet e disponueshme te seksioni “Dhoma e lojës” te menyja e lojës.",
+              "point2": "Çdo dhomë gjeneron rezultatet e raundit në mënyrë të pavarur, duke përdorur cilësimet unike të farës së serverit dhe të lojtarëve për të garantuar rezultate \"Provably Fair\"."
+            },
+            "other": {
+              "title": "Tjetër",
+              "point1": "Nëse lidhja me internetin shkëputet kur basti është aktiv, nga loja do të arkëtohen paratë automatikisht me koeficientin aktual dhe shuma e fitores do t'i shtohet gjendjes.",
+              "point1Version2": "Nëse lidhja me internetin ndërpritet ndërsa basti është aktiv, basti do të humbasë, përveç nëse është arritur arkëtimi ose shuma maksimale e fitimit.",
+              "point2": "Në rast të një keqfunksionimi të harduerit/softuerit të lojës, të gjitha bastet dhe pagesat e prekura të lojës do të anulohen dhe të gjitha bastet e prekura do të rimbursohen.",
+              "unfinished game": "Lojës së papërfunduar do t'i arkëtohen paratë automatikisht.",
+              "max_win": "Lojës do t'i merren paratë automatikisht nëse fitorja jote arrin {{maxWin}}{{currency}} ose më shumë.",
+              "inactivityTime": "Nëse lojtarët mbeten joaktivë për më shumë se {{min}} minuta, sistemi do ta mbyllë automatikisht sesionin e lojtarit joaktiv."
+            },
+            "version": "Versioni"
+          }
+        }
+      },
+      "provably-fair": {
+        "slogan": "LOJË 100% E DREJTË",
+        "top text": "\"Aviator\" bazohet në teknologjinë kriptografike që quhet \"Provably Fair\". Kjo teknologji garanton drejtësi 100% të rezultatit të lojës. Me këtë teknologji, është e pamundur që një palë e tretë të ndërhyjë në procesin e lojës.",
+        "top text-neutral": "Kjo lojë bazohet në teknologjinë kriptografike që quhet \"Provably Fair\". Kjo teknologji garanton drejtësi 100% të rezultatit të lojës. Me këtë teknologji, është e pamundur që një palë e tretë të ndërhyjë në procesin e lojës.",
+        "How does it work": "Si funksionon",
+        "Simple": "Shpjegim i shpejtë:",
+        "text1": "Rezultati i çdo raundi (Koeficienti i \"fluturimit\" të lojës\") nuk gjenerohet në serverët tanë. Gjenerohet me ndihmën e lojtarëve të raundit dhe është plotësisht transparent. Në këtë mënyrë, është e pamundur që dikush të manipulojë rezultatin e lojës. Gjithashtu, kushdo mund ta kontrollojë dhe konfirmojë drejtësinë e lojës",
+        "more": "Më shumë informacion:",
+        "text2-1": "Rezultati i raundit gjenerohet nga pjesëmarrësit e pavarur të raundit: operatori i lojës dhe 3 bastexhinjtë e parë të raundit. Operatori gjeneron farën e serverit (16 simbole të rastësishme). Versioni i fragmentuar i farës së serverit është në dispozicion publikisht përpara se të fillojë raundi",
+        "text2-2": "(Te menyja e përdoruesit, kontrollo \"Cilësimet e \"Provably Fair\"\" dhe pastaj \"Fara e radhës së serverit SHA256\")",
+        "text2-3": "Fara e klientit gjenerohet nga ana e çdo lojtari dhe kur raundi fillon, 3 bastexhinjtë e parë marrin pjesë në gjenerimin e rezultatit të raundit. ",
+        "text2-4": "Kur fillon raundi, loja bashkon farën e serverit me farat e tre klientëve. Nga simbolet e bashkuara gjenerohet fragmenti SHA512 dhe nga kjo, rezultati i lojës.",
+        "video title": "Si ta kontrollosh",
+        "stats-1": "Mund ta kontrollosh ndershmërinë e çdo raundi nga historiku i lojës, duke klikuar në ikonën e gjelbër.",
+        "stats-2": "Në dritaren e hapur, do të shohësh farën e serverit, 3 farat e lojtarëve, fragmentin e kombinuar dhe rezultatin e raundit.",
+        "settings-1": "Versioni i fragmentuar i farës së serverit të raundeve të ardhshme është në dispozicion publikisht te dritarja e cilësimeve (Te menyja e përdoruesit, kontrollo \"Cilësimet e \"Provably Fair\"\" dhe pastaj \"Fara e radhës e serverit SHA256\").",
+        "settings-2": "Mund ta ndryshosh farën tënde të klientit edhe këtu.",
+        "settings-3": "Nëse dëshiron të marrësh pjesë në gjenerimin e rezultatit të raundit, sigurohu që të jesh mes 3 lojtarëve të parë që vënë baste në atë raund."
+      },
+      "quick-help": {
+        "step1": "Vër një bast ose edhe dy në të njëjtën kohë dhe prit që të fillojë raundi.",
+        "step2": "Shiko avionin e fatit. Fitorja jote është basti i shumëzuar me koeficientin e avionit të fatit.",
+        "step3": "Arkëtoji paratë përpara se të avioni të largohet dhe paratë janë të tuat!",
+        "details": "rregullat e hollësishme"
+      },
+      "game-limits": {
+        "min-bet": "Basti minimal",
+        "max-bet": "Basti maksimal",
+        "max-win-one-bet": "Fitorja maksimale për një bast",
+        "Maximum Multiplier, X:": "Koeficienti maksimal, X:"
+      },
+      "other_settings": {
+        "title": "CILËSIMET E TJERA",
+        "Hide_My_Activity": "Fshih aktivitetin tim",
+        "Hide_Live_Bets_and_Statistics": "Fshih bastet drejtpërdrejt dhe statistikat"
+      },
+      "notification": {
+        "account_history": "Historiku i llogarisë",
+        "alderney_message": "Kjo lojë është testuar nga laboratorë të certifikuar, është licensuar nga UKGC, MGA dhe autoritete të tjera.\nLoja nuk rregullohet apo monitorohet nga Komisioni i Kontrollit të Bixhozit të Alderney dhe AGCC-ja nuk është e detyruar të veprojë pas ndonjë ankese."
+      }
+    },
+    "components": {
+      "connector": {
+        "reconnect": "Po provon të lidhet...",
+        "slow connection": "Lidhje e ngadaltë"
+      },
+      "disconnect-message": {
+        "text": "Je shkëputur. Kontrollo lidhjen dhe rifresko shfletuesin ose kthehu te faqja e fillimit",
+        "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "Për rajonin tënde, loja mund të luhet vetëm me monedhën(at) {{allowedCurrencies}}",
+        "Sorry, the game is not available in your region": "Na vjen keq, loja nuk është e disponueshme në rajonin tuaj",
+        "Session ended. The game was opened in another browser window.": "Seanca përfundoi. Loja u hap në një dritare tjetër të shfletuesit."
+      }
+    },
+    "ui-components": {
+      "toastr": {
+        "toastr-message": {
+          "Action refused via suspicious activity": "Veprimi u refuzua për shkak të aktivitetit të dyshimtë",
+          "New seed not saved!": "Fara e re nuk u ruajt!",
+          "New seed saved!": "Fara e re u ruajt!",
+          "This bet has already been added": "Ky bast është vendosur tashmë",
+          "Not enough balance": "Nuk ke mjaftueshëm gjendje",
+          "Bad request": "Kërkesë e keqe",
+          "Bet exists": "Basti ekziston",
+          "Free bet is not ready to cash out": "Basti falas nuk është gati për arkëtimin e parave",
+          "Bet is already cashed out": "Paratë e bastit janë arkëtuar tashmë",
+          "Free bet is not found": "Basti falas nuk u gjet",
+          "No free bets left": "Nuk kanë mbetur baste falas",
+          "Stage time out": "Koha përfundoi",
+          "Something went wrong": "Diçka shkoi keq",
+          "You have cashed out!": "I ke arkëtuar paratë",
+          "Bet {{betId}} has been cashed out!": "Basti {{betId}} është paguar!",
+          "Low balance": "Gjendje e ulët",
+          "chat-low-balance": "Për të përdorur bisedën, gjendja nuk duhet të jetë 0",
+          "Free bet has expired": "Basti falas ka skaduar",
+          "No free bets remaining": "Nuk ka mbetur asnjë bast falas",
+          "Rain can't be claimed": "Shiu s'mund të përdoret",
+          "Rain place not found": "Vendi i shiut nuk u gjet",
+          "Anti spam delay time has not expired": "Koha e vonesës kundër të padëshiruarave nuk ka skaduar",
+          "copied": "U kopjua!",
+          "copied-for-chat": "U kopjua për bisedën!",
+          "rain-has-been-dropped": "🌧Shiu ra. Merr pjesën tënde shpejt! →",
+          "Please, set number of rounds": "Vendos numrin e raundeve",
+          "Can't set 0.00 as stop point": "Nuk mund ta vendosësh 0.00 si pikë ndalimi",
+          "Please, specify decrease or exceed stop point": "Specifiko pikën e ndalimit të tejkalimit ose uljes",
+          "Loss limit has been reached": "Është arritur kufiri i humbjeve",
+          "Daily loss limit has been reached": "Është arritur kufiri i humbjeve ditore",
+          "Weekly loss limit has been reached": "Është arritur kufiri i humbjeve javore",
+          "Monthly loss limit has been reached": "Është arritur kufiri i humbjeve mujore",
+          "Yearly loss limit has been reached": "Është arritur kufiri i humbjeve vjetore",
+          "Min wager in the last {{duration}} min. should be {{amount}} {{currency}}": "Basti minimal në {{duration}} minutat e fundit, duhet të jetë {{amount}}{{currency}}",
+          "Not enough balance. Min. balance {{minBalance}} {{currency}}": "Nuk ke mjaftueshëm gjendje. Gjendja minimale {{minBalance}}{{currency}}",
+          "Your freebet was canceled by the administrator": "Basti yt falas u anulua nga administratori.",
+          "Your freebet was claimed by the administrator": "Basti yt falas u pretendua nga administratori.",
+          "You have not been active for a while. Place a bet to avoid a disconnection.": "Nuk ke qenë aktiv për disa kohë. Vendos një bast për të shmangur shkëputjen.",
+          "You can claim up to {amount} freebets within the promo": "Mund të kërkoni deri në {{amount}} tavolla falas brenda promovimit",
+          "You can claim up to {amount} freebets within {duration} days": "Mund të kërkoni deri në {{amount}} tavolla falas brenda {{duration}} ditëve",
+          "You can claim up to {amount} freebets within {duration} hours": "Mund të kërkoni deri në {{amount}} tavolla falas brenda {{duration}} orëve",
+          "You can claim up to {amount} freebets within {duration} minutes": "Mund të kërkoni deri në {{amount}} tavolla falas brenda {{duration}} minutash",
+          "You already have a ticket for this challenge": "Keni tashmë një biletë për këtë sfidë",
+          "Last chance to place a bet. Your session will be terminated due to inactivity.": "Mundësia e fundit për të vënë një bast. Sesioni yt do të përfundojë për shkak të mungesës së aktivitetit.",
+          "You've got a Free Bet!": "Ju keni një bast falas!",
+          "You have reached the Maximum Win amount!": "Ju keni arritur shumën maksimale të fitimit!",
+          "To claim the free bet your minimum wager from the last {duration} minutes must be at least {amount} {currency}.": "Për të kërkuar bastin falas, basti juaj minimal nga minutat e fundit {{duration}} duhet të jetë së paku {{amount}} {{currency}}.",
+          "To claim the free bet your minimum balance must be at least {amount} {currency}.": "Për të kërkuar bastin falas, bilanci juaj minimal duhet të jetë së paku {{amount}} {{currency}}.",
+          "Message blocked due to prohibited content or spam detection.": "Mesazhi u bllokua për shkak të përmbajtjes së ndaluar ose zbulimit të postës së padëshiruar.",
+          "The selected room is unavailable. You have been connected to another room.": "Dhomaja e përzgjedhur nuk është e disponueshme. Ke qenë i lidhur me një dhomë tjetër.",
+          "Too many requests": "Kërkesa të tepërta",
+          "Round details are not available for this round": "Detajet e raundit nuk janë të disponueshme për këtë raund"
+        }
+      },
+      "free-bet": {
+        "Free bets available:": "Bastet falas në dispozicion:",
+        "All free bets spent!": "U harxhuan bastet falas!",
+        "Minimum cashout multiplier:": "Min. i arkëtimit:",
+        "Manage": "Menaxho"
+      }
+    },
+    "date": {
+      "month": {
+        "Jan": "Jan",
+        "Feb": "Shkurt",
+        "Mar": "Mars",
+        "Apr": "Pri",
+        "May": "Maj",
+        "Jun": "Qer",
+        "Jul": "Kor",
+        "Aug": "Gusht",
+        "Sep": "Shta",
+        "Oct": "Tet",
+        "Nov": "Nën",
+        "Dec": "Dhje"
+      }
+    }
+  },
+  "action": {
+    "Bet {{betId}}": "Basti {{betId}}",
+    "Cash Out": "Arkëtoni"
+  },
+  "challenges": {
+    "Active": "Aktive",
+    "Archive": "Arkiv",
+    "Guaranteed": "I garantuar",
+    "How to play": "Si të luash?",
+    "Tasks": "Detyrat",
+    "Tickets": "Biletat",
+    "Start:": "Fillimi:",
+    "End:": "Fundi:",
+    "Players": "Lojtarët",
+    "Scored": "Të shënuara",
+    "By joining the event, you are agreeing to the:": "Duke iu bashkuar eventit, ju pranoni:",
+    "Leaderboard": "Tabela e renditjes",
+    "No players yet :(": "Ende s’ka lojtarë :(",
+    "You can be one of the first!": "Mund të jesh një nga të parët!",
+    "Total Players": "Lojtarë gjithsej",
+    "Total Prizes": "Çmime gjithsej",
+    "Detailed rules": "Rregullat e hollësishme",
+    "Other Information": "Informacione të tjera",
+    "Min. Bet:": "Basti min:",
+    "Prizes": "Çmimet",
+    "Left": "Të mbetura",
+    "Points scored": "Pikë të shënuara",
+    "About Points": "Rreth Pikëve",
+    "Points Mult.": "Shumëz. i pikëve",
+    "Yes": "Po",
+    "Position": "Pozicioni",
+    "Place": "Vendi",
+    "Prize pool": "Fondi i çmimeve",
+    "Show all": "Shfaq të gjitha",
+    "No Active Tickets. Yet!": "S’ka bileta aktive. Ende!",
+    "No Archive Tickets. Yet!": "S’ka bileta në arkiv. Ende!",
+    "Joining the Challenge requires Ticket": "Për t’iu bashkuar sfidës kërkohet biletë",
+    "CASH PRIZE": "ÇMIM NË PARA",
+    "Cash Prize": "Çmim në para",
+    "Tournament": "Turne",
+    "Mission": "Mision",
+    "action": {
+      "Back to top": "Kthehu në krye",
+      "Take my Prize": "Merr çmimin tim",
+      "Join": "Bashkohu"
+    },
+    "challengeDetailsMessages": {
+      "MISSION": {
+        "You have successfully joined the xMission. Wait for the start.": "🥳 Ju bashkuat me sukses në Mision. Prisni fillimin.",
+        "You've already claimed your prize! See you at the next challenge": "Tashmë e keni marrë çmimin tuaj! Shihemi në sfidën e radhës 😊",
+        "Oops! The xMission is paused. It will be resumed shortly": "Ups! Misioni është pezulluar. Do të\nrifillojë së shpejti 😕",
+        "xMission is over! See you at the next challenge": "Misioni përfundoi! Shihemi në sfidën e radhës 😊",
+        "xMission is over! Try harder next time!": "Misioni përfundoi! 😕\nProvoni më shumë herën tjetër!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xMission! Progress is paused.": "Basti juaj është nën minimumin {{amount}} {{currency}} për Misionin! Progresi është pezulluar."
+      },
+      "TOURNAMENT": {
+        "You have successfully joined the xTournament. Wait for the start.": "🥳 Ju bashkuat me sukses në Turne. Prisni fillimin.",
+        "You've already claimed your prize! See you at the next challenge": "Tashmë e keni marrë çmimin tuaj! Shihemi në sfidën e radhës 😊",
+        "Oops! The xTournament is paused. It will be resumed shortly": "Ups! Turneu është pezulluar. Do të\nrifillojë së shpejti 😕",
+        "xTournament is over! See you at the next challenge": "Turneu përfundoi! Shihemi në sfidën e radhës 😊",
+        "xTournament is over! Try harder next time!": "Turneu përfundoi! 😕\nProvoni më shumë herën tjetër!",
+        "Your bet is below the {{amount}} {{currency}} minimum for the xTournament! Progress is paused.": "Basti juaj është nën minimumin {{amount}} {{currency}} për Turneun! Progresi është pezulluar."
+      }
+    },
+    "howToPlay": {
+      "xMission": {
+        "title": "Si të luash?",
+        "Welcome": "Mirë se vjen në Mision! Bëhu gati të nisësh sfida emocionuese dhe të fitosh shpërblime të mrekullueshme.",
+        "Here’s how it works:": "Ja si funksionon:",
+        "joinTheChallenge": {
+          "title": "Bashkohu me Misionin",
+          "text": "Kur shpallet një Mision, thjesht kliko butonin “Bashkohu” për të konfirmuar pjesëmarrjen. Sigurohu të mos e humbasësh!"
+        },
+        "taskProgress": {
+          "title": "Progresi i detyrave",
+          "text": "Sapo të fillojë Misioni, do të shohësh një shirit progresi që ndjek përfundimin e detyrave. Luaj lojën dhe kryej detyrat specifike të caktuara për Misionin."
+        },
+        "fightForYourPrize": {
+          "title": "Lufto për çmimin tënd",
+          "text": "Nxitohu! Koha është e kufizuar, ndaj duhet ta përfundosh Misionin brenda afatit për të marrë çmimin.",
+          "textPrizeFundLimited": "Nxitoni! Fondi i çmimeve për Misionin është i kufizuar, kështu që sa më shpejt t’i përfundoni të gjitha detyrat, aq më shumë shanse keni të merrni shpërblimet tuaja."
+        },
+        "challengeCompletion": {
+          "title": "Përfundimi i misionit",
+          "text": "Pasi t’i kesh përfunduar me sukses të gjitha detyrat e Misionit, do të kualifikohesh për të marrë çmimet e tua. Sa emocionuese, apo jo?"
+        },
+        "Join the xMission, play your best, and aim to be one of the winners. Good luck on your xMission!": "Bashkohu me Misionin, luaj më të mirën dhe syno të jesh një nga fituesit. Suksese në Misionin tënd!",
+        "Detailed rules": "Rregullat e hollësishme"
+      },
+      "xTournament": {
+        "title": "Si të luash?",
+        "Welcome": "Mirë se vjen në Turne! Bëhu gati të nisësh sfida emocionuese dhe të fitosh shpërblime të mrekullueshme.",
+        "Here’s how it works:": "Ja si funksionon:",
+        "joinTheChallenge": {
+          "title": "Bashkohu me Turneun",
+          "text": "Kur shpallet një Turne, thjesht kliko butonin \"Bashkohu\" për të konfirmuar pjesëmarrjen. Sigurohu të mos e humbasësh!"
+        },
+        "taskProgress": {
+          "title": "Progresi i detyrave",
+          "text": "Sapo të fillojë Turneu, do të shohësh një shirit rezultati që ndjek pikët e tua. Luaj lojën dhe kryej detyrat specifike të caktuara për Turneun."
+        },
+        "fightForYourPrize": {
+          "title": "Lufto për çmimin tënd",
+          "text": "Nxitohu! Fondi i çmimeve të Turneut ndahet sipas vendeve përfundimtare, ndaj sa më shumë pikë të fitosh, aq më shumë shanse ke të fitosh çmimin."
+        },
+        "challengeCompletion": {
+          "title": "Përfundimi i turneut",
+          "text": "Pasi të përfundojë Turneu dhe të vendosen vendet përfundimtare, mund të kualifikohesh për të marrë çmimet e tua. Sa emocionuese, apo jo?"
+        },
+        "Join the xTournament, play your best, and aim to be one of the winners. Good luck on your xTournament!": "Bashkohu me Turneun, luaj më të mirën dhe syno të jesh një nga fituesit. Suksese në Turneun tënd!",
+        "Detailed rules": "Rregullat e hollësishme"
+      }
+    },
+    "challengeRules": {
+      "xMission": {
+        "title": "Rregullat e Misionit",
+        "stepInto": "Hyr në botën e Misioneve Spribe, ku sfida dhe detyra emocionuese të presin. Përfundoji në kohë për të fituar shpërblimet. Është gara jote personale kundër kohës, me çmime joshëse në lojë. Bashkohu tani, përmbushe misionin dhe merre shpërblimin!",
+        "rules": {
+          "title": "Rregullat",
+          "point1": "Për të marrë pjesë në Mision, kliko butonin \"Bashkohu\" dhe prit që misioni të fillojë.",
+          "point2": "Për ta përfunduar misionin, përmbush të gjitha detyrat në kohë.",
+          "point3": "Merr pjesë në detyrat e Misionit, duke u siguruar që të gjitha veprimet dhe bastet të jenë në përputhje me rregullat e misionit dhe afatet aktive.",
+          "point4": "Vetëm bastet e bëra me monedhën e zgjedhur do të llogariten për Misionin.",
+          "point5": "Nëse një veprim plotëson kërkesat e disa detyrave, ai kontribuon në suksesin e të gjitha atyre detyrave.",
+          "point6": "Mund të përdorësh Baste Falas përveç basteve bazë kur merr pjesë në misione.",
+          "point7": "Nëse operatori e anulon misionin para përfundimit, ai konsiderohet i përfunduar në momentin e anulimit dhe çmimet do t’u jepen të gjithë lojtarëve që kanë përmbushur kushtet e misionit.",
+          "point8": "Misioni mund të pezullohet për shkak të problemeve teknike ose rrethanave të tjera të paparashikuara.",
+          "point9": "Gjatë pezullimit, progresi do të ndalet dhe veprimet nuk do të llogariten për përfundimin.",
+          "point10": "Operatori rezervon të drejtën ta anulojë Misionin për shkak të problemeve teknike ose rrethanave të tjera të paparashikuara.",
+          "point11": "Operatori mund të zgjedhë të shpërndajë disa ose të gjitha çmimet manualisht, sipas gjykimit të operatorit dhe në përputhje me termat dhe kushtet e platformës.",
+          "betTypes": {
+            "noneAllowed": "Nuk mund të përdorësh Para Bonus ose Baste Falas përveç basteve bazë kur merr pjesë në misione.",
+            "bonusMoneyAllowed": "Mund të përdorësh Para Bonus përveç basteve bazë kur merr pjesë në misione.",
+            "bonusMoneyNotAllowed": "Paratë Bonus nuk mund të përdoren përveç basteve bazë kur merr pjesë në misione.",
+            "freeBetsNotAllowed": "Bastet Falas nuk mund të përdoren përveç basteve bazë kur merr pjesë në misione.",
+            "allAllowed": "Mund të përdorësh Para Bonus dhe Baste Falas përveç basteve bazë kur merr pjesë në misione."
+          }
+        },
+        "tasks": {
+          "title": "Detyrat",
+          "beforeYouBegin": "Para se të fillosh, shqyrto kërkesat e Misionit:",
+          "WIN_MONEY_IN_TOTAL": "Për ta përfunduar këtë detyrë, lojtari duhet të arrijë një pagesë totale fitimi prej {{goal}} {{currency}}.",
+          "CATCH_MULTIPLIERS": "Për ta përfunduar këtë detyrë, duhet të arrish një fitore të vetme me shumëzues të paktën {{targetMinMultiplier}}x në një raund.",
+          "BET_IN_TOTAL": "Për ta përfunduar këtë detyrë, lojtari duhet të arrijë një shumë totale bastesh prej {{goal}} {{currency}}.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Për ta përfunduar këtë detyrë, lojtari duhet të arrijë një total të kombinuar prej {{goal}}x nga të gjithë shumëzuesit fitues.",
+          "NET_PROFIT_IN_TOTAL": "Për ta përfunduar këtë detyrë, lojtari duhet të arrijë një fitim neto total prej {{goal}} {{currency}} (shuma totale e fitimit minus shuma totale e basteve).",
+          "PLACE_BETS": "Për ta përfunduar këtë detyrë, lojtari duhet të vendosë gjithsej {{goal}} baste individuale.",
+          "The bet should be at least minBet currency.": "Basti duhet të jetë të paktën {{minBet}} {{currency}}."
+        },
+        "prizes": {
+          "title": "Çmimet",
+          "point1": "Për të marrë një çmim, përfundoje Misionin para se të mbarojë.",
+          "point2": "Pasi të kesh përfunduar me sukses të gjitha detyrat e Misionit brenda afatit të caktuar, mund ta marrësh çmimin duke klikuar butonin \"Merr çmimin tim\".",
+          "point2-1": "Progresi i sfidës përditësohet vetëm kur sfida është aktive. Sapo fondi i çmimeve të shterojë ose të mbarojë koha, progresi ndalon së përditësuari.",
+          "point3": "Nëse fiton një çmim por nuk e merr, ai do t’i shtohet automatikisht llogarisë tënde pasi të përfundojë Misioni.",
+          "point3-1": "Koha e marrjes së Çmimit Special mund të ndryshojë në varësi të operatorit. Ju lutemi kontaktoni ofruesin e kazinosë për më shumë informacion.",
+          "point4": "Nëse operatori e anulon Misionin para përfundimit, ai do të konsiderohet i përfunduar në momentin e anulimit dhe çmimet do t’u jepen të gjithë lojtarëve që kanë përmbushur kushtet e Misionit."
+        },
+        "pleaseNote": "Ju lutemi vini re madhësinë minimale të bastit të kërkuar për pjesëmarrje në Mision. Sigurohuni që basti juaj e plotëson ose e tejkalon këtë prag të specifikuar për t’u kualifikuar."
+      },
+      "xTournament": {
+        "title": "Rregullat e Turneut",
+        "stepInto": "Hyr në botën e Turneve Spribe, ku do të përballesh me sfida dhe detyra emocionuese. Mblidh sa më shumë pikë dhe domino tabelën e renditjes. Është një garë kundër kohës dhe lojtarëve të tjerë, me çmime emocionuese në lojë. Bashkohu tani dhe trego aftësitë e tua!",
+        "rules": {
+          "title": "Rregullat",
+          "point1": "Për të marrë pjesë në Turne, kliko butonin \"Bashkohu\" dhe prit që sfida të fillojë.",
+          "point2": "Për të fituar Turneun, mblidh pikë duke përfunduar detyra dhe ngjitu në tabelën e renditjes për të fituar çmimin më të mirë.",
+          "point3": "Vetëm bastet e bëra me monedhën e zgjedhur do të llogariten për Turneun.",
+          "point4": "Mund të përdorësh Baste Falas përveç basteve bazë kur merr pjesë në Turne.",
+          "point5": "Turneu mund të pezullohet për shkak të problemeve teknike ose rrethanave të tjera të paparashikuara.",
+          "point6": "Gjatë pezullimit, progresi do të ndalet dhe veprimet nuk do të llogariten për përfundimin.",
+          "point7": "Operatori rezervon të drejtën ta anulojë Turneun për shkak të problemeve teknike ose rrethanave të tjera të paparashikuara.",
+          "point8": "Operatori mund të zgjedhë të shpërndajë disa ose të gjitha çmimet manualisht, sipas gjykimit të operatorit dhe në përputhje me termat dhe kushtet e platformës.",
+          "betTypes": {
+            "noneAllowed": "Nuk mund të përdorësh Para Bonus ose Baste Falas përveç basteve bazë kur merr pjesë në Turne.",
+            "bonusMoneyAllowed": "Mund të përdorësh Para Bonus përveç basteve bazë kur merr pjesë në Turne.",
+            "bonusMoneyNotAllowed": "Paratë Bonus nuk mund të përdoren përveç basteve bazë kur merr pjesë në Turne.",
+            "freeBetsNotAllowed": "Bastet Falas nuk mund të përdoren përveç basteve bazë kur merr pjesë në Turne.",
+            "allAllowed": "Mund të përdorësh Para Bonus dhe Baste Falas përveç basteve bazë kur merr pjesë në Turne."
+          }
+        },
+        "pointsMultiplier": {
+          "title": "Shumëzuesi i pikëve",
+          "description": "Sa më i madh basti yt, aq më i madh përforcimi! Bastet më të larta zhbllokojnë shumëzues më të lartë pikësh. Kontrollo intervalet e basteve më poshtë për të parë shumëzuesin tënd aktual.",
+          "From": "Nga",
+          "To": "Deri",
+          "Points Mult.": "Shum. pikësh",
+          "Max Bet": "Basti maks."
+        },
+        "tasks": {
+          "title": "Detyrat",
+          "beforeYouBegin": "Para se të fillosh, shqyrto kërkesat e Turneut:",
+          "WIN_MONEY_IN_TOTAL": "Fituesi është lojtari me shumën totale më të lartë të parave të fituara. Cashout-et duhet të jenë të paktën {{pointsConversionFactor}} {{currency}} = 1 Pikë.",
+          "BET_IN_TOTAL": "Fituesi është lojtari me shumën totale më të lartë të basteve të vendosura. {{pointsConversionFactor}} {{currency}} = 1 Pikë.",
+          "PLACE_BETS": "Fituesi është lojtari që vendos numrin total më të lartë të basteve individuale. {{pointsConversionFactor}} = 1 Pikë.",
+          "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Fituesi është lojtari me shumën e kombinuar më të lartë të të gjithë shumëzuesve fitues {{pointsConversionFactor}}x = 1 Pikë.",
+          "CATCH_HIGHEST_MULTIPLIER": "Fituesi është lojtari që kap shumëzuesin e vetëm më të lartë në turne. {{pointsConversionFactor}}x = 1 Pikë.",
+          "NET_PROFIT_IN_TOTAL": "Fituesi është lojtari me fitimin neto total më të lartë (shuma totale e fitimit minus shuma totale e basteve). {{pointsConversionFactor}} {{currency}} = 1 Pikë."
+        },
+        "prizes": {
+          "title": "Çmimet",
+          "point1": "Për të marrë një çmim, garo në Turne derisa të përfundojë.",
+          "point2": "Çdo fitues do të marrë një çmim sipas pozicionit të tij përfundimtar.",
+          "point2-1": "Progresi i sfidës përditësohet vetëm kur sfida është aktive. Sapo fondi i çmimeve të shterojë ose të mbarojë koha, progresi ndalon së përditësuari.",
+          "point3": "Nëse ka një çmim të lidhur me vendin përfundimtar, ai do t’i shtohet automatikisht llogarisë tënde pasi të përfundojë Turneu.",
+          "point3-1": "Koha e marrjes së Çmimit Special mund të ndryshojë në varësi të operatorit. Ju lutemi kontaktoni ofruesin e kazinosë për më shumë informacion.",
+          "point4": "Mund ta shikosh listën e pjesëmarrësve në dritaren modale të Tabelës së renditjes."
+        },
+        "pleaseNote": "Ju lutemi vini re madhësinë minimale të bastit të kërkuar për pjesëmarrje në Turne. Sigurohuni që basti juaj e plotëson ose e tejkalon këtë prag të specifikuar për t’u kualifikuar."
+      },
+      "shared": {
+        "point1": "Vetëm bastet e vendosura me bilanc me para reale llogariten për progresin e sfidës. Bastet e vendosura duke përdorur fonde bonus nuk kontribuojnë në këtë sfidë."
+      }
+    },
+    "tasks": {
+      "CATCH_MULTIPLIERS": "Kap shumëzuesin {{targetMinMultiplier}}x ose më shumë",
+      "WIN_MONEY_IN_TOTAL": "Fito gjithsej {{goal}} {{currency}}",
+      "BET_IN_TOTAL": "Vër bast gjithsej {{goal}} {{currency}}",
+      "PLACE_BETS": "Vendos gjithsej {{goal}} baste individuale",
+      "COLLECT_CASH_OUTS_MULTIPLIER_SUM": "Mblidh gjithsej {{goal}}x në shumëzues",
+      "NET_PROFIT_IN_TOTAL": "Arrij {{goal}} {{currency}} fitim neto",
+      "Min. bet": "Basti min. - {{minBet}} {{currency}}",
+      "xTournament": {
+        "WIN_MONEY_IN_TOTAL": {
+          "name": "Mblidh fitimet",
+          "description": "Fituesi është lojtari me shumën totale më të lartë të parave të fituara. {{pointsConversionFactor}} {{currency}} = 1 Pikë."
+        },
+        "BET_IN_TOTAL": {
+          "name": "Vendos baste",
+          "description": "Fituesi është lojtari me shumën totale më të lartë të basteve të vendosura. {{pointsConversionFactor}} {{currency}} = 1 Pikë."
+        },
+        "PLACE_BETS": {
+          "name": "Vendos baste individuale",
+          "description": "Fituesi është lojtari që vendos numrin total më të lartë të basteve individuale. {{pointsConversionFactor}} = 1 Pikë."
+        },
+        "COLLECT_CASH_OUTS_MULTIPLIER_SUM": {
+          "name": "Mblidh shumëzues",
+          "description": "Fituesi është lojtari me shumën e kombinuar më të lartë të të gjithë shumëzuesve fitues {{pointsConversionFactor}}x = 1 Pikë."
+        },
+        "CATCH_HIGHEST_MULTIPLIER": {
+          "name": "Kap shumëzuesin më të lartë",
+          "description": "Fituesi është lojtari që kap shumëzuesin e vetëm më të lartë në turne. {{pointsConversionFactor}}x = 1 Pikë."
+        },
+        "NET_PROFIT_IN_TOTAL": {
+          "name": "Me fitimin NET më të lartë",
+          "description": "Fituesi është lojtari me fitimin neto total më të lartë (shuma totale e fitimit minus shuma totale e basteve). {{pointsConversionFactor}} {{currency}} = 1 Pikë."
+        },
+        "Min. bet": "Basti min. - {{minBet}} {{currency}}"
+      }
+    },
+    "toastMessage": {
+      "Mission": {
+        "Task completed:": "Detyra u përfundua:",
+        "Challenge completed. Take your prize!": "Misioni u përfundua. Merr çmimin tënd!",
+        "Prize has been paid. Congratulations!": "Çmimi u pagua. Urime!",
+        "Challenge ended: all prizes have been won": "Misioni përfundoi: të gjitha çmimet janë fituar",
+        "Challenge has been paused": "Misioni është pezulluar",
+        "Challenge has been resumed": "Misioni është rifilluar",
+        "You have been removed from the Challenge by the Administrator": "Je hequr nga Misioni nga Administratori",
+        "Challenge was canceled": "Misioni u anulua",
+        "Challenge is over! See you at the next challenge!": "Misioni ka mbaruar! Shihemi në sfidën tjetër!",
+        "Challenge has started! Good luck!": "Misioni ka filluar! Suksese!"
+      },
+      "Tournament": {
+        "Task completed:": "Detyra u përfundua:",
+        "Challenge completed. Take your prize!": "Turneu u përfundua. Merr çmimin tënd!",
+        "Prize has been paid. Congratulations!": "Çmimi u pagua. Urime!",
+        "Challenge ended: all prizes have been won": "Turneu përfundoi: të gjitha çmimet janë fituar",
+        "Challenge has been paused": "Turneu është pezulluar",
+        "Challenge has been resumed": "Turneu është rifilluar",
+        "You have been removed from the Challenge by the Administrator": "Je hequr nga Turneu nga Administratori",
+        "Challenge was canceled": "Turneu u anulua",
+        "Challenge is over! See you at the next challenge!": "Turneu ka mbaruar! Shihemi në sfidën tjetër!",
+        "Challenge has started! Good luck!": "Turneu ka filluar! Suksese!"
+      }
+    }
+  },
+  "newChat": {
+    "Online:": "Në linjë:",
+    "Pinned Messages": "Mesazhe të fiksuara",
+    "New messages": "Mesazhe të reja",
+    "Send Rain": "Dërgo Rain",
+    "Your message...": "Mesazhi yt...",
+    "Total amount": "Shuma totale",
+    "Total:": "Totali:",
+    "Rain": "Shi",
+    "Quantity:": "Sasia:",
+    "Claim": "Merr",
+    "Claimed": "U mor",
+    "Distributed": "U shpërnda",
+    "Expired": "Skaduar",
+    "Tickets Giveaway": "Dhurim biletash",
+    "Tickets": "Biletat",
+    "Spam Filter...": "Filtri për të padëshiruarat...",
+    "Search emoji..": "Kërko emotikonë..",
+    "Number of players": "Numri i lojtarëve",
+    "Amount per player": "Shuma për lojtar",
+    "This feature will give selected amount to random users in chat.": "Ky funksion do t'i japë shumën e zgjedhur përdoruesve të rastësishëm në bisedë.",
+    "chat-message": {
+      "Good job! 😮": "Punë e mirë! 😮",
+      "Wow! 😮": "Uau! 😮",
+      "Awesome! 🌟": "Mbresëlënëse! 🌟",
+      "Cool! 😎": "Bukur! 😎",
+      "That's huge! 🛩": "Kjo është e madhe! 🛩",
+      "Congratulations 👏": "Urime 👏",
+      "Best in this round with HUGE WIN! 👏": "Më i miri në këtë raund me FITORE TË MADHE! 👏",
+      "chat-message-ban": {
+        "you": " Ti",
+        "have been": " ke qenë",
+        "has been": " ka qenë",
+        "banned-other": " i përjashtuar",
+        "banned-me": " i përjashtuar",
+        "from chat": " nga biseda",
+        "from chat for": " nga biseda për",
+        "from chat until": " nga biseda deri",
+        "from chat permanently": " nga biseda përgjithmonë",
+        "day": " d",
+        "hour": " o",
+        "min": " m",
+        "sec": " s",
+        "reason": ". Arsyeja: ",
+        "Reason:": "Arsyeja:",
+        "strong language": "Gjuhë e rëndë",
+        "spam": "Mesazh i padëshiruar",
+        "players": " lojtarë"
+      },
+      "chat-message-restriction": {
+        "Chat access is restricted for players with balance below {amount} {currency}.": "Qasja në bisedë është e kufizuar për lojtarët me gjendje nën {{amount}} {{currency}}",
+        "Chat access is restricted for players with wager amount over the last {duration} days below {amount} {currency}.": "Qasja në bisedë është e kufizuar për lojtarët me shumë basti gjatë {{duration}} ditës(ve) të fundit nën {{amount}} {{currency}}",
+        "Chat access is restricted for players whose account has been active for less than {duration} days.": "Qasja në bisedë është e kufizuar për lojtarët me llogari aktive për më pak se {{duration}} ditë.",
+        "Message blocked for breaking chat rules. Further violations may result in a ban.": "Mesazhi u bllokua për shkak të thyerjes së rregullave të bisedës. Shkelje të tjera mund të çojnë në përjashtim.",
+        "You have been banned from chat. Reason: {reason}.": "Je përjashtuar nga biseda. Arsyeja: {{reason}}.",
+        "You have been banned from chat until {date}. Reason: {reason}.": "Je përjashtuar nga biseda deri më {{date}}. Arsyeja: {{reason}}."
+      }
+    },
+    "chat-input": {
+      "please wait": "Filtri për të padëshiruarat...",
+      "chat-input-tools": {
+        "chat-input-tool-emoji": {
+          "favorites": "Të preferuarat",
+          "people": "Njerëzit",
+          "nature": "Natyra",
+          "objects": "Objektet",
+          "places": "Vendet",
+          "symbols": "Simbolet"
+        }
+      }
+    },
+    "chat-connector-message": {
+      "Establishing a chat connection": "Po krijon një lidhje bisede",
+      "Chat has been disconnected.": "Biseda është shkëputur.",
+      "Under maintenance": "Në mirëmbajtje"
+    },
+    "modals": {
+      "chat-rules": {
+        "title": "RREGULLAT E BISEDËS",
+        "point1": "Mos dërgo spam ose mos përdor shumë shkronja të mëdha kur bisedon.",
+        "point2": "Trego respekt; mos ngacmo dhe mos fyej lojtarët e tjerë.",
+        "point3": "Mos ndaj informacione personale për veten ose për lojtarë të tjerë.",
+        "point4": "Mos lyp dhe mos kërko hua, rain ose bakshishe.",
+        "point5": "Shmang sjellje që mund të shihen si mashtrime të mundshme.",
+        "point6": "Mos u përfshi në asnjë formë reklamimi, tregtimi, shitjeje, blerjeje ose ofrimi shërbimesh.",
+        "point7": "Qasja në bisedë është e kufizuar për lojtarët me gjendje nën {{minBalanceInPlayerCurrency}} {{currency}}",
+        "point8": "Qasja në bisedë është e kufizuar për lojtarët me shumë basti gjatë {{minWagerPeriodInDays}} ditëve të fundit nën {{minWagerInPlayerCurrency}} {{currency}}",
+        "point9": "Qasja në bisedë është e kufizuar për lojtarët me llogari aktive për më pak se {{minLifetimePeriodInDays}} ditë."
+      }
+    }
+  }
+}
